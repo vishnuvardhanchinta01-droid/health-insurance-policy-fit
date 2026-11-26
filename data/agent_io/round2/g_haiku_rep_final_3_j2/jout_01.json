@@ -1,0 +1,71 @@
+{
+ "J01-01": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system answer gives the 30-day exclusion, the accident exception and the continuous-cover exception, all matching the neighbourhood. Its arithmetic on the 21 days elapsed is derived from the question, not an invented rule."
+ },
+ "J01-02": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Benefits apply only if specifically mentioned in the Policy Schedule (General Condition 1, from the retrieved passages)."
+  ],
+  "reason": "The system states the unlimited automatic reinstatement, the exhaustion prerequisite, the admissibility condition and the no-carry-forward rule, all matching the neighbourhood's 3.1.5. The schedule-mention point comes from a retrieved passage and does not contradict anything."
+ },
+ "J01-03": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Pre- and post-hospitalization expenses depend on an accepted hospitalization claim (retrieved 4.6 and 4.7)."
+  ],
+  "reason": "The system gives the 30-day exclusion, the accident exception and the twelve-month continuous-cover exception, which covers the expected answer. Its point about pre- and post-hospitalization expenses is supported by the retrieved passages."
+ },
+ "J01-04": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system gives Rs 1,00,000 with the proportional calculation (5,00,000 / 10,00,000 \u00d7 2,00,000), matching the expected answer and neighbourhood clause 4.12~2(e). It correctly notes the passage gives no separate formula."
+ },
+ "J01-05": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system states the necessarily-and-actually-incurred, on-advice, no-more-than-if-uninsured and same-locality limits, all of which appear in the neighbourhood definition 2.1.26."
+ },
+ "J01-06": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "The benefit can be used once per Insured Person per Policy Year for each Major Illness / Injury (retrieved 3.1.4~1)."
+  ],
+  "reason": "The system correctly says the premise is wrong, lists the 15 Major Illness / Injury conditions exactly as the neighbourhood does, and states that a common fever is not on the list. The usage-limit point comes from a retrieved passage and is consistent with it."
+ },
+ "J01-07": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The expected answer says the names are not stated, and the system says the provided text names no hospital chains. Its other statements about excluded providers repeat the neighbourhood wording of clause 6.11."
+ },
+ "J01-08": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "The 30-day waiting period applies individually to each Insured Person and to any enhanced sum insured (retrieved 4.Excl03 notes and clause c).",
+   "Accrued continuity benefits apply on portability or migration without lapse (retrieved 5.1.9 and 5.1.8)."
+  ],
+  "reason": "The system gives both expected exceptions, accident and continuous coverage over twelve months, and matches the neighbourhood wording. The additional points are in the retrieved passages and do not contradict anything."
+ },
+ "J01-09": {
+  "verdict": "wrong",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The expected answer says the exclusion does not apply, but the system says it appears to apply, which contradicts the expected answer. The neighbourhood note defines myopia as a power '<7.5 Dioptre' with -7.75 as its example, which supports the system's reading, so the expected answer may be the error."
+ },
+ "J01-10": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system says both the change of policyholder and the Sum Insured/deductible change are allowed only at renewal, and that the Sum Insured change is subject to underwriting. This matches the expected answer and neighbourhood clauses 4.20 and 4.21."
+ }
+}

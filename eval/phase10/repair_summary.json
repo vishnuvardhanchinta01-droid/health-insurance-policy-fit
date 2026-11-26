@@ -1,0 +1,29 @@
+{
+ "refused_answers": 15,
+ "recovered": 11,
+ "judged_correct_or_rightly_abstained": 10,
+ "judge_verdicts_of_recovered": {
+  "correct": 8,
+  "rightly_abstained": 2,
+  "partly_correct": 1
+ },
+ "unsupported_flagged": 0,
+ "calls": 48,
+ "per_run": {
+  "tune_R1": {
+   "refused": 2,
+   "recovered": 1,
+   "correct": 1
+  },
+  "tune_V4": {
+   "refused": 8,
+   "recovered": 6,
+   "correct": 5
+  },
+  "tune_V4S": {
+   "refused": 5,
+   "recovered": 4,
+   "correct": 4
+  }
+ }
+}

@@ -1,0 +1,790 @@
+{
+"columns": [
+108,
+877,
+1650
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"9",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com |IRDA of India Registration No.:108 |CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 |REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 89.3,
+"left": 210,
+"n_words": 5,
+"text": "vii. Organ failure requiring transplant",
+"top": 115
+},
+{
+"col": 0,
+"conf": 89.0,
+"left": 202,
+"n_words": 4,
+"text": "viii. Heart Valve replacement",
+"top": 164
+},
+{
+"col": 0,
+"conf": 88.4,
+"left": 203,
+"n_words": 3,
+"text": "ix. Brain tumors",
+"top": 214
+},
+{
+"col": 0,
+"conf": 96.8,
+"left": 201,
+"n_words": 8,
+"text": "This benefit can be availed by an Insured",
+"top": 262
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 204,
+"n_words": 6,
+"text": "Person once during a Policy Year.",
+"top": 306
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 120,
+"n_words": 5,
+"text": "B13. Global Cover (Optional Cover)",
+"top": 353
+},
+{
+"col": 0,
+"conf": 96.0,
+"left": 201,
+"n_words": 8,
+"text": "We will cover for Medical Expenses of the",
+"top": 404
+},
+{
+"col": 0,
+"conf": 95.8,
+"left": 203,
+"n_words": 5,
+"text": "Insured Person incurred outside India,",
+"top": 441
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 203,
+"n_words": 7,
+"text": "upto the sum insured, provided that the",
+"top": 480
+},
+{
+"col": 0,
+"conf": 95.9,
+"left": 202,
+"n_words": 7,
+"text": "diagnosis was made in India and the",
+"top": 517
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 203,
+"n_words": 5,
+"text": "insured travels abroad for treatment.",
+"top": 555
+},
+{
+"col": 0,
+"conf": 86.5,
+"left": 201,
+"n_words": 5,
+"text": "The Medical Expenses payable shall",
+"top": 605
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 203,
+"n_words": 6,
+"text": "be limited to Inpatient and daycare",
+"top": 643
+},
+{
+"col": 0,
+"conf": 94.4,
+"left": 204,
+"n_words": 4,
+"text": "Hospitalization only on reimbursement",
+"top": 680
+},
+{
+"col": 0,
+"conf": 95.3,
+"left": 203,
+"n_words": 6,
+"text": "basis. Cashless facility may be arranged",
+"top": 718
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 202,
+"n_words": 8,
+"text": "on case to case basis. Insured person can",
+"top": 755
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 6,
+"text": "contact us for any claim assistance.",
+"top": 793
+},
+{
+"col": 0,
+"conf": 96.0,
+"left": 201,
+"n_words": 7,
+"text": "The payment of any claim under this",
+"top": 845
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 203,
+"n_words": 7,
+"text": "benefit will be in Indian Rupees based",
+"top": 883
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 202,
+"n_words": 9,
+"text": "on the rate of exchange as on the date",
+"top": 921
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 202,
+"n_words": 7,
+"text": "of invoice, published by Reserve Bank of",
+"top": 958
+},
+{
+"col": 0,
+"conf": 95.7,
+"left": 203,
+"n_words": 8,
+"text": "India (RBI) and shall be used for conversion",
+"top": 996
+},
+{
+"col": 0,
+"conf": 96.0,
+"left": 202,
+"n_words": 6,
+"text": "of foreign currency into Indian Rupees",
+"top": 1034
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 201,
+"n_words": 7,
+"text": "for claims payment. If these rates are",
+"top": 1071
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 203,
+"n_words": 8,
+"text": "not published on the date of invoice, the",
+"top": 1109
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 201,
+"n_words": 7,
+"text": "exchange rate next published by RBI shall",
+"top": 1147
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 203,
+"n_words": 4,
+"text": "be considered for conversion.",
+"top": 1184
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 201,
+"n_words": 6,
+"text": "We shall require the following additional",
+"top": 1235
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 202,
+"n_words": 6,
+"text": "documents of the insured person for",
+"top": 1273
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 6,
+"text": "supporting the claim under this benefit:",
+"top": 1311
+},
+{
+"col": 0,
+"conf": 83.5,
+"left": 203,
+"n_words": 6,
+"text": "° Proof of diagnosis in India",
+"top": 1360
+},
+{
+"col": 0,
+"conf": 74.6,
+"left": 203,
+"n_words": 5,
+"text": "* Insured’s Passport and Visa",
+"top": 1415
+},
+{
+"col": 0,
+"conf": 94.4,
+"left": 120,
+"n_words": 3,
+"text": "B14. Cumulative Bonus",
+"top": 1470
+},
+{
+"col": 0,
+"conf": 91.6,
+"left": 211,
+"n_words": 7,
+"text": "i. 50% cumulative bonus will be applied",
+"top": 1526
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 285,
+"n_words": 7,
+"text": "on the Sum Insured for next policy",
+"top": 1564
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 283,
+"n_words": 6,
+"text": "year under the Policy after every",
+"top": 1600
+},
+{
+"col": 0,
+"conf": 94.9,
+"left": 285,
+"n_words": 5,
+"text": "claim free Policy Year, provided",
+"top": 1639
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 283,
+"n_words": 7,
+"text": "that the Policy is renewed with Us",
+"top": 1677
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 284,
+"n_words": 6,
+"text": "and without a break. The maximum",
+"top": 1714
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 285,
+"n_words": 5,
+"text": "cumulative bonus shall not exceed",
+"top": 1752
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 286,
+"n_words": 8,
+"text": "100% of the Sum Insured in any Policy",
+"top": 1789
+},
+{
+"col": 0,
+"conf": 95.2,
+"left": 282,
+"n_words": 1,
+"text": "Year.",
+"top": 1828
+},
+{
+"col": 0,
+"conf": 89.1,
+"left": 203,
+"n_words": 7,
+"text": "ii. If a Cumulative Bonus has been",
+"top": 1884
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 284,
+"n_words": 7,
+"text": "applied and a claim is made, then",
+"top": 1922
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 285,
+"n_words": 6,
+"text": "in the subsequent Policy Year We",
+"top": 1959
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 283,
+"n_words": 4,
+"text": "will automatically decrease the",
+"top": 1997
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 283,
+"n_words": 6,
+"text": "Cumulative Bonus by 50% of the",
+"top": 2035
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 284,
+"n_words": 6,
+"text": "Sum Insured in that following Policy",
+"top": 2072
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1070,
+"n_words": 7,
+"text": "Year. There will be no impact on",
+"top": 115
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1071,
+"n_words": 6,
+"text": "the Inpatient Sum Insured, only the",
+"top": 153
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1072,
+"n_words": 5,
+"text": "accrued Cumulative Bonus will be",
+"top": 191
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1072,
+"n_words": 1,
+"text": "decreased.",
+"top": 228
+},
+{
+"col": 1,
+"conf": 88.1,
+"left": 990,
+"n_words": 9,
+"text": "iii. In policies with a tenure of more than",
+"top": 284
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1072,
+"n_words": 6,
+"text": "one year, the above guidelines of",
+"top": 322
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1072,
+"n_words": 5,
+"text": "Cumulative Bonus shall be applicable",
+"top": 359
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1073,
+"n_words": 6,
+"text": "post completion of each policy year.",
+"top": 397
+},
+{
+"col": 1,
+"conf": 94.6,
+"left": 989,
+"n_words": 8,
+"text": "iv. In relation to a Family Floater, the",
+"top": 454
+},
+{
+"col": 1,
+"conf": 95.5,
+"left": 1072,
+"n_words": 5,
+"text": "Cumulative Bonus so applied will",
+"top": 491
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1072,
+"n_words": 7,
+"text": "only be available in respect of those",
+"top": 529
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1073,
+"n_words": 5,
+"text": "Insured Persons who were Insured",
+"top": 566
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1074,
+"n_words": 7,
+"text": "Persons in the claim free Policy Year",
+"top": 604
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1072,
+"n_words": 6,
+"text": "and continue to be Insured Persons",
+"top": 642
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1073,
+"n_words": 5,
+"text": "in the subsequent Policy Year.",
+"top": 680
+},
+{
+"col": 1,
+"conf": 94.8,
+"left": 996,
+"n_words": 6,
+"text": "v. Cumulative Bonus shall not be",
+"top": 736
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1072,
+"n_words": 5,
+"text": "applicable for newly added members",
+"top": 773
+},
+{
+"col": 1,
+"conf": 96.8,
+"left": 1073,
+"n_words": 5,
+"text": "in the year of addition.",
+"top": 811
+},
+{
+"col": 1,
+"conf": 94.5,
+"left": 987,
+"n_words": 6,
+"text": "vi. For purpose of computation of",
+"top": 869
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1072,
+"n_words": 4,
+"text": "Cumulative Bonus, the percentage",
+"top": 906
+},
+{
+"col": 1,
+"conf": 95.6,
+"left": 1072,
+"n_words": 6,
+"text": "(%) of Cumulative Bonus will be",
+"top": 944
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1070,
+"n_words": 6,
+"text": "applied on the Inpatient Sum Insured",
+"top": 982
+},
+{
+"col": 1,
+"conf": 95.4,
+"left": 1072,
+"n_words": 1,
+"text": "only.",
+"top": 1019
+},
+{
+"col": 1,
+"conf": 92.6,
+"left": 988,
+"n_words": 6,
+"text": "vii. Cumulative Bonus shall be provided",
+"top": 1075
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1072,
+"n_words": 7,
+"text": "only if No Claim Discount has not",
+"top": 1113
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1073,
+"n_words": 6,
+"text": "been availed for the claim free",
+"top": 1151
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1073,
+"n_words": 3,
+"text": "previous Policy Year.",
+"top": 1189
+},
+{
+"col": 1,
+"conf": 94.3,
+"left": 907,
+"n_words": 4,
+"text": "Section 3 - Exclusions",
+"top": 1244
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 905,
+"n_words": 9,
+"text": "We will neither be liable nor make any payment",
+"top": 1299
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 905,
+"n_words": 9,
+"text": "for any claim in respect of any Insured Person",
+"top": 1337
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 905,
+"n_words": 10,
+"text": "which is caused by, arising from or in any way",
+"top": 1375
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 906,
+"n_words": 7,
+"text": "attributable to any of the following exclusions,",
+"top": 1411
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 907,
+"n_words": 8,
+"text": "unless expressly stated to the contrary in this",
+"top": 1450
+},
+{
+"col": 1,
+"conf": 96.9,
+"left": 907,
+"n_words": 1,
+"text": "Policy.",
+"top": 1488
+},
+{
+"col": 1,
+"conf": 86.1,
+"left": 907,
+"n_words": 3,
+"text": "i. Standard Exclusions",
+"top": 1537
+},
+{
+"col": 1,
+"conf": 83.1,
+"left": 906,
+"n_words": 5,
+"text": "1. Exclusions with waiting periods",
+"top": 1586
+},
+{
+"col": 1,
+"conf": 87.2,
+"left": 989,
+"n_words": 4,
+"text": "i. Pre-existing Diseases Waiting",
+"top": 1635
+},
+{
+"col": 1,
+"conf": 94.3,
+"left": 1071,
+"n_words": 4,
+"text": "Period (Code- Excl 01):",
+"top": 1678
+},
+{
+"col": 1,
+"conf": 93.8,
+"left": 1071,
+"n_words": 5,
+"text": "a. Expenses related to the",
+"top": 1728
+},
+{
+"col": 1,
+"conf": 90.2,
+"left": 1153,
+"n_words": 4,
+"text": "treatment of a_ pre-existing",
+"top": 1766
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1156,
+"n_words": 5,
+"text": "Disease (PED) and its direct",
+"top": 1803
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1155,
+"n_words": 4,
+"text": "complications shall be excluded",
+"top": 1841
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1156,
+"n_words": 7,
+"text": "until the expiry of 36 months of",
+"top": 1879
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1155,
+"n_words": 4,
+"text": "continuous coverage after the",
+"top": 1916
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1155,
+"n_words": 6,
+"text": "date of inception of the first",
+"top": 1955
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1156,
+"n_words": 3,
+"text": "policy with us.",
+"top": 1993
+},
+{
+"col": 1,
+"conf": 93.6,
+"left": 1073,
+"n_words": 6,
+"text": "b. Incase of enhancement of sum",
+"top": 2037
+},
+{
+"col": 1,
+"conf": 85.0,
+"left": 1155,
+"n_words": 4,
+"text": "insured the exclusion shall",
+"top": 2086
+}
+],
+"mean_conf": 94.9,
+"n_words": 549,
+"page": 9,
+"text": "vii. Organ failure requiring transplant\nviii. Heart Valve replacement\nix. Brain tumors\nThis benefit can be availed by an Insured\nPerson once during a Policy Year.\nB13. Global Cover (Optional Cover)\nWe will cover for Medical Expenses of the\nInsured Person incurred outside India,\nupto the sum insured, provided that the\ndiagnosis was made in India and the\ninsured travels abroad for treatment.\nThe Medical Expenses payable shall\nbe limited to Inpatient and daycare\nHospitalization only on reimbursement\nbasis. Cashless facility may be arranged\non case to case basis. Insured person can\ncontact us for any claim assistance.\nThe payment of any claim under this\nbenefit will be in Indian Rupees based\non the rate of exchange as on the date\nof invoice, published by Reserve Bank of\nIndia (RBI) and shall be used for conversion\nof foreign currency into Indian Rupees\nfor claims payment. If these rates are\nnot published on the date of invoice, the\nexchange rate next published by RBI shall\nbe considered for conversion.\nWe shall require the following additional\ndocuments of the insured person for\nsupporting the claim under this benefit:\n° Proof of diagnosis in India\n* Insured’s Passport and Visa\nB14. Cumulative Bonus\ni. 50% cumulative bonus will be applied\non the Sum Insured for next policy\nyear under the Policy after every\nclaim free Policy Year, provided\nthat the Policy is renewed with Us\nand without a break. The maximum\ncumulative bonus shall not exceed\n100% of the Sum Insured in any Policy\nYear.\nii. If a Cumulative Bonus has been\napplied and a claim is made, then\nin the subsequent Policy Year We\nwill automatically decrease the\nCumulative Bonus by 50% of the\nSum Insured in that following Policy\nYear. There will be no impact on\nthe Inpatient Sum Insured, only the\naccrued Cumulative Bonus will be\ndecreased.\niii. In policies with a tenure of more than\none year, the above guidelines of\nCumulative Bonus shall be applicable\npost completion of each policy year.\niv. In relation to a Family Floater, the\nCumulative Bonus so applied will\nonly be available in respect of those\nInsured Persons who were Insured\nPersons in the claim free Policy Year\nand continue to be Insured Persons\nin the subsequent Policy Year.\nv. Cumulative Bonus shall not be\napplicable for newly added members\nin the year of addition.\nvi. For purpose of computation of\nCumulative Bonus, the percentage\n(%) of Cumulative Bonus will be\napplied on the Inpatient Sum Insured\nonly.\nvii. Cumulative Bonus shall be provided\nonly if No Claim Discount has not\nbeen availed for the claim free\nprevious Policy Year.\nSection 3 - Exclusions\nWe will neither be liable nor make any payment\nfor any claim in respect of any Insured Person\nwhich is caused by, arising from or in any way\nattributable to any of the following exclusions,\nunless expressly stated to the contrary in this\nPolicy.\ni. Standard Exclusions\n1. Exclusions with waiting periods\ni. Pre-existing Diseases Waiting\nPeriod (Code- Excl 01):\na. Expenses related to the\ntreatment of a_ pre-existing\nDisease (PED) and its direct\ncomplications shall be excluded\nuntil the expiry of 36 months of\ncontinuous coverage after the\ndate of inception of the first\npolicy with us.\nb. Incase of enhancement of sum\ninsured the exclusion shall"
+}

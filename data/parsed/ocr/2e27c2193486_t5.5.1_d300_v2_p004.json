@@ -1,0 +1,799 @@
+{
+"columns": [
+107,
+877,
+1648
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"4",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+", Repistered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Mar Lower Parel, =",
+"Mumbai- 400013, Maharashtra, India * 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955(Senior Citizen)",
+"Visit us at www.tataaig.com | IRDA of India Regis ration No.:108 | CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 | REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 96.7,
+"left": 203,
+"n_words": 7,
+"text": "before any benefits are payable by the",
+"top": 114
+},
+{
+"col": 0,
+"conf": 95.7,
+"left": 203,
+"n_words": 1,
+"text": "insurer.",
+"top": 160
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 201,
+"n_words": 7,
+"text": "A deductible does not reduce the Sum",
+"top": 207
+},
+{
+"col": 0,
+"conf": 95.6,
+"left": 203,
+"n_words": 1,
+"text": "Insured.",
+"top": 252
+},
+{
+"col": 0,
+"conf": 93.0,
+"left": 119,
+"n_words": 3,
+"text": "13. Dental Treatment",
+"top": 301
+},
+{
+"col": 0,
+"conf": 93.3,
+"left": 204,
+"n_words": 5,
+"text": "Dental treatment means a treatment",
+"top": 351
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 203,
+"n_words": 6,
+"text": "related to teeth or structures supporting",
+"top": 389
+},
+{
+"col": 0,
+"conf": 77.0,
+"left": 201,
+"n_words": 4,
+"text": "teeth including examinations, fillings",
+"top": 427
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 4,
+"text": "(where appropriate), crowns, extractions",
+"top": 466
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 202,
+"n_words": 2,
+"text": "and surgery.",
+"top": 504
+},
+{
+"col": 0,
+"conf": 95.4,
+"left": 119,
+"n_words": 3,
+"text": "14. Domiciliary Hospitalization",
+"top": 554
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 202,
+"n_words": 4,
+"text": "Domiciliary hospitalization means medical",
+"top": 604
+},
+{
+"col": 0,
+"conf": 64.3,
+"left": 203,
+"n_words": 4,
+"text": "treatment for an_ illness/disease/injury",
+"top": 643
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 201,
+"n_words": 7,
+"text": "which in the normal course would require",
+"top": 681
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 8,
+"text": "care and treatment at a hospital but is",
+"top": 718
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 200,
+"n_words": 6,
+"text": "actually taken while confined at home",
+"top": 757
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 203,
+"n_words": 6,
+"text": "under any of the following circumstances:",
+"top": 791
+},
+{
+"col": 0,
+"conf": 93.8,
+"left": 202,
+"n_words": 8,
+"text": "i, the condition of the patient is such",
+"top": 848
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 284,
+"n_words": 8,
+"text": "that he/she is not in a condition to",
+"top": 885
+},
+{
+"col": 0,
+"conf": 95.8,
+"left": 286,
+"n_words": 6,
+"text": "be removed to a hospital, or",
+"top": 923
+},
+{
+"col": 0,
+"conf": 89.6,
+"left": 203,
+"n_words": 7,
+"text": "ii. the patient takes treatment at home",
+"top": 974
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 285,
+"n_words": 5,
+"text": "on account of non-availability of",
+"top": 1011
+},
+{
+"col": 0,
+"conf": 88.4,
+"left": 286,
+"n_words": 4,
+"text": "room in a hospital.",
+"top": 1050
+},
+{
+"col": 0,
+"conf": 93.7,
+"left": 119,
+"n_words": 3,
+"text": "15. Grace Period",
+"top": 1100
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 201,
+"n_words": 5,
+"text": "“Grace period” means the specified",
+"top": 1150
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 203,
+"n_words": 6,
+"text": "period of time, immediately following the",
+"top": 1189
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 203,
+"n_words": 6,
+"text": "premium due date during which premium",
+"top": 1226
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 203,
+"n_words": 8,
+"text": "payment can be made to renew or continue",
+"top": 1260
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 202,
+"n_words": 8,
+"text": "a policy in force without loss of continuity",
+"top": 1303
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 203,
+"n_words": 6,
+"text": "benefits pertaining to waiting periods and",
+"top": 1340
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 202,
+"n_words": 5,
+"text": "coverage of pre-existing diseases. For",
+"top": 1379
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 202,
+"n_words": 5,
+"text": "single premium payment policies, coverage",
+"top": 1417
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 203,
+"n_words": 8,
+"text": "is not available during the period for which",
+"top": 1454
+},
+{
+"col": 0,
+"conf": 95.9,
+"left": 203,
+"n_words": 7,
+"text": "no premium is received. However, If the",
+"top": 1493
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 203,
+"n_words": 7,
+"text": "premium is paid in instalments during the",
+"top": 1531
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 203,
+"n_words": 6,
+"text": "policy period, coverage will be available",
+"top": 1568
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 7,
+"text": "during the grace period, within the policy",
+"top": 1607
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 203,
+"n_words": 7,
+"text": "period. The grace period for payment of",
+"top": 1645
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 201,
+"n_words": 7,
+"text": "the premium shall be: fifteen days where",
+"top": 1682
+},
+{
+"col": 0,
+"conf": 95.4,
+"left": 203,
+"n_words": 6,
+"text": "premium payment mode is monthly and",
+"top": 1721
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 201,
+"n_words": 6,
+"text": "thirty days in all other cases.",
+"top": 1759
+},
+{
+"col": 0,
+"conf": 91.5,
+"left": 119,
+"n_words": 2,
+"text": "16. Hospital",
+"top": 1812
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 200,
+"n_words": 6,
+"text": "A hospital means any institution established",
+"top": 1861
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 7,
+"text": "for in-patient care and day care treatment",
+"top": 1901
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 7,
+"text": "of illness and/or injuries and which has",
+"top": 1939
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 202,
+"n_words": 8,
+"text": "been registered as a hospital with the local",
+"top": 1976
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 203,
+"n_words": 4,
+"text": "authorities under Clinical Establishments",
+"top": 2014
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 202,
+"n_words": 6,
+"text": "(Registration and Regulation) Act 2010 or",
+"top": 2053
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 203,
+"n_words": 5,
+"text": "under enactments specified under the",
+"top": 2091
+},
+{
+"col": 1,
+"conf": 94.9,
+"left": 989,
+"n_words": 8,
+"text": "Schedule of Section 56(1) and the said act",
+"top": 115
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 7,
+"text": "Or complies with all minimum criteria as",
+"top": 153
+},
+{
+"col": 1,
+"conf": 96.8,
+"left": 990,
+"n_words": 1,
+"text": "under:",
+"top": 191
+},
+{
+"col": 1,
+"conf": 93.9,
+"left": 1007,
+"n_words": 7,
+"text": "i. has qualified nursing staff under its",
+"top": 241
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1072,
+"n_words": 4,
+"text": "employment round the clock;",
+"top": 278
+},
+{
+"col": 1,
+"conf": 91.4,
+"left": 998,
+"n_words": 8,
+"text": "ii. has at least 10 in-patient beds in",
+"top": 327
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1071,
+"n_words": 6,
+"text": "towns having a population of less",
+"top": 366
+},
+{
+"col": 1,
+"conf": 93.8,
+"left": 1071,
+"n_words": 7,
+"text": "than 10,00,000 and at least 15 in-",
+"top": 403
+},
+{
+"col": 1,
+"conf": 95.8,
+"left": 1073,
+"n_words": 6,
+"text": "patient beds in all other places;",
+"top": 440
+},
+{
+"col": 1,
+"conf": 88.5,
+"left": 989,
+"n_words": 5,
+"text": "iii. has qualified medical practitioner(s)",
+"top": 491
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1073,
+"n_words": 5,
+"text": "in charge round the clock;",
+"top": 529
+},
+{
+"col": 1,
+"conf": 94.9,
+"left": 989,
+"n_words": 6,
+"text": "iv. has a fully equipped operation",
+"top": 578
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1071,
+"n_words": 6,
+"text": "theatre of its own where surgical",
+"top": 616
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1073,
+"n_words": 4,
+"text": "procedures are carried out;",
+"top": 654
+},
+{
+"col": 1,
+"conf": 93.6,
+"left": 995,
+"n_words": 6,
+"text": "v. maintains daily records of patients",
+"top": 704
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1072,
+"n_words": 6,
+"text": "and makes these accessible to the",
+"top": 740
+},
+{
+"col": 1,
+"conf": 82.6,
+"left": 1073,
+"n_words": 3,
+"text": "insurance company’s authorized",
+"top": 778
+},
+{
+"col": 1,
+"conf": 95.7,
+"left": 1073,
+"n_words": 1,
+"text": "personnel;",
+"top": 818
+},
+{
+"col": 1,
+"conf": 85.1,
+"left": 907,
+"n_words": 2,
+"text": "17. Hospitalization",
+"top": 867
+},
+{
+"col": 1,
+"conf": 96.0,
+"left": 990,
+"n_words": 5,
+"text": "Hospitalization means admission in a",
+"top": 918
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 990,
+"n_words": 7,
+"text": "Hospital for a minimum period of 24",
+"top": 955
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 989,
+"n_words": 5,
+"text": "consecutive ‘In-patient Care’ hours except",
+"top": 993
+},
+{
+"col": 1,
+"conf": 94.5,
+"left": 987,
+"n_words": 4,
+"text": "for specified procedures/ treatments,",
+"top": 1030
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 987,
+"n_words": 7,
+"text": "where such admission could be for a",
+"top": 1067
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 990,
+"n_words": 7,
+"text": "period of less than 24 consecutive hours.",
+"top": 1106
+},
+{
+"col": 1,
+"conf": 77.6,
+"left": 907,
+"n_words": 2,
+"text": "18. Illness",
+"top": 1155
+},
+{
+"col": 1,
+"conf": 92.0,
+"left": 990,
+"n_words": 7,
+"text": "Illness means a sickness or a disease",
+"top": 1206
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 989,
+"n_words": 6,
+"text": "or pathological condition leading to the",
+"top": 1243
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 4,
+"text": "impairment of normal physiological",
+"top": 1281
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 987,
+"n_words": 5,
+"text": "function and requires medical treatment.",
+"top": 1318
+},
+{
+"col": 1,
+"conf": 94.7,
+"left": 988,
+"n_words": 3,
+"text": "(a) Acute condition",
+"top": 1368
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1070,
+"n_words": 7,
+"text": "Acute condition is a disease, illness or",
+"top": 1417
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1074,
+"n_words": 7,
+"text": "injury that is likely to respond quickly",
+"top": 1455
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1071,
+"n_words": 7,
+"text": "to treatment which aims to return the",
+"top": 1493
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1073,
+"n_words": 8,
+"text": "person to his or her state of health",
+"top": 1530
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1073,
+"n_words": 4,
+"text": "immediately before suffering the",
+"top": 1567
+},
+{
+"col": 1,
+"conf": 95.0,
+"left": 1072,
+"n_words": 5,
+"text": "disease/ illness/ injury which leads",
+"top": 1605
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1071,
+"n_words": 3,
+"text": "to full recovery.",
+"top": 1644
+},
+{
+"col": 1,
+"conf": 94.6,
+"left": 988,
+"n_words": 3,
+"text": "(b) Chronic condition",
+"top": 1693
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1070,
+"n_words": 6,
+"text": "A chronic condition is defined as",
+"top": 1743
+},
+{
+"col": 1,
+"conf": 94.3,
+"left": 1072,
+"n_words": 6,
+"text": "a disease, illness, or injury that",
+"top": 1781
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1073,
+"n_words": 7,
+"text": "has one or more of the following",
+"top": 1818
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1072,
+"n_words": 1,
+"text": "characteristics:",
+"top": 1856
+},
+{
+"col": 1,
+"conf": 92.1,
+"left": 1072,
+"n_words": 6,
+"text": "i, it needs ongoing or long-",
+"top": 1906
+},
+{
+"col": 1,
+"conf": 95.7,
+"left": 1154,
+"n_words": 3,
+"text": "term monitoring through",
+"top": 1944
+},
+{
+"col": 1,
+"conf": 72.7,
+"left": 1155,
+"n_words": 3,
+"text": "consultations, | examinations,",
+"top": 1978
+},
+{
+"col": 1,
+"conf": 93.9,
+"left": 1155,
+"n_words": 4,
+"text": "check-ups, and /or tests;",
+"top": 2019
+},
+{
+"col": 1,
+"conf": 91.7,
+"left": 1081,
+"n_words": 6,
+"text": "ii. it needs ongoing or long-term",
+"top": 2068
+}
+],
+"mean_conf": 94.8,
+"n_words": 520,
+"page": 4,
+"rotated": 0,
+"text": "before any benefits are payable by the\ninsurer.\nA deductible does not reduce the Sum\nInsured.\n13. Dental Treatment\nDental treatment means a treatment\nrelated to teeth or structures supporting\nteeth including examinations, fillings\n(where appropriate), crowns, extractions\nand surgery.\n14. Domiciliary Hospitalization\nDomiciliary hospitalization means medical\ntreatment for an_ illness/disease/injury\nwhich in the normal course would require\ncare and treatment at a hospital but is\nactually taken while confined at home\nunder any of the following circumstances:\ni, the condition of the patient is such\nthat he/she is not in a condition to\nbe removed to a hospital, or\nii. the patient takes treatment at home\non account of non-availability of\nroom in a hospital.\n15. Grace Period\n“Grace period” means the specified\nperiod of time, immediately following the\npremium due date during which premium\npayment can be made to renew or continue\na policy in force without loss of continuity\nbenefits pertaining to waiting periods and\ncoverage of pre-existing diseases. For\nsingle premium payment policies, coverage\nis not available during the period for which\nno premium is received. However, If the\npremium is paid in instalments during the\npolicy period, coverage will be available\nduring the grace period, within the policy\nperiod. The grace period for payment of\nthe premium shall be: fifteen days where\npremium payment mode is monthly and\nthirty days in all other cases.\n16. Hospital\nA hospital means any institution established\nfor in-patient care and day care treatment\nof illness and/or injuries and which has\nbeen registered as a hospital with the local\nauthorities under Clinical Establishments\n(Registration and Regulation) Act 2010 or\nunder enactments specified under the\nSchedule of Section 56(1) and the said act\nOr complies with all minimum criteria as\nunder:\ni. has qualified nursing staff under its\nemployment round the clock;\nii. has at least 10 in-patient beds in\ntowns having a population of less\nthan 10,00,000 and at least 15 in-\npatient beds in all other places;\niii. has qualified medical practitioner(s)\nin charge round the clock;\niv. has a fully equipped operation\ntheatre of its own where surgical\nprocedures are carried out;\nv. maintains daily records of patients\nand makes these accessible to the\ninsurance company’s authorized\npersonnel;\n17. Hospitalization\nHospitalization means admission in a\nHospital for a minimum period of 24\nconsecutive ‘In-patient Care’ hours except\nfor specified procedures/ treatments,\nwhere such admission could be for a\nperiod of less than 24 consecutive hours.\n18. Illness\nIllness means a sickness or a disease\nor pathological condition leading to the\nimpairment of normal physiological\nfunction and requires medical treatment.\n(a) Acute condition\nAcute condition is a disease, illness or\ninjury that is likely to respond quickly\nto treatment which aims to return the\nperson to his or her state of health\nimmediately before suffering the\ndisease/ illness/ injury which leads\nto full recovery.\n(b) Chronic condition\nA chronic condition is defined as\na disease, illness, or injury that\nhas one or more of the following\ncharacteristics:\ni, it needs ongoing or long-\nterm monitoring through\nconsultations, | examinations,\ncheck-ups, and /or tests;\nii. it needs ongoing or long-term"
+}

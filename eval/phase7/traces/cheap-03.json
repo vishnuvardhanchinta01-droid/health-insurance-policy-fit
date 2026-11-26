@@ -1,0 +1,324 @@
+{
+ "task_id": "cheap-03",
+ "question": "Which of the four policies has the lowest 1-year base-plan premium for us? (Use Tata variant deductible_2L and Aspire variant gold_plus; if a policy's premium is not stated, say so.)",
+ "profile": {
+  "ages": [
+   62,
+   60
+  ],
+  "city": "Delhi",
+  "sum_insured": 1000000
+ },
+ "final": "Among the policies with a stated premium, Tata Medicare Plus (variant deductible_2L) is the lowest for your profile (ages 62 and 60, Delhi, Rs 10,00,000 sum insured, 1 year). All figures below come from the cost engine, base plan only, with GST Rs 0 per the engine's project config.\n\n- Tata Medicare Plus (deductible_2L): Rs 27771. This is the lowest. Tata is priced by deductible, so the insurer pays only above the deductible, and the cost engine notes the premium is not comparable one-to-one with the others. The engine applied a 20% floater discount.\n- Niva Bupa Aspire (gold_plus): Rs 45880. The engine notes this includes an unquantified 'First Step Towards Health Insurance' discount (new business only), and that variants differ in cover.\n- Niva Bupa Reassure (base): Rs 71802.\n- Care Classic: not stated. The cost engine says the document does not state which member's age prices a floater, so I did not use an assumed figure.\n\nSo Tata is lowest among the three priced policies, but the Tata deductible makes it a different kind of cover. Care Classic could not be ranked. This is decision support on public documents, not insurance advice.",
+ "tool_calls": [
+  {
+   "name": "premium",
+   "input": {
+    "policy": "tata_medicare_plus",
+    "ages": [
+     62,
+     60
+    ],
+    "sum_insured": 1000000,
+    "city": "Delhi",
+    "term_years": 1,
+    "variant": "deductible_2L"
+   }
+  },
+  {
+   "name": "premium",
+   "input": {
+    "policy": "care_classic",
+    "ages": [
+     62,
+     60
+    ],
+    "sum_insured": 1000000,
+    "city": "Delhi",
+    "term_years": 1
+   }
+  },
+  {
+   "name": "premium",
+   "input": {
+    "policy": "niva_reassure",
+    "ages": [
+     62,
+     60
+    ],
+    "sum_insured": 1000000,
+    "city": "Delhi",
+    "term_years": 1
+   }
+  },
+  {
+   "name": "premium",
+   "input": {
+    "policy": "niva_aspire",
+    "ages": [
+     62,
+     60
+    ],
+    "sum_insured": 1000000,
+    "city": "Delhi",
+    "term_years": 1,
+    "variant": "gold_plus"
+   }
+  }
+ ],
+ "results": [
+  {
+   "status": "ok",
+   "policy_id": "tata_medicare_plus",
+   "premium": 27771,
+   "steps": [
+    "member 1, year 1 (age 62): rate chart p1: variant=deductible_2L zone=all family=1A age_band=61-65yrs sum_insured=1000000 -> Rs 22,035",
+    "member 2, year 1 (age 60): rate chart p1: variant=deductible_2L zone=all family=1A age_band=56-60yrs sum_insured=1000000 -> Rs 12,679",
+    "total individual premium over 1 year(s) = Rs 34,714",
+    "x (1 + global 0%) x (1 - term discount 0%) x (1 - floater discount 20%) = 27771.20",
+    "rounded to the nearest rupee (rate chart p3 example: 5180.8 -> 5,181)",
+    "GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0"
+   ],
+   "citations": [
+    {
+     "doc": "rate_chart",
+     "file": "data/raw/tata_medicare_plus/rate_chart.pdf",
+     "page": 1,
+     "cell": "variant=deductible_2L zone=all family=1A age_band=61-65yrs sum_insured=1000000",
+     "value": 22035
+    },
+    {
+     "doc": "rate_chart",
+     "file": "data/raw/tata_medicare_plus/rate_chart.pdf",
+     "page": 1,
+     "cell": "variant=deductible_2L zone=all family=1A age_band=56-60yrs sum_insured=1000000",
+     "value": 12679
+    }
+   ],
+   "assumptions": [
+    "Floater = sum of per-person premiums then floater discount, as in the rate chart's illustrations A to C"
+   ],
+   "notes": [
+    "Base plan only, rate-chart premium. Riders and optional benefits are not priced.",
+    "Tata is priced by deductible variant: the insurer pays only above the deductible. Premium is not comparable one-to-one with the other policies."
+   ],
+   "inputs": {
+    "ages": [
+     62,
+     60
+    ],
+    "sum_insured": 1000000,
+    "city": "Delhi",
+    "zone": null,
+    "term_years": 1,
+    "variant": "deductible_2L"
+   },
+   "gst": 0,
+   "total_with_gst": 27771
+  },
+  {
+   "status": "not_stated",
+   "policy_id": "care_classic",
+   "premium": null,
+   "reason": "the document does not state which member's age prices a floater (pass assume_eldest_for_care=True to see an assumed figure)",
+   "steps": [],
+   "citations": [],
+   "assumptions": [],
+   "notes": []
+  },
+  {
+   "status": "ok",
+   "policy_id": "niva_reassure",
+   "premium": 71802,
+   "steps": [
+    "floater age basis: eldest member = 62 (niva_reassure:wording:8.16 p35: \"The reference of age for calculating the premium for Family Floater Policies shall be the ...\")",
+    "rate chart p9: variant=base zone=zone1 family=2A age_band=61-65 sum_insured=1000000 -> Rs 71,802",
+    "GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0"
+   ],
+   "citations": [
+    {
+     "doc": "rate_chart",
+     "file": "data/raw/niva_reassure/rate_chart.pdf",
+     "page": 9,
+     "cell": "variant=base zone=zone1 family=2A age_band=61-65 sum_insured=1000000",
+     "value": 71802
+    }
+   ],
+   "assumptions": [
+    "Delhi is named in zone1 (wording p36)"
+   ],
+   "notes": [
+    "Base plan only, rate-chart premium. Riders and optional benefits are not priced."
+   ],
+   "inputs": {
+    "ages": [
+     62,
+     60
+    ],
+    "sum_insured": 1000000,
+    "city": "Delhi",
+    "zone": "zone1",
+    "term_years": 1,
+    "variant": null
+   },
+   "gst": 0,
+   "total_with_gst": 71802
+  },
+  {
+   "status": "ok",
+   "policy_id": "niva_aspire",
+   "premium": 45880,
+   "steps": [
+    "floater age basis: eldest member = 62 (niva_aspire:wording:6.2.3 p27: \"For Floater plan, the age of eldest insured person will be considered for calculating the ...\")",
+    "rate chart p42: variant=gold_plus zone=zone1 family=2A age_band=61-65 sum_insured=1000000 -> Rs 45,880",
+    "GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0"
+   ],
+   "citations": [
+    {
+     "doc": "rate_chart",
+     "file": "data/raw/niva_aspire/rate_chart.pdf",
+     "page": 42,
+     "cell": "variant=gold_plus zone=zone1 family=2A age_band=61-65 sum_insured=1000000",
+     "value": 45880
+    }
+   ],
+   "assumptions": [
+    "Delhi is named in zone1 (rate_chart p82)"
+   ],
+   "notes": [
+    "Base plan only, rate-chart premium. Riders and optional benefits are not priced.",
+    "Chart premiums are inclusive of an unquantified 'First Step Towards Health Insurance' discount (new business only).",
+    "Variants differ in cover (waiting periods, maternity). Compare variants, not just rupees."
+   ],
+   "inputs": {
+    "ages": [
+     62,
+     60
+    ],
+    "sum_insured": 1000000,
+    "city": "Delhi",
+    "zone": "zone1",
+    "term_years": 1,
+    "variant": "gold_plus"
+   },
+   "gst": 0,
+   "total_with_gst": 45880
+  }
+ ],
+ "steps": 5,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 0.0,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. When done, reply with the final answer as plain text (short, plain language).\n\n\nWhich of the four policies has the lowest 1-year base-plan premium for us? (Use Tata variant deductible_2L and Aspire variant gold_plus; if a policy's premium is not stated, say so.)\n\nProfile known so far (from the form): {\"ages\": [62, 60], \"city\": \"Delhi\", \"sum_insured\": 1000000}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "premium",
+     "input": {
+      "policy": "tata_medicare_plus",
+      "ages": [
+       62,
+       60
+      ],
+      "sum_insured": 1000000,
+      "city": "Delhi",
+      "term_years": 1,
+      "variant": "deductible_2L"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "premium",
+   "id": null,
+   "content": "{\"status\": \"ok\", \"policy_id\": \"tata_medicare_plus\", \"premium\": 27771, \"steps\": [\"member 1, year 1 (age 62): rate chart p1: variant=deductible_2L zone=all family=1A age_band=61-65yrs sum_insured=1000000 -> Rs 22,035\", \"member 2, year 1 (age 60): rate chart p1: variant=deductible_2L zone=all family=1A age_band=56-60yrs sum_insured=1000000 -> Rs 12,679\", \"total individual premium over 1 year(s) = Rs 34,714\", \"x (1 + global 0%) x (1 - term discount 0%) x (1 - floater discount 20%) = 27771.20\", \"rounded to the nearest rupee (rate chart p3 example: 5180.8 -> 5,181)\", \"GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0\"], \"citations\": [{\"doc\": \"rate_chart\", \"file\": \"data/raw/tata_medicare_plus/rate_chart.pdf\", \"page\": 1, \"cell\": \"variant=deductible_2L zone=all family=1A age_band=61-65yrs sum_insured=1000000\", \"value\": 22035}, {\"doc\": \"rate_chart\", \"file\": \"data/raw/tata_medicare_plus/rate_chart.pdf\", \"page\": 1, \"cell\": \"variant=deductible_2L zone=all family=1A age_band=56-60yrs sum_insured=1000000\", \"value\": 12679}], \"assumptions\": [\"Floater = sum of per-person premiums then floater discount, as in the rate chart's illustrations A to C\"], \"notes\": [\"Base plan only, rate-chart premium. Riders and optional benefits are not priced.\", \"Tata is priced by deductible variant: the insurer pays only above the deductible. Premium is not comparable one-to-one with the other policies.\"], \"inputs\": {\"ages\": [62, 60], \"sum_insured\": 1000000, \"city\": \"Delhi\", \"zone\": null, \"term_years\": 1, \"variant\": \"deductible_2L\"}, \"gst\": 0, \"total_with_gst\": 27771}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "premium",
+     "input": {
+      "policy": "care_classic",
+      "ages": [
+       62,
+       60
+      ],
+      "sum_insured": 1000000,
+      "city": "Delhi",
+      "term_years": 1
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "premium",
+   "id": null,
+   "content": "{\"status\": \"not_stated\", \"policy_id\": \"care_classic\", \"premium\": null, \"reason\": \"the document does not state which member's age prices a floater (pass assume_eldest_for_care=True to see an assumed figure)\", \"steps\": [], \"citations\": [], \"assumptions\": [], \"notes\": []}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "premium",
+     "input": {
+      "policy": "niva_reassure",
+      "ages": [
+       62,
+       60
+      ],
+      "sum_insured": 1000000,
+      "city": "Delhi",
+      "term_years": 1
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "premium",
+   "id": null,
+   "content": "{\"status\": \"ok\", \"policy_id\": \"niva_reassure\", \"premium\": 71802, \"steps\": [\"floater age basis: eldest member = 62 (niva_reassure:wording:8.16 p35: \\\"The reference of age for calculating the premium for Family Floater Policies shall be the ...\\\")\", \"rate chart p9: variant=base zone=zone1 family=2A age_band=61-65 sum_insured=1000000 -> Rs 71,802\", \"GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0\"], \"citations\": [{\"doc\": \"rate_chart\", \"file\": \"data/raw/niva_reassure/rate_chart.pdf\", \"page\": 9, \"cell\": \"variant=base zone=zone1 family=2A age_band=61-65 sum_insured=1000000\", \"value\": 71802}], \"assumptions\": [\"Delhi is named in zone1 (wording p36)\"], \"notes\": [\"Base plan only, rate-chart premium. Riders and optional benefits are not priced.\"], \"inputs\": {\"ages\": [62, 60], \"sum_insured\": 1000000, \"city\": \"Delhi\", \"zone\": \"zone1\", \"term_years\": 1, \"variant\": null}, \"gst\": 0, \"total_with_gst\": 71802}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "premium",
+     "input": {
+      "policy": "niva_aspire",
+      "ages": [
+       62,
+       60
+      ],
+      "sum_insured": 1000000,
+      "city": "Delhi",
+      "term_years": 1,
+      "variant": "gold_plus"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "premium",
+   "id": null,
+   "content": "{\"status\": \"ok\", \"policy_id\": \"niva_aspire\", \"premium\": 45880, \"steps\": [\"floater age basis: eldest member = 62 (niva_aspire:wording:6.2.3 p27: \\\"For Floater plan, the age of eldest insured person will be considered for calculating the ...\\\")\", \"rate chart p42: variant=gold_plus zone=zone1 family=2A age_band=61-65 sum_insured=1000000 -> Rs 45,880\", \"GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0\"], \"citations\": [{\"doc\": \"rate_chart\", \"file\": \"data/raw/niva_aspire/rate_chart.pdf\", \"page\": 42, \"cell\": \"variant=gold_plus zone=zone1 family=2A age_band=61-65 sum_insured=1000000\", \"value\": 45880}], \"assumptions\": [\"Delhi is named in zone1 (rate_chart p82)\"], \"notes\": [\"Base plan only, rate-chart premium. Riders and optional benefits are not priced.\", \"Chart premiums are inclusive of an unquantified 'First Step Towards Health Insurance' discount (new business only).\", \"Variants differ in cover (waiting periods, maternity). Compare variants, not just rupees.\"], \"inputs\": {\"ages\": [62, 60], \"sum_insured\": 1000000, \"city\": \"Delhi\", \"zone\": \"zone1\", \"term_years\": 1, \"variant\": \"gold_plus\"}, \"gst\": 0, \"total_with_gst\": 45880}"
+  }
+ ]
+}

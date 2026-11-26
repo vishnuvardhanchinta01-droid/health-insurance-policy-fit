@@ -1,0 +1,28 @@
+{
+ "task_id": "ask-03",
+ "question": "What is the 1-year premium for niva_reassure for us?",
+ "profile": {
+  "ages": [
+   31,
+   29
+  ],
+  "city": "Hyderabad"
+ },
+ "final": "ASK: sum insured",
+ "tool_calls": [],
+ "results": [],
+ "steps": 1,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": true,
+ "seconds": 0.0,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. When done, reply with the final answer as plain text (short, plain language).\n\n\nWhat is the 1-year premium for niva_reassure for us?\n\nProfile known so far (from the form): {\"ages\": [31, 29], \"city\": \"Hyderabad\"}"
+  }
+ ]
+}

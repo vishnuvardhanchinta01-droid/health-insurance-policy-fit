@@ -1,0 +1,108 @@
+{
+ "task_id": "cost-c01",
+ "question": "What is the 1-year base-plan premium (rupees, before GST) of Tata AIG Medicare Plus for ages [31] (individual policy) living in Hyderabad, sum insured Rs 1,000,000? Variant: deductible_2L. Give one number.",
+ "profile": {
+  "ages": [
+   31
+  ],
+  "city": "Hyderabad",
+  "sum_insured": 1000000
+ },
+ "final": "The 1-year base-plan premium for Tata AIG Medicare Plus is Rs 4,914 before GST. This figure comes from the cost engine for tata_medicare_plus, for one person aged 31 in Hyderabad with a sum insured of Rs 1,000,000. You didn't name a variant, so I used deductible_2L. The engine shows GST as Rs 0 for individual policies, so the total is also Rs 4,914. This is the base plan only, with no riders priced. Tata's premium depends on the deductible, so it isn't directly comparable with the other policies.",
+ "tool_calls": [
+  {
+   "name": "premium",
+   "input": {
+    "policy": "tata_medicare_plus",
+    "ages": [
+     31
+    ],
+    "sum_insured": 1000000,
+    "city": "Hyderabad",
+    "variant": "deductible_2L",
+    "term_years": 1
+   }
+  }
+ ],
+ "results": [
+  {
+   "status": "ok",
+   "policy_id": "tata_medicare_plus",
+   "premium": 4914,
+   "steps": [
+    "member 1, year 1 (age 31): rate chart p1: variant=deductible_2L zone=all family=1A age_band=19-35yrs sum_insured=1000000 -> Rs 4,914",
+    "total individual premium over 1 year(s) = Rs 4,914",
+    "x (1 + global 0%) x (1 - term discount 0%) x (1 - floater discount 0%) = 4914.00",
+    "rounded to the nearest rupee (rate chart p3 example: 5180.8 -> 5,181)",
+    "GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0"
+   ],
+   "citations": [
+    {
+     "doc": "rate_chart",
+     "file": "data/raw/tata_medicare_plus/rate_chart.pdf",
+     "page": 1,
+     "cell": "variant=deductible_2L zone=all family=1A age_band=19-35yrs sum_insured=1000000",
+     "value": 4914
+    }
+   ],
+   "assumptions": [
+    "bought as individual policies: per-person premiums added, no floater discount"
+   ],
+   "notes": [
+    "Base plan only, rate-chart premium. Riders and optional benefits are not priced.",
+    "Tata is priced by deductible variant: the insurer pays only above the deductible. Premium is not comparable one-to-one with the other policies."
+   ],
+   "inputs": {
+    "ages": [
+     31
+    ],
+    "sum_insured": 1000000,
+    "city": "Hyderabad",
+    "zone": null,
+    "term_years": 1,
+    "variant": "deductible_2L"
+   },
+   "gst": 0,
+   "total_with_gst": 4914
+  }
+ ],
+ "steps": 2,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 11.9,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. Multi-year totals and break-even bills come only from multi_year_cost and break_even. State the tool's `assumptions` in one sentence (ages rise each year, rate chart unchanged, annual renewal).\n8. When done, reply with the final answer as plain text (short, plain language).\n\n\nWhat is the 1-year base-plan premium (rupees, before GST) of Tata AIG Medicare Plus for ages [31] (individual policy) living in Hyderabad, sum insured Rs 1,000,000? Variant: deductible_2L. Give one number.\n\nProfile known so far (from the form): {\"ages\": [31], \"city\": \"Hyderabad\", \"sum_insured\": 1000000}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "premium",
+     "input": {
+      "policy": "tata_medicare_plus",
+      "ages": [
+       31
+      ],
+      "sum_insured": 1000000,
+      "city": "Hyderabad",
+      "variant": "deductible_2L",
+      "term_years": 1
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "premium",
+   "id": null,
+   "content": "{\"status\": \"ok\", \"policy_id\": \"tata_medicare_plus\", \"premium\": 4914, \"steps\": [\"member 1, year 1 (age 31): rate chart p1: variant=deductible_2L zone=all family=1A age_band=19-35yrs sum_insured=1000000 -> Rs 4,914\", \"total individual premium over 1 year(s) = Rs 4,914\", \"x (1 + global 0%) x (1 - term discount 0%) x (1 - floater discount 0%) = 4914.00\", \"rounded to the nearest rupee (rate chart p3 example: 5180.8 -> 5,181)\", \"GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0\"], \"citations\": [{\"doc\": \"rate_chart\", \"file\": \"data/raw/tata_medicare_plus/rate_chart.pdf\", \"page\": 1, \"cell\": \"variant=deductible_2L zone=all family=1A age_band=19-35yrs sum_insured=1000000\", \"value\": 4914}], \"assumptions\": [\"bought as individual policies: per-person premiums added, no floater discount\"], \"notes\": [\"Base plan only, rate-chart premium. Riders and optional benefits are not priced.\", \"Tata is priced by deductible variant: the insurer pays only above the deductible. Premium is not comparable one-to-one with the other policies.\"], \"inputs\": {\"ages\": [31], \"sum_insured\": 1000000, \"city\": \"Hyderabad\", \"zone\": null, \"term_years\": 1, \"variant\": \"deductible_2L\"}, \"gst\": 0, \"total_with_gst\": 4914}"
+  }
+ ]
+}

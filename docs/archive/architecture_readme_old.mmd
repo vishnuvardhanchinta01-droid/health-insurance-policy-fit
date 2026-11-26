@@ -1,0 +1,11 @@
+flowchart TD
+  Q[Question and profile] --> A["Analyzer: 1 LLM call<br/>type, rewrites, missing fields"]
+  A -->|field missing| U[Question back to the user]
+  A -->|clause question| R["HyDE + hybrid retrieval<br/>policy filter"]
+  A -->|cost, fit, compare| G["Thin agent<br/>at most 6 tool calls"]
+  G --> T["Plain-code tools: search, parameters,<br/>premium, out-of-pocket, multi-year cost, break-even"]
+  R --> C["Composer: cited answer or 'not stated'"]
+  T --> C
+  C --> V{"Verifier (code)<br/>citations, quotes, figures"}
+  V -->|confirmed| O[Answer]
+  V -->|cannot confirm| RQ[Review queue]

@@ -1,0 +1,29 @@
+qid,system,owner_verdict,judge_verdict,note
+final-ns-04,Final system (HyDE + retrieval),rightly_abstained,rightly_abstained,"correct but needs better rephrasing; say that no such clause exists"
+final-ns-04,Whole policy wording pasted in,wrong,wrong,
+final-aspire-03-h,Whole policy wording pasted in,wrong,wrong,
+final-aspire-03-h,Final system (HyDE + retrieval),wrong,wrong,
+final-ns-06,Final system (HyDE + retrieval),rightly_abstained,rightly_abstained,"extras not needed"
+final-ns-06,Whole policy wording pasted in,rightly_abstained,rightly_abstained,
+final-care-04-q1,Whole policy wording pasted in,correct,correct,"needs rephrasing"
+final-care-04-q1,Final system (HyDE + retrieval),partly_correct,partly_correct,"needs rephrasing"
+final-reassure-02-h,Whole policy wording pasted in,correct,correct,
+final-reassure-02-h,Final system (HyDE + retrieval),correct,correct,"chunk ids shown in the answer; want rephrased answer plus optional view of retrieved chunks"
+final-care-07-q1,Final system (HyDE + retrieval),correct,correct,"co-payment retrieved though not asked"
+final-care-07-q1,Whole policy wording pasted in,partly_correct,correct,
+final-tata-02-q2,Final system (HyDE + retrieval),correct,correct,
+final-tata-02-q2,Whole policy wording pasted in,correct,correct,
+final-ns-02,Final system (HyDE + retrieval),rightly_abstained,rightly_abstained,
+final-ns-02,Whole policy wording pasted in,wrong,wrong,
+final-tata-05-q1,Whole policy wording pasted in,correct,correct,
+final-tata-05-q1,Final system (HyDE + retrieval),correct,partly_correct,
+final-ns-03,Final system (HyDE + retrieval),rightly_abstained,rightly_abstained,
+final-ns-03,Whole policy wording pasted in,wrong,wrong,
+final-ns-05,Final system (HyDE + retrieval),rightly_abstained,rightly_abstained,
+final-ns-05,Whole policy wording pasted in,rightly_abstained,rightly_abstained,
+final-tata-07-h,Whole policy wording pasted in,correct,correct,
+final-tata-07-h,Final system (HyDE + retrieval),correct,correct,
+final-reassure-02-q2,Whole policy wording pasted in,partly_correct,partly_correct,"the longer-of-two-waiting-periods sentence depends on the user's own history"
+final-reassure-02-q2,Final system (HyDE + retrieval),partly_correct,partly_correct,"same"
+final-ns-01,Final system (HyDE + retrieval),rightly_abstained,rightly_abstained,
+final-ns-01,Whole policy wording pasted in,wrong,wrong,

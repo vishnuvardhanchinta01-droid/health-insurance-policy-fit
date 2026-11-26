@@ -1,0 +1,832 @@
+{
+"blocks": [
+[
+122,
+115,
+849,
+2110
+],
+[
+907,
+115,
+1637,
+2109
+]
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"18",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com | IRDA of India Registration No.:108 | CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 | REG-IMP-V1-300924"
+],
+"lines": [
+{
+"block": 0,
+"conf": 73.8,
+"left": 205,
+"n_words": 9,
+"text": "the dolicy n the 2vent of Jeath df the",
+"top": 115
+},
+{
+"block": 0,
+"conf": 48.4,
+"left": 207,
+"n_words": 5,
+"text": "dolicynolder. Any change 2T IOMiInation",
+"top": 153
+},
+{
+"block": 0,
+"conf": 69.3,
+"left": 206,
+"n_words": 7,
+"text": "shail 29e <ommunicated to the zompany n",
+"top": 191
+},
+{
+"block": 0,
+"conf": 60.5,
+"left": 205,
+"n_words": 7,
+"text": "writing and such change shail 9e 2tfective",
+"top": 228
+},
+{
+"block": 0,
+"conf": 66.6,
+"left": 206,
+"n_words": 7,
+"text": "dnly when an andorsement dn the dolicy",
+"top": 266
+},
+{
+"block": 0,
+"conf": 78.4,
+"left": 210,
+"n_words": 9,
+"text": "s nade. n the avent 9f Jeath 97 the",
+"top": 303
+},
+{
+"block": 0,
+"conf": 82.8,
+"left": 207,
+"n_words": 6,
+"text": "dolicynolder, the Company will day the",
+"top": 340
+},
+{
+"block": 0,
+"conf": 48.1,
+"left": 208,
+"n_words": 7,
+"text": "ominee {as Jamed n the ?oticy Scneduie/",
+"top": 375
+},
+{
+"block": 0,
+"conf": 60.2,
+"left": 208,
+"n_words": 5,
+"text": ">olicy Certificate/Endorsement {if any)} and",
+"top": 417
+},
+{
+"block": 0,
+"conf": 75.7,
+"left": 212,
+"n_words": 8,
+"text": "n case there s 10 sunsisting 1ominee, to",
+"top": 456
+},
+{
+"block": 0,
+"conf": 74.9,
+"left": 204,
+"n_words": 7,
+"text": "the egal 1elrs or egal “eoresentatives ot",
+"top": 493
+},
+{
+"block": 0,
+"conf": 88.8,
+"left": 204,
+"n_words": 6,
+"text": "the dolicynoider wnose discnarge snail oe",
+"top": 530
+},
+{
+"block": 0,
+"conf": 84.4,
+"left": 206,
+"n_words": 8,
+"text": "treated as full and final discnarge of ts",
+"top": 568
+},
+{
+"block": 0,
+"conf": 75.6,
+"left": 211,
+"n_words": 4,
+"text": "iability under the dolicy.",
+"top": 605
+},
+{
+"block": 0,
+"conf": 89.1,
+"left": 130,
+"n_words": 5,
+"text": "i. Specific terms and clauses",
+"top": 652
+},
+{
+"block": 0,
+"conf": 95.7,
+"left": 207,
+"n_words": 6,
+"text": "‘terms and clauses other than those",
+"top": 693
+},
+{
+"block": 0,
+"conf": 95.7,
+"left": 205,
+"n_words": 6,
+"text": "mentioned under Section 4 (i) above)",
+"top": 727
+},
+{
+"block": 0,
+"conf": 90.5,
+"left": 123,
+"n_words": 3,
+"text": "16. Premium Payment",
+"top": 778
+},
+{
+"block": 0,
+"conf": 72.2,
+"left": 229,
+"n_words": 9,
+"text": ". ?remium to oe odaid for the olicy >eriod",
+"top": 827
+},
+{
+"block": 0,
+"conf": 86.2,
+"left": 290,
+"n_words": 5,
+"text": "defore Policy Commencement date as",
+"top": 866
+},
+{
+"block": 0,
+"conf": 90.1,
+"left": 288,
+"n_words": 6,
+"text": "opted dy You nthe oroposai form.",
+"top": 903
+},
+{
+"block": 0,
+"conf": 63.0,
+"left": 220,
+"n_words": 9,
+"text": "i. LO g term premium d scounrt of 5%",
+"top": 947
+},
+{
+"block": 0,
+"conf": 81.4,
+"left": 287,
+"n_words": 7,
+"text": "and 10% s applicable for oor'cy witn",
+"top": 988
+},
+{
+"block": 0,
+"conf": 92.2,
+"left": 287,
+"n_words": 7,
+"text": "tenure of 2 and 3 years “espectively.",
+"top": 1022
+},
+{
+"block": 0,
+"conf": 80.4,
+"left": 122,
+"n_words": 3,
+"text": "17. Insured Person",
+"top": 1072
+},
+{
+"block": 0,
+"conf": 81.2,
+"left": 229,
+"n_words": 7,
+"text": ". Ony those pe’sons named as an",
+"top": 1120
+},
+{
+"block": 0,
+"conf": 74.9,
+"left": 295,
+"n_words": 8,
+"text": "nsued Pe’son in the Scnedu e sna |",
+"top": 1154
+},
+{
+"block": 0,
+"conf": 79.8,
+"left": 288,
+"n_words": 5,
+"text": "be covered under ths Poiicy.",
+"top": 1196
+},
+{
+"block": 0,
+"conf": 90.8,
+"left": 220,
+"n_words": 7,
+"text": "i. Any person may ve added during",
+"top": 1242
+},
+{
+"block": 0,
+"conf": 74.3,
+"left": 286,
+"n_words": 6,
+"text": "the Poi'cy Period after nis application",
+"top": 1280
+},
+{
+"block": 0,
+"conf": 91.1,
+"left": 288,
+"n_words": 7,
+"text": "nas been acceoted dy Us, add tional",
+"top": 1319
+},
+{
+"block": 0,
+"conf": 89.2,
+"left": 288,
+"n_words": 8,
+"text": "premium nas been pa d and We nave",
+"top": 1356
+},
+{
+"block": 0,
+"conf": 82.5,
+"left": 293,
+"n_words": 4,
+"text": "ssued an endo’sement confirming",
+"top": 1394
+},
+{
+"block": 0,
+"conf": 67.8,
+"left": 285,
+"n_words": 8,
+"text": "the add tion of sucn pe’son as an",
+"top": 1431
+},
+{
+"block": 0,
+"conf": 48.2,
+"left": 285,
+"n_words": 2,
+"text": "Insu’ed Pe-son.",
+"top": 1469
+},
+{
+"block": 0,
+"conf": 65.0,
+"left": 204,
+"n_words": 6,
+"text": "“. We will ve offer’ng cont’nuous",
+"top": 1517
+},
+{
+"block": 0,
+"conf": 87.3,
+"left": 288,
+"n_words": 6,
+"text": "renewal witn no exit age sudject",
+"top": 1555
+},
+{
+"block": 0,
+"conf": 79.1,
+"left": 286,
+"n_words": 5,
+"text": "to ‘egua\" premum payment and",
+"top": 1593
+},
+{
+"block": 0,
+"conf": 94.6,
+"left": 287,
+"n_words": 6,
+"text": "compl ance witn al provisions and",
+"top": 1626
+},
+{
+"block": 0,
+"conf": 76.0,
+"left": 286,
+"n_words": 8,
+"text": "terms & cond t’ons of th’s pol’cy sy",
+"top": 1668
+},
+{
+"block": 0,
+"conf": 95.8,
+"left": 285,
+"n_words": 3,
+"text": "the Insured Person.",
+"top": 1706
+},
+{
+"block": 0,
+"conf": 85.7,
+"left": 122,
+"n_words": 2,
+"text": "18. Loadings",
+"top": 1752
+},
+{
+"block": 0,
+"conf": 87.6,
+"left": 221,
+"n_words": 9,
+"text": "i. We may appy a risk load’ng on tne",
+"top": 1800
+},
+{
+"block": 0,
+"conf": 96.3,
+"left": 287,
+"n_words": 5,
+"text": "premium payable (based upon the",
+"top": 1837
+},
+{
+"block": 0,
+"conf": 95.8,
+"left": 286,
+"n_words": 5,
+"text": "declarations made in the proposal",
+"top": 1875
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 284,
+"n_words": 7,
+"text": "form and the health status of the",
+"top": 1913
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 286,
+"n_words": 4,
+"text": "persons proposed for insurance).",
+"top": 1951
+},
+{
+"block": 0,
+"conf": 76.8,
+"left": 212,
+"n_words": 6,
+"text": "‘i. The maximum risk loading applicable",
+"top": 2001
+},
+{
+"block": 0,
+"conf": 95.6,
+"left": 284,
+"n_words": 6,
+"text": "for an individual shall not exceed",
+"top": 2039
+},
+{
+"block": 0,
+"conf": 95.3,
+"left": 286,
+"n_words": 6,
+"text": "100% of premium per diagnosis /",
+"top": 2076
+},
+{
+"block": 1,
+"conf": 81.2,
+"left": 1077,
+"n_words": 6,
+"text": "nedicai condition and an dverail isk",
+"top": 115
+},
+{
+"block": 1,
+"conf": 55.3,
+"left": 1080,
+"n_words": 7,
+"text": "Oading 9T Iver 150% dT Jremium Jer",
+"top": 153
+},
+{
+"block": 1,
+"conf": 57.2,
+"left": 1076,
+"n_words": 1,
+"text": "Jerson.",
+"top": 197
+},
+{
+"block": 1,
+"conf": 67.7,
+"left": 998,
+"n_words": 7,
+"text": "ii. The oading snail ony Je applied",
+"top": 238
+},
+{
+"block": 1,
+"conf": 70.6,
+"left": 1076,
+"n_words": 6,
+"text": "dasis an outcome df Our nedical",
+"top": 277
+},
+{
+"block": 1,
+"conf": 8.1,
+"left": 1076,
+"n_words": 1,
+"text": "dnderwriting.",
+"top": 315
+},
+{
+"block": 1,
+"conf": 77.3,
+"left": 996,
+"n_words": 6,
+"text": "v. These oadings are applied froin",
+"top": 361
+},
+{
+"block": 1,
+"conf": 65.1,
+"left": 1075,
+"n_words": 5,
+"text": "Commencement Jate dT the oricy",
+"top": 399
+},
+{
+"block": 1,
+"conf": 79.3,
+"left": 1081,
+"n_words": 4,
+"text": "ncluding suosequent ‘enewai(s) with",
+"top": 436
+},
+{
+"block": 1,
+"conf": 74.7,
+"left": 1076,
+"n_words": 8,
+"text": "Js or on the receipt of the “equest",
+"top": 476
+},
+{
+"block": 1,
+"conf": 88.1,
+"left": 1077,
+"n_words": 7,
+"text": "ot ncrease n Sum nsured ‘tor the",
+"top": 512
+},
+{
+"block": 1,
+"conf": 82.8,
+"left": 1081,
+"n_words": 3,
+"text": "ncreased Sum nsured).",
+"top": 550
+},
+{
+"block": 1,
+"conf": 86.6,
+"left": 1074,
+"n_words": 7,
+"text": "a. We will ntorm You apout the",
+"top": 597
+},
+{
+"block": 1,
+"conf": 63.0,
+"left": 1157,
+"n_words": 4,
+"text": "appicaole ‘isk oading througn",
+"top": 635
+},
+{
+"block": 1,
+"conf": 76.2,
+"left": 1157,
+"n_words": 4,
+"text": "a counter offer etter.",
+"top": 675
+},
+{
+"block": 1,
+"conf": 75.6,
+"left": 1075,
+"n_words": 7,
+"text": "0. You eed to ‘eve’t to Us",
+"top": 720
+},
+{
+"block": 1,
+"conf": 79.7,
+"left": 1156,
+"n_words": 4,
+"text": "with coisent and additionai",
+"top": 758
+},
+{
+"block": 1,
+"conf": 88.4,
+"left": 1158,
+"n_words": 6,
+"text": "oremium (it any), within 15 days",
+"top": 796
+},
+{
+"block": 1,
+"conf": 90.1,
+"left": 1158,
+"n_words": 7,
+"text": "of the ssuance of sucn cou iter",
+"top": 836
+},
+{
+"block": 1,
+"conf": 94.2,
+"left": 1158,
+"n_words": 2,
+"text": "offer etter.",
+"top": 875
+},
+{
+"block": 1,
+"conf": 66.7,
+"left": 1074,
+"n_words": 7,
+"text": "c. n case, you neither accept the",
+"top": 923
+},
+{
+"block": 1,
+"conf": 62.8,
+"left": 1157,
+"n_words": 6,
+"text": "couter otte~ nor “evert to Us",
+"top": 959
+},
+{
+"block": 1,
+"conf": 88.6,
+"left": 1156,
+"n_words": 7,
+"text": "witn n 15 days, We snail cancel",
+"top": 996
+},
+{
+"block": 1,
+"conf": 78.5,
+"left": 1157,
+"n_words": 5,
+"text": "Your application and “efund the",
+"top": 1033
+},
+{
+"block": 1,
+"conf": 87.0,
+"left": 1158,
+"n_words": 5,
+"text": "oremium paid within next 10",
+"top": 1071
+},
+{
+"block": 1,
+"conf": 86.0,
+"left": 1157,
+"n_words": 7,
+"text": "days su 3ject to deduction of the",
+"top": 1108
+},
+{
+"block": 1,
+"conf": 67.5,
+"left": 1158,
+"n_words": 6,
+"text": "Pre-Por cy Check uo Cha-ges, as",
+"top": 1143
+},
+{
+"block": 1,
+"conf": 71.7,
+"left": 1156,
+"n_words": 2,
+"text": "aop! cable.",
+"top": 1180
+},
+{
+"block": 1,
+"conf": 80.4,
+"left": 990,
+"n_words": 8,
+"text": "v. Please note that We will ssue Poiicy",
+"top": 1233
+},
+{
+"block": 1,
+"conf": 80.0,
+"left": 1074,
+"n_words": 5,
+"text": "only after getting You” consent.",
+"top": 1272
+},
+{
+"block": 1,
+"conf": 77.0,
+"left": 908,
+"n_words": 3,
+"text": "19. Entire Contract",
+"top": 1317
+},
+{
+"block": 1,
+"conf": 77.2,
+"left": 1006,
+"n_words": 5,
+"text": ". Tn’s Polcy, ts Scnedule,",
+"top": 1364
+},
+{
+"block": 1,
+"conf": 78.0,
+"left": 1073,
+"n_words": 3,
+"text": "endorsement(s), propusal constitutes",
+"top": 1402
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 1072,
+"n_words": 6,
+"text": "the entire contract of insurance. No",
+"top": 1440
+},
+{
+"block": 1,
+"conf": 88.9,
+"left": 1073,
+"n_words": 7,
+"text": "cnange ‘n ths policy snal be valid",
+"top": 1477
+},
+{
+"block": 1,
+"conf": 94.0,
+"left": 1073,
+"n_words": 6,
+"text": "uness approved oy Us and sucn",
+"top": 1515
+},
+{
+"block": 1,
+"conf": 78.8,
+"left": 1072,
+"n_words": 4,
+"text": "approval be endorsed ne‘eon.",
+"top": 1553
+},
+{
+"block": 1,
+"conf": 66.2,
+"left": 990,
+"n_words": 9,
+"text": "‘, Th’s Policy and the Scnedu e snal be",
+"top": 1601
+},
+{
+"block": 1,
+"conf": 92.2,
+"left": 1074,
+"n_words": 6,
+"text": "read togetne” as one contract and",
+"top": 1638
+},
+{
+"block": 1,
+"conf": 94.8,
+"left": 1072,
+"n_words": 7,
+"text": "any word or expression to wnicn a",
+"top": 1677
+},
+{
+"block": 1,
+"conf": 76.8,
+"left": 1072,
+"n_words": 5,
+"text": "specitic mean’ng nas been attacned",
+"top": 1714
+},
+{
+"block": 1,
+"conf": 88.9,
+"left": 1073,
+"n_words": 9,
+"text": "‘n any part of tnis Pol’cy or of the",
+"top": 1751
+},
+{
+"block": 1,
+"conf": 91.4,
+"left": 1073,
+"n_words": 5,
+"text": "Schedule shal bear sucn meaning",
+"top": 1789
+},
+{
+"block": 1,
+"conf": 92.8,
+"left": 1071,
+"n_words": 4,
+"text": "wnerever ‘t may appear.",
+"top": 1827
+},
+{
+"block": 1,
+"conf": 82.6,
+"left": 907,
+"n_words": 6,
+"text": "20. Sum Insured Enhancement and Change",
+"top": 1874
+},
+{
+"block": 1,
+"conf": 95.1,
+"left": 990,
+"n_words": 2,
+"text": "in deductible",
+"top": 1912
+},
+{
+"block": 1,
+"conf": 89.8,
+"left": 998,
+"n_words": 5,
+"text": "i. Sum Insured and/or Deductible",
+"top": 1962
+},
+{
+"block": 1,
+"conf": 96.1,
+"left": 1072,
+"n_words": 7,
+"text": "can be changed only at the time",
+"top": 1999
+},
+{
+"block": 1,
+"conf": 88.1,
+"left": 1073,
+"n_words": 5,
+"text": "ot renewal sudject to underwriting",
+"top": 2037
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 1071,
+"n_words": 4,
+"text": "guidelines of the company.",
+"top": 2071
+}
+],
+"mean_conf": 80.4,
+"n_words": 575,
+"page": 18,
+"rotated": 0,
+"text": "the dolicy n the 2vent of Jeath df the\ndolicynolder. Any change 2T IOMiInation\nshail 29e <ommunicated to the zompany n\nwriting and such change shail 9e 2tfective\ndnly when an andorsement dn the dolicy\ns nade. n the avent 9f Jeath 97 the\ndolicynolder, the Company will day the\nominee {as Jamed n the ?oticy Scneduie/\n>olicy Certificate/Endorsement {if any)} and\nn case there s 10 sunsisting 1ominee, to\nthe egal 1elrs or egal “eoresentatives ot\nthe dolicynoider wnose discnarge snail oe\ntreated as full and final discnarge of ts\niability under the dolicy.\ni. Specific terms and clauses\n‘terms and clauses other than those\nmentioned under Section 4 (i) above)\n16. Premium Payment\n. ?remium to oe odaid for the olicy >eriod\ndefore Policy Commencement date as\nopted dy You nthe oroposai form.\ni. LO g term premium d scounrt of 5%\nand 10% s applicable for oor'cy witn\ntenure of 2 and 3 years “espectively.\n17. Insured Person\n. Ony those pe’sons named as an\nnsued Pe’son in the Scnedu e sna |\nbe covered under ths Poiicy.\ni. Any person may ve added during\nthe Poi'cy Period after nis application\nnas been acceoted dy Us, add tional\npremium nas been pa d and We nave\nssued an endo’sement confirming\nthe add tion of sucn pe’son as an\nInsu’ed Pe-son.\n“. We will ve offer’ng cont’nuous\nrenewal witn no exit age sudject\nto ‘egua\" premum payment and\ncompl ance witn al provisions and\nterms & cond t’ons of th’s pol’cy sy\nthe Insured Person.\n18. Loadings\ni. We may appy a risk load’ng on tne\npremium payable (based upon the\ndeclarations made in the proposal\nform and the health status of the\npersons proposed for insurance).\n‘i. The maximum risk loading applicable\nfor an individual shall not exceed\n100% of premium per diagnosis /\nnedicai condition and an dverail isk\nOading 9T Iver 150% dT Jremium Jer\nJerson.\nii. The oading snail ony Je applied\ndasis an outcome df Our nedical\ndnderwriting.\nv. These oadings are applied froin\nCommencement Jate dT the oricy\nncluding suosequent ‘enewai(s) with\nJs or on the receipt of the “equest\not ncrease n Sum nsured ‘tor the\nncreased Sum nsured).\na. We will ntorm You apout the\nappicaole ‘isk oading througn\na counter offer etter.\n0. You eed to ‘eve’t to Us\nwith coisent and additionai\noremium (it any), within 15 days\nof the ssuance of sucn cou iter\noffer etter.\nc. n case, you neither accept the\ncouter otte~ nor “evert to Us\nwitn n 15 days, We snail cancel\nYour application and “efund the\noremium paid within next 10\ndays su 3ject to deduction of the\nPre-Por cy Check uo Cha-ges, as\naop! cable.\nv. Please note that We will ssue Poiicy\nonly after getting You” consent.\n19. Entire Contract\n. Tn’s Polcy, ts Scnedule,\nendorsement(s), propusal constitutes\nthe entire contract of insurance. No\ncnange ‘n ths policy snal be valid\nuness approved oy Us and sucn\napproval be endorsed ne‘eon.\n‘, Th’s Policy and the Scnedu e snal be\nread togetne” as one contract and\nany word or expression to wnicn a\nspecitic mean’ng nas been attacned\n‘n any part of tnis Pol’cy or of the\nSchedule shal bear sucn meaning\nwnerever ‘t may appear.\n20. Sum Insured Enhancement and Change\nin deductible\ni. Sum Insured and/or Deductible\ncan be changed only at the time\not renewal sudject to underwriting\nguidelines of the company."
+}

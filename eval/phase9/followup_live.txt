@@ -1,0 +1,42 @@
+Live follow-up check, provider=claude_cli, uncached claude_cli calls before: 327
+
+== Conversation 1: stays on Care Classic ==
+
+  turn 1: 'Waiting period for cataract in Care Classic?'
+    Answering: Waiting period for cataract in Care Classic?
+    kind=answer  followup=new  policies=['care_classic']  seconds=27.8
+    text: [care_classic] The passages do not state a cataract-specific waiting period, because the list of conditions under the specific waiting period is not included. - **Specific waiting period (Excl02):** Listed conditions, surgeries an
+  turn 2: 'and the co-payment?'
+    Answering: What is the co-payment for cataract treatment under Care Classic?
+    kind=answer  followup=rewritten  policies=['care_classic']  seconds=17.2
+    text: [care_classic] The passages state no co-payment specific to cataract treatment. Cataract is covered up to the amount specified against Cataract Treatment in the Policy Schedule for a Policy Year, provided the treatment was on a Me
+  -> PASS: turn 2 stays on Care Classic (policies=['care_classic'])
+
+== Conversation 2 (continues): switches to Niva Aspire ==
+  turn 3: 'same for Niva Aspire?'
+    Answering: What is the co-payment for cataract treatment under Niva Aspire?
+    kind=answer  followup=rewritten  policies=['niva_aspire']  seconds=14.6
+    text: [niva_aspire] The passages don't give a co-payment figure for cataract treatment, and none mentions cataract or any procedure-specific co-payment. What they do state is that co-payment is a percentage of the admissible claim amoun
+  -> PASS: turn 3 switches to Niva Aspire (policies=['niva_aspire'])
+
+== Conversation 3: clarify, then answer the ORIGINAL question ==
+  turn 1: "What's my premium?"
+    Answering: What's my premium?
+    kind=clarify  followup=new  policies=(none named)  seconds=0.0
+    text: What are the ages of everyone who would be covered?
+  -> PASS: turn 1 asks a clarifying question
+  turn 2: '31 and 29, Hyderabad, 10 lakh'
+    Answering: What's my premium?
+    kind=answer  followup=clarify_answer  policies=(none named)  seconds=59.8
+    text: Premiums for a family floater, ages 31 and 29, Hyderabad, sum insured 1000000 (base plan, 1 year). All figures come from the cost engine, are tax-exclusive, and show GST as Rs 0 under the project config (individual/floater policy 
+  -> PASS: turn 2 answers the original question, not a new one (kind=answer)
+  -> PASS: profile parsed from the reply ({'sum_insured': 1000000, 'ages': [31, 29], 'city': 'Hyderabad'})
+
+== Conversation 4: reset starts clean (answering stubbed, analyzer live) ==
+  turn 1: 'and the co-payment?'
+    Answering: and the co-payment?
+    kind=answer  followup=new  policies=(none named)  seconds=0
+    text: (answering step skipped in this check)
+  -> PASS: no policy or profile carried after a reset (policies=[] profile={} followup=new)
+
+Summary: 6 of 6 checks passed; uncached calls used: 19

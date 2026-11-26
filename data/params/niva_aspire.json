@@ -1,0 +1,503 @@
+{
+ "policy_id": "niva_aspire",
+ "uin": "NBHHLIP26049V022526",
+ "fields": {
+  "initial_waiting_days": {
+   "entries": [
+    {
+     "value": "30 days",
+     "unit": "days",
+     "applies_to": "all; not applicable for Accident claims, or if continuous coverage for more than twelve months",
+     "chunk_id": "niva_aspire:wording:5.Excl03",
+     "quote": "Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded",
+     "status": "stated",
+     "page": 18,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "pre_existing_waiting_months": {
+   "entries": [
+    {
+     "value": "12months/24 months/ 36 months",
+     "unit": "months",
+     "applies_to": "as per Variant selected",
+     "chunk_id": "niva_aspire:wording:5.Excl01",
+     "quote": "Coverage under the Policy after the expiry of 12months/24 months/ 36 months (as per Variant selected) for any Pre-existing",
+     "status": "conditional",
+     "page": 17,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Which variant has which period is not in the chunks."
+  },
+  "specific_disease_waiting_months": {
+   "entries": [
+    {
+     "value": "24 months/12 months",
+     "unit": "months",
+     "applies_to": "as per Variant Selected; listed conditions: pancreatitis and stones in biliary/urinary system; cataract, glaucoma, retinal detachment; hyperplasia of prostate, hydrocele, spermatocele; prolapse uterus/cervix, endometriosis, fibroids, PCOD, hysterectomy; hemorrhoids, fissure, fistula, abscess; hernia; osteoarthritis, joint replacement, etc.; varicose veins; benign neoplasms, cyst, polyps etc.; ulcer/varices of GI tract; middle ear, tonsil, adenoid, nasal septum surgery",
+     "chunk_id": "niva_aspire:wording:5.Excl02~1",
+     "quote": "Expenses related to the treatment of the listed conditions, surgeries/treatments shall be excluded until the expiry of 24",
+     "status": "conditional",
+     "page": 17,
+     "source_doc": "wording"
+    },
+    {
+     "value": "30-day waiting period",
+     "unit": "days",
+     "applies_to": "Cancer",
+     "chunk_id": "niva_aspire:wording:5.Excl02~1",
+     "quote": "or Cancer (covered after 30-day waiting",
+     "status": "stated",
+     "page": 17,
+     "source_doc": "wording"
+    },
+    {
+     "value": "up to 48 months",
+     "unit": "months",
+     "applies_to": "conditions specified for an Insured Person under Personal Waiting Period",
+     "chunk_id": "niva_aspire:wording:5.2.1",
+     "quote": "Conditions specified for an Insured Person under Personal Waiting Period will be subject to a Waiting Period of up to 48 months",
+     "status": "conditional",
+     "page": 19,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "maternity_waiting_months": {
+   "entries": [
+    {
+     "value": "as per the Variant you have chosen",
+     "unit": "text",
+     "applies_to": "M-iracle (maternity) benefit, per Variant",
+     "chunk_id": "niva_aspire:wording:4.1.10~2",
+     "quote": "M-iracle Sum Insured and Waiting Period is as per the Variant you have chosen",
+     "status": "in_table",
+     "page": 11,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Months figure not in chunks; likely in the Variant/benefit schedule."
+  },
+  "maternity_limit": {
+   "entries": [
+    {
+     "value": "M-iracle Sum Insured as per the Variant you have chosen",
+     "unit": "text",
+     "applies_to": "per Variant",
+     "chunk_id": "niva_aspire:wording:4.1.10~2",
+     "quote": "M-iracle Sum Insured and Waiting Period is as per the Variant you have chosen",
+     "status": "in_table",
+     "page": 11,
+     "source_doc": "wording"
+    },
+    {
+     "value": "INR 20,000 M-iracle Base Sum Insured",
+     "unit": "rupees",
+     "applies_to": "example only: Titanium+ Variant of 20 Lakh base sum insured",
+     "chunk_id": "niva_aspire:wording:4.1.10~2",
+     "quote": "(that is INR 20,000 M-iracle Base Sum Insured + INR 2 Lakh",
+     "status": "conditional",
+     "page": 11,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Normal/caesarean split not given in chunks."
+  },
+  "moratorium_months": {
+   "entries": [
+    {
+     "value": "sixty continuous months",
+     "unit": "months",
+     "applies_to": "all; applies to sums insured of the first policy, afresh on enhanced limits",
+     "chunk_id": "niva_aspire:wording:6.1.10",
+     "quote": "After completion of sixty continuous months of coverage (including",
+     "status": "stated",
+     "page": 25,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "sum_insured_options": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "niva_aspire:wording:4",
+     "quote": "These limits & Sum Insured will be mentioned in your Policy Schedule.",
+     "status": "in_table",
+     "page": 6,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Amounts are in the Policy Schedule, not in the chunks."
+  },
+  "room_rent_limit": {
+   "entries": [
+    {
+     "value": "Eligible room category as specified in Policy Schedule; if a higher room is opted, pro-rated portion of Associated Medical Expenses paid",
+     "unit": "text",
+     "applies_to": "when a room higher than eligible category is chosen",
+     "chunk_id": "niva_aspire:wording:6.2.4~1",
+     "quote": "(Eligible Room Rent limit / Room Rent actually incurred) * total",
+     "status": "conditional",
+     "page": 28,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Figure is in the Policy Schedule; proportionate deduction applies to Associated Medical Expenses (room rent, nursing, medical practitioners' fees, OT charges), not the whole claim."
+  },
+  "icu_limit": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": "Chunks only define ICU charges; no limit stated."
+  },
+  "co_payment": {
+   "entries": [
+    {
+     "value": "0%, 20%, 30%, 40% & 50% options",
+     "unit": "percent",
+     "applies_to": "Borderless optional benefit",
+     "chunk_id": "niva_aspire:wording:4.1.23",
+     "quote": "Choose from a range of co-payments options 0%, 20%, 30%, 40%",
+     "status": "conditional",
+     "page": 16,
+     "source_doc": "wording"
+    },
+    {
+     "value": "20%",
+     "unit": "percent",
+     "applies_to": "Prescribed Pharmacy on partner network, reimbursement",
+     "chunk_id": "niva_aspire:wording:4.1.25.4",
+     "quote": "Flat 20% co-payment in case of re-imbursement.",
+     "status": "conditional",
+     "page": 17,
+     "source_doc": "wording"
+    },
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "niva_aspire:wording:4.1.16",
+     "quote": "It is the percentage of admissible claim amount You would have to bear for every claim, Rest we will pay.",
+     "status": "in_table",
+     "page": 14,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "General co-payment percent and age/zone triggers not in chunks."
+  },
+  "deductible": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "rupees",
+     "applies_to": "all",
+     "chunk_id": "niva_aspire:wording:4.1.14",
+     "quote": "This is an aggregate amount in a year that is incurred by you on Expenses in reaching a Hospital,",
+     "status": "in_table",
+     "page": 13,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Annual aggregate deductible; amount not in chunks (Policy Schedule)."
+  },
+  "sub_limits": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": "No sub-limits stated in chunks."
+  },
+  "restoration": {
+   "entries": [
+    {
+     "value": "Unlimited Sum Insured",
+     "unit": "text",
+     "applies_to": "ReAssure Forever, triggered by first paid claim",
+     "chunk_id": "niva_aspire:wording:4.1.7.1",
+     "quote": "Enjoy unlimited Sum Insured.",
+     "status": "conditional",
+     "page": 7,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Up to Base Sum Insured per single claim",
+     "unit": "text",
+     "applies_to": "ReAssure+ payout per claim",
+     "chunk_id": "niva_aspire:wording:4.1.7.1",
+     "quote": "Maximum amount ReAssure+ pays for any single claim is up to Base Sum Insured.",
+     "status": "stated",
+     "page": 7,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "no_claim_bonus": {
+   "entries": [
+    {
+     "value": "up to 10 times of the Base Sum Insured",
+     "unit": "text",
+     "applies_to": "Booster+, based on variant chosen and entry age",
+     "chunk_id": "niva_aspire:wording:4.1.9~1",
+     "quote": "Maximum it will accumulate up to 10 times of the Base Sum Insured, based on",
+     "status": "conditional",
+     "page": 10,
+     "source_doc": "wording"
+    },
+    {
+     "value": "10% of premium on 1st renewal, 5% thereafter",
+     "unit": "percent",
+     "applies_to": "Cash-Bag optional benefit, each claim free year",
+     "chunk_id": "niva_aspire:wording:4.1.24",
+     "quote": "For each claim free year get an amount equal to 10% of the premium to be paid on 1st Renewal and 5% thereafter on each renewal",
+     "status": "conditional",
+     "page": 16,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "pre_and_post_hospitalisation_days": {
+   "entries": [
+    {
+     "value": "60 days",
+     "unit": "days",
+     "applies_to": "pre-hospitalisation",
+     "chunk_id": "niva_aspire:wording:4.1.3",
+     "quote": "diagnostic tests for 60 days before the date of",
+     "status": "stated",
+     "page": 6,
+     "source_doc": "wording"
+    },
+    {
+     "value": "180 days",
+     "unit": "days",
+     "applies_to": "post-hospitalisation",
+     "chunk_id": "niva_aspire:wording:4.1.3",
+     "quote": "admission and 180 days after date of discharge IF these are related to the condition for which hospitalization claim is paid.",
+     "status": "stated",
+     "page": 6,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "day_care": {
+   "entries": [
+    {
+     "value": "Covered when hospitalized for 2 hours or more; all Day Care Treatments are covered",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "niva_aspire:wording:4.1.2",
+     "quote": "Hospitalized for 2 hours or more (minimum 24 hours for AYUSH treatment in a AYUSH Hospital). This means that all Day\nCare Treatments will also be covered.",
+     "status": "stated",
+     "page": 6,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "domiciliary": {
+   "entries": [
+    {
+     "value": "Treatment at home when patient cannot be removed to a Hospital",
+     "unit": "text",
+     "applies_to": "condition a",
+     "chunk_id": "niva_aspire:wording:2.1.14",
+     "quote": "a. the condition of the patient is such that he/she is not in a condition to be removed to a Hospital, or",
+     "status": "conditional",
+     "page": 2,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Treatment at home due to non availability of room in a Hospital",
+     "unit": "text",
+     "applies_to": "condition b",
+     "chunk_id": "niva_aspire:wording:2.1.14",
+     "quote": "b. the patient takes treatment at home on account of non availability of room in a Hospital.",
+     "status": "conditional",
+     "page": 2,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Pre & post hospitalization benefit as per section 4.1.3 applies",
+     "unit": "text",
+     "applies_to": "Home Care / Domiciliary Treatment",
+     "chunk_id": "niva_aspire:wording:4.1.4",
+     "quote": "We will pay for Pre & Post hospitalization benefit as per section 4.1.3 for Home Care / Domiciliary Treatment.",
+     "status": "stated",
+     "page": 6,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Sum limit for domiciliary not in chunks."
+  },
+  "ayush": {
+   "entries": [
+    {
+     "value": "AYUSH treatments are covered in India only",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "niva_aspire:wording:1",
+     "quote": "AYUSH treatments are covered in India only.",
+     "status": "conditional",
+     "page": 1,
+     "source_doc": "wording"
+    },
+    {
+     "value": "minimum 24 hours hospitalization in an AYUSH Hospital",
+     "unit": "text",
+     "applies_to": "AYUSH treatment",
+     "chunk_id": "niva_aspire:wording:4.1.2",
+     "quote": "(minimum 24 hours for AYUSH treatment in a AYUSH Hospital)",
+     "status": "conditional",
+     "page": 6,
+     "source_doc": "wording"
+    },
+    {
+     "value": "AYUSH Hospital must have at least five in-patient beds",
+     "unit": "text",
+     "applies_to": "AYUSH Hospital criterion",
+     "chunk_id": "niva_aspire:wording:2.1.2",
+     "quote": "i. Having at least five in-patient beds;",
+     "status": "conditional",
+     "page": 1,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "No sub-limit stated in chunks."
+  },
+  "cashless": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": "Notice hours for planned and emergency cashless not stated in the chunks. Only a 3-hour final discharge authorization processing time appears."
+  },
+  "free_look_days": {
+   "entries": [
+    {
+     "value": "thirty days",
+     "unit": "days",
+     "applies_to": "individual health policies, not renewals",
+     "chunk_id": "niva_aspire:wording:6.1.1",
+     "quote": "The insured person shall be allowed free look period of thirty days from date",
+     "status": "conditional",
+     "page": 21,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "grace_period_days": {
+   "entries": [
+    {
+     "value": "thirty days",
+     "unit": "days",
+     "applies_to": "all cases other than monthly premium",
+     "chunk_id": "niva_aspire:wording:2.1.16",
+     "quote": "premium payment mode is monthly and thirty days in all other cases.",
+     "status": "conditional",
+     "page": 2,
+     "source_doc": "wording"
+    },
+    {
+     "value": "fifteen days",
+     "unit": "days",
+     "applies_to": "monthly premium payment mode",
+     "chunk_id": "niva_aspire:wording:2.1.16",
+     "quote": "The grace period for payment of the premium for all types of insurance policies shall be: fifteen days where",
+     "status": "conditional",
+     "page": 2,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Also 6.1.3 says 30 days for annual."
+  },
+  "renewal_max_age": {
+   "entries": [
+    {
+     "value": "renewable except on grounds of established fraud or non-disclosure or misrepresentation",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "niva_aspire:wording:6.1.3",
+     "quote": "A health insurance policy shall be renewable except on grounds of",
+     "status": "conditional",
+     "page": 22,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "No maximum renewal age stated in chunks; lifelong not stated explicitly."
+  },
+  "claim_intimation_deadlines": {
+   "entries": [
+    {
+     "value": "at the earliest possible time",
+     "unit": "text",
+     "applies_to": "all documents",
+     "chunk_id": "niva_aspire:wording:6.2.4~1",
+     "quote": "All documents MUST be submitted at the earliest possible time.",
+     "status": "stated",
+     "page": 28,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "No fixed number of days stated in chunks."
+  },
+  "key_exclusions_by_code": {
+   "entries": [
+    {
+     "value": "Excl02 - Specified disease/procedure waiting period",
+     "unit": "list_item",
+     "applies_to": "all",
+     "chunk_id": "niva_aspire:wording:5.Excl02~1",
+     "quote": "5.1.2. Specified disease/procedure waiting period (Code- Excl02)",
+     "status": "stated",
+     "page": 17,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Excl03 - 30-day waiting period",
+     "unit": "list_item",
+     "applies_to": "all",
+     "chunk_id": "niva_aspire:wording:5.Excl03",
+     "quote": "5.1.3. 30-day waiting period (Code- Excl03):",
+     "status": "stated",
+     "page": 18,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Only Excl02 and Excl03 appear in the provided chunks; other exclusion codes are not shown."
+  }
+ }
+}

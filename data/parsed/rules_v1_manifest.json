@@ -1,0 +1,55 @@
+{
+ "rules_version": "v1",
+ "frozen_on": "2026-11-18",
+ "what_changed_from_v0": "D1: exclusion items whose Excl code closes the item are merged into one heading line for Care, ReAssure and Aspire (chunk_anchor.py minimal mode). Tata, all CIS files unchanged. See docs/id_changes_v1.md.",
+ "scripts_phase1": {
+  "scripts/phase1/chunk_anchor.py": "234d3e171f801ac16b8c8442f141e3e595bf1c79d17ec432c721932d3e726833",
+  "scripts/phase1/chunk_build.py": "0d0300d7c7d3679987be1d66f36577301f2e30b2249032054f3cea5150c183a1",
+  "scripts/phase1/chunk_config.py": "8fefbf1a7647896d4aa88361570e5f1620b36af844addcd1f18a85ce2803a6a2",
+  "scripts/phase1/chunk_guard.py": "6029c28b5e3fe2d65283e1f3ffdd2604f9261a58e5e3f5636e8f47a277543b51",
+  "scripts/phase1/chunk_quality.py": "91ed3ad69ea70c210a425d8371e09879e38d70aa6483251060aab5326ac3774c",
+  "scripts/phase1/chunk_section_tree.py": "ac9a6c9f603d22997851df9ea26200520858738c2bb180fecc220b1f2c4bb101",
+  "scripts/phase1/chunk_titles.py": "30a7fe70a19f1e1f664bc115a3f3003d987e61573adc057de35ac0d5c1633a9d",
+  "scripts/phase1/crosscheck.py": "e5de9b039c9cd54d50ed2622397a5a0659859850ca8c5882c3d00b89d3b87b4a",
+  "scripts/phase1/extractor_rule.py": "5ee5fad8392e9da43e03ef864b5e4f2caa0e6b7fd3b8aa2625cf7d100d0c738c",
+  "scripts/phase1/extractors.py": "3788ee09e7badff30b688b8acad75a2a33414e3ac9f242b115c8d90abe7ad293",
+  "scripts/phase1/freeze_manifest.py": "f3ec3e503ade25e82ae1afd58c84a78fce48e2dec421154f7dd08bcd6886826e",
+  "scripts/phase1/gold_ceiling.py": "ca74fdccc04df338ce94385bf350123e8e113b40f6bb2fdffb677da9e56341f1",
+  "scripts/phase1/id_changes_v1.py": "adc59e3af9d36e8059ef56a923083f1731934cbbaeaabff0456908d83461f132",
+  "scripts/phase1/inventory.py": "6a09ae27db85d0bd6f63c77883c3f6e328fc2dcc10ced33a22422952f1b4a601",
+  "scripts/phase1/ocr_pages.py": "6aba6332da24eb915de3fa33732731132851d4848a6f43fa3f885505a13d79de",
+  "scripts/phase1/parse_rates_aspire.py": "a3280cadfbe7bd6c6c44dada7856b055d7c4d96b3112844b5a331e9aea6c6e7b",
+  "scripts/phase1/parse_rates_care.py": "656e8b30cc6d3a3d88988cfc5b4f10664361a77dd7d7fdacc1a52806c8f71193",
+  "scripts/phase1/parse_rates_reassure.py": "49c94e7d843bbfe119295b4168b90a15d5a4f1692a8cd90bd4182dc8519f7ae8",
+  "scripts/phase1/parse_rates_tata.py": "46422e6439dfd87372cee94333767e1d5572b90546eb03ad43d624f5e2171e5b",
+  "scripts/phase1/scan_detect.py": "4e69a45aeac4bc6c215e661e6568306aa5a4efda6faeb5e77eda555cdf5f82d6",
+  "scripts/phase1/strip_headers.py": "edf7a31baa362e6ddb6676b18c55929917b30b39058969a4378b5acd638a8693"
+ },
+ "scripts_phase1_combined_sha256": "0e29ec75524c9c9e5bae6d28e961c33f31c89ec38a518028fb1445ed84afbe96",
+ "chunk_files": {
+  "data/parsed/chunks/care_classic.jsonl": "a171ac81eff06c74ab2b20a2a703ddb0f77289b892aa66ef883c5cbbc9e3384a",
+  "data/parsed/chunks/care_classic_cis.jsonl": "1962e564081921a8e402a5a2d53c762c5a39ff148af3ecfe19070ad7269a88e9",
+  "data/parsed/chunks/niva_aspire.jsonl": "d01c3683b535cc1b7fd389f8b5cb5bf05ed469afea35855cf04d812edd27b706",
+  "data/parsed/chunks/niva_aspire_cis.jsonl": "19778c49a4acc0926e9aa187d31986c85e261eea843d00375f3d62b27de1abdd",
+  "data/parsed/chunks/niva_reassure.jsonl": "32185bb0044797ec40f89eb90c2c9bc4f7b220353e1dc25b2c614f69b31840c6",
+  "data/parsed/chunks/niva_reassure_cis.jsonl": "66a9e8ef3f31e371a09e0ac2e9045486ce368169b1b9ca44d7c50515a52f3e04",
+  "data/parsed/chunks/tata_medicare_plus.jsonl": "b9e63629a92b98f882e2a2e37d130451f1816920995ac86ebf13a8310a5e6488",
+  "data/parsed/chunks/tata_medicare_plus_cis.jsonl": "fd34fe0e0bf2cacef6d57827181f7749348a00fb8ff328b913fed9ad2aad1265"
+ },
+ "chunk_files_combined_sha256": "a238fb7444c777689bb57f62fab8c1ddc82294775f7953f6b268a321cd87958f",
+ "golden_section_trees": {
+  "tests/phase1/golden/care_classic_section_tree.txt": "ad887d29fa5f9a4aec9362e2aa6e11a88561158a0c6f655f5df1e42df6faeb75",
+  "tests/phase1/golden/niva_aspire_section_tree.txt": "dc65e4ac3e82bd14043aa0f6a8df923af2917f7d68de36932499123988c30d45",
+  "tests/phase1/golden/niva_reassure_section_tree.txt": "a7ccfea64cf9096c28f34540767c24bc3c66beb6a68998162f6963adee96f4a9",
+  "tests/phase1/golden/tata_medicare_plus_section_tree.txt": "fa30e77029cacf1c4396fc97e3831f84f83f3330d5f52f673c1298a775bad444"
+ },
+ "requirements_txt": {
+  "requirements.txt": "58a7b36f1fea0a42491299472aaa22b3943ab17a9933d66f1d7d4dbdf17495fe"
+ },
+ "extractor_versions": {
+  "pypdf": "6.21.2",
+  "pdfplumber": "0.11.9",
+  "segmentation_dictionary": "/usr/share/dict/words",
+  "segmentation_dictionary_sha256_16": "be41ad97963bf8da"
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "task_id": "live-1795108900",
+ "question": "Compare the yearly premium of Care Classic and Niva Bupa ReAssure for us.",
+ "profile": {
+  "parameter": "yearly premium",
+  "ages": [
+   62,
+   60
+  ],
+  "city": "Delhi",
+  "sum_insured": 1000000,
+  "policies": [
+   "care_classic",
+   "niva_reassure"
+  ]
+ },
+ "final": "For two members aged 62 and 60 in Delhi, with a sum insured of 1000000 and a 1-year term, the cost engine gives these yearly premiums:\n\n- Care Classic: 53006. GST is 0, so the total with GST is 53006.\n- Niva Bupa ReAssure: 71802. GST is 0, so the total with GST is 71802.\n\nCare Classic comes out lower for this profile.\n\nThings to know:\n- Care Classic: the engine reports that the Care wording and rate chart do not state which member's age prices a floater. It assumed the eldest member's age (62), so treat this figure as an assumption. It used the rate chart's 61-65 age band for 2 adults, and applied a zone1 loading of 35% on the Zone 3 base because Delhi is in zone1.\n- ReAssure: the cost engine used the eldest member's age (62) for the floater and the rate chart's 61-65 age band for 2 adults. Delhi is in zone1.\n- Both figures are base-plan, rate-chart premiums from the cost engine (care_classic and niva_reassure). Riders and optional benefits are not priced.\n- GST is shown as exempt for individual and floater policies on or after 2025-09-22. That comes from the project's configuration, not from the policy documents.\n\nThis is decision support on public documents, not insurance advice.",
+ "tool_calls": [
+  {
+   "name": "premium",
+   "input": {
+    "policy": "care_classic",
+    "ages": [
+     62,
+     60
+    ],
+    "sum_insured": 1000000,
+    "city": "Delhi",
+    "term_years": 1
+   }
+  },
+  {
+   "name": "premium",
+   "input": {
+    "policy": "care_classic",
+    "ages": [
+     62,
+     60
+    ],
+    "sum_insured": 1000000,
+    "city": "Delhi",
+    "term_years": 1,
+    "assume_eldest_for_care": true
+   }
+  },
+  {
+   "name": "premium",
+   "input": {
+    "policy": "niva_reassure",
+    "ages": [
+     62,
+     60
+    ],
+    "sum_insured": 1000000,
+    "city": "Delhi",
+    "term_years": 1
+   }
+  }
+ ],
+ "results": [
+  {
+   "status": "not_stated",
+   "policy_id": "care_classic",
+   "premium": null,
+   "reason": "the document does not state which member's age prices a floater (pass assume_eldest_for_care=True to see an assumed figure)",
+   "steps": [],
+   "citations": [],
+   "assumptions": [],
+   "notes": []
+  },
+  {
+   "status": "ok",
+   "policy_id": "care_classic",
+   "premium": 53006,
+   "steps": [
+    "Zone 3 base: rate chart p1: variant=base zone=zone3 family=2A age_band=61-65 sum_insured=1000000 -> Rs 39,264",
+    "zone1 loading 35% on the Zone 3 base (rate chart p1): 39,264 x 1.35 = 53006.40",
+    "GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0"
+   ],
+   "citations": [
+    {
+     "doc": "rate_chart",
+     "file": "data/raw/care_classic/rate_chart.pdf",
+     "page": 1,
+     "cell": "variant=base zone=zone3 family=2A age_band=61-65 sum_insured=1000000",
+     "value": 39264
+    }
+   ],
+   "assumptions": [
+    "Delhi is named in zone1 (rate_chart p1)",
+    "ASSUMPTION: eldest member's age used for the floater. The Care wording and rate chart do not state the floater age basis.",
+    "annual premium rounded to the nearest rupee (the chart does not state a rounding rule)"
+   ],
+   "notes": [
+    "Base plan only, rate-chart premium. Riders and optional benefits are not priced."
+   ],
+   "inputs": {
+    "ages": [
+     62,
+     60
+    ],
+    "sum_insured": 1000000,
+    "city": "Delhi",
+    "zone": "zone1",
+    "term_years": 1,
+    "variant": null
+   },
+   "gst": 0,
+   "total_with_gst": 53006
+  },
+  {
+   "status": "ok",
+   "policy_id": "niva_reassure",
+   "premium": 71802,
+   "steps": [
+    "floater age basis: eldest member = 62 (niva_reassure:wording:8.16 p35: \"The reference of age for calculating the premium for Family Floater Policies shall be the ...\")",
+    "rate chart p9: variant=base zone=zone1 family=2A age_band=61-65 sum_insured=1000000 -> Rs 71,802",
+    "GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0"
+   ],
+   "citations": [
+    {
+     "doc": "rate_chart",
+     "file": "data/raw/niva_reassure/rate_chart.pdf",
+     "page": 9,
+     "cell": "variant=base zone=zone1 family=2A age_band=61-65 sum_insured=1000000",
+     "value": 71802
+    }
+   ],
+   "assumptions": [
+    "Delhi is named in zone1 (wording p36)"
+   ],
+   "notes": [
+    "Base plan only, rate-chart premium. Riders and optional benefits are not priced."
+   ],
+   "inputs": {
+    "ages": [
+     62,
+     60
+    ],
+    "sum_insured": 1000000,
+    "city": "Delhi",
+    "zone": "zone1",
+    "term_years": 1,
+    "variant": null
+   },
+   "gst": 0,
+   "total_with_gst": 71802
+  }
+ ],
+ "steps": 5,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 34.4,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. When done, reply with the final answer as plain text (short, plain language).\n\n\nCompare the yearly premium of Care Classic and Niva Bupa ReAssure for us.\n\nProfile known so far (from the form): {\"parameter\": \"yearly premium\", \"ages\": [62, 60], \"city\": \"Delhi\", \"sum_insured\": 1000000, \"policies\": [\"care_classic\", \"niva_reassure\"]}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "premium",
+     "input": {
+      "policy": "care_classic",
+      "ages": [
+       62,
+       60
+      ],
+      "sum_insured": 1000000,
+      "city": "Delhi",
+      "term_years": 1
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "premium",
+   "id": null,
+   "content": "{\"status\": \"not_stated\", \"policy_id\": \"care_classic\", \"premium\": null, \"reason\": \"the document does not state which member's age prices a floater (pass assume_eldest_for_care=True to see an assumed figure)\", \"steps\": [], \"citations\": [], \"assumptions\": [], \"notes\": []}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "premium",
+     "input": {
+      "policy": "care_classic",
+      "ages": [
+       62,
+       60
+      ],
+      "sum_insured": 1000000,
+      "city": "Delhi",
+      "term_years": 1,
+      "assume_eldest_for_care": true
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "premium",
+   "id": null,
+   "content": "{\"status\": \"ok\", \"policy_id\": \"care_classic\", \"premium\": 53006, \"steps\": [\"Zone 3 base: rate chart p1: variant=base zone=zone3 family=2A age_band=61-65 sum_insured=1000000 -> Rs 39,264\", \"zone1 loading 35% on the Zone 3 base (rate chart p1): 39,264 x 1.35 = 53006.40\", \"GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0\"], \"citations\": [{\"doc\": \"rate_chart\", \"file\": \"data/raw/care_classic/rate_chart.pdf\", \"page\": 1, \"cell\": \"variant=base zone=zone3 family=2A age_band=61-65 sum_insured=1000000\", \"value\": 39264}], \"assumptions\": [\"Delhi is named in zone1 (rate_chart p1)\", \"ASSUMPTION: eldest member's age used for the floater. The Care wording and rate chart do not state the floater age basis.\", \"annual premium rounded to the nearest rupee (the chart does not state a rounding rule)\"], \"notes\": [\"Base plan only, rate-chart premium. Riders and optional benefits are not priced.\"], \"inputs\": {\"ages\": [62, 60], \"sum_insured\": 1000000, \"city\": \"Delhi\", \"zone\": \"zone1\", \"term_years\": 1, \"variant\": null}, \"gst\": 0, \"total_with_gst\": 53006}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "premium",
+     "input": {
+      "policy": "niva_reassure",
+      "ages": [
+       62,
+       60
+      ],
+      "sum_insured": 1000000,
+      "city": "Delhi",
+      "term_years": 1
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "premium",
+   "id": null,
+   "content": "{\"status\": \"ok\", \"policy_id\": \"niva_reassure\", \"premium\": 71802, \"steps\": [\"floater age basis: eldest member = 62 (niva_reassure:wording:8.16 p35: \\\"The reference of age for calculating the premium for Family Floater Policies shall be the ...\\\")\", \"rate chart p9: variant=base zone=zone1 family=2A age_band=61-65 sum_insured=1000000 -> Rs 71,802\", \"GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0\"], \"citations\": [{\"doc\": \"rate_chart\", \"file\": \"data/raw/niva_reassure/rate_chart.pdf\", \"page\": 9, \"cell\": \"variant=base zone=zone1 family=2A age_band=61-65 sum_insured=1000000\", \"value\": 71802}], \"assumptions\": [\"Delhi is named in zone1 (wording p36)\"], \"notes\": [\"Base plan only, rate-chart premium. Riders and optional benefits are not priced.\"], \"inputs\": {\"ages\": [62, 60], \"sum_insured\": 1000000, \"city\": \"Delhi\", \"zone\": \"zone1\", \"term_years\": 1, \"variant\": null}, \"gst\": 0, \"total_with_gst\": 71802}"
+  },
+  {
+   "role": "assistant",
+   "content": "For two members aged 62 and 60 in Delhi, with a sum insured of Rs 10,00,000 and a 1-year term, the cost engine gives:\n\n- **Care Classic:** Rs 53006 a year. GST is Rs 0, so the total with GST is Rs 53006.\n- **Niva Bupa ReAssure:** Rs 71802 a year. GST is Rs 0, so the total with GST is Rs 71802.\n\nCare Classic comes out lower for this profile.\n\n**Things to know:**\n- Care Classic: the wording and rate chart do not say which member's age prices a floater. The engine assumed the eldest member's age (62), so treat this figure as an assumption. It used the rate chart's 61-65 age band (rate chart p1) and applied the chart's zone1 loading for Delhi.\n- ReAssure: the policy states that the eldest member's age is used for floater premiums [niva_reassure:wording:8.16]. The figure is from rate chart p9, age band 61-65, and Delhi is in zone1 (wording p36).\n- Both figures are base-plan rate-chart premiums from the cost engine. Riders and optional benefits are not priced.\n- GST is shown as exempt for individual and floater policies on or after 2025-09-22, based on the project's configuration rather than the policy documents."
+  },
+  {
+   "role": "user",
+   "content": "The Verifier rejected your answer:\n(a) cited chunk niva_reassure:wording:8.16 is not among the retrieved passages\nRewrite the answer using only figures and citations from the tool results."
+  }
+ ]
+}

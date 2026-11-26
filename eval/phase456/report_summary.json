@@ -1,0 +1,70 @@
+{
+ "P1": {
+  "cheapest_lines": [
+   "Lowest 1-year premium with a stated figure: **Tata AIG Medicare Plus** (from Rs 1,205). Tata's and Aspire's lowest figures are for their lowest-priced variant (Tata: the highest-deductible variant), so they are not like-for-like.",
+   "Most of the 7 checklist lines answered as covered or covered with conditions: Niva Bupa ReAssure (6) with 6 of 7 (a stated restriction such as a waiting period counts as an answered line). Counts: Tata AIG Medicare Plus 5; Care Classic (Care Health) 5; Niva Bupa ReAssure 6; Niva Bupa Aspire 5."
+  ],
+  "min_premium": {
+   "tata_medicare_plus": 1205,
+   "niva_reassure": 11282,
+   "niva_aspire": 6868
+  },
+  "need_counts": {
+   "tata_medicare_plus": 5,
+   "care_classic": 5,
+   "niva_reassure": 6,
+   "niva_aspire": 5
+  }
+ },
+ "P2": {
+  "cheapest_lines": [
+   "Lowest 1-year premium with a stated figure: **Tata AIG Medicare Plus** (from Rs 1,928). Tata's and Aspire's lowest figures are for their lowest-priced variant (Tata: the highest-deductible variant), so they are not like-for-like.",
+   "Most of the 8 checklist lines answered as covered or covered with conditions: Care Classic (Care Health) (8) with 8 of 8 (a stated restriction such as a waiting period counts as an answered line). Counts: Tata AIG Medicare Plus 3; Care Classic (Care Health) 8; Niva Bupa ReAssure 4; Niva Bupa Aspire 7."
+  ],
+  "min_premium": {
+   "tata_medicare_plus": 1928,
+   "niva_reassure": 18486,
+   "niva_aspire": 10995
+  },
+  "need_counts": {
+   "tata_medicare_plus": 3,
+   "care_classic": 8,
+   "niva_reassure": 4,
+   "niva_aspire": 7
+  }
+ },
+ "P3": {
+  "cheapest_lines": [
+   "Lowest 1-year premium with a stated figure: **Tata AIG Medicare Plus** (from Rs 3,339). Tata's and Aspire's lowest figures are for their lowest-priced variant (Tata: the highest-deductible variant), so they are not like-for-like.",
+   "Most of the 7 checklist lines answered as covered or covered with conditions: Care Classic (Care Health) (7) with 7 of 7 (a stated restriction such as a waiting period counts as an answered line). Counts: Tata AIG Medicare Plus 5; Care Classic (Care Health) 7; Niva Bupa ReAssure 6; Niva Bupa Aspire 6."
+  ],
+  "min_premium": {
+   "tata_medicare_plus": 3339,
+   "niva_reassure": 31870,
+   "niva_aspire": 18360
+  },
+  "need_counts": {
+   "tata_medicare_plus": 5,
+   "care_classic": 7,
+   "niva_reassure": 6,
+   "niva_aspire": 6
+  }
+ },
+ "P4": {
+  "cheapest_lines": [
+   "Lowest 1-year premium with a stated figure: **Tata AIG Medicare Plus** (from Rs 6,532). Tata's and Aspire's lowest figures are for their lowest-priced variant (Tata: the highest-deductible variant), so they are not like-for-like.",
+   "Most of the 8 checklist lines answered as covered or covered with conditions: Care Classic (Care Health) (8) with 8 of 8 (a stated restriction such as a waiting period counts as an answered line). Counts: Tata AIG Medicare Plus 6; Care Classic (Care Health) 8; Niva Bupa ReAssure 7; Niva Bupa Aspire 7."
+  ],
+  "min_premium": {
+   "tata_medicare_plus": 6532,
+   "niva_reassure": 71802,
+   "niva_aspire": 45880
+  },
+  "need_counts": {
+   "tata_medicare_plus": 6,
+   "care_classic": 8,
+   "niva_reassure": 7,
+   "niva_aspire": 7
+  }
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "task_id": "oop-03",
+ "question": "Under Niva Bupa Aspire (niva_aspire): Diabetes-related admission 12 months after the start, 4 nights (pre-existing disease). Total sum insured Rs 10 lakh. How much would the insurer pay and how much would we pay? Use the bill in the profile.",
+ "profile": {
+  "ages": [
+   62,
+   60
+  ],
+  "city": "Delhi",
+  "sum_insured": 1000000,
+  "bill_items": [
+   {
+    "name": "room and boarding",
+    "amount": 24000,
+    "category": "room_rent"
+   },
+   {
+    "name": "surgeon and doctors' fees",
+    "amount": 60000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 50000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations, OT and other",
+    "amount": 66000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 4,
+  "room_type": "single private ac",
+  "claim_type": "illness",
+  "policy_age_days": 365
+ },
+ "final": "The cost engine (niva_aspire) shows the insurer paying Rs 200000.0 and you paying Rs 0.0, but it is marked not exact and does not apply the pre-existing disease waiting period. That period is the main risk for a diabetes admission.\n\n**What the cost engine gave (niva_aspire)**\n- Insurer pays: Rs 200000.0. You pay: Rs 0.0.\n- The engine's initial waiting period check passed (policy age 365 days).\n- The engine found the claim within the sum insured of Rs 1,000,000.\n- No deductible applied.\n\n**What is not settled**\n1. **Pre-existing disease waiting period.** Diabetes counts as a pre-existing disease. The wording excludes treatment of a pre-existing disease and its direct complications until 12, 24 or 36 months of continuous coverage have passed, depending on the variant selected [niva_aspire:wording:5.Excl01]. The documents do not say which variant has which period, and the engine did not apply this check.\n   - If your variant has the 12-month period, this admission falls right at the end of that period, so the exact dates matter.\n   - If your variant has 24 or 36 months, this admission would be excluded and you would pay the whole bill instead of Rs 0.\n   - Cover after the waiting period also requires the condition to have been declared at application and accepted by the insurer [niva_aspire:wording:5.Excl01].\n   - If you were continuously covered before under another policy, the waiting period can be reduced by that prior cover [niva_aspire:wording:5.Excl01].\n   - The waiting period can be reduced or increased, but only when buying the policy, not at renewal [niva_aspire:wording:4.1.17].\n   - A pre-existing disease is one diagnosed, or for which advice or treatment was given, within 36 months before the policy started [niva_aspire:wording:2.1.35].\n2. **Room rent limit.** The engine says the eligible room rent is set in the Policy Schedule, which is not in the documents. If your single private AC room costs more than that limit, the claim could be reduced.\n3. **Co-payment.** The engine found no co-payment percent in the wording. Your Policy Schedule may show one.\n\nTo get a firm number, check your Policy Schedule for the variant (pre-existing waiting period), the eligible room rent per day and any co-payment.\n\nThis is decision support on public documents, not insurance advice.",
+ "tool_calls": [
+  {
+   "name": "out_of_pocket",
+   "input": {
+    "policy": "niva_aspire",
+    "bill_items": [
+     {
+      "name": "room and boarding",
+      "amount": 24000,
+      "category": "room_rent"
+     },
+     {
+      "name": "surgeon and doctors' fees",
+      "amount": 60000,
+      "category": "doctor_fees"
+     },
+     {
+      "name": "medicines and consumables",
+      "amount": 50000,
+      "category": "medicines"
+     },
+     {
+      "name": "investigations, OT and other",
+      "amount": 66000,
+      "category": "other"
+     }
+    ],
+    "days_in_hospital": 4,
+    "policy_age_days": 365,
+    "sum_insured": 1000000,
+    "room_type": "single private ac",
+    "claim_type": "illness"
+   }
+  },
+  {
+   "name": "get_params",
+   "input": {
+    "policy": "niva_aspire",
+    "field": "pre_existing_waiting_months"
+   }
+  },
+  {
+   "name": "search_policy",
+   "input": {
+    "policy": "niva_aspire",
+    "query": "pre-existing disease waiting period 12 months 24 months 36 months variant selected"
+   }
+  }
+ ],
+ "results": [
+  {
+   "exact": false,
+   "insurer_pays": 200000.0,
+   "person_pays": 0.0,
+   "steps": [
+    {
+     "rule": "initial waiting period",
+     "before": 200000,
+     "after": 200000,
+     "status": "passed",
+     "why": "policy age 365 days >= 30 days: passed",
+     "clause": {
+      "chunk_id": "niva_aspire:wording:5.Excl03",
+      "page": 18,
+      "quote": "Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded"
+     }
+    },
+    {
+     "rule": "room rent",
+     "before": 200000.0,
+     "after": 200000.0,
+     "status": "unresolved",
+     "why": "eligible room rent is set in the Policy Schedule",
+     "clause": {
+      "chunk_id": "niva_aspire:wording:6.2.4~1",
+      "page": 28,
+      "quote": "(Eligible Room Rent limit / Room Rent actually incurred) * total Associated Medical Expenses"
+     }
+    },
+    {
+     "rule": "deductible",
+     "before": 200000.0,
+     "after": 200000.0,
+     "status": "not applicable",
+     "why": "no deductible (optional benefit; none supplied)",
+     "clause": null
+    },
+    {
+     "rule": "co-payment",
+     "before": 200000.0,
+     "after": 200000.0,
+     "status": "unresolved",
+     "why": "no percent stated in the wording",
+     "clause": null
+    },
+    {
+     "rule": "sum insured cap",
+     "before": 200000.0,
+     "after": 200000.0,
+     "status": "within limit",
+     "why": "within the Rs 1,000,000 sum insured left",
+     "clause": {
+      "chunk_id": "niva_aspire:wording:4",
+      "page": 6,
+      "quote": "A limit or Sum Insured is our maximum liability"
+     }
+    }
+   ],
+   "unresolved": [
+    "room-rent limit: the eligible room rent is in the Policy Schedule (not in the documents); pass schedule={'eligible_room_rent_per_day': ...}",
+    "co-payment: the wording states no co-payment percent; a Policy Schedule may show one"
+   ],
+   "assumptions": [
+    "months are compared with days as 1 month = 30.4375 days",
+    "order of calculation (room rent, deductible, co-payment, cap) is stated in Care 6.1.6 and Reassure 7.4; this wording does not state an order, so the same order is assumed",
+    "sum-insured cap uses the base sum insured passed in; restoration, bonus and top-up benefits are not modelled"
+   ],
+   "status": "ok",
+   "citations": [
+    {
+     "chunk_id": "niva_aspire:wording:5.Excl03",
+     "page": 18,
+     "quote": "Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded"
+    },
+    {
+     "chunk_id": "niva_aspire:wording:6.2.4~1",
+     "page": 28,
+     "quote": "(Eligible Room Rent limit / Room Rent actually incurred) * total Associated Medical Expenses"
+    },
+    {
+     "chunk_id": "niva_aspire:wording:4",
+     "page": 6,
+     "quote": "A limit or Sum Insured is our maximum liability"
+    }
+   ]
+  },
+  {
+   "policy": "niva_aspire",
+   "field": "pre_existing_waiting_months",
+   "entries": [
+    {
+     "value": "12months/24 months/ 36 months",
+     "applies_to": "as per Variant selected",
+     "status": "conditional",
+     "chunk_id": "niva_aspire:wording:5.Excl01",
+     "page": 17,
+     "quote": "Coverage under the Policy after the expiry of 12months/24 months/ 36 months (as per Variant selected) for any Pre-existing",
+     "source": "wording"
+    }
+   ],
+   "note": "Which variant has which period is not in the chunks."
+  },
+  {
+   "policy": "niva_aspire",
+   "query": "pre-existing disease waiting period 12 months 24 months 36 months variant selected",
+   "passages": [
+    {
+     "chunk_id": "niva_aspire:wording:5.Excl01",
+     "page": 17,
+     "text": "5.1.1. Pre-existing Diseases (Code–Excl01):\na. Expenses related to the treatment of a Pre-existing Disease (PED) and its direct complications shall be excluded until the expiry\nof 12months/24 months/ 36 months (as per Variant selected) of continuous coverage after the date of inception of the first\nPolicy.\nb. In case of enhancement of Sum Insured the exclusion shall apply afresh to the extent of Sum Insured increase.\nc. If the Insured Person is continuously covered without any break as defined under the portability norms of the extant IRDAI\n(Insurance Products) Regulations, 2024, then waiting period for the same would be reduced to the extent of prior coverage.\nd. Coverage under the Policy after the expiry of 12months/24 months/ 36 months (as per Variant selected) for any Pre-existing\nDisease is subject to the same being declared at the time of application and accepted by Us."
+    },
+    {
+     "chunk_id": "niva_aspire:wording:2.1.35",
+     "page": 4,
+     "text": "Pre-existing Disease means any condition, ailment, injury or disease\na. That is/are diagnosed by a physician not more than 36 months prior to the date of commencement of the policy issued\nby the insurer, or\nb. For which medical advice or treatment was recommended by, or received from, a physician , not more than 36 months\nprior to the date of commencement of the policy."
+    },
+    {
+     "chunk_id": "niva_aspire:wording:4.1.17",
+     "page": 14,
+     "text": "You can choose to reduce or increase the Pre-Existing Disease waiting time.\nNote: This can only available at the time of buying the policy and cannot be opted/modified/removed at renewal"
+    },
+    {
+     "chunk_id": "niva_aspire:wording:5.Excl02~1",
+     "page": 17,
+     "text": "5.1.2. Specified disease/procedure waiting period (Code- Excl02)\na. Expenses related to the treatment of the listed conditions, surgeries/treatments shall be excluded until the expiry of 24\nmonths/12 months (as per Variant Selected) of continuous coverage after the date of inception of the first Policy. This exclusion\nshall not be applicable for claims arising due to an Accident (covered from day 1) or Cancer (covered after 30-day waiting\nperiod).\nb. In case of enhancement of Sum Insured the exclusion shall apply afresh to the extent of Sum Insured increase.\nc. If any of the specified disease/procedure falls under the waiting period specified for pre-Existing diseases, then the longer of\nthe two waiting periods shall apply.\nd. The waiting period for listed conditions shall apply even if contracted after the Policy or declared and accepted without a\nspecific exclusion.\ne. If the Insured Person is continuously covered without any break as defined under the applicable norms on portability stipulated\nby IRDAI then waiting period for the same would be reduced to the extent of prior coverage.\nf. List of specific diseases/procedures:\ni. Pancreatitis and stones in biliary and urinary system\nii. Cataract, glaucoma and retinal detachment\niii. Hyperplasia of prostate, hydrocele and spermatocele\niv. Prolapse uterus or cervix, endometriosis, Fibroids, Polycystic ovarian disease (PCOD), hysterectomy (unless necessitated\nby Malignancy)"
+    },
+    {
+     "chunk_id": "niva_aspire:wording:6.1.12",
+     "page": 26,
+     "text": "In case of migration of one policy to another with the same Insurer, the You can shift your policy to any other\npolicyholder (including all members under family cover and group insurance health insurance product / plan offered\npolicies) can transfer the credits gained to the extent of the Sum Insured, by us as per migration guidelines.\nNo Claim Bonus, Specific Waiting periods, waiting period for pre-existing\ndiseases, Moratorium period etc. in the previous policy to the migrated\npolicy.\nThe insurer may underwrite the proposal in case of migration, if the insured\nis not continuously covered for 36 months.\nSimplified for you"
+    }
+   ]
+  }
+ ],
+ "steps": 5,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 0.0,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. When done, reply with the final answer as plain text (short, plain language).\n\n\nUnder Niva Bupa Aspire (niva_aspire): Diabetes-related admission 12 months after the start, 4 nights (pre-existing disease). Total sum insured Rs 10 lakh. How much would the insurer pay and how much would we pay? Use the bill in the profile.\n\nProfile known so far (from the form): {\"ages\": [62, 60], \"city\": \"Delhi\", \"sum_insured\": 1000000, \"bill_items\": [{\"name\": \"room and boarding\", \"amount\": 24000, \"category\": \"room_rent\"}, {\"name\": \"surgeon and doctors' fees\", \"amount\": 60000, \"category\": \"doctor_fees\"}, {\"name\": \"medicines and consumables\", \"amount\": 50000, \"category\": \"medicines\"}, {\"name\": \"investigations, OT and other\", \"amount\": 66000, \"category\": \"other\"}], \"days_in_hospital\": 4, \"room_type\": \"single private ac\", \"claim_type\": \"illness\", \"policy_age_days\": 365}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "out_of_pocket",
+     "input": {
+      "policy": "niva_aspire",
+      "bill_items": [
+       {
+        "name": "room and boarding",
+        "amount": 24000,
+        "category": "room_rent"
+       },
+       {
+        "name": "surgeon and doctors' fees",
+        "amount": 60000,
+        "category": "doctor_fees"
+       },
+       {
+        "name": "medicines and consumables",
+        "amount": 50000,
+        "category": "medicines"
+       },
+       {
+        "name": "investigations, OT and other",
+        "amount": 66000,
+        "category": "other"
+       }
+      ],
+      "days_in_hospital": 4,
+      "policy_age_days": 365,
+      "sum_insured": 1000000,
+      "room_type": "single private ac",
+      "claim_type": "illness"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "out_of_pocket",
+   "id": null,
+   "content": "{\"exact\": false, \"insurer_pays\": 200000.0, \"person_pays\": 0.0, \"steps\": [{\"rule\": \"initial waiting period\", \"before\": 200000, \"after\": 200000, \"status\": \"passed\", \"why\": \"policy age 365 days >= 30 days: passed\", \"clause\": {\"chunk_id\": \"niva_aspire:wording:5.Excl03\", \"page\": 18, \"quote\": \"Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded\"}}, {\"rule\": \"room rent\", \"before\": 200000.0, \"after\": 200000.0, \"status\": \"unresolved\", \"why\": \"eligible room rent is set in the Policy Schedule\", \"clause\": {\"chunk_id\": \"niva_aspire:wording:6.2.4~1\", \"page\": 28, \"quote\": \"(Eligible Room Rent limit / Room Rent actually incurred) * total Associated Medical Expenses\"}}, {\"rule\": \"deductible\", \"before\": 200000.0, \"after\": 200000.0, \"status\": \"not applicable\", \"why\": \"no deductible (optional benefit; none supplied)\", \"clause\": null}, {\"rule\": \"co-payment\", \"before\": 200000.0, \"after\": 200000.0, \"status\": \"unresolved\", \"why\": \"no percent stated in the wording\", \"clause\": null}, {\"rule\": \"sum insured cap\", \"before\": 200000.0, \"after\": 200000.0, \"status\": \"within limit\", \"why\": \"within the Rs 1,000,000 sum insured left\", \"clause\": {\"chunk_id\": \"niva_aspire:wording:4\", \"page\": 6, \"quote\": \"A limit or Sum Insured is our maximum liability\"}}], \"unresolved\": [\"room-rent limit: the eligible room rent is in the Policy Schedule (not in the documents); pass schedule={'eligible_room_rent_per_day': ...}\", \"co-payment: the wording states no co-payment percent; a Policy Schedule may show one\"], \"assumptions\": [\"months are compared with days as 1 month = 30.4375 days\", \"order of calculation (room rent, deductible, co-payment, cap) is stated in Care 6.1.6 and Reassure 7.4; this wording does not state an order, so the same order is assumed\", \"sum-insured cap uses the base sum insured passed in; restoration, bonus and top-up benefits are not modelled\"], \"status\": \"ok\", \"citations\": [{\"chunk_id\": \"niva_aspire:wording:5.Excl03\", \"page\": 18, \"quote\": \"Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded\"}, {\"chunk_id\": \"niva_aspire:wording:6.2.4~1\", \"page\": 28, \"quote\": \"(Eligible Room Rent limit / Room Rent actually incurred) * total Associated Medical Expenses\"}, {\"chunk_id\": \"niva_aspire:wording:4\", \"page\": 6, \"quote\": \"A limit or Sum Insured is our maximum liability\"}]}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "get_params",
+     "input": {
+      "policy": "niva_aspire",
+      "field": "pre_existing_waiting_months"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "get_params",
+   "id": null,
+   "content": "{\"policy\": \"niva_aspire\", \"field\": \"pre_existing_waiting_months\", \"entries\": [{\"value\": \"12months/24 months/ 36 months\", \"applies_to\": \"as per Variant selected\", \"status\": \"conditional\", \"chunk_id\": \"niva_aspire:wording:5.Excl01\", \"page\": 17, \"quote\": \"Coverage under the Policy after the expiry of 12months/24 months/ 36 months (as per Variant selected) for any Pre-existing\", \"source\": \"wording\"}], \"note\": \"Which variant has which period is not in the chunks.\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "policy": "niva_aspire",
+      "query": "pre-existing disease waiting period 12 months 24 months 36 months variant selected"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "search_policy",
+   "id": null,
+   "content": "{\"policy\": \"niva_aspire\", \"query\": \"pre-existing disease waiting period 12 months 24 months 36 months variant selected\", \"passages\": [{\"chunk_id\": \"niva_aspire:wording:5.Excl01\", \"page\": 17, \"text\": \"5.1.1. Pre-existing Diseases (Code–Excl01):\\na. Expenses related to the treatment of a Pre-existing Disease (PED) and its direct complications shall be excluded until the expiry\\nof 12months/24 months/ 36 months (as per Variant selected) of continuous coverage after the date of inception of the first\\nPolicy.\\nb. In case of enhancement of Sum Insured the exclusion shall apply afresh to the extent of Sum Insured increase.\\nc. If the Insured Person is continuously covered without any break as defined under the portability norms of the extant IRDAI\\n(Insurance Products) Regulations, 2024, then waiting period for the same would be reduced to the extent of prior coverage.\\nd. Coverage under the Policy after the expiry of 12months/24 months/ 36 months (as per Variant selected) for any Pre-existing\\nDisease is subject to the same being declared at the time of application and accepted by Us.\"}, {\"chunk_id\": \"niva_aspire:wording:2.1.35\", \"page\": 4, \"text\": \"Pre-existing Disease means any condition, ailment, injury or disease\\na. That is/are diagnosed by a physician not more than 36 months prior to the date of commencement of the policy issued\\nby the insurer, or\\nb. For which medical advice or treatment was recommended by, or received from, a physician , not more than 36 months\\nprior to the date of commencement of the policy.\"}, {\"chunk_id\": \"niva_aspire:wording:4.1.17\", \"page\": 14, \"text\": \"You can choose to reduce or increase the Pre-Existing Disease waiting time.\\nNote: This can only available at the time of buying the policy and cannot be opted/modified/removed at renewal\"}, {\"chunk_id\": \"niva_aspire:wording:5.Excl02~1\", \"page\": 17, \"text\": \"5.1.2. Specified disease/procedure waiting period (Code- Excl02)\\na. Expenses related to the treatment of the listed conditions, surgeries/treatments shall be excluded until the expiry of 24\\nmonths/12 months (as per Variant Selected) of continuous coverage after the date of inception of the first Policy. This exclusion\\nshall not be applicable for claims arising due to an Accident (covered from day 1) or Cancer (covered after 30-day waiting\\nperiod).\\nb. In case of enhancement of Sum Insured the exclusion shall apply afresh to the extent of Sum Insured increase.\\nc. If any of the specified disease/procedure falls under the waiting period specified for pre-Existing diseases, then the longer of\\nthe two waiting periods shall apply.\\nd. The waiting period for listed conditions shall apply even if contracted after the Policy or declared and accepted without a\\nspecific exclusion.\\ne. If the Insured Person is continuously covered without any break as defined under the applicable norms on portability stipulated\\nby IRDAI then waiting period for the same would be reduced to the extent of prior coverage.\\nf. List of specific diseases/procedures:\\ni. Pancreatitis and stones in biliary and urinary system\\nii. Cataract, glaucoma and retinal detachment\\niii. Hyperplasia of prostate, hydrocele and spermatocele\\niv. Prolapse uterus or cervix, endometriosis, Fibroids, Polycystic ovarian disease (PCOD), hysterectomy (unless necessitated\\nby Malignancy)\"}, {\"chunk_id\": \"niva_aspire:wording:6.1.12\", \"page\": 26, \"text\": \"In case of migration of one policy to another with the same Insurer, the You can shift your policy to any other\\npolicyholder (including all members under family cover and group insurance health insurance product / plan offered\\npolicies) can transfer the credits gained to the extent of the Sum Insured, by us as per migration guidelines.\\nNo Claim Bonus, Specific Waiting periods, waiting period for pre-existing\\ndiseases, Moratorium period etc. in the previous policy to the migrated\\npolicy.\\nThe insurer may underwrite the proposal in case of migration, if the insured\\nis not continuously covered for 36 months.\\nSimplified for you\"}]}"
+  },
+  {
+   "role": "assistant",
+   "content": "Short answer: the cost engine shows the insurer paying Rs 200000 and you paying Rs 0 for Niva Bupa Aspire. That figure is conditional, and the diabetes (pre-existing disease) waiting period is the main risk.\n\n**What the cost engine gave (niva_aspire; marked not exact)**\n- Insurer pays: Rs 200000.0. You pay: Rs 0.0.\n- The 30-day initial waiting period is passed, since the policy age is 365 days [niva_aspire:wording:5.Excl03].\n- The Rs 1,000,000 sum insured is not a limit here [niva_aspire:wording:4].\n- No deductible applied.\n\n**What is not settled**\n1. **Pre-existing disease waiting period.** Diabetes is pre-existing. The wording excludes treatment of a pre-existing disease and its direct complications until 12, 24 or 36 months of continuous coverage have passed, depending on the variant selected [niva_aspire:wording:5.Excl01]. The documents do not say which variant has which period, and the engine did not apply this check.\n   - If your variant has the 12-month period, the admission falls right at the end of that period, so the exact dates matter.\n   - If your variant has 24 or 36 months, this admission would be excluded, and you would pay the whole bill instead of Rs 0.\n   - Cover after the waiting period also requires the condition to have been declared at application and accepted by the insurer [niva_aspire:wording:5.Excl01].\n   - If you were continuously covered before under another policy, the waiting period can be reduced by that prior cover [niva_aspire:wording:5.Excl01].\n2. **Room rent limit.** The eligible room rent is set in the Policy Schedule, which is not in the documents. If your single private AC room costs more than that limit, the claim is reduced proportionately [niva_aspire:wording:6.2.4~1].\n3. **Co-payment.** The wording states no co-payment percent, but your Policy Schedule may show one.\n\nTo get a firm number, check your Policy Schedule for the variant (pre-existing waiting period), the eligible room rent per day and any co-payment.\n\nThis is decision support on public documents, not insurance advice."
+  },
+  {
+   "role": "user",
+   "content": "The Verifier rejected your answer:\n(a) cited chunk niva_aspire:wording:5.Excl03 is not among the retrieved passages\n(a) cited chunk niva_aspire:wording:4 is not among the retrieved passages\n(a) cited chunk niva_aspire:wording:6.2.4~1 is not among the retrieved passages\nRewrite the answer using only figures and citations from the tool results."
+  }
+ ]
+}

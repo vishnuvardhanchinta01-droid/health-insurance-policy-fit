@@ -1,0 +1,782 @@
+{
+"columns": [
+107,
+877,
+1649
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"6",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955(Senior Citizen)",
+"Visit us at www.tataaig.com | IRDA of India Registration No.:108 | CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 | REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 96.4,
+"left": 201,
+"n_words": 6,
+"text": "for diagnosis and treatment based on",
+"top": 115
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 201,
+"n_words": 7,
+"text": "the advice of a Medical Practitioner. The",
+"top": 153
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 203,
+"n_words": 9,
+"text": "Insured is not admitted as a day care or",
+"top": 191
+},
+{
+"col": 0,
+"conf": 96.9,
+"left": 202,
+"n_words": 1,
+"text": "in-patient.",
+"top": 229
+},
+{
+"col": 0,
+"conf": 93.7,
+"left": 119,
+"n_words": 3,
+"text": "30. Pre-Existing Disease",
+"top": 275
+},
+{
+"col": 0,
+"conf": 83.3,
+"left": 201,
+"n_words": 5,
+"text": "“Pre-existing disease (PED)” means any",
+"top": 323
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 201,
+"n_words": 5,
+"text": "condition, ailment, injury or disease:",
+"top": 360
+},
+{
+"col": 0,
+"conf": 90.5,
+"left": 202,
+"n_words": 7,
+"text": "a) that is/are diagnosed by a physician",
+"top": 408
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 286,
+"n_words": 8,
+"text": "not more than 36 months prior to the",
+"top": 441
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 285,
+"n_words": 6,
+"text": "date of commencement of the policy",
+"top": 480
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 286,
+"n_words": 5,
+"text": "issued by the insurer; or",
+"top": 521
+},
+{
+"col": 0,
+"conf": 85.2,
+"left": 203,
+"n_words": 7,
+"text": "b) for which medical advice or treatment",
+"top": 569
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 284,
+"n_words": 5,
+"text": "was recommended by, or received",
+"top": 606
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 284,
+"n_words": 6,
+"text": "from, a physician, not more than",
+"top": 644
+},
+{
+"col": 0,
+"conf": 95.8,
+"left": 285,
+"n_words": 7,
+"text": "36 months prior to the date of",
+"top": 682
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 287,
+"n_words": 4,
+"text": "commencement of the policy.",
+"top": 716
+},
+{
+"col": 0,
+"conf": 91.3,
+"left": 119,
+"n_words": 4,
+"text": "31. Pre-hospitalization Medical Expenses",
+"top": 766
+},
+{
+"col": 0,
+"conf": 94.8,
+"left": 204,
+"n_words": 3,
+"text": "Pre-hospitalization Medical Expenses",
+"top": 817
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 203,
+"n_words": 5,
+"text": "means medical expenses incurred during",
+"top": 856
+},
+{
+"col": 0,
+"conf": 95.5,
+"left": 203,
+"n_words": 5,
+"text": "predefined number of days preceding",
+"top": 894
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 201,
+"n_words": 6,
+"text": "the hospitalization of the Insured Person,",
+"top": 931
+},
+{
+"col": 0,
+"conf": 96.8,
+"left": 203,
+"n_words": 2,
+"text": "provided that:",
+"top": 969
+},
+{
+"col": 0,
+"conf": 83.4,
+"left": 211,
+"n_words": 7,
+"text": "i. | Such Medical Expenses are incurred",
+"top": 1015
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 284,
+"n_words": 7,
+"text": "for the same condition for which the",
+"top": 1055
+},
+{
+"col": 0,
+"conf": 76.7,
+"left": 286,
+"n_words": 4,
+"text": "Insured Person's Hospitalization was",
+"top": 1094
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 286,
+"n_words": 2,
+"text": "required, and",
+"top": 1132
+},
+{
+"col": 0,
+"conf": 85.5,
+"left": 203,
+"n_words": 5,
+"text": "ii. The In-patient Hospitalization claim",
+"top": 1182
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 284,
+"n_words": 5,
+"text": "for such Hospitalization is admissible",
+"top": 1220
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 286,
+"n_words": 4,
+"text": "by the Insurance Company.",
+"top": 1258
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 119,
+"n_words": 2,
+"text": "32. Portability",
+"top": 1307
+},
+{
+"col": 0,
+"conf": 86.4,
+"left": 201,
+"n_words": 7,
+"text": "“Portability” means a facility provided to the",
+"top": 1353
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 203,
+"n_words": 4,
+"text": "health insurance policyholders (including",
+"top": 1394
+},
+{
+"col": 0,
+"conf": 96.0,
+"left": 202,
+"n_words": 6,
+"text": "all members under family cover), to",
+"top": 1432
+},
+{
+"col": 0,
+"conf": 96.8,
+"left": 201,
+"n_words": 6,
+"text": "transfer the credits gained for, pre-existing",
+"top": 1469
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 203,
+"n_words": 6,
+"text": "diseases and specific waiting periods from",
+"top": 1507
+},
+{
+"col": 0,
+"conf": 92.7,
+"left": 202,
+"n_words": 5,
+"text": "one insurer to another insurer.",
+"top": 1545
+},
+{
+"col": 0,
+"conf": 92.8,
+"left": 119,
+"n_words": 4,
+"text": "33. Post-hospitalization Medical Expenses",
+"top": 1595
+},
+{
+"col": 0,
+"conf": 94.7,
+"left": 204,
+"n_words": 3,
+"text": "Post-hospitalization Medical Expenses",
+"top": 1644
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 203,
+"n_words": 5,
+"text": "means medical expenses incurred during",
+"top": 1682
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 203,
+"n_words": 5,
+"text": "predefined number of days immediately",
+"top": 1719
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 7,
+"text": "after the insured person is discharged from",
+"top": 1757
+},
+{
+"col": 0,
+"conf": 96.8,
+"left": 201,
+"n_words": 4,
+"text": "the hospital provided that:",
+"top": 1795
+},
+{
+"col": 0,
+"conf": 90.7,
+"left": 211,
+"n_words": 6,
+"text": "i. Such Medical Expenses are for",
+"top": 1845
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 284,
+"n_words": 6,
+"text": "the same condition for which the",
+"top": 1883
+},
+{
+"col": 0,
+"conf": 87.8,
+"left": 286,
+"n_words": 4,
+"text": "insured person's hospitalization was",
+"top": 1921
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 286,
+"n_words": 2,
+"text": "required, and",
+"top": 1958
+},
+{
+"col": 0,
+"conf": 88.5,
+"left": 203,
+"n_words": 6,
+"text": "ii. |The inpatient hospitalization claim for",
+"top": 2007
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 285,
+"n_words": 5,
+"text": "such hospitalization is admissible by",
+"top": 2046
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 284,
+"n_words": 3,
+"text": "the insurance company.",
+"top": 2083
+},
+{
+"col": 1,
+"conf": 95.6,
+"left": 906,
+"n_words": 3,
+"text": "34. Qualified Nurse",
+"top": 125
+},
+{
+"col": 1,
+"conf": 95.9,
+"left": 989,
+"n_words": 6,
+"text": "Qualified nurse means a person who",
+"top": 175
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 990,
+"n_words": 7,
+"text": "holds a valid registration from the Nursing",
+"top": 214
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 989,
+"n_words": 8,
+"text": "Council of India or the Nursing Council of",
+"top": 252
+},
+{
+"col": 1,
+"conf": 95.9,
+"left": 989,
+"n_words": 4,
+"text": "any state in India.",
+"top": 291
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 906,
+"n_words": 5,
+"text": "35. Reasonable and Customary Charges",
+"top": 340
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 991,
+"n_words": 5,
+"text": "Reasonable and Customary charges means",
+"top": 391
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 988,
+"n_words": 7,
+"text": "the charges for services or supplies, which",
+"top": 429
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 7,
+"text": "are the standard charges for the specific",
+"top": 468
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 990,
+"n_words": 6,
+"text": "provider and consistent with the prevailing",
+"top": 507
+},
+{
+"col": 1,
+"conf": 96.0,
+"left": 991,
+"n_words": 6,
+"text": "charges in the geographical area for",
+"top": 545
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 991,
+"n_words": 6,
+"text": "identical or similar services, taking into",
+"top": 584
+},
+{
+"col": 1,
+"conf": 95.9,
+"left": 990,
+"n_words": 8,
+"text": "account the nature of the illness / injury",
+"top": 622
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 990,
+"n_words": 1,
+"text": "involved.",
+"top": 661
+},
+{
+"col": 1,
+"conf": 95.4,
+"left": 906,
+"n_words": 2,
+"text": "36. Renewal",
+"top": 709
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 992,
+"n_words": 7,
+"text": "Renewal means the terms on which the",
+"top": 760
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 989,
+"n_words": 7,
+"text": "contract of insurance can be renewed on",
+"top": 798
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 990,
+"n_words": 7,
+"text": "mutual consent with a provision of grace",
+"top": 839
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 990,
+"n_words": 6,
+"text": "period for treating the renewal continuous",
+"top": 878
+},
+{
+"col": 1,
+"conf": 95.4,
+"left": 988,
+"n_words": 8,
+"text": "for the purpose of gaining credit for pre-",
+"top": 915
+},
+{
+"col": 1,
+"conf": 94.5,
+"left": 989,
+"n_words": 4,
+"text": "existing diseases, time-bound exclusions",
+"top": 955
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 5,
+"text": "and for all waiting periods.",
+"top": 994
+},
+{
+"col": 1,
+"conf": 94.1,
+"left": 906,
+"n_words": 3,
+"text": "37. Room Rent",
+"top": 1044
+},
+{
+"col": 1,
+"conf": 95.7,
+"left": 991,
+"n_words": 6,
+"text": "Room Rent means the amount charged",
+"top": 1093
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 990,
+"n_words": 7,
+"text": "by a Hospital towards Room and Boarding",
+"top": 1127
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 989,
+"n_words": 6,
+"text": "expenses and shall include the associated",
+"top": 1170
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 990,
+"n_words": 2,
+"text": "medical expenses.",
+"top": 1209
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 906,
+"n_words": 5,
+"text": "38. Surgery or Surgical Procedure",
+"top": 1258
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 989,
+"n_words": 5,
+"text": "Surgery or Surgical Procedure means",
+"top": 1308
+},
+{
+"col": 1,
+"conf": 94.7,
+"left": 990,
+"n_words": 6,
+"text": "manual and / or operative procedure",
+"top": 1350
+},
+{
+"col": 1,
+"conf": 95.2,
+"left": 989,
+"n_words": 7,
+"text": "(s) required for treatment of an illness",
+"top": 1390
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 6,
+"text": "or injury, correction of deformities and",
+"top": 1427
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 6,
+"text": "defects, diagnosis and cure of diseases,",
+"top": 1467
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 990,
+"n_words": 6,
+"text": "relief from suffering and prolongation of",
+"top": 1505
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 988,
+"n_words": 8,
+"text": "life, performed in a hospital or day care",
+"top": 1545
+},
+{
+"col": 1,
+"conf": 95.7,
+"left": 988,
+"n_words": 5,
+"text": "centre by a medical practitioner.",
+"top": 1583
+},
+{
+"col": 1,
+"conf": 92.8,
+"left": 906,
+"n_words": 3,
+"text": "39. Unproven/Experimental treatment",
+"top": 1632
+},
+{
+"col": 1,
+"conf": 95.1,
+"left": 990,
+"n_words": 3,
+"text": "Unproven/Experimental treatment means",
+"top": 1682
+},
+{
+"col": 1,
+"conf": 95.6,
+"left": 988,
+"n_words": 5,
+"text": "the treatment including drug experimental",
+"top": 1721
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 990,
+"n_words": 7,
+"text": "therapy which is not based on established",
+"top": 1759
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 990,
+"n_words": 6,
+"text": "medical practice in India, is treatment",
+"top": 1798
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 989,
+"n_words": 3,
+"text": "experimental or unproven.",
+"top": 1836
+},
+{
+"col": 1,
+"conf": 87.0,
+"left": 907,
+"n_words": 3,
+"text": "ii. Specific Definitions(Definitionsotherthan",
+"top": 1906
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 989,
+"n_words": 7,
+"text": "as mentioned under Section 1 (i) above)",
+"top": 1950
+},
+{
+"col": 1,
+"conf": 78.2,
+"left": 907,
+"n_words": 2,
+"text": "1. Age",
+"top": 2028
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 991,
+"n_words": 7,
+"text": "Means the completed age of the Insured",
+"top": 2099
+}
+],
+"mean_conf": 94.7,
+"n_words": 495,
+"page": 6,
+"text": "for diagnosis and treatment based on\nthe advice of a Medical Practitioner. The\nInsured is not admitted as a day care or\nin-patient.\n30. Pre-Existing Disease\n“Pre-existing disease (PED)” means any\ncondition, ailment, injury or disease:\na) that is/are diagnosed by a physician\nnot more than 36 months prior to the\ndate of commencement of the policy\nissued by the insurer; or\nb) for which medical advice or treatment\nwas recommended by, or received\nfrom, a physician, not more than\n36 months prior to the date of\ncommencement of the policy.\n31. Pre-hospitalization Medical Expenses\nPre-hospitalization Medical Expenses\nmeans medical expenses incurred during\npredefined number of days preceding\nthe hospitalization of the Insured Person,\nprovided that:\ni. | Such Medical Expenses are incurred\nfor the same condition for which the\nInsured Person's Hospitalization was\nrequired, and\nii. The In-patient Hospitalization claim\nfor such Hospitalization is admissible\nby the Insurance Company.\n32. Portability\n“Portability” means a facility provided to the\nhealth insurance policyholders (including\nall members under family cover), to\ntransfer the credits gained for, pre-existing\ndiseases and specific waiting periods from\none insurer to another insurer.\n33. Post-hospitalization Medical Expenses\nPost-hospitalization Medical Expenses\nmeans medical expenses incurred during\npredefined number of days immediately\nafter the insured person is discharged from\nthe hospital provided that:\ni. Such Medical Expenses are for\nthe same condition for which the\ninsured person's hospitalization was\nrequired, and\nii. |The inpatient hospitalization claim for\nsuch hospitalization is admissible by\nthe insurance company.\n34. Qualified Nurse\nQualified nurse means a person who\nholds a valid registration from the Nursing\nCouncil of India or the Nursing Council of\nany state in India.\n35. Reasonable and Customary Charges\nReasonable and Customary charges means\nthe charges for services or supplies, which\nare the standard charges for the specific\nprovider and consistent with the prevailing\ncharges in the geographical area for\nidentical or similar services, taking into\naccount the nature of the illness / injury\ninvolved.\n36. Renewal\nRenewal means the terms on which the\ncontract of insurance can be renewed on\nmutual consent with a provision of grace\nperiod for treating the renewal continuous\nfor the purpose of gaining credit for pre-\nexisting diseases, time-bound exclusions\nand for all waiting periods.\n37. Room Rent\nRoom Rent means the amount charged\nby a Hospital towards Room and Boarding\nexpenses and shall include the associated\nmedical expenses.\n38. Surgery or Surgical Procedure\nSurgery or Surgical Procedure means\nmanual and / or operative procedure\n(s) required for treatment of an illness\nor injury, correction of deformities and\ndefects, diagnosis and cure of diseases,\nrelief from suffering and prolongation of\nlife, performed in a hospital or day care\ncentre by a medical practitioner.\n39. Unproven/Experimental treatment\nUnproven/Experimental treatment means\nthe treatment including drug experimental\ntherapy which is not based on established\nmedical practice in India, is treatment\nexperimental or unproven.\nii. Specific Definitions(Definitionsotherthan\nas mentioned under Section 1 (i) above)\n1. Age\nMeans the completed age of the Insured"
+}

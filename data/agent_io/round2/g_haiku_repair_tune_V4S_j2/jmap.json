@@ -1,0 +1,23 @@
+{
+ "map": {
+  "J01-01": {
+   "qid": "tata-10-q2",
+   "batch": 1
+  },
+  "J01-02": {
+   "qid": "aspire-10-q2",
+   "batch": 1
+  },
+  "J01-03": {
+   "qid": "aspire-12-q2",
+   "batch": 1
+  },
+  "J01-04": {
+   "qid": "ns-aspire-04",
+   "batch": 1
+  }
+ },
+ "answers": "eval/phase10/repair_answers.csv",
+ "label": "repair_tune_V4S",
+ "questions": "eval/questions_v2.csv"
+}

@@ -1,0 +1,145 @@
+{
+ "task_id": "cmp-02",
+ "question": "Compare the pre-existing disease waiting period in months across all four policies.",
+ "profile": {
+  "ages": [
+   62,
+   60
+  ],
+  "city": "Delhi",
+  "sum_insured": 1000000
+ },
+ "final": "Pre-existing disease (PED) waiting period, per the compare tool on the policy wordings:\n\n- **Tata Medicare Plus:** 36 months of continuous coverage from the first policy's start. It is reduced by prior continuous coverage under portability. [tata_medicare_plus:wording:3.Excl01]\n- **Care Classic:** 36 months for the base policy [care_classic:wording:4.Excl01]. If you choose the optional cover that reduces the PED wait, it becomes 24 months [care_classic:wording:3.2.16].\n- **Niva Bupa ReAssure:** 36 months of continuous coverage from the first policy's start. Prior coverage reduces it under portability norms, and it applies afresh to any enhanced sum insured. [niva_reassure:wording:6.Excl01]\n- **Niva Bupa Aspire:** 12, 24 or 36 months, depending on the variant selected. [niva_aspire:wording:5.Excl01] The retrieved text does not say which variant has which period, so I can't tell you that.\n\nIn short, Tata, Care Classic (base) and ReAssure all state 36 months. Care Classic can drop to 24 months with its optional cover, and Aspire ranges from 12 to 36 months by variant. These are wording figures only, not cost-engine figures. This is decision support on public documents, not insurance advice.",
+ "tool_calls": [
+  {
+   "name": "compare",
+   "input": {
+    "policies": [
+     "tata_medicare_plus",
+     "care_classic",
+     "niva_reassure",
+     "niva_aspire"
+    ],
+    "field": "pre_existing_waiting_months"
+   }
+  }
+ ],
+ "results": [
+  {
+   "field": "pre_existing_waiting_months",
+   "policies": {
+    "tata_medicare_plus": {
+     "policy": "tata_medicare_plus",
+     "field": "pre_existing_waiting_months",
+     "entries": [
+      {
+       "value": "36 months",
+       "applies_to": "all; reduced to the extent of prior continuous coverage under portability",
+       "status": "stated",
+       "chunk_id": "tata_medicare_plus:wording:3.Excl01",
+       "page": 9,
+       "quote": "until the expiry of 36 months of\ncontinuous coverage after the\ndate of inception of the first\npolicy with us.",
+       "source": "wording"
+      }
+     ],
+     "note": ""
+    },
+    "care_classic": {
+     "policy": "care_classic",
+     "field": "pre_existing_waiting_months",
+     "entries": [
+      {
+       "value": "36 months",
+       "applies_to": "all (base policy)",
+       "status": "stated",
+       "chunk_id": "care_classic:wording:4.Excl01",
+       "page": 16,
+       "quote": "until the\nexpiry of 36 months of continuous\ncoverage after the date of inception of the\nfirst policy with insurer.",
+       "source": "wording"
+      },
+      {
+       "value": "24 months",
+       "applies_to": "if the Optional Cover reducing the PED wait period is chosen",
+       "status": "conditional",
+       "chunk_id": "care_classic:wording:3.2.16",
+       "page": 16,
+       "quote": "Choosing this Optional Cover reduces the applicable\nwait period of 36 months for Claims related to Pre-\nexisting diseases, to 24 months.",
+       "source": "wording"
+      }
+     ],
+     "note": ""
+    },
+    "niva_reassure": {
+     "policy": "niva_reassure",
+     "field": "pre_existing_waiting_months",
+     "entries": [
+      {
+       "value": "36 months",
+       "applies_to": "all; continuous coverage after inception of first Policy; reduced by prior coverage under portability norms; applies afresh to enhanced Sum Insured",
+       "status": "conditional",
+       "chunk_id": "niva_reassure:wording:6.Excl01",
+       "page": 22,
+       "quote": "shall be excluded until the expiry of\n36 mo\nnths of continuous coverage after the date of inception of the first Policy .",
+       "source": "wording"
+      }
+     ],
+     "note": ""
+    },
+    "niva_aspire": {
+     "policy": "niva_aspire",
+     "field": "pre_existing_waiting_months",
+     "entries": [
+      {
+       "value": "12months/24 months/ 36 months",
+       "applies_to": "as per Variant selected",
+       "status": "conditional",
+       "chunk_id": "niva_aspire:wording:5.Excl01",
+       "page": 17,
+       "quote": "Coverage under the Policy after the expiry of 12months/24 months/ 36 months (as per Variant selected) for any Pre-existing",
+       "source": "wording"
+      }
+     ],
+     "note": "Which variant has which period is not in the chunks."
+    }
+   }
+  }
+ ],
+ "steps": 2,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 0.0,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. When done, reply with the final answer as plain text (short, plain language).\n\n\nCompare the pre-existing disease waiting period in months across all four policies.\n\nProfile known so far (from the form): {\"ages\": [62, 60], \"city\": \"Delhi\", \"sum_insured\": 1000000}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "compare",
+     "input": {
+      "policies": [
+       "tata_medicare_plus",
+       "care_classic",
+       "niva_reassure",
+       "niva_aspire"
+      ],
+      "field": "pre_existing_waiting_months"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "compare",
+   "id": null,
+   "content": "{\"field\": \"pre_existing_waiting_months\", \"policies\": {\"tata_medicare_plus\": {\"policy\": \"tata_medicare_plus\", \"field\": \"pre_existing_waiting_months\", \"entries\": [{\"value\": \"36 months\", \"applies_to\": \"all; reduced to the extent of prior continuous coverage under portability\", \"status\": \"stated\", \"chunk_id\": \"tata_medicare_plus:wording:3.Excl01\", \"page\": 9, \"quote\": \"until the expiry of 36 months of\\ncontinuous coverage after the\\ndate of inception of the first\\npolicy with us.\", \"source\": \"wording\"}], \"note\": \"\"}, \"care_classic\": {\"policy\": \"care_classic\", \"field\": \"pre_existing_waiting_months\", \"entries\": [{\"value\": \"36 months\", \"applies_to\": \"all (base policy)\", \"status\": \"stated\", \"chunk_id\": \"care_classic:wording:4.Excl01\", \"page\": 16, \"quote\": \"until the\\nexpiry of 36 months of continuous\\ncoverage after the date of inception of the\\nfirst policy with insurer.\", \"source\": \"wording\"}, {\"value\": \"24 months\", \"applies_to\": \"if the Optional Cover reducing the PED wait period is chosen\", \"status\": \"conditional\", \"chunk_id\": \"care_classic:wording:3.2.16\", \"page\": 16, \"quote\": \"Choosing this Optional Cover reduces the applicable\\nwait period of 36 months for Claims related to Pre-\\nexisting diseases, to 24 months.\", \"source\": \"wording\"}], \"note\": \"\"}, \"niva_reassure\": {\"policy\": \"niva_reassure\", \"field\": \"pre_existing_waiting_months\", \"entries\": [{\"value\": \"36 months\", \"applies_to\": \"all; continuous coverage after inception of first Policy; reduced by prior coverage under portability norms; applies afresh to enhanced Sum Insured\", \"status\": \"conditional\", \"chunk_id\": \"niva_reassure:wording:6.Excl01\", \"page\": 22, \"quote\": \"shall be excluded until the expiry of\\n36 mo\\nnths of continuous coverage after the date of inception of the first Policy .\", \"source\": \"wording\"}], \"note\": \"\"}, \"niva_aspire\": {\"policy\": \"niva_aspire\", \"field\": \"pre_existing_waiting_months\", \"entries\": [{\"value\": \"12months/24 months/ 36 months\", \"applies_to\": \"as per Variant selected\", \"status\": \"conditional\", \"chunk_id\": \"niva_aspire:wording:5.Excl01\", \"page\": 17, \"quote\": \"Coverage under the Policy after the expiry of 12months/24 months/ 36 months (as per Variant selected) for any Pre-existing\", \"source\": \"wording\"}], \"note\": \"Which variant has which period is not in the chunks.\"}}}"
+  }
+ ]
+}

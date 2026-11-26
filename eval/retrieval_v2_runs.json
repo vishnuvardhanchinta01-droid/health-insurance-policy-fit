@@ -1,0 +1,15 @@
+{
+ "tune": {
+  "configs": "all"
+ },
+ "held_out": {
+  "configs": [
+   "hybrid|prefix|expand|parent"
+  ]
+ },
+ "held_out_floor": {
+  "configs": [
+   "bm25|plain|noexp|parent"
+  ]
+ }
+}

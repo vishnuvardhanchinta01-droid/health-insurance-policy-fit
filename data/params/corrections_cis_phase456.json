@@ -1,0 +1,135 @@
+{
+ "_about": "Values read from the CIS chunks (data/parsed/chunks/<policy>_cis.jsonl), found by scripts/params/audit_cis.py. Wording-based values in data/params/<policy>.json and corrections_phase456.json are never overwritten; these entries are added after them. The CIS is a summary: the policy wording prevails. Entries with uin_mismatch true come from a CIS whose UIN differs from the wording UIN (niva_aspire) and are shown for information only; the cost engine does not use them.",
+ "care_classic": {
+  "room_rent_limit": {
+   "entries": [
+    {
+     "value": "Up to 1% of SI per day",
+     "unit": "text",
+     "applies_to": "Sum Insured below Rs 5 lakh (base plan)",
+     "chunk_id": "care_classic:cis:all~11",
+     "page": 9,
+     "quote": "Up to 1% of SI/day ( for SI<5L)",
+     "status": "stated",
+     "source_doc": "CIS (summary document; the policy wording prevails)"
+    },
+    {
+     "value": "Single Private A/C Room",
+     "unit": "text",
+     "applies_to": "Sum Insured Rs 5 lakh or more (base plan)",
+     "chunk_id": "care_classic:cis:all~11",
+     "page": 9,
+     "quote": "Single Private A/C Room (SI>=5Lac)",
+     "status": "stated",
+     "source_doc": "CIS (summary document; the policy wording prevails)"
+    }
+   ],
+   "note": "Consistent with the wording (3.1.1~5: limit as stated in the Policy Schedule; 3.2.4: optional upgrade to Single Private AC room for SI < 5 lakh). The CIS gives the base-plan values by Sum Insured."
+  },
+  "icu_limit": {
+   "entries": [
+    {
+     "value": "Up to 2% of SI per day",
+     "unit": "text",
+     "applies_to": "Sum Insured below Rs 5 lakh (base plan)",
+     "chunk_id": "care_classic:cis:all~11",
+     "page": 9,
+     "quote": "ICU : Up to 2% of SI/day ( for SI<5L)",
+     "status": "stated",
+     "source_doc": "CIS (summary document; the policy wording prevails)"
+    },
+    {
+     "value": "No limit",
+     "unit": "text",
+     "applies_to": "Sum Insured Rs 5 lakh or more (base plan)",
+     "chunk_id": "care_classic:cis:all~11",
+     "page": 9,
+     "quote": "No limit (SI>=5Lac)",
+     "status": "stated",
+     "source_doc": "CIS (summary document; the policy wording prevails)"
+    }
+   ],
+   "note": "Consistent with the wording (3.1.1~6: 2% of SI per day, or 'no limit', as stated in the Policy Schedule)."
+  },
+  "sum_insured_options": {
+   "entries": [
+    {
+     "value": "1L, 2L, 3L, 4L, 5L, 7L, 10L, 15L, 20L, 25L",
+     "unit": "text",
+     "applies_to": "base plan",
+     "chunk_id": "care_classic:cis:all~1",
+     "page": 1,
+     "quote": "Sum Insured : 1L \\ 2L \\ 3L \\ 4L \\ 5L \\ 7L \\ 10L \\ 15L \\ 20L\\25L",
+     "status": "stated",
+     "source_doc": "CIS (summary document; the policy wording prevails)"
+    }
+   ],
+   "note": "Same list as the rate chart columns (page 1)."
+  },
+  "cashless_notice_hours": {
+   "entries": [
+    {
+     "value": "within 48 hours (emergency); before 48 hours (planned hospitalization)",
+     "unit": "text",
+     "applies_to": "claim intimation, cashless and reimbursement",
+     "chunk_id": "care_classic:cis:all~12",
+     "page": 10,
+     "quote": "within 48 hours (for emergency) and before 48 hours (for planned hospitalization)",
+     "status": "stated",
+     "source_doc": "CIS (summary document; the policy wording prevails)"
+    }
+   ],
+   "note": "CIS claim-intimation text."
+  }
+ },
+ "niva_reassure": {
+  "co_payment": {
+   "entries": [
+    {
+     "value": "NA (no co-payment)",
+     "unit": "text",
+     "applies_to": "base policy as summarised in the CIS",
+     "chunk_id": "niva_reassure:cis:all~8",
+     "page": 8,
+     "quote": "Co-payment – NA",
+     "status": "stated",
+     "source_doc": "CIS (summary document; the policy wording prevails)"
+    }
+   ],
+   "note": "The wording says a co-payment 'if applicable' as specified in the Policy Schedule (clause 7.4); the CIS says NA. Not a contradiction, but the wording would prevail if a schedule showed one."
+  },
+  "deductible": {
+   "entries": [
+    {
+     "value": "NA (no annual aggregate deductible)",
+     "unit": "text",
+     "applies_to": "base policy as summarised in the CIS",
+     "chunk_id": "niva_reassure:cis:all~8",
+     "page": 8,
+     "quote": "Annual Aggregate Deductible - NA",
+     "status": "stated",
+     "source_doc": "CIS (summary document; the policy wording prevails)"
+    }
+   ],
+   "note": "The wording says a deductible 'if applicable' (clause 7.4); the CIS says NA."
+  }
+ },
+ "niva_aspire": {
+  "room_rent_limit": {
+   "entries": [
+    {
+     "value": "Up to Single Private Room for Gold variant; up to Sum Insured for all other variants",
+     "unit": "text",
+     "applies_to": "room type capping, by variant",
+     "chunk_id": "niva_aspire:cis:all~6",
+     "page": 5,
+     "quote": "Room Type Capping: Up to Single Private Room for Gold variant and Up to Sum Insured for all other variants",
+     "status": "conditional",
+     "source_doc": "CIS (summary document; the policy wording prevails)",
+     "uin_mismatch": true
+    }
+   ],
+   "note": "DISAGREEMENT RISK: the Aspire CIS (UIN NBHHLIP26042V022526) is not the wording's UIN (NBHHLIP26049V022526). The wording (6.2.4, 4.1.18) says the eligible room category is in the Policy Schedule and charges a co-payment for a higher category. Both are recorded; the wording prevails and the engine does not use this value."
+  }
+ }
+}

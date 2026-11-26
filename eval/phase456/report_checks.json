@@ -1,0 +1,30 @@
+{
+ "chunk_ids": [
+  334,
+  334
+ ],
+ "quotes_verbatim": [
+  591,
+  591
+ ],
+ "quotes_in_file": [
+  591,
+  591
+ ],
+ "figures": [
+  409,
+  409
+ ],
+ "disclaimer": [
+  20,
+  20
+ ],
+ "failures": [],
+ "summary": {
+  "chunk_ids": "334/334",
+  "quotes_verbatim": "591/591",
+  "quotes_in_file": "591/591",
+  "figures": "409/409",
+  "disclaimer": "20/20"
+ }
+}

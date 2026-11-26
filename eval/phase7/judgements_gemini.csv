@@ -1,0 +1,31 @@
+run,jid,qid,policy_id,difficulty,type,verdict,unsupported_addition,extra_but_supported,reason,answer_run
+g_calib,J01-01,K20,niva_aspire,,answerable,correct,False,,The system answer accurately reflects the policy terms regarding misrepresentation and non-disclosure.,calib
+g_calib,J01-02,K10,niva_aspire,,answerable,correct,False,,"The system answer correctly identifies that treatment at excluded providers is generally not covered, with an exception for stabilization following an accident.",calib
+g_calib,J01-03,K14,tata_medicare_plus,,answerable,wrong,False,,The system answer incorrectly states the maximum cumulative bonus as 200% instead of the 100% specified in the policy text.,calib
+g_calib,J01-04,K13,niva_aspire,,answerable,wrong,False,,"The system answer incorrectly states that a claim can still be contested after the moratorium period, contradicting the policy which states it shall not be contestable.",calib
+g_calib,J01-05,K23,tata_medicare_plus,,answerable,partly_correct,True,,"The system answer correctly states the ambulance limit and conditions, but incorrectly adds a 15-day submission deadline which is not in the provided text.",calib
+g_calib,J01-06,K12,care_classic,,answerable,wrong,False,,The system answer incorrectly states the ICU limit as 5% instead of the 2% mentioned in the policy text.,calib
+g_calib,J01-07,K29,niva_aspire,,answerable,wrongly_abstained,False,,"The system answer claims the information is not stated, but the policy text explicitly defines the consequences of misrepresentation and non-disclosure.",calib
+g_calib,J01-08,K08,niva_reassure,,answerable,correct,False,,The system answer correctly restates the minimum bed requirements for a hospital.,calib
+g_calib,J01-09,K22,niva_aspire,,answerable,correct,False,,The system answer correctly identifies the payout percentages for the specified disabilities.,calib
+g_calib,J01-10,K01,tata_medicare_plus,,answerable,correct,False,,The system answer correctly identifies the 90-day post-hospitalization coverage and the condition for admissibility.,calib
+g_calib,J01-11,K11,niva_aspire,,answerable,wrong,False,,"The system answer incorrectly states that the insurer pays only half of the balance, whereas the policy states the insurer pays the balance once the deductible is exceeded.",calib
+g_calib,J01-12,K09,tata_medicare_plus,,answerable,correct,False,,The system answer correctly applies the policy's exclusion criteria for obesity surgery to the user's specific situation.,calib
+g_calib,J02-01,K02,tata_medicare_plus,,answerable,correct,False,,The system correctly identifies the insurer as the party settling the bill and confirms that the insurer's liability is conditional on meeting policy terms.,calib
+g_calib,J02-02,K03,tata_medicare_plus,,answerable,correct,False,,"The system accurately captures the limit, the eligibility criteria, and the fact that it is a separate limit without a deductible.",calib
+g_calib,J02-03,K05,niva_aspire,,answerable,correct,False,,The system correctly states that the deductible does not apply to the specified benefits.,calib
+g_calib,J02-04,K27,niva_aspire,,not_stated,correct,False,,The system correctly identifies that the information is not stated in the provided text.,calib
+g_calib,J02-05,K04,niva_reassure,,answerable,correct,False,,The system correctly explains the exclusion of accidents from the waiting period and provides the definition of surgery.,calib
+g_calib,J02-06,K21,tata_medicare_plus,,answerable,partly_correct,False,,The system omits the definition of 'External Congenital Anomaly' which was part of the expected answer.,calib
+g_calib,J02-07,K16,niva_reassure,,answerable,wrong,False,,The system incorrectly states the payout for Permanent Total Disability as 100% instead of the 125% specified in the policy text.,calib
+g_calib,J02-08,K24,care_classic,,answerable,wrong,True,,"The system adds a requirement that the home treatment must be certified within 24 hours, which is not found in the provided policy text.",calib
+g_calib,J02-09,K06,tata_medicare_plus,,answerable,correct,False,,The system accurately lists all the conditions for a treatment to be considered medically necessary.,calib
+g_calib,J02-10,K07,tata_medicare_plus,,answerable,correct,False,,The system correctly outlines the conditions for covering organ donor expenses.,calib
+g_calib,J02-11,K19,niva_reassure,,answerable,correct,False,,The system correctly explains the moratorium period and its application to enhanced sum insured limits.,calib
+g_calib,J02-12,K17,tata_medicare_plus,,answerable,wrong,True,,"The system incorrectly states that migration is to a policy with 'any other insurer', whereas the policy text defines it as transferring to another policy with the 'same insurer'.",calib
+g_calib,J03-01,K26,care_classic,,answerable,partly_correct,False,Laser correction is covered only after a 2-year waiting period.,The system correctly identified the refractive error exclusion but included an extra claim about laser correction that is not in the provided neighbourhood.,calib
+g_calib,J03-02,K30,care_classic,,answerable,wrongly_abstained,False,,The system failed to answer the question despite the information being present in the neighbourhood (item 2.1.28).,calib
+g_calib,J03-03,K25,niva_reassure,,answerable,partly_correct,True,,The system correctly identified the air ambulance conditions but added an unsupported requirement about notifying the insurer 48 hours in advance.,calib
+g_calib,J03-04,K18,niva_reassure,,answerable,wrong,False,,"The system flipped the grace period durations, stating 30 days for monthly and 15 days for others, which contradicts the neighbourhood.",calib
+g_calib,J03-05,K28,niva_reassure,,not_stated,correct,False,,The system correctly identified that the specific bank rate percentage is not stated in the provided text.,calib
+g_calib,J03-06,K15,niva_aspire,,answerable,wrong,False,,The system incorrectly stated the waiting period as 36 months instead of the 48 months specified in the neighbourhood.,calib

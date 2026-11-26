@@ -1,0 +1,21 @@
+{
+  "policy_id": "tata_medicare_plus",
+  "uin": "TATHLIP21253V022021",
+  "tenure_discount": {
+    "2": 0.05,
+    "3": 0.1
+  },
+  "family_floater_discount": {
+    "2": 0.2,
+    "3": 0.28,
+    ">3": 0.32
+  },
+  "employee_group_affinity_discount": 0.1,
+  "global_cover_loading": 0.1,
+  "risk_loading_notes": "Insurer may apply a risk loading based on health declarations; max 100% per diagnosis/medical condition, max 150% overall per person. Not a fixed rate -- cannot be looked up, only flagged.",
+  "notes": [
+    "Deductible amount (2/3/5/10/15/20 Lac) is a separate product variant, priced as its own full age-band x sum-insured grid, not a loading on a base rate.",
+    "Rates in rates/tata_medicare_plus.csv are per-person (individual), annual, exclusive of tax. Floater premium = sum of per-person premiums, then apply family_floater_discount; tenure discount and global cover loading apply on top, per the worked illustrations on rate_chart.pdf pages 3-4."
+  ],
+  "source": "data/raw/tata_medicare_plus/rate_chart.pdf, page 1 (discounts/loadings text)"
+}

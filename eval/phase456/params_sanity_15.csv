@@ -1,0 +1,366 @@
+item,policy_id,field,value,applies_to,status,page,chunk_id,quote,chunk_text,your_verdict (ok / wrong value / wrong chunk),your_note
+1,tata_medicare_plus,day_care,Covered for listed day care treatments at a hospital or day care centre; list is on the insurer website,all,stated,7,tata_medicare_plus:wording:2.B4,"We will cover expenses for listed Day Care
+Treatment due to disease/illness/Injury","We will cover expenses for listed Day Care
+Treatment due to disease/illness/Injury
+during the policy period taken at a hospital
+or a Day Care Centre. The list of such day
+care procedures covered is available on
+our website (www.tataaig.com).
+Treatment normally taken on out-patient
+basis is not included in the scope of this
+cover.",,
+2,niva_reassure,cashless,"within 48 hours of hospitalization or before discharge, whichever is earlier",emergency hospitalization,stated,27,niva_reassure:wording:7.2~1,"within 48 hour
+s of the Insured Person","Claims Procedure: On the occurrence or the discovery of any Illness or Injury that may give rise to a claim under this Policy, then as a
+Condition Precedent to Admission of Liability under the Policy the following procedure shall be complied with:
+a. For Availing Cashless Facility: Cashless Facility can be availed only at Our Network Providers or Service Providers (as applicable).
+T
+he complete list of Network Providers are available on Our website and at Our branches and can also be obtained by contacting
+Us over the telephone. In order to avail Cashless Facility, the following process must be followed:
+i. Process for Obtaining Pre-Authorization
+A. For Planned Treatment:
+We must be contacted to pre-authorize Cashless Facility for planned treatment at least 72 hours prior to the proposed
+treatment. Once the request for pre-authorisation has been granted, the treatment must take place within 15 days of the
+pre-authorization date at a Network Provider.
+B. In Emergencies:
+If the Insured Person has been Hospitalized in an Emergency, We must be contacted to pre-authorize Cashless Facility
+within 48 hour
+s of the Insured Person’s Hospitalization or before discharge from the Hospital, whichever is earlier.
+Once the final authorization request is received for discharge, the same will be processed within three hours from the final
+documents received. In case of delay from our end, any additional amount charged by the hospital will be borne by us. This
+amount will be paid over and above the policy limits.
+Each request for pre-authorization must be accompanied with completely filled and duly signed pre-authorization form
+including all of the following details:
+I. The health card We have issued t o the Insured Person at the time of inception of the Policy (if available) supported with
+KYC document;
+II. The Policy Number;",,
+3,niva_aspire,pre_and_post_hospitalisation_days,60 days,pre-hospitalisation,stated,6,niva_aspire:wording:4.1.3,diagnostic tests for 60 days before the date of,"We will pay expenses incurred on consultations, medicines, physiotherapy, diagnostic tests for 60 days before the date of
+admission and 180 days after date of discharge IF these are related to the condition for which hospitalization claim is paid.",,
+4,niva_aspire,free_look_days,thirty days,"individual health policies, not renewals",conditional,21,niva_aspire:wording:6.1.1,The insured person shall be allowed free look period of thirty days from date,"The Free Look Period shall be applicable on individual health insurance Free look is a 30 days period during
+policies and not on renewals. which you can return back your
+policy, if you don’t like what you have
+The insured person shall be allowed free look period of thirty days from date
+purchased.
+of receipt of the policy document to review the terms and conditions of the
+policy.. If he/she is not satisfied with any of the terms and conditions , he/
+she has the option to cancel his/her policy.
+In the event the policyholder disagrees to any of the policy terms or
+conditions, or otherwise and has not made any claim, he/she shall have the
+option to retun the policy to the insurer for cancellation, stating the reasons
+for the same.
+i. Irrespective of the reasons mentioned, the policyholder shall be entitled
+to a refund of the premium paid subject only to a deduction of a
+proportionate risk premium for the period of cover and the expenses, if
+any, incurred by the insurer on medical examination of the proposer and
+stamp duty charges.",,
+5,care_classic,icu_limit,2% of the Sum Insured per day of Hospitalization,when Policy Schedule states 'up to 2% of the Sum Insured per day',conditional,9,care_classic:wording:3.1.1~6,"by the Company is limited to 2% of the
+Sum Insured per day of Hospitalization.","b) Intensive Care Unit Charges (ICU
+Charges):
+The Policy Schedule will specify the Limit
+of ICU Charges applicable for the Insured
+Person under the Policy. The ICU Charges
+available under this Policy are as follows:
+i. If the Policy Schedule states 'up to 2% of
+the Sum Insured per day' as eligible ICU
+Charges per day of Hospitalization, it
+means the maximum eligible ICU
+charges of the Insured Person payable
+by the Company is limited to 2% of the
+Sum Insured per day of Hospitalization.
+ii. If the Policy Schedule states the
+eligibility of ICU Charges of the Insured
+Person as 'no limit', it means that there is
+no separate restriction on ICU Charges
+incurred towards stay in ICU during
+Hospitalization.
+(viii) Expenses incurred on treatment for Cataract
+Treatment
+The Company will indemnify the Insured Person
+for Expenses incurred in respect of Cataract
+treatment up to the amount specified against
+Cataract Treatment mentioned in the Policy
+Schedule in a Policy Year, provided that the
+treatment was taken on the advice of a Medical
+Practitioner.",,
+6,niva_aspire,maternity_limit,M-iracle Sum Insured as per the Variant you have chosen,per Variant,in_table,11,niva_aspire:wording:4.1.10~2,M-iracle Sum Insured and Waiting Period is as per the Variant you have chosen,"• The New Born will be covered from Day 1 in the policy. (Excl 5.2.3 will not apply for New Born Babies added)
+We know You want to give the baby the best the world can offer. You have made so many plans. We understand that. Your
+M-iracle Sum Insured too works like Booster+. Unutilized part of Your M-iracle Sum Insured carries forward. The maximum You can
+accumulate depends on the age when you first purchased this Policy and the Plan chosen. Earlier the better.
+Example: If you are 25-year-old at the time of buying the policy and have opted for Titanium+ Variant of 20 Lakh base sum insured,
+then at the end of 10 years (if no claim is paid under the M-iracle benefit in these years) you will have INR 2.2 Lakh sum insured
+(that is INR 20,000 M-iracle Base Sum Insured + INR 2 Lakh “M-iracle Booster+).
+Don’t forget that this is over and above your Base Sum Insured, Booster+ on Base Sum Insured and ReAssure+/ReAssureX.
+Note:
+• M-iracle Sum Insured and Waiting Period is as per the Variant you have chosen
+• Ectopic pregnancy is covered under the Hospitalization benefit.
+• The Biological mother MUST be insured under the policy except when a child is born through Surrogacy or is legally adopted.
+• This benefit is applicable only in India.
+• All complications related to Maternity will be paid from M-iracle Sum Insured only.
+• Vaccines that will be covered are Tdap (Tetanus, Diphtheria, Pertussis), Td (Tetanus, Diphtheria), Flu Shot, Hepatitis A,
+Hepatitis B.
+Note: You can add your spouse in to the running policy if you get married after purchase of this policy. However, if you are already
+married, you can add Your spouse ONLY at renewal.",,
+7,care_classic,key_exclusions_by_code,Excl11 - Excluded Providers,all,stated,18,care_classic:wording:4.Excl11,8. Excluded Providers: (Code- Excl11),"8. Excluded Providers: (Code- Excl11)
+Expenses incurred towards treatment in any
+hospital or by any Medical Practitioner or any
+other provider specifically excluded by the
+Insurer and disclosed in its website / notified to the
+policyholders are not admissible. However, in
+case of life threatening situations or following an
+accident, expenses up to the stage of stabilization
+are payable but not the complete claim.
+Note: Refer Annexure – II of the Policy Terms &
+Conditions for list of excluded hospitals.",,
+8,care_classic,pre_and_post_hospitalisation_days,90 days,post-hospitalization (after discharge),stated,8,care_classic:wording:3.1.1~2,period of 90 days immediately after the,"i. Provided that the Company shall not be
+liable to make payment for any Pre-
+hospitalization Medical Expenses that
+were incurred before the Policy Start
+Date;
+ii. Provided that the Medical Expenses so
+incurred are related to the same
+Illness/Injury for which the Company
+has accepted the Insured Person's Claim
+under Benefit 'Hospitalization
+Expenses'.
+2. Post Hospitalization Medical Expenses:
+The Company will indemnify the Insured
+Person for Medical Expenses incurred
+towards Consultant fees, Diagnostic
+charges, Medicines and drugs, only
+through Reimbursement Facility,
+maximum up to the amount as specified in
+t h e  P o l i c y  S c h e d u l e ,  f o r  P o s t -
+hospitalization Medical Expenses, for a
+period of 90 days immediately after the
+Insured Person's date of discharge from the
+Hospital, subject to the conditions
+specified below:
+i. Provided that the Medical Expenses so
+incurred are related to the same
+Illness/Injury for which the Company
+has accepted the Insured Person's Claim
+under Benefit 'Hospitalization
+Expenses'.
+ii. Claim documents to be submitted
+within 30 days after completion of 90
+days from the date of discharge from
+Hospital.
+Notes:
+If the provisions of Clause 6.1.7 (Payment terms)
+is applicable to a Claim, then:
+a) The date of admission to Hospital for the
+purpose of this Benefit shall be the date of
+the first admission to the Hospital for the
+Illness deemed or Injury sustained to be
+Any One Illness; and
+b) The date of discharge from Hospital for the
+purpose of this Benefit shall be the last date
+of discharge from the Hospital in relation to
+the Illness deemed or Injury sustained to be
+Any One Illness.",,
+9,care_classic,day_care,up to the Sum Insured,all,stated,7,care_classic:wording:3.1.1~1,"maximum up to the Sum Insured ,as specified in","If an Insured Person is diagnosed with an illness or
+suffers an injury and which requires the Insured Person
+to be admitted in a Hospital in India which should be
+Medically Necessary during the Policy Period and while
+the Policy is in force for:
+(i) Benefit: In-patient Care: The Company will
+indemnify the Insured Person for Medical
+Expenses incurred towards Hospitalization
+through Cashless or Reimbursement Facility,
+maximum up to the Sum Insured, as specified in
+the Policy Schedule, provided that the
+Hospitalization is for a minimum period of 24
+consecutive hours and was prescribed in writing,
+by a Medical Practitioner, and the Medical
+Expenses incurred are Reasonable and Customary
+Charges that were Medically Necessary.
+(ii) Benefit: Day Care Treatment: The Company
+will indemnify the Insured Person for Medical
+Expenses incurred on all Day Care Treatments
+through Cashless or Reimbursement Facility,
+maximum up to the Sum Insured ,as specified in
+the Policy Schedule, provided that the period of
+treatment of the Insured Person in the
+Hospital/Day Care Centre does not exceed 24
+hours, which would otherwise require an in-
+patient admission and such Day Care Treatments
+was prescribed in written, by a Medical
+Practitioner, and the Medical Expenses incurred
+are Reasonable and Customary Charges that were
+Medically Necessary.
+(iii) Benefit : Pre-Hospitalization Medical
+Expenses and Post-Hospitalization Medical
+Expenses
+1. Pre-Hospitalization Medical Expenses:
+The Company will indemnify the Insured
+Person for Medical Expenses incurred
+which are Medically Necessary, only
+through Reimbursement Facility,
+maximum up to the amount as specified in
+t h e  P o l i c y  S c h e d u l e ,  f o r  P r e -
+hospitalization Medical Expenses, for a
+period of 60 days immediately prior to the
+Insured Person's date of admission to the
+Hospital, subject to the conditions
+specified below:",,
+10,tata_medicare_plus,claim_intimation_deadlines,Documents required within 15 days or earlier of Our request or the Insured Person's discharge from Hospitalization or completion of treatment,document submission,stated,21,tata_medicare_plus:wording:5.4~1,"claim within 15 days or earlier of
+Our request or the Insured Person's
+discharge from Hospitalization or
+compietion of treatment.","Examination
+i. We or Our TPA may require
+documentation, medical records
+and information to establish the
+circumstances of the claim, its
+quantum or Our liability for the
+claim within 15 days or earlier of
+Our request or the Insured Person's
+discharge from Hospitalization or
+compietion of treatment.
+ii. Incase the delay is at Your end, failure
+to furnish such evidence within the
+time required shail not invalidate nor
+reduce any claim if You can satisfy Us
+that it was not reasonably possible
+for You to give proof within such time
+iii. We may accept claims where
+documents have been provided
+after a delayed interval only in special
+circumstances and for the reasons
+beyond the contro! of the Insured
+Person.
+iv. Such documentation will inciude
+the following:
+a. Ourclaim form, duly completed
+and signed for on behalf of the
+Insured Person.
+We, upon receipt of a notice
+of claim, will furnish Your
+representative with such
+forms as We may require for
+filing proofs of loss or you may
+download the claim form from
+our Web site.
+b. Original Bills (pharmacy
+purchase bill, consultation
+bill, diagnostic bill) and any
+attachments thereto like
+receipts or prescriptions in
+support of any amount claimed
+which will then become Our
+property.
+c. All medical reports, case
+histories, investigation reports,
+indoor case papers/ treatment
+papers (in reimbursement
+cases, if available), discharge
+summaries.
+d. A precise diagnosis of the
+treatment for which a claim is
+made.
+e. A detailed list of the individual
+medical services and treatments
+provided and a unit price for
+each in case not available in the
+submitted hospital bill.",,
+11,niva_reassure,claim_intimation_deadlines,"within 48 hours of admission to the Hospital or before discharge, whichever is earlier",reimbursement claims (written notice),stated,28,niva_reassure:wording:7.2~3,"within 48 hours of admission to the Hospital or before discharge from the Hospital, whichever is earlier","ii. Reauthorization
+Cashless Facility will be provided subject to re-authorization if requested for either change in the line of treatment or in the
+diagnosis or for any procedure carried out on the incidental diagnosis/finding prior to the discharge from the Hospital.
+Note:
+visit our website: https:/ /transactions.nivabupa.com/cashlessclaims/pages/intimation-claim.aspx
+b. For Reimbursement Claims:
+For all claims for which Cashless Facility has not been pre-authorized or for which treatment has not been taken at a Network
+Provider/Service Provider or for which Cashless Facility is not available, We shall be given written notice of the claim along with the
+following details within 48 hours of admission to the Hospital or before discharge from the Hospital, whichever is earlier:
+i. The Policy Number;
+ii. Name of the Policyholder;
+iii. Name and address of the Insured Person in respect of whom the request is being made;
+iv. Nature of Illness or Injury and the treatment/Surgery taken;
+v. Name and address of the attending Medical Practitioner;
+vi. Hospital where treatment/Surgery was taken;
+vii. Date of admission and date of discharge;
+viii. Any other information that may be relevant to the Illness/ Injury/ Hospitalization.",,
+12,niva_reassure,sub_limits,Rs. 1Lac on few robotic surgeries,Modern treatments (Section 4.5),stated,37,niva_reassure:wording:Annexure I~1,Modern treatments Covered up to Sum Insured with sub-limit of Rs. 1Lac on few robotic surgeries,"Plan Type (all limits in
+Rs unless defined as
+percentage)
+Individual / Family Floater
+Base Sum Insured 3 lacs 4 lacs 5 lacs 7.5 lacs 10 lacs 12.5 lacs 15 lacs 20 lacs 25 lacs 50 lacs 75 lacs 100 lacs
+Benefits
+Inpatient Care Covered up to Sum Insured
+Day Care Treatment Covered up to Sum Insured
+Alternative Treatments Covered up to Sum Insured
+Domiciliary Hospitalization Covered up to Sum Insured
+Modern treatments Covered up to Sum Insured with sub-limit of Rs. 1Lac on few robotic surgeries
+Pre-Hospitalization
+Medical Expenses
+(60 days)
+Covered up to Sum Insured
+Post-Hospitalization
+Medical Expenses
+(180 days)
+Covered up to Sum Insured
+Living Organ Donor
+Transplant Covered up to Sum Insured
+Emergency Ambulance Covered upto Rs.2,000 per hospitalization
+Air Ambulance Cashless claim: Covered up to Sum Insured / Reimbursement claim: Covered up to Rs. 2.5 Lacs
+Home care treatment Covered up to Sum Insured
+Loyalty Additions
+Upon every completion of policy year, increase of 50% of the previous year’s Base Sum insured; maximum up
+to 100% of the Base Sum Insured
+ReAssure
+Shared accommodation
+Cash Benefit Rs. 800 per day; maximum Rs. 4,800 Rs. 1,000 per day; maximum Rs. 6,000
+Health Check-up Annual (From Day 1); For defined list of tests; up to Rs. 500 for every Rs. 1 Lac Sum Insured  (Individual policy: maximum Rs. 5,000 per Insured; Family Floater policy: maximum Rs. 10,000 per policy)
+Second Medical Opinion Once for any condition for which hospitalization is triggered
+Live healthy benefit Discount on renewal premium basis number of steps taken
+Optional benefits
+Hospital Cash (1) 1,000/day 2,000/day 4,000/day
+Personal Accident cover
+(for insured aged 18 years
+& above on individual
+basis)",,
+13,niva_reassure,free_look_days,thirty days,"individual health insurance policies, not renewals",conditional,31,niva_reassure:wording:8.1,free look period of thirty days from date of receipt of the policy document,"The Free Look Period shall be applicable on individual health insurance policies and not on renewals.
+The insured person shall be allowed free look period of thirty days from date of receipt of the policy document to re view the terms and
+conditions of the policy.. If he/she is not satisfied with any of the terms and conditions , he/she has the option to cancel his/her policy.
+In the event the policyholder disagrees to any of the policy terms or conditions, or otherwise and has not made any claim, he/she shall
+have the option to retun the policy to the insurer for cancellation, stating the reasons for the same.
+Irrespective of the reasons mentioned, the policyholder shall be entitled to a refund of the premium paid subject only to a deduction
+of a proportionate risk premium for the period of cover and the expenses, if any, incurred by the insurer on medical examination of
+the proposer and stamp duty charges.",,
+14,tata_medicare_plus,key_exclusions_by_code,Excl01 - Pre-existing Diseases Waiting Period,all,stated,9,tata_medicare_plus:wording:3.Excl01,i. Pre-existing Diseases Waiting Period (Code- Excl01):,"i. Pre-existing Diseases Waiting Period (Code- Excl01):
+a. Expenses related to the
+treatment of a_ pre-existing
+Disease (PED) and its direct
+complications shall be excluded
+until the expiry of 36 months of
+continuous coverage after the
+date of inception of the first
+policy with us.
+b. Incase of enhancement of sum
+insured the exclusion shall
+apply afresh to the extent of
+sum insured increase.
+c. If the Insured Person is
+continuously covered without
+any break as defined under
+the portability norms of the
+extant IRDAI (Health Insurance)
+Regulations, then waiting period
+for the same would be reduced
+to the extent of prior coverage.
+d. Coverage under the policy after
+the expiry of 36 months for any
+pre-existing disease is subject
+to the same being declared
+at the time of application and
+accepted by us.",,
+15,tata_medicare_plus,key_exclusions_by_code,Excl11 - Excluded Providers,all,stated,13,tata_medicare_plus:wording:3.Excl11,iii. Excluded Providers (Code- Excl11):,"iii. Excluded Providers (Code- Excl11):
+Expenses incurred towards treatment
+in any hospital or by any Medical
+Practitioner or any other provider
+specifically excluded by the Insurer
+and disclosed in its website /
+notified to the policyholders are not
+admissible. However, in case of life
+threatening situations or following an
+accident, expenses up to the stage of
+stabilization are payable but not the
+complete claim.",,

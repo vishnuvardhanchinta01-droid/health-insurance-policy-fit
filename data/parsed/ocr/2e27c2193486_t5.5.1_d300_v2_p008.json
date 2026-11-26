@@ -1,0 +1,791 @@
+{
+"columns": [
+108,
+878,
+1649
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"8",
+"; TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G.!K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7Customer Support No. 022 6489 8282/1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com | IRDA of India Registration No.:108 |_CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 | REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 96.3,
+"left": 202,
+"n_words": 5,
+"text": "(Section 1) of this Policy.",
+"top": 115
+},
+{
+"col": 0,
+"conf": 93.8,
+"left": 120,
+"n_words": 3,
+"text": "B7. AYUSH Benefit",
+"top": 165
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 201,
+"n_words": 6,
+"text": "We will cover Medical Expenses incurred",
+"top": 215
+},
+{
+"col": 0,
+"conf": 93.3,
+"left": 202,
+"n_words": 7,
+"text": "for treatment as In-Patient or Day Care",
+"top": 254
+},
+{
+"col": 0,
+"conf": 92.9,
+"left": 201,
+"n_words": 6,
+"text": "Treatment in an AYUSH Hospital/ AYUSH",
+"top": 292
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 202,
+"n_words": 3,
+"text": "day care centre.",
+"top": 330
+},
+{
+"col": 0,
+"conf": 94.6,
+"left": 201,
+"n_words": 6,
+"text": "This benefit shall also cover Pre-",
+"top": 381
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 204,
+"n_words": 5,
+"text": "Hospitalization medical expenses for a",
+"top": 420
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 203,
+"n_words": 9,
+"text": "period of upto 60 days before the date of",
+"top": 458
+},
+{
+"col": 0,
+"conf": 88.4,
+"left": 202,
+"n_words": 5,
+"text": "admission to the AYUSH hospitai/AYUSH",
+"top": 497
+},
+{
+"col": 0,
+"conf": 94.7,
+"left": 202,
+"n_words": 5,
+"text": "day care centre and Post-Hospitalization",
+"top": 535
+},
+{
+"col": 0,
+"conf": 85.9,
+"left": 204,
+"n_words": 8,
+"text": "Medical Expenses for a period upto 90 days,",
+"top": 574
+},
+{
+"col": 0,
+"conf": 87.8,
+"left": 202,
+"n_words": 5,
+"text": "subject to AYUSH In-Patient hospitalization",
+"top": 613
+},
+{
+"col": 0,
+"conf": 90.5,
+"left": 202,
+"n_words": 7,
+"text": "or AYUSH day care treatment claim being",
+"top": 652
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 202,
+"n_words": 4,
+"text": "admissible under this benefit.",
+"top": 690
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 202,
+"n_words": 7,
+"text": "Claims under this section shail be assessed",
+"top": 740
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 6,
+"text": "as per the applicable insurance guidelines",
+"top": 779
+},
+{
+"col": 0,
+"conf": 92.1,
+"left": 203,
+"n_words": 6,
+"text": "related to AYUSH and benchmark rates",
+"top": 818
+},
+{
+"col": 0,
+"conf": 95.1,
+"left": 202,
+"n_words": 7,
+"text": "as available on Ministry of AYUSH website",
+"top": 858
+},
+{
+"col": 0,
+"conf": 89.7,
+"left": 202,
+"n_words": 1,
+"text": "(https://ayushnext.ayush.gov.in/site/",
+"top": 896
+},
+{
+"col": 0,
+"conf": 61.7,
+"left": 203,
+"n_words": 1,
+"text": "insurance-guidelines-related-to-ayusn).",
+"top": 935
+},
+{
+"col": 0,
+"conf": 92.4,
+"left": 204,
+"n_words": 7,
+"text": "For your reference, the document has been",
+"top": 973
+},
+{
+"col": 0,
+"conf": 95.5,
+"left": 203,
+"n_words": 6,
+"text": "upioaded on Our website under “Annexure",
+"top": 1012
+},
+{
+"col": 0,
+"conf": 90.9,
+"left": 204,
+"n_words": 5,
+"text": "B for AYUSH Benefit” (www.tataaig.com).",
+"top": 1052
+},
+{
+"col": 0,
+"conf": 93.3,
+"left": 138,
+"n_words": 3,
+"text": "B8. Ambulance Cover",
+"top": 1101
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 201,
+"n_words": 7,
+"text": "We will cover for expenses incurred on",
+"top": 1151
+},
+{
+"col": 0,
+"conf": 95.5,
+"left": 203,
+"n_words": 6,
+"text": "transportation of Insured Person in a",
+"top": 1190
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 203,
+"n_words": 6,
+"text": "registered ambulance to a Hospital for",
+"top": 1228
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 203,
+"n_words": 8,
+"text": "admission in case of an Emergency or from",
+"top": 1268
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 7,
+"text": "one hospital to another hospital for better",
+"top": 1306
+},
+{
+"col": 0,
+"conf": 96.8,
+"left": 204,
+"n_words": 6,
+"text": "medical facilities and treatment, subject to",
+"top": 1344
+},
+{
+"col": 0,
+"conf": 94.7,
+"left": 205,
+"n_words": 4,
+"text": "Rs. 3000 per Hospitalization.",
+"top": 1383
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 204,
+"n_words": 10,
+"text": "For this claim to be paid, the claim must be",
+"top": 1433
+},
+{
+"col": 0,
+"conf": 94.3,
+"left": 203,
+"n_words": 8,
+"text": "admissible under section B1 or B4 of this",
+"top": 1472
+},
+{
+"col": 0,
+"conf": 96.8,
+"left": 204,
+"n_words": 1,
+"text": "policy.",
+"top": 1511
+},
+{
+"col": 0,
+"conf": 94.4,
+"left": 138,
+"n_words": 3,
+"text": "B9. Health Checkup",
+"top": 1560
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 202,
+"n_words": 8,
+"text": "We will cover for expenses for a Preventive",
+"top": 1611
+},
+{
+"col": 0,
+"conf": 95.0,
+"left": 204,
+"n_words": 6,
+"text": "Health Check-up upto 1% of previous",
+"top": 1649
+},
+{
+"col": 0,
+"conf": 95.8,
+"left": 203,
+"n_words": 7,
+"text": "sum insured subject to a maximum of",
+"top": 1688
+},
+{
+"col": 0,
+"conf": 95.7,
+"left": 204,
+"n_words": 8,
+"text": "Rs. 10,000/- per policy. The limit is the",
+"top": 1727
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 204,
+"n_words": 7,
+"text": "maximum per policy and more than one",
+"top": 1766
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 202,
+"n_words": 5,
+"text": "insured can utilize the amount.",
+"top": 1804
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 202,
+"n_words": 7,
+"text": "The benefit is payable once after block",
+"top": 1853
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 203,
+"n_words": 7,
+"text": "of every two continuous claim free policy",
+"top": 1892
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 202,
+"n_words": 8,
+"text": "years with us. This benefit has a separate",
+"top": 1932
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 202,
+"n_words": 7,
+"text": "limit (over and above base sum insured)",
+"top": 1969
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 202,
+"n_words": 6,
+"text": "and does not affect cumulative bonus.",
+"top": 2008
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 204,
+"n_words": 7,
+"text": "Deductible shall not be applicable for this",
+"top": 2047
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 203,
+"n_words": 1,
+"text": "benefit.",
+"top": 2086
+},
+{
+"col": 1,
+"conf": 95.8,
+"left": 908,
+"n_words": 3,
+"text": "B10. Consumables Benefit",
+"top": 114
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 989,
+"n_words": 7,
+"text": "We will pay for expenses incurred, for",
+"top": 165
+},
+{
+"col": 1,
+"conf": 78.3,
+"left": 990,
+"n_words": 5,
+"text": "specified consumables listed in ‘Annexure",
+"top": 203
+},
+{
+"col": 1,
+"conf": 91.8,
+"left": 991,
+"n_words": 8,
+"text": "| - List | of Optional Items (Consumables",
+"top": 242
+},
+{
+"col": 1,
+"conf": 90.8,
+"left": 992,
+"n_words": 5,
+"text": "Benefit!) which are consumed during",
+"top": 281
+},
+{
+"col": 1,
+"conf": 91.8,
+"left": 989,
+"n_words": 5,
+"text": "the period of hospitalization directiy",
+"top": 319
+},
+{
+"col": 1,
+"conf": 81.9,
+"left": 991,
+"n_words": 7,
+"text": "related to the insured’s medical or surgical",
+"top": 358
+},
+{
+"col": 1,
+"conf": 91.0,
+"left": 989,
+"n_words": 3,
+"text": "treatment of illness/disease/injury.",
+"top": 396
+},
+{
+"col": 1,
+"conf": 79.3,
+"left": 991,
+"n_words": 6,
+"text": "Details of Annexure |-List |-Optional items",
+"top": 436
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 990,
+"n_words": 6,
+"text": "(Consumables Benefit) are available on our",
+"top": 474
+},
+{
+"col": 1,
+"conf": 92.4,
+"left": 989,
+"n_words": 2,
+"text": "website (www.tataaig.com).",
+"top": 513
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 992,
+"n_words": 6,
+"text": "However the following items shail be",
+"top": 566
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 990,
+"n_words": 6,
+"text": "excluded from scope of this coverage:",
+"top": 604
+},
+{
+"col": 1,
+"conf": 87.8,
+"left": 990,
+"n_words": 6,
+"text": ". Items of personal comfort, toiletries,",
+"top": 654
+},
+{
+"col": 1,
+"conf": 95.2,
+"left": 1072,
+"n_words": 5,
+"text": "cosmetics and convenience shail be",
+"top": 693
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 1072,
+"n_words": 6,
+"text": "excluded from scope of this coverage.",
+"top": 732
+},
+{
+"col": 1,
+"conf": 86.8,
+"left": 990,
+"n_words": 6,
+"text": ". External durable devices like Bilevel",
+"top": 782
+},
+{
+"col": 1,
+"conf": 94.4,
+"left": 1074,
+"n_words": 4,
+"text": "Positive Airway Pressure (BIPAP)",
+"top": 823
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1073,
+"n_words": 4,
+"text": "machine, Continuous Positive Airway",
+"top": 862
+},
+{
+"col": 1,
+"conf": 96.0,
+"left": 1074,
+"n_words": 4,
+"text": "Pressure (CPAP) machine, Peritoneal",
+"top": 900
+},
+{
+"col": 1,
+"conf": 86.7,
+"left": 1074,
+"n_words": 5,
+"text": "Dialysis (PD) equipment and supplies,",
+"top": 939
+},
+{
+"col": 1,
+"conf": 93.5,
+"left": 1074,
+"n_words": 4,
+"text": "Nimbus/water/air bed, dialyzer and",
+"top": 978
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1072,
+"n_words": 3,
+"text": "other medical equipments.",
+"top": 1016
+},
+{
+"col": 1,
+"conf": 85.2,
+"left": 990,
+"n_words": 8,
+"text": "° Any item which is neither a medical",
+"top": 1067
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1073,
+"n_words": 4,
+"text": "consumable nor medically necessary",
+"top": 1106
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1074,
+"n_words": 4,
+"text": "nor prescribed by doctor.",
+"top": 1145
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1075,
+"n_words": 8,
+"text": "For this claim to be paid, the main",
+"top": 1197
+},
+{
+"col": 1,
+"conf": 94.3,
+"left": 1074,
+"n_words": 5,
+"text": "claim must be admissilole under",
+"top": 1235
+},
+{
+"col": 1,
+"conf": 93.9,
+"left": 1072,
+"n_words": 7,
+"text": "section B1 or B4 of this policy.",
+"top": 1274
+},
+{
+"col": 1,
+"conf": 92.4,
+"left": 909,
+"n_words": 5,
+"text": "B11. In-Patient Treatment - Dental",
+"top": 1325
+},
+{
+"col": 1,
+"conf": 94.6,
+"left": 989,
+"n_words": 6,
+"text": "We will cover for medical expenses",
+"top": 1376
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 990,
+"n_words": 5,
+"text": "incurred towards hospitalization for dental",
+"top": 1414
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 4,
+"text": "treatment under anesthesia necessitated",
+"top": 1452
+},
+{
+"col": 1,
+"conf": 93.0,
+"left": 990,
+"n_words": 4,
+"text": "due to an accident/injury/illness.",
+"top": 1491
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 908,
+"n_words": 3,
+"text": "B12. Second Opinion",
+"top": 1543
+},
+{
+"col": 1,
+"conf": 95.8,
+"left": 988,
+"n_words": 8,
+"text": "We will provide You a second opinion from",
+"top": 1593
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 990,
+"n_words": 5,
+"text": "Network Provider or Medical Practitioner,",
+"top": 1632
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 990,
+"n_words": 7,
+"text": "if an Insured Person is diagnosed with",
+"top": 1670
+},
+{
+"col": 1,
+"conf": 95.7,
+"left": 989,
+"n_words": 6,
+"text": "the below mentioned Illnesses during the",
+"top": 1708
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 993,
+"n_words": 7,
+"text": "Policy Period. The expert opinion would be",
+"top": 1747
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 990,
+"n_words": 6,
+"text": "directly sent to the Insured Person.",
+"top": 1786
+},
+{
+"col": 1,
+"conf": 83.8,
+"left": 1025,
+"n_words": 2,
+"text": "i. Cancer",
+"top": 1838
+},
+{
+"col": 1,
+"conf": 86.1,
+"left": 1016,
+"n_words": 3,
+"text": "ii. Kidney Failure",
+"top": 1888
+},
+{
+"col": 1,
+"conf": 79.6,
+"left": 1008,
+"n_words": 3,
+"text": "iii. Myocardial Infarction",
+"top": 1938
+},
+{
+"col": 1,
+"conf": 92.3,
+"left": 1008,
+"n_words": 2,
+"text": "iv. Angina",
+"top": 1989
+},
+{
+"col": 1,
+"conf": 95.2,
+"left": 1015,
+"n_words": 4,
+"text": "v. Coronary bypass surgery",
+"top": 2039
+},
+{
+"col": 1,
+"conf": 86.1,
+"left": 1006,
+"n_words": 3,
+"text": "vi. Stroke/Cerebral hemorrhage",
+"top": 2089
+}
+],
+"mean_conf": 93.7,
+"n_words": 518,
+"page": 8,
+"rotated": 0,
+"text": "(Section 1) of this Policy.\nB7. AYUSH Benefit\nWe will cover Medical Expenses incurred\nfor treatment as In-Patient or Day Care\nTreatment in an AYUSH Hospital/ AYUSH\nday care centre.\nThis benefit shall also cover Pre-\nHospitalization medical expenses for a\nperiod of upto 60 days before the date of\nadmission to the AYUSH hospitai/AYUSH\nday care centre and Post-Hospitalization\nMedical Expenses for a period upto 90 days,\nsubject to AYUSH In-Patient hospitalization\nor AYUSH day care treatment claim being\nadmissible under this benefit.\nClaims under this section shail be assessed\nas per the applicable insurance guidelines\nrelated to AYUSH and benchmark rates\nas available on Ministry of AYUSH website\n(https://ayushnext.ayush.gov.in/site/\ninsurance-guidelines-related-to-ayusn).\nFor your reference, the document has been\nupioaded on Our website under “Annexure\nB for AYUSH Benefit” (www.tataaig.com).\nB8. Ambulance Cover\nWe will cover for expenses incurred on\ntransportation of Insured Person in a\nregistered ambulance to a Hospital for\nadmission in case of an Emergency or from\none hospital to another hospital for better\nmedical facilities and treatment, subject to\nRs. 3000 per Hospitalization.\nFor this claim to be paid, the claim must be\nadmissible under section B1 or B4 of this\npolicy.\nB9. Health Checkup\nWe will cover for expenses for a Preventive\nHealth Check-up upto 1% of previous\nsum insured subject to a maximum of\nRs. 10,000/- per policy. The limit is the\nmaximum per policy and more than one\ninsured can utilize the amount.\nThe benefit is payable once after block\nof every two continuous claim free policy\nyears with us. This benefit has a separate\nlimit (over and above base sum insured)\nand does not affect cumulative bonus.\nDeductible shall not be applicable for this\nbenefit.\nB10. Consumables Benefit\nWe will pay for expenses incurred, for\nspecified consumables listed in ‘Annexure\n| - List | of Optional Items (Consumables\nBenefit!) which are consumed during\nthe period of hospitalization directiy\nrelated to the insured’s medical or surgical\ntreatment of illness/disease/injury.\nDetails of Annexure |-List |-Optional items\n(Consumables Benefit) are available on our\nwebsite (www.tataaig.com).\nHowever the following items shail be\nexcluded from scope of this coverage:\n. Items of personal comfort, toiletries,\ncosmetics and convenience shail be\nexcluded from scope of this coverage.\n. External durable devices like Bilevel\nPositive Airway Pressure (BIPAP)\nmachine, Continuous Positive Airway\nPressure (CPAP) machine, Peritoneal\nDialysis (PD) equipment and supplies,\nNimbus/water/air bed, dialyzer and\nother medical equipments.\n° Any item which is neither a medical\nconsumable nor medically necessary\nnor prescribed by doctor.\nFor this claim to be paid, the main\nclaim must be admissilole under\nsection B1 or B4 of this policy.\nB11. In-Patient Treatment - Dental\nWe will cover for medical expenses\nincurred towards hospitalization for dental\ntreatment under anesthesia necessitated\ndue to an accident/injury/illness.\nB12. Second Opinion\nWe will provide You a second opinion from\nNetwork Provider or Medical Practitioner,\nif an Insured Person is diagnosed with\nthe below mentioned Illnesses during the\nPolicy Period. The expert opinion would be\ndirectly sent to the Insured Person.\ni. Cancer\nii. Kidney Failure\niii. Myocardial Infarction\niv. Angina\nv. Coronary bypass surgery\nvi. Stroke/Cerebral hemorrhage"
+}

@@ -1,0 +1,514 @@
+{
+ "task_id": "oop-02",
+ "question": "Under Care Classic (Care Health) (care_classic): Other illness 6 months after the start, 3 nights (not pre-existing). Total sum insured Rs 10 lakh. How much would the insurer pay and how much would we pay? Use the bill in the profile.",
+ "profile": {
+  "ages": [
+   62,
+   60
+  ],
+  "city": "Delhi",
+  "sum_insured": 1000000,
+  "bill_items": [
+   {
+    "name": "room and boarding",
+    "amount": 30000,
+    "category": "room_rent"
+   },
+   {
+    "name": "surgeon and doctors' fees",
+    "amount": 50000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 20000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations, OT and other",
+    "amount": 0,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 3,
+  "room_type": "single private ac",
+  "claim_type": "illness",
+  "policy_age_days": 183
+ },
+ "final": "From the cost engine (care_classic), on an admissible bill of Rs 100000.0, the insurer pays Rs 80000.0 and you pay Rs 20000.0.\n\nHow the engine gets there:\n- Initial waiting period: passed. The policy is 183 days old, and the policy excludes illness treatment within 30 days of the first policy commencement date [care_classic:wording:4.Excl03].\n- Room rent: the engine found the room taken (single private ac) within the eligible limit. It took that limit from the CIS summary (wording prevails). No room-rent reduction applies.\n- Deductible: none applies, since none was supplied.\n- Co-payment: 20% applies, and this is the Rs 20000.0 you pay. If the eldest insured person was 61 or above when the first policy was issued, all insured persons bear a 20% co-payment per claim [care_classic:wording:3~2]. I used the eldest age of 62 from your profile. The policy says co-payment is applied to the admissible claim amount payable by the Company, after room rent and deductible [care_classic:wording:6.1.6].\n- Sum insured cap: the engine found Rs 80000.0 within the Rs 1,000,000 sum insured.\n\nThe engine does not model the optional Room Rent & ICU Modification benefit, restoration, bonus or top-up benefits. One optional benefit, if taken, waives the 20% co-payment for entry age 61 or above [care_classic:wording:3.2.3]. Your profile doesn't say whether you have it, and the engine did not apply it.\n\nThis is decision support on public documents, not insurance advice.",
+ "tool_calls": [
+  {
+   "name": "out_of_pocket",
+   "input": {
+    "policy": "care_classic",
+    "bill_items": [
+     {
+      "name": "room and boarding",
+      "amount": 30000,
+      "category": "room_rent"
+     },
+     {
+      "name": "surgeon and doctors' fees",
+      "amount": 50000,
+      "category": "doctor_fees"
+     },
+     {
+      "name": "medicines and consumables",
+      "amount": 20000,
+      "category": "medicines"
+     },
+     {
+      "name": "investigations, OT and other",
+      "amount": 0,
+      "category": "other"
+     }
+    ],
+    "days_in_hospital": 3,
+    "policy_age_days": 183,
+    "sum_insured": 1000000,
+    "room_type": "single private ac",
+    "claim_type": "illness"
+   }
+  },
+  {
+   "name": "out_of_pocket",
+   "input": {
+    "policy": "care_classic",
+    "bill_items": [
+     {
+      "name": "room and boarding",
+      "amount": 30000,
+      "category": "room_rent"
+     },
+     {
+      "name": "surgeon and doctors' fees",
+      "amount": 50000,
+      "category": "doctor_fees"
+     },
+     {
+      "name": "medicines and consumables",
+      "amount": 20000,
+      "category": "medicines"
+     },
+     {
+      "name": "investigations, OT and other",
+      "amount": 0,
+      "category": "other"
+     }
+    ],
+    "days_in_hospital": 3,
+    "policy_age_days": 183,
+    "sum_insured": 1000000,
+    "room_type": "single private ac",
+    "claim_type": "illness",
+    "entry_age": 62
+   }
+  },
+  {
+   "name": "search_policy",
+   "input": {
+    "policy": "care_classic",
+    "query": "co-payment 20% per claim insured person aged 61 years or above"
+   }
+  },
+  {
+   "name": "search_policy",
+   "input": {
+    "policy": "care_classic",
+    "query": "expenses related to treatment of any illness within 30 days from first policy commencement date excluded"
+   }
+  }
+ ],
+ "results": [
+  {
+   "exact": false,
+   "insurer_pays": 100000.0,
+   "person_pays": 0.0,
+   "steps": [
+    {
+     "rule": "initial waiting period",
+     "before": 100000,
+     "after": 100000,
+     "status": "passed",
+     "why": "policy age 183 days >= 30 days: passed",
+     "clause": {
+      "chunk_id": "care_classic:wording:4.Excl03",
+      "page": 17,
+      "quote": "Expenses related to the treatment of any\nillness within 30 days from the first policy\ncommencement date shall be excluded\nexcept claims arising due to an accident,\nprovided the same are covered."
+     }
+    },
+    {
+     "rule": "room rent",
+     "before": 100000.0,
+     "after": 100000.0,
+     "status": "within limit",
+     "why": "eligible room is a Single Private A/C Room (CIS summary); the room taken ('single private ac') is at or below it",
+     "clause": {
+      "chunk_id": "care_classic:cis:all~11",
+      "page": 9,
+      "quote": "Single Private A/C Room (SI>=5Lac)"
+     }
+    },
+    {
+     "rule": "deductible",
+     "before": 100000.0,
+     "after": 100000.0,
+     "status": "not applicable",
+     "why": "no deductible (optional benefit; none supplied)",
+     "clause": null
+    },
+    {
+     "rule": "co-payment",
+     "before": 100000.0,
+     "after": 100000.0,
+     "status": "unresolved",
+     "why": "entry age not given",
+     "clause": null
+    },
+    {
+     "rule": "sum insured cap",
+     "before": 100000.0,
+     "after": 100000.0,
+     "status": "within limit",
+     "why": "within the Rs 1,000,000 sum insured left",
+     "clause": {
+      "chunk_id": "care_classic:wording:3~1",
+      "page": 6,
+      "quote": "shall not exceed the Sum Insured as mentioned in the policy schedule"
+     }
+    }
+   ],
+   "unresolved": [
+    "co-payment: needs entry_age (Care: 20% if eldest member was 61 or above at first policy)"
+   ],
+   "assumptions": [
+    "months are compared with days as 1 month = 30.4375 days",
+    "room-rent limit from the CIS summary (wording prevails): base plan; the optional Room Rent & ICU Modification benefit is not modelled",
+    "sum-insured cap uses the base sum insured passed in; restoration, bonus and top-up benefits are not modelled"
+   ],
+   "status": "ok",
+   "citations": [
+    {
+     "chunk_id": "care_classic:wording:4.Excl03",
+     "page": 17,
+     "quote": "Expenses related to the treatment of any\nillness within 30 days from the first policy\ncommencement date shall be excluded\nexcept claims arising due to an accident,\nprovided the same are covered."
+    },
+    {
+     "chunk_id": "care_classic:cis:all~11",
+     "page": 9,
+     "quote": "Single Private A/C Room (SI>=5Lac)"
+    },
+    {
+     "chunk_id": "care_classic:wording:3~1",
+     "page": 6,
+     "quote": "shall not exceed the Sum Insured as mentioned in the policy schedule"
+    }
+   ]
+  },
+  {
+   "exact": true,
+   "insurer_pays": 80000.0,
+   "person_pays": 20000.0,
+   "steps": [
+    {
+     "rule": "initial waiting period",
+     "before": 100000,
+     "after": 100000,
+     "status": "passed",
+     "why": "policy age 183 days >= 30 days: passed",
+     "clause": {
+      "chunk_id": "care_classic:wording:4.Excl03",
+      "page": 17,
+      "quote": "Expenses related to the treatment of any\nillness within 30 days from the first policy\ncommencement date shall be excluded\nexcept claims arising due to an accident,\nprovided the same are covered."
+     }
+    },
+    {
+     "rule": "room rent",
+     "before": 100000.0,
+     "after": 100000.0,
+     "status": "within limit",
+     "why": "eligible room is a Single Private A/C Room (CIS summary); the room taken ('single private ac') is at or below it",
+     "clause": {
+      "chunk_id": "care_classic:cis:all~11",
+      "page": 9,
+      "quote": "Single Private A/C Room (SI>=5Lac)"
+     }
+    },
+    {
+     "rule": "deductible",
+     "before": 100000.0,
+     "after": 100000.0,
+     "status": "not applicable",
+     "why": "no deductible (optional benefit; none supplied)",
+     "clause": null
+    },
+    {
+     "rule": "co-payment",
+     "before": 100000.0,
+     "after": 80000.0,
+     "status": "applied",
+     "why": "20% co-payment on the admissible amount (assessed after room rent and deductible, as in Care 6.1.6 / Reassure 7.4)",
+     "clause": {
+      "chunk_id": "care_classic:wording:3~2",
+      "page": 7,
+      "quote": "is 61 Years or above, such Insured Person or all Insured Person (in case of Floater) shall bear a Co-payment of 20% per Claim"
+     }
+    },
+    {
+     "rule": "sum insured cap",
+     "before": 80000.0,
+     "after": 80000.0,
+     "status": "within limit",
+     "why": "within the Rs 1,000,000 sum insured left",
+     "clause": {
+      "chunk_id": "care_classic:wording:3~1",
+      "page": 6,
+      "quote": "shall not exceed the Sum Insured as mentioned in the policy schedule"
+     }
+    }
+   ],
+   "unresolved": [],
+   "assumptions": [
+    "months are compared with days as 1 month = 30.4375 days",
+    "room-rent limit from the CIS summary (wording prevails): base plan; the optional Room Rent & ICU Modification benefit is not modelled",
+    "sum-insured cap uses the base sum insured passed in; restoration, bonus and top-up benefits are not modelled"
+   ],
+   "status": "ok",
+   "citations": [
+    {
+     "chunk_id": "care_classic:wording:4.Excl03",
+     "page": 17,
+     "quote": "Expenses related to the treatment of any\nillness within 30 days from the first policy\ncommencement date shall be excluded\nexcept claims arising due to an accident,\nprovided the same are covered."
+    },
+    {
+     "chunk_id": "care_classic:cis:all~11",
+     "page": 9,
+     "quote": "Single Private A/C Room (SI>=5Lac)"
+    },
+    {
+     "chunk_id": "care_classic:wording:3~2",
+     "page": 7,
+     "quote": "is 61 Years or above, such Insured Person or all Insured Person (in case of Floater) shall bear a Co-payment of 20% per Claim"
+    },
+    {
+     "chunk_id": "care_classic:wording:3~1",
+     "page": 6,
+     "quote": "shall not exceed the Sum Insured as mentioned in the policy schedule"
+    }
+   ]
+  },
+  {
+   "policy": "care_classic",
+   "query": "co-payment 20% per claim insured person aged 61 years or above",
+   "passages": [
+    {
+     "chunk_id": "care_classic:wording:3.2.3",
+     "page": 13,
+     "text": "If this Optional Benefit is opted then, the mandatory co-\npayment of 20% which is applicable to Insured Person\nwhose entry age is 61 Years or above shall be waived off."
+    },
+    {
+     "chunk_id": "care_classic:wording:3~2",
+     "page": 7,
+     "text": "3. The Co-payment proportion (if applicable) shall\nbe borne by the Insured Person on each Claim\nwhich will be applicable on Benefit namely In-\npatient Care, Day Care Treatment, Pre\nHospitalization Medical Expenses and Post\nHospitalization Medical Expenses, AYUSH\nTreatment, Domiciliary Hospitalization, Organ\nDonor Cover, Ambulance Cover, Assisted\nReproductive Treatment, Optional Benefit:\nAdditional Sum Insured for Accidental\nHospitalization, Optional Benefit: Air Ambulance\nCover and Optional Benefit: Maternity & New\nBorn Cover.\nI. At the time of issue of the first Policy with\nthe Company, if Age of Insured Person or\neldest Insured Person (in case of Floater) is\n61 Years or above, such Insured Person or\nall Insured Person (in case of Floater) shall\nbear a Co-payment of  20% per Claim (over\n& above any other co-payment, if any).\n4. Deductible Option (if opted) is applicable on the\nBenefits namely In-patient Care, Day Care\nTreatment, Pre Hospitalization Medical Expenses\nand Post Hospitalization Medical Expenses,\nAYUSH Treatment, Domiciliary Hospitalization,\nOrgan Donor Cover, Ambulance Cover, Assisted\nReproductive Treatment, Optional Benefit:\nAdditional Sum Insured for Accidental\nHospitalization, Optional Benefit: Air Ambulance\nCover and Optional Benefit: Maternity & New\nBorn Cover.\n5. Any Claim paid for Benefits namely In-patient\nCare, Day Care Treatment, Pre Hospitalization\nMedical Expenses and Post Hospitalization\nMedical Expenses, AYUSH Treatments,\nD o m i c i l i a r y  H o s p i t a l i z a t i o n ,\nOrgan Donor Cover, Ambulance Cover, Assisted\nReproductive Treatment, Compassionate Travel\nand Optional Benefit: Maternity & New Born\nCover shall reduce the Sum Insured for the Policy\nYear and only the balance shall be available for all\nthe future claims for that  Policy Y"
+    },
+    {
+     "chunk_id": "care_classic:wording:2.1.8",
+     "page": 3,
+     "text": "Co-payment is a cost-sharing requirement under a\nhealth insurance policy that provides that the\npolicyholder/ insured will bear a specified percentage of\nthe admissible claim amount. A co-payment does not\nreduce the sum insured."
+    },
+    {
+     "chunk_id": "care_classic:wording:3.2.1",
+     "page": 12,
+     "text": "If this Optional Benefit is opted, then Policyholder is entitled for a discount on the total premium (which includes premium of base Benefits, Optional Benefit Additional Sum Insured for Accidental Hospitalization and Optional Benefit 'Maternity & New Born Cover) payable as specified in the Policy Schedule, subject to following conditions: (i) If the Insured Person takes Medical Treatment in hospitals other than those listed in Annexure – III to the Policy Terms and Conditions, then the Policyholder/Insured Person shall bear a Co- Payment of 20% on each and every Claim arising in such regard, which will be in addition to any other co-payment (if any) applicable in the Policy. (ii) However, no such additional co-payment shall be applicable if treatment is availed in the hospitals listed in Annexure III to the Policy Terms and Conditions. NOTE: For an updated list of Hospitals mentioned under Annexure – III to the Policy Terms and Conditions, the Policyholder / Insured Person should refer to the Company ' s We b s i t e https://www.careinsurance.com/"
+    },
+    {
+     "chunk_id": "care_classic:wording:6.1.6",
+     "page": 26,
+     "text": "a. The Company shall scrutinize the Claim and\nsupportive documents, once received. In case of\nany deficiency, the Company may call for any\nadditional documents or information as required,\nbased on the circumstances of the Claim.\nb. All admissible Claims under this Policy shall be\nassessed by the Company in the following\nprogressive order:\n(i) If a room accommodation has been opted\nfor where the Room Rent or Room\nCategory is higher than the eligible limit as\napplicable for that Insured Person as\nspecified in the Policy Schedule, then, the\nAssociate Medical Expenses payable shall\nbe pro-rated as per the applicable limits in\naccordance with Clause 3.1.1(vii) (a).\n(ii) The Deductible (if applicable) shall be\napplied to the aggregate of all Claims that\nare either paid or payable under this Policy.\nThe Company's liability to make payment\nshall commence only once the aggregate\namount of all Claims payable or paid\nexceed the Deductible.\n(iii) Co-payment (if applicable) shall be\napplicable on the admissible claim amount\npayable by the Company.\n(iv) The balance amount, if any, subject to the\napplicability of sub-limits, Company's\nliability to make payment shall be limited\nto such extent as applicable and shall be the\nClaim payable\nc. The Claim amount assessed in Clause 6.1.6 (b)\nabove would be deducted from the following\namounts in the following progressive order:\n(i) Sum Insured;\n(ii) Additional Sum Insured for Accidental\nHospitalization (if applicable);\n(iii) No Claims Bonus(if applicable);\n(iv) Unlimited Automatic Recharge (if\napplicable).\nd. All claims incurred in India are dealt by the\nCompany directly."
+    }
+   ]
+  },
+  {
+   "policy": "care_classic",
+   "query": "expenses related to treatment of any illness within 30 days from first policy commencement date excluded",
+   "passages": [
+    {
+     "chunk_id": "care_classic:wording:4.Excl03",
+     "page": 17,
+     "text": "(iii) 30-day waiting period- Code- Excl03\na. Expenses related to the treatment of any\nillness within 30 days from the first policy\ncommencement date shall be excluded\nexcept claims arising due to an accident,\nprovided the same are covered.\nb. This exclusion shall not, however, apply if\nthe Insured Person has Continuous\nCoverage for more than twelve months.\nc. The referred waiting period is made\napplicable to the enhanced sum insured in\nthe event of granting higher sum insured\nsubsequently.\nNotes:\n(i) The Waiting Periods as defined above shall be\napplicable individually for each Insured Person\nand Claims shall be assessed accordingly.\n(ii) If Coverage for Optional Benefits (if applicable)\nare added afresh at the time of renewal of this\nPolicy, the Waiting Periods as defined above shall\nbe applicable afresh to the newly added Optional\nBenefits (if applicable), from the time of such\nrenewal.\nPermanent Exclusions:\nAny Claim in respect of any Insured Person for, arising\nout of or directly or indirectly due to any of the following\nshall not be admissible unless expressly stated to the\ncontrary elsewhere in the Policy Terms and conditions."
+    },
+    {
+     "chunk_id": "care_classic:wording:3.1.1~2",
+     "page": 8,
+     "text": "i. Provided that the Company shall not be\nliable to make payment for any Pre-\nhospitalization Medical Expenses that\nwere incurred before the Policy Start\nDate;\nii. Provided that the Medical Expenses so\nincurred are related to the same\nIllness/Injury for which the Company\nhas accepted the Insured Person's Claim\nunder Benefit 'Hospitalization\nExpenses'.\n2. Post Hospitalization Medical Expenses:\nThe Company will indemnify the Insured\nPerson for Medical Expenses incurred\ntowards Consultant fees, Diagnostic\ncharges, Medicines and drugs, only\nthrough Reimbursement Facility,\nmaximum up to the amount as specified in\nt h e  P o l i c y  S c h e d u l e ,  f o r  P o s t -\nhospitalization Medical Expenses, for a\nperiod of 90 days immediately after the\nInsured Person's date of discharge from the\nHospital, subject to the conditions\nspecified below:\ni. Provided that the Medical Expenses so\nincurred are related to the same\nIllness/Injury for which the Company\nhas accepted the Insured Person's Claim\nunder Benefit 'Hospitalization\nExpenses'.\nii. Claim documents to be submitted\nwithin 30 days after completion of 90\ndays from the date of discharge from\nHospital.\nNotes:\nIf the provisions of Clause 6.1.7 (Payment terms)\nis applicable to a Claim, then:\na) The date of admission to Hospital for the\npurpose of this Benefit shall be the date of\nthe first admission to the Hospital for the\nIllness deemed or Injury sustained to be\nAny One Illness; and\nb) The date of discharge from Hospital for the\npurpose of this Benefit shall be the last date\nof discharge from the Hospital in relation to\nthe Illness deemed or Injury sustained to be\nAny One Illness."
+    },
+    {
+     "chunk_id": "care_classic:wording:6.1.7~1",
+     "page": 27,
+     "text": "(a) This Policy covers only medical treatment taken\nentirely within India. All payments under this\nPolicy shall be made in Indian Rupees and within\nIndia.\n(b) The Company shall have no liability to make\npayment of a Claim under the Policy in respect of\nan Insured Person during the Policy Period, once\nthe Sum Insured for that Insured Person is\nexhausted.\n(c) The Company shall settle or reject any Claim\nwithin 15 days of intimation on receipt of all the\nnecessary documents / information as required for\nsettlement of such Claim and sought by the\nCompany. The Company shall provide the\nPolicyholder / Insured Person an offer of\nsettlement of Claim and upon acceptance of such\noffer by the Policyholder / Insured Person the\nCompany shall make payment within 7 days from\nthe date of receipt of such acceptance.\n(d) If the Policyholder / Insured Person suffers a\nrelapse within 45 days of the date of discharge\nfrom the Hospital for which a Claim has been\nmade, then such relapse shall be deemed to be part\nof the same Claim and all the limits for Any One\nIllness under this Policy shall be applied as if they\nwere under a single Claim.\n(e) The Claim shall be paid only for the Policy Year in\nwhich the Insured event which gives rise to a\nClaim under this Policy occurs.\n(f) The Premium for the policy will remain the same\nfor the policy period mentioned in the Policy\nSchedule.\n(g) The Policy covers Reasonable and Customary\nCharges incurred towards medical treatment\ntaken or any other expenses triggers under any\nBenefit during the Policy Period."
+    },
+    {
+     "chunk_id": "care_classic:wording:4.Excl01",
+     "page": 16,
+     "text": "(i) Pre-Existing Diseases: Code- Excl01\na. Expenses related to the treatment of a pre-\nexisting Disease (PED) and its direct\ncomplications shall be excluded until the\nexpiry of 36 months of continuous\ncoverage after the date of inception of the\nfirst policy with insurer.\nb. In case of enhancement of sum insured the\nexclusion shall apply afresh to the extent of\nsum insured increase.\nc. If the Insured Person is continuously\ncovered without any break as defined under\nthe portability norms of the extant IRDAI\n(Health Insurance) Regulations, then\nwaiting period for the same would be\nreduced to the extent of prior coverage.\nd. Coverage under the policy after the expiry\nof 36 months for any pre-existing disease is\nsubject to the same being declared at the\ntime of application and accepted by Insurer."
+    },
+    {
+     "chunk_id": "care_classic:wording:4.Excl02~1",
+     "page": 16,
+     "text": "(ii) Specific Waiting Period: Code- Excl02\na. Expenses related to the treatment of the\nlisted Conditions, surgeries/treatments\nshall be excluded until the expiry of 24\nmonths of continuous coverage, as may be\nthe case after the date of inception of the\nfirst policy with the Company. This\nexclusion shall not be applicable for claims\narising due to an accident.\nb. In case of enhancement of sum insured the\nexclusion shall apply afresh to the extent of\nsum insured increase.\nc. If any of the specified disease/procedure\nfalls under the waiting period specified for\npre-Existing diseases, then the longer of the\ntwo waiting periods shall apply.\nd. The waiting period for listed conditions\nshall apply even if contracted after the\npolicy or declared and accepted without a\nspecific exclusion.\ne. If the Insured Person is continuously\ncovered without any break as defined under\nthe applicable norms on portability\nstipulated by IRDAI, then waiting period\nfor the same would be reduced to the extent\nof prior coverage."
+    }
+   ]
+  }
+ ],
+ "steps": 6,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 0.1,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. When done, reply with the final answer as plain text (short, plain language).\n\n\nUnder Care Classic (Care Health) (care_classic): Other illness 6 months after the start, 3 nights (not pre-existing). Total sum insured Rs 10 lakh. How much would the insurer pay and how much would we pay? Use the bill in the profile.\n\nProfile known so far (from the form): {\"ages\": [62, 60], \"city\": \"Delhi\", \"sum_insured\": 1000000, \"bill_items\": [{\"name\": \"room and boarding\", \"amount\": 30000, \"category\": \"room_rent\"}, {\"name\": \"surgeon and doctors' fees\", \"amount\": 50000, \"category\": \"doctor_fees\"}, {\"name\": \"medicines and consumables\", \"amount\": 20000, \"category\": \"medicines\"}, {\"name\": \"investigations, OT and other\", \"amount\": 0, \"category\": \"other\"}], \"days_in_hospital\": 3, \"room_type\": \"single private ac\", \"claim_type\": \"illness\", \"policy_age_days\": 183}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "out_of_pocket",
+     "input": {
+      "policy": "care_classic",
+      "bill_items": [
+       {
+        "name": "room and boarding",
+        "amount": 30000,
+        "category": "room_rent"
+       },
+       {
+        "name": "surgeon and doctors' fees",
+        "amount": 50000,
+        "category": "doctor_fees"
+       },
+       {
+        "name": "medicines and consumables",
+        "amount": 20000,
+        "category": "medicines"
+       },
+       {
+        "name": "investigations, OT and other",
+        "amount": 0,
+        "category": "other"
+       }
+      ],
+      "days_in_hospital": 3,
+      "policy_age_days": 183,
+      "sum_insured": 1000000,
+      "room_type": "single private ac",
+      "claim_type": "illness"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "out_of_pocket",
+   "id": null,
+   "content": "{\"exact\": false, \"insurer_pays\": 100000.0, \"person_pays\": 0.0, \"steps\": [{\"rule\": \"initial waiting period\", \"before\": 100000, \"after\": 100000, \"status\": \"passed\", \"why\": \"policy age 183 days >= 30 days: passed\", \"clause\": {\"chunk_id\": \"care_classic:wording:4.Excl03\", \"page\": 17, \"quote\": \"Expenses related to the treatment of any\\nillness within 30 days from the first policy\\ncommencement date shall be excluded\\nexcept claims arising due to an accident,\\nprovided the same are covered.\"}}, {\"rule\": \"room rent\", \"before\": 100000.0, \"after\": 100000.0, \"status\": \"within limit\", \"why\": \"eligible room is a Single Private A/C Room (CIS summary); the room taken ('single private ac') is at or below it\", \"clause\": {\"chunk_id\": \"care_classic:cis:all~11\", \"page\": 9, \"quote\": \"Single Private A/C Room (SI>=5Lac)\"}}, {\"rule\": \"deductible\", \"before\": 100000.0, \"after\": 100000.0, \"status\": \"not applicable\", \"why\": \"no deductible (optional benefit; none supplied)\", \"clause\": null}, {\"rule\": \"co-payment\", \"before\": 100000.0, \"after\": 100000.0, \"status\": \"unresolved\", \"why\": \"entry age not given\", \"clause\": null}, {\"rule\": \"sum insured cap\", \"before\": 100000.0, \"after\": 100000.0, \"status\": \"within limit\", \"why\": \"within the Rs 1,000,000 sum insured left\", \"clause\": {\"chunk_id\": \"care_classic:wording:3~1\", \"page\": 6, \"quote\": \"shall not exceed the Sum Insured as mentioned in the policy schedule\"}}], \"unresolved\": [\"co-payment: needs entry_age (Care: 20% if eldest member was 61 or above at first policy)\"], \"assumptions\": [\"months are compared with days as 1 month = 30.4375 days\", \"room-rent limit from the CIS summary (wording prevails): base plan; the optional Room Rent & ICU Modification benefit is not modelled\", \"sum-insured cap uses the base sum insured passed in; restoration, bonus and top-up benefits are not modelled\"], \"status\": \"ok\", \"citations\": [{\"chunk_id\": \"care_classic:wording:4.Excl03\", \"page\": 17, \"quote\": \"Expenses related to the treatment of any\\nillness within 30 days from the first policy\\ncommencement date shall be excluded\\nexcept claims arising due to an accident,\\nprovided the same are covered.\"}, {\"chunk_id\": \"care_classic:cis:all~11\", \"page\": 9, \"quote\": \"Single Private A/C Room (SI>=5Lac)\"}, {\"chunk_id\": \"care_classic:wording:3~1\", \"page\": 6, \"quote\": \"shall not exceed the Sum Insured as mentioned in the policy schedule\"}]}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "out_of_pocket",
+     "input": {
+      "policy": "care_classic",
+      "bill_items": [
+       {
+        "name": "room and boarding",
+        "amount": 30000,
+        "category": "room_rent"
+       },
+       {
+        "name": "surgeon and doctors' fees",
+        "amount": 50000,
+        "category": "doctor_fees"
+       },
+       {
+        "name": "medicines and consumables",
+        "amount": 20000,
+        "category": "medicines"
+       },
+       {
+        "name": "investigations, OT and other",
+        "amount": 0,
+        "category": "other"
+       }
+      ],
+      "days_in_hospital": 3,
+      "policy_age_days": 183,
+      "sum_insured": 1000000,
+      "room_type": "single private ac",
+      "claim_type": "illness",
+      "entry_age": 62
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "out_of_pocket",
+   "id": null,
+   "content": "{\"exact\": true, \"insurer_pays\": 80000.0, \"person_pays\": 20000.0, \"steps\": [{\"rule\": \"initial waiting period\", \"before\": 100000, \"after\": 100000, \"status\": \"passed\", \"why\": \"policy age 183 days >= 30 days: passed\", \"clause\": {\"chunk_id\": \"care_classic:wording:4.Excl03\", \"page\": 17, \"quote\": \"Expenses related to the treatment of any\\nillness within 30 days from the first policy\\ncommencement date shall be excluded\\nexcept claims arising due to an accident,\\nprovided the same are covered.\"}}, {\"rule\": \"room rent\", \"before\": 100000.0, \"after\": 100000.0, \"status\": \"within limit\", \"why\": \"eligible room is a Single Private A/C Room (CIS summary); the room taken ('single private ac') is at or below it\", \"clause\": {\"chunk_id\": \"care_classic:cis:all~11\", \"page\": 9, \"quote\": \"Single Private A/C Room (SI>=5Lac)\"}}, {\"rule\": \"deductible\", \"before\": 100000.0, \"after\": 100000.0, \"status\": \"not applicable\", \"why\": \"no deductible (optional benefit; none supplied)\", \"clause\": null}, {\"rule\": \"co-payment\", \"before\": 100000.0, \"after\": 80000.0, \"status\": \"applied\", \"why\": \"20% co-payment on the admissible amount (assessed after room rent and deductible, as in Care 6.1.6 / Reassure 7.4)\", \"clause\": {\"chunk_id\": \"care_classic:wording:3~2\", \"page\": 7, \"quote\": \"is 61 Years or above, such Insured Person or all Insured Person (in case of Floater) shall bear a Co-payment of 20% per Claim\"}}, {\"rule\": \"sum insured cap\", \"before\": 80000.0, \"after\": 80000.0, \"status\": \"within limit\", \"why\": \"within the Rs 1,000,000 sum insured left\", \"clause\": {\"chunk_id\": \"care_classic:wording:3~1\", \"page\": 6, \"quote\": \"shall not exceed the Sum Insured as mentioned in the policy schedule\"}}], \"unresolved\": [], \"assumptions\": [\"months are compared with days as 1 month = 30.4375 days\", \"room-rent limit from the CIS summary (wording prevails): base plan; the optional Room Rent & ICU Modification benefit is not modelled\", \"sum-insured cap uses the base sum insured passed in; restoration, bonus and top-up benefits are not modelled\"], \"status\": \"ok\", \"citations\": [{\"chunk_id\": \"care_classic:wording:4.Excl03\", \"page\": 17, \"quote\": \"Expenses related to the treatment of any\\nillness within 30 days from the first policy\\ncommencement date shall be excluded\\nexcept claims arising due to an accident,\\nprovided the same are covered.\"}, {\"chunk_id\": \"care_classic:cis:all~11\", \"page\": 9, \"quote\": \"Single Private A/C Room (SI>=5Lac)\"}, {\"chunk_id\": \"care_classic:wording:3~2\", \"page\": 7, \"quote\": \"is 61 Years or above, such Insured Person or all Insured Person (in case of Floater) shall bear a Co-payment of 20% per Claim\"}, {\"chunk_id\": \"care_classic:wording:3~1\", \"page\": 6, \"quote\": \"shall not exceed the Sum Insured as mentioned in the policy schedule\"}]}"
+  },
+  {
+   "role": "assistant",
+   "content": "From the cost engine (care_classic), on a Rs 100000 admissible bill, the insurer would pay Rs 80000.0 and you would pay Rs 20000.0.\n\nHow it works out:\n- Initial waiting period: passed. The policy is 183 days old, and the 30-day exclusion for illness no longer applies [care_classic:wording:4.Excl03].\n- Room rent: within limit. The eligible room is a Single Private A/C Room (CIS summary; wording prevails), and that is the room taken [care_classic:cis:all~11].\n- Deductible: none applies.\n- Co-payment: 20% applies, which is the Rs 20000.0 you pay. Care Classic charges this when the eldest insured is 61 or above, and I used the eldest age of 62 from your profile [care_classic:wording:3~2].\n- Sum insured cap: Rs 80000.0 is well within the Rs 1,000,000 sum insured [care_classic:wording:3~1].\n\nThe engine does not model the optional Room Rent & ICU Modification benefit, restoration, bonus or top-up benefits. This is decision support on public documents, not insurance advice."
+  },
+  {
+   "role": "user",
+   "content": "The Verifier rejected your answer:\n(a) cited chunk care_classic:wording:4.Excl03 is not among the retrieved passages\n(a) cited chunk care_classic:cis:all~11 is not among the retrieved passages\n(a) cited chunk care_classic:wording:3~2 is not among the retrieved passages\n(a) cited chunk care_classic:wording:3~1 is not among the retrieved passages\nRewrite the answer using only figures and citations from the tool results."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "policy": "care_classic",
+      "query": "co-payment 20% per claim insured person aged 61 years or above"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "search_policy",
+   "id": null,
+   "content": "{\"policy\": \"care_classic\", \"query\": \"co-payment 20% per claim insured person aged 61 years or above\", \"passages\": [{\"chunk_id\": \"care_classic:wording:3.2.3\", \"page\": 13, \"text\": \"If this Optional Benefit is opted then, the mandatory co-\\npayment of 20% which is applicable to Insured Person\\nwhose entry age is 61 Years or above shall be waived off.\"}, {\"chunk_id\": \"care_classic:wording:3~2\", \"page\": 7, \"text\": \"3. The Co-payment proportion (if applicable) shall\\nbe borne by the Insured Person on each Claim\\nwhich will be applicable on Benefit namely In-\\npatient Care, Day Care Treatment, Pre\\nHospitalization Medical Expenses and Post\\nHospitalization Medical Expenses, AYUSH\\nTreatment, Domiciliary Hospitalization, Organ\\nDonor Cover, Ambulance Cover, Assisted\\nReproductive Treatment, Optional Benefit:\\nAdditional Sum Insured for Accidental\\nHospitalization, Optional Benefit: Air Ambulance\\nCover and Optional Benefit: Maternity & New\\nBorn Cover.\\nI. At the time of issue of the first Policy with\\nthe Company, if Age of Insured Person or\\neldest Insured Person (in case of Floater) is\\n61 Years or above, such Insured Person or\\nall Insured Person (in case of Floater) shall\\nbear a Co-payment of  20% per Claim (over\\n& above any other co-payment, if any).\\n4. Deductible Option (if opted) is applicable on the\\nBenefits namely In-patient Care, Day Care\\nTreatment, Pre Hospitalization Medical Expenses\\nand Post Hospitalization Medical Expenses,\\nAYUSH Treatment, Domiciliary Hospitalization,\\nOrgan Donor Cover, Ambulance Cover, Assisted\\nReproductive Treatment, Optional Benefit:\\nAdditional Sum Insured for Accidental\\nHospitalization, Optional Benefit: Air Ambulance\\nCover and Optional Benefit: Maternity & New\\nBorn Cover.\\n5. Any Claim paid for Benefits namely In-patient\\nCare, Day Care Treatment, Pre Hospitalization\\nMedical Expenses and Post Hospitalization\\nMedical Expenses, AYUSH Treatments,\\nD o m i c i l i a r y  H o s p i t a l i z a t i o n ,\\nOrgan Donor Cover, Ambulance Cover, Assisted\\nReproductive Treatment, Compassionate Travel\\nand Optional Benefit: Maternity & New Born\\nCover shall reduce the Sum Insured for the Policy\\nYear and only the balance shall be available for all\\nthe future claims for that  Policy Y\"}, {\"chunk_id\": \"care_classic:wording:2.1.8\", \"page\": 3, \"text\": \"Co-payment is a cost-sharing requirement under a\\nhealth insurance policy that provides that the\\npolicyholder/ insured will bear a specified percentage of\\nthe admissible claim amount. A co-payment does not\\nreduce the sum insured.\"}, {\"chunk_id\": \"care_classic:wording:3.2.1\", \"page\": 12, \"text\": \"If this Optional Benefit is opted, then Policyholder is entitled for a discount on the total premium (which includes premium of base Benefits, Optional Benefit Additional Sum Insured for Accidental Hospitalization and Optional Benefit 'Maternity & New Born Cover) payable as specified in the Policy Schedule, subject to following conditions: (i) If the Insured Person takes Medical Treatment in hospitals other than those listed in Annexure – III to the Policy Terms and Conditions, then the Policyholder/Insured Person shall bear a Co- Payment of 20% on each and every Claim arising in such regard, which will be in addition to any other co-payment (if any) applicable in the Policy. (ii) However, no such additional co-payment shall be applicable if treatment is availed in the hospitals listed in Annexure III to the Policy Terms and Conditions. NOTE: For an updated list of Hospitals mentioned under Annexure – III to the Policy Terms and Conditions, the Policyholder / Insured Person should refer to the Company ' s We b s i t e https://www.careinsurance.com/\"}, {\"chunk_id\": \"care_classic:wording:6.1.6\", \"page\": 26, \"text\": \"a. The Company shall scrutinize the Claim and\\nsupportive documents, once received. In case of\\nany deficiency, the Company may call for any\\nadditional documents or information as required,\\nbased on the circumstances of the Claim.\\nb. All admissible Claims under this Policy shall be\\nassessed by the Company in the following\\nprogressive order:\\n(i) If a room accommodation has been opted\\nfor where the Room Rent or Room\\nCategory is higher than the eligible limit as\\napplicable for that Insured Person as\\nspecified in the Policy Schedule, then, the\\nAssociate Medical Expenses payable shall\\nbe pro-rated as per the applicable limits in\\naccordance with Clause 3.1.1(vii) (a).\\n(ii) The Deductible (if applicable) shall be\\napplied to the aggregate of all Claims that\\nare either paid or payable under this Policy.\\nThe Company's liability to make payment\\nshall commence only once the aggregate\\namount of all Claims payable or paid\\nexceed the Deductible.\\n(iii) Co-payment (if applicable) shall be\\napplicable on the admissible claim amount\\npayable by the Company.\\n(iv) The balance amount, if any, subject to the\\napplicability of sub-limits, Company's\\nliability to make payment shall be limited\\nto such extent as applicable and shall be the\\nClaim payable\\nc. The Claim amount assessed in Clause 6.1.6 (b)\\nabove would be deducted from the following\\namounts in the following progressive order:\\n(i) Sum Insured;\\n(ii) Additional Sum Insured for Accidental\\nHospitalization (if applicable);\\n(iii) No Claims Bonus(if applicable);\\n(iv) Unlimited Automatic Recharge (if\\napplicable).\\nd. All claims incurred in India are dealt by the\\nCompany directly.\"}]}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "policy": "care_classic",
+      "query": "expenses related to treatment of any illness within 30 days from first policy commencement date excluded"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "search_policy",
+   "id": null,
+   "content": "{\"policy\": \"care_classic\", \"query\": \"expenses related to treatment of any illness within 30 days from first policy commencement date excluded\", \"passages\": [{\"chunk_id\": \"care_classic:wording:4.Excl03\", \"page\": 17, \"text\": \"(iii) 30-day waiting period- Code- Excl03\\na. Expenses related to the treatment of any\\nillness within 30 days from the first policy\\ncommencement date shall be excluded\\nexcept claims arising due to an accident,\\nprovided the same are covered.\\nb. This exclusion shall not, however, apply if\\nthe Insured Person has Continuous\\nCoverage for more than twelve months.\\nc. The referred waiting period is made\\napplicable to the enhanced sum insured in\\nthe event of granting higher sum insured\\nsubsequently.\\nNotes:\\n(i) The Waiting Periods as defined above shall be\\napplicable individually for each Insured Person\\nand Claims shall be assessed accordingly.\\n(ii) If Coverage for Optional Benefits (if applicable)\\nare added afresh at the time of renewal of this\\nPolicy, the Waiting Periods as defined above shall\\nbe applicable afresh to the newly added Optional\\nBenefits (if applicable), from the time of such\\nrenewal.\\nPermanent Exclusions:\\nAny Claim in respect of any Insured Person for, arising\\nout of or directly or indirectly due to any of the following\\nshall not be admissible unless expressly stated to the\\ncontrary elsewhere in the Policy Terms and conditions.\"}, {\"chunk_id\": \"care_classic:wording:3.1.1~2\", \"page\": 8, \"text\": \"i. Provided that the Company shall not be\\nliable to make payment for any Pre-\\nhospitalization Medical Expenses that\\nwere incurred before the Policy Start\\nDate;\\nii. Provided that the Medical Expenses so\\nincurred are related to the same\\nIllness/Injury for which the Company\\nhas accepted the Insured Person's Claim\\nunder Benefit 'Hospitalization\\nExpenses'.\\n2. Post Hospitalization Medical Expenses:\\nThe Company will indemnify the Insured\\nPerson for Medical Expenses incurred\\ntowards Consultant fees, Diagnostic\\ncharges, Medicines and drugs, only\\nthrough Reimbursement Facility,\\nmaximum up to the amount as specified in\\nt h e  P o l i c y  S c h e d u l e ,  f o r  P o s t -\\nhospitalization Medical Expenses, for a\\nperiod of 90 days immediately after the\\nInsured Person's date of discharge from the\\nHospital, subject to the conditions\\nspecified below:\\ni. Provided that the Medical Expenses so\\nincurred are related to the same\\nIllness/Injury for which the Company\\nhas accepted the Insured Person's Claim\\nunder Benefit 'Hospitalization\\nExpenses'.\\nii. Claim documents to be submitted\\nwithin 30 days after completion of 90\\ndays from the date of discharge from\\nHospital.\\nNotes:\\nIf the provisions of Clause 6.1.7 (Payment terms)\\nis applicable to a Claim, then:\\na) The date of admission to Hospital for the\\npurpose of this Benefit shall be the date of\\nthe first admission to the Hospital for the\\nIllness deemed or Injury sustained to be\\nAny One Illness; and\\nb) The date of discharge from Hospital for the\\npurpose of this Benefit shall be the last date\\nof discharge from the Hospital in relation to\\nthe Illness deemed or Injury sustained to be\\nAny One Illness.\"}, {\"chunk_id\": \"care_classic:wording:6.1.7~1\", \"page\": 27, \"text\": \"(a) This Policy covers only medical treatment taken\\nentirely within India. All payments under this\\nPolicy shall be made in Indian Rupees and within\\nIndia.\\n(b) The Company shall have no liability to make\\npayment of a Claim under the Policy in respect of\\nan Insured Person during the Policy Period, once\\nthe Sum Insured for that Insured Person is\\nexhausted.\\n(c) The Company shall settle or reject any Claim\\nwithin 15 days of intimation on receipt of all the\\nnecessary documents / information as required for\\nsettlement of such Claim and sought by the\\nCompany. The Company shall provide the\\nPolicyholder / Insured Person an offer of\\nsettlement of Claim and upon acceptance of such\\noffer by the Policyholder / Insured Person the\\nCompany shall make payment within 7 days from\\nthe date of receipt of such acceptance.\\n(d) If the Policyholder / Insured Person suffers a\\nrelapse within 45 days of the date of discharge\\nfrom the Hospital for which a Claim has been\\nmade, then such relapse shall be deemed to be part\\nof the same Claim and all the limits for Any One\\nIllness under this Policy shall be applied as if they\\nwere under a single Claim.\\n(e) The Claim shall be paid only for the Policy Year in\\nwhich the Insured event which gives rise to a\\nClaim under this Policy occurs.\\n(f) The Premium for the policy will remain the same\\nfor the policy period mentioned in the Policy\\nSchedule.\\n(g) The Policy covers Reasonable and Customary\\nCharges incurred towards medical treatment\\ntaken or any other expenses triggers under any\\nBenefit during the Policy Period.\"}, {\"chunk_id\": \"care_classic:wording:4.Excl01\", \"page\": 16, \"text\": \"(i) Pre-Existing Diseases: Code- Excl01\\na. Expenses related to the treatment of a pre-\\nexisting Disease (PED) and its direct\\ncomplications shall be excluded until the\\nexpiry of 36 months of continuous\\ncoverage after the date of inception of the\\nfirst policy with insurer.\\nb. In case of enhancement of sum insured the\\nexclusion shall apply afresh to the extent of\\nsum insured increase.\\nc. If the Insured Person is continuously\\ncovered without any break as defined under\\nthe portability norms of the extant IRDAI\\n(Health Insurance) Regulations, then\\nwaiting period for the same would be\\nreduced to the extent of prior coverage.\\nd. Coverage under the policy after the expiry\\nof 36 months for any pre-existing disease is\\nsubject to the same being declared at the\\ntime of application and accepted by Insurer.\"}, {\"chunk_id\": \"care_classic:wording:4.Excl02~1\", \"page\": 16, \"text\": \"(ii) Specific Waiting Period: Code- Excl02\\na. Expenses related to the treatment of the\\nlisted Conditions, surgeries/treatments\\nshall be excluded until the expiry of 24\\nmonths of continuous coverage, as may be\\nthe case after the date of inception of the\\nfirst policy with the Company. This\\nexclusion shall not be applicable for claims\\narising due to an accident.\\nb. In case of enhancement of sum insured the\\nexclusion shall apply afresh to the extent of\\nsum insured increase.\\nc. If any of the specified disease/procedure\\nfalls under the waiting period specified for\\npre-Existing diseases, then the longer of the\\ntwo waiting periods shall apply.\\nd. The waiting period for listed conditions\\nshall apply even if contracted after the\\npolicy or declared and accepted without a\\nspecific exclusion.\\ne. If the Insured Person is continuously\\ncovered without any break as defined under\\nthe applicable norms on portability\\nstipulated by IRDAI, then waiting period\\nfor the same would be reduced to the extent\\nof prior coverage.\"}]}"
+  }
+ ]
+}

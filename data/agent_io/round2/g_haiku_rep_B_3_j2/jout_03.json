@@ -1,0 +1,62 @@
+{
+ "J03-01": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system gives both expected facts: cover after 36 months needs the condition declared and accepted, and a sum insured increase restarts the exclusion for the increase. It also cites sections 3.ii.1, 3.ii.2, 4.1 and 4.11, whose content is not in the neighbourhood or the (empty) retrieved list."
+ },
+ "J03-02": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system reaches the expected conclusion: the 24-month reduced wait is met at 26 months and cover is limited to the sum insured chosen at the start. The 30-day claim-filing rule and the declared-and-accepted requirement (clause 4.1(i)) are not in the neighbourhood or retrieved passages."
+ },
+ "J03-03": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system states the halving example and that accumulated Booster+ continues and is capped at 10 times the base sum insured, matching the expected answer. Its claim that enhancements are subject to underwriting with waiting periods applying afresh (section 6.2.3) is not in the neighbourhood or retrieved passages."
+ },
+ "J03-04": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system gives the expected position: renewal cannot be denied for prior claims except fraud, non-disclosure or misrepresentation, and no claims-based loading applies. Its additional claims about family floater age, section 8.10 loadings and IRDAI-approved rate revisions are not in the neighbourhood or retrieved passages."
+ },
+ "J03-05": {
+  "verdict": "wrong",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The expected answer is that the documents do not state the deadline, and the system correctly notes no specific day-count is given. However, it then asserts notice windows (48 hours, 24 hours), a 15-day document deadline and self-attested copy rules, none of which are in the neighbourhood or retrieved passages, so it is not a clean abstention."
+ },
+ "J03-06": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The expected answer is that no processing fee is stated, and the system says so without inventing a figure. Its procedural details (72-hour, 15-day, 48-hour and form requirements) all appear in the neighbourhood."
+ },
+ "J03-07": {
+  "verdict": "wrong",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The expected answer is that no rupee maximum is stated, and the system correctly says no separate vitamin limit appears. It then adds unsupported claims about inpatient cover scope (2.B1), a total-liability cap tied to the Preamble and deductible rules (3.ii.2), none of which are in the neighbourhood or retrieved passages, so it is not a clean abstention."
+ },
+ "J03-08": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system gives the 7-day written notice and the refund rules for terms up to and over one year, matching the expected answer and the neighbourhood. Its notice address and fax details (section 8.26) and the 30-day free-look option (section 8.1) are not in the neighbourhood or retrieved passages."
+ },
+ "J03-09": {
+  "verdict": "wrong",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The expected answer is that no rupee maximum is stated, and the system correctly says no fixed cap is given and cites the excluded-provider stabilization exception accurately. It also asserts that total liability is capped at the Sum Insured (section 3~1) and that sub-limits apply, which are not in the neighbourhood or retrieved passages, so it is not a clean abstention."
+ },
+ "J03-10": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system gives the expected 24-month wait for hernia, the day-1 accident exception, and the sum insured, prior-coverage and contracted-later points, all in the neighbourhood. It omits the 30-day cancer exception, but that exception does not apply to hernia, so the omission is not material to this question."
+ }
+}

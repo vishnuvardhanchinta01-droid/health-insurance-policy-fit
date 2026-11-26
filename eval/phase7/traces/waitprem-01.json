@@ -1,0 +1,149 @@
+{
+ "task_id": "waitprem-01",
+ "question": "For Niva Bupa ReAssure (niva_reassure): how long is the pre-existing disease waiting period, and what is our 1-year premium?",
+ "profile": {
+  "ages": [
+   31,
+   29
+  ],
+  "city": "Hyderabad",
+  "sum_insured": 1000000
+ },
+ "final": "**Pre-existing disease waiting period (Niva Bupa ReAssure):** 36 months of continuous coverage after the inception of the first policy [niva_reassure:wording:6.Excl01]. It can be reduced by prior coverage under portability norms, and it applies afresh to any enhanced Sum Insured.\n\n**1-year premium:** Rs 18,486, from the cost engine for niva_reassure. This is the base plan for two adults (ages 31 and 29) with a Sum Insured of Rs 10,00,000, family floater, 1-year term.\n- The engine treats Hyderabad as zone2, per the policy wording.\n- It priced the floater on the eldest member's age (31).\n- GST is Rs 0 under the engine's project config for individual/floater policies on or after 2025-09-22, so the total is Rs 18,486.\n- This is the base plan rate-chart premium only. Riders and optional benefits are not priced.\n\nThis is decision support from public documents, not insurance advice.",
+ "tool_calls": [
+  {
+   "name": "get_params",
+   "input": {
+    "policy": "niva_reassure",
+    "field": "pre_existing_waiting_months"
+   }
+  },
+  {
+   "name": "premium",
+   "input": {
+    "policy": "niva_reassure",
+    "ages": [
+     31,
+     29
+    ],
+    "sum_insured": 1000000,
+    "city": "Hyderabad",
+    "term_years": 1
+   }
+  }
+ ],
+ "results": [
+  {
+   "policy": "niva_reassure",
+   "field": "pre_existing_waiting_months",
+   "entries": [
+    {
+     "value": "36 months",
+     "applies_to": "all; continuous coverage after inception of first Policy; reduced by prior coverage under portability norms; applies afresh to enhanced Sum Insured",
+     "status": "conditional",
+     "chunk_id": "niva_reassure:wording:6.Excl01",
+     "page": 22,
+     "quote": "shall be excluded until the expiry of\n36 mo\nnths of continuous coverage after the date of inception of the first Policy .",
+     "source": "wording"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "status": "ok",
+   "policy_id": "niva_reassure",
+   "premium": 18486,
+   "steps": [
+    "floater age basis: eldest member = 31 (niva_reassure:wording:8.16 p35: \"The reference of age for calculating the premium for Family Floater Policies shall be the ...\")",
+    "rate chart p9: variant=base zone=zone2 family=2A age_band=18-35 sum_insured=1000000 -> Rs 18,486",
+    "GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0"
+   ],
+   "citations": [
+    {
+     "doc": "rate_chart",
+     "file": "data/raw/niva_reassure/rate_chart.pdf",
+     "page": 9,
+     "cell": "variant=base zone=zone2 family=2A age_band=18-35 sum_insured=1000000",
+     "value": 18486
+    }
+   ],
+   "assumptions": [
+    "Hyderabad is named in zone2 (wording p36)"
+   ],
+   "notes": [
+    "Base plan only, rate-chart premium. Riders and optional benefits are not priced."
+   ],
+   "inputs": {
+    "ages": [
+     31,
+     29
+    ],
+    "sum_insured": 1000000,
+    "city": "Hyderabad",
+    "zone": "zone2",
+    "term_years": 1,
+    "variant": null
+   },
+   "gst": 0,
+   "total_with_gst": 18486
+  }
+ ],
+ "steps": 3,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 0.0,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. When done, reply with the final answer as plain text (short, plain language).\n\n\nFor Niva Bupa ReAssure (niva_reassure): how long is the pre-existing disease waiting period, and what is our 1-year premium?\n\nProfile known so far (from the form): {\"ages\": [31, 29], \"city\": \"Hyderabad\", \"sum_insured\": 1000000}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "get_params",
+     "input": {
+      "policy": "niva_reassure",
+      "field": "pre_existing_waiting_months"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "get_params",
+   "id": null,
+   "content": "{\"policy\": \"niva_reassure\", \"field\": \"pre_existing_waiting_months\", \"entries\": [{\"value\": \"36 months\", \"applies_to\": \"all; continuous coverage after inception of first Policy; reduced by prior coverage under portability norms; applies afresh to enhanced Sum Insured\", \"status\": \"conditional\", \"chunk_id\": \"niva_reassure:wording:6.Excl01\", \"page\": 22, \"quote\": \"shall be excluded until the expiry of\\n36 mo\\nnths of continuous coverage after the date of inception of the first Policy .\", \"source\": \"wording\"}], \"note\": \"\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "premium",
+     "input": {
+      "policy": "niva_reassure",
+      "ages": [
+       31,
+       29
+      ],
+      "sum_insured": 1000000,
+      "city": "Hyderabad",
+      "term_years": 1
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "premium",
+   "id": null,
+   "content": "{\"status\": \"ok\", \"policy_id\": \"niva_reassure\", \"premium\": 18486, \"steps\": [\"floater age basis: eldest member = 31 (niva_reassure:wording:8.16 p35: \\\"The reference of age for calculating the premium for Family Floater Policies shall be the ...\\\")\", \"rate chart p9: variant=base zone=zone2 family=2A age_band=18-35 sum_insured=1000000 -> Rs 18,486\", \"GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0\"], \"citations\": [{\"doc\": \"rate_chart\", \"file\": \"data/raw/niva_reassure/rate_chart.pdf\", \"page\": 9, \"cell\": \"variant=base zone=zone2 family=2A age_band=18-35 sum_insured=1000000\", \"value\": 18486}], \"assumptions\": [\"Hyderabad is named in zone2 (wording p36)\"], \"notes\": [\"Base plan only, rate-chart premium. Riders and optional benefits are not priced.\"], \"inputs\": {\"ages\": [31, 29], \"sum_insured\": 1000000, \"city\": \"Hyderabad\", \"zone\": \"zone2\", \"term_years\": 1, \"variant\": null}, \"gst\": 0, \"total_with_gst\": 18486}"
+  }
+ ]
+}

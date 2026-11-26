@@ -1,0 +1,49 @@
+{
+ "J01-01": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Settlement within 15 days of last necessary document, or 30/45 days if investigated",
+   "Interest at 2% above bank rate on delayed payment",
+   "AYUSH expenses assessed only under benefit B7 and only if incurred in India",
+   "Payments only in Indian Rupees within India",
+   "Rejection letter sent when cashless is rejected",
+   "Pre-authorization does not guarantee all costs are covered",
+   "Original bills stay with the Network Hospital when cashless is approved"
+  ],
+  "reason": "The system answer covers the expected coverage of claim notification, cashless service, supporting documents and payment terms, and every claim it makes appears in the retrieved passages. Its remaining points are retrieved-only details that do not conflict with the neighbourhood."
+ },
+ "J01-02": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Cashless discharge authorisation processed within three hours of final documents",
+   "Insurer bears extra hospital charges if the delay is on its side",
+   "Cashless Everywhere offered at non-network hospitals via the website process",
+   "Documents list: discharge summary, final bill, lab reports, MLC/FIR, KYC, cancelled cheque"
+  ],
+  "reason": "The 15-day settlement window (from submission of all necessary documents) and 2% above bank rate interest are both stated accurately, matching the neighbourhood. The extra cashless and document details are in the retrieved passages and do not contradict the neighbourhood."
+ },
+ "J01-03": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Fraud defence: no repudiation if the insured proves the misstatement was true to their best knowledge without deliberate intent",
+   "Fraud defence does not apply where the fact was already within the insurer's knowledge",
+   "Company may cancel, refuse premium refund and pursue legal action to recover benefits for withheld information",
+   "Loading, exclusions and rejection listed as non-standard decisions",
+   "Renewal not denied except on established fraud, non-disclosure or misrepresentation",
+   "Company cancels only for fraud or non-disclosure"
+  ],
+  "reason": "The system states the void-and-forfeit consequence and the definition of material facts exactly as the neighbourhood does. Its 'no time limit' remark is scoped to the retrieved passages, though it omits the 60-month moratorium in 6.1.10 of the neighbourhood, which is not a contradiction."
+ },
+ "J01-04": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Partner Network defined as hospitals, diagnostic centres, clinics, doctors and health care workers empanelled by the insurer and/or a consolidated organisation",
+   "Co-payment does not apply to e-consultation"
+  ],
+  "reason": "The expected answer is that the provider is not stated, and the system says the policy text names no provider or company for e-consultation. It does not invent a partner name and only adds the retrieved general definition of Partner Network."
+ }
+}

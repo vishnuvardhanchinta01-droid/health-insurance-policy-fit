@@ -1,0 +1,42 @@
+{
+ "tata_medicare_plus": {
+  "agree": 10,
+  "compared": 10,
+  "sampled": 12,
+  "missing_blind_output": [
+   "ayush",
+   "domiciliary"
+  ]
+ },
+ "care_classic": {
+  "agree": 11,
+  "compared": 12,
+  "sampled": 12,
+  "missing_blind_output": []
+ },
+ "niva_reassure": {
+  "agree": 4,
+  "compared": 4,
+  "sampled": 12,
+  "missing_blind_output": [
+   "room_rent_limit",
+   "grace_period_days",
+   "renewal_max_age",
+   "cashless",
+   "restoration",
+   "free_look_days",
+   "claim_intimation_deadlines",
+   "icu_limit"
+  ]
+ },
+ "niva_aspire": {
+  "agree": 4,
+  "compared": 9,
+  "sampled": 12,
+  "missing_blind_output": [
+   "no_claim_bonus",
+   "co_payment",
+   "deductible"
+  ]
+ }
+}

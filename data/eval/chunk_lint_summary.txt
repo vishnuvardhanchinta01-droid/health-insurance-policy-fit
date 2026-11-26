@@ -1,0 +1,14 @@
+flag                    tata_medicare_    care_classic   niva_reassure     niva_aspire     all
+starts_mid_sentence                  5               7               4               5      21
+starts_list_marker                  37              52              24              15     128
+ends_mid_sentence                    1               1               5               2       9
+too_short                            5               6              16              11      38
+too_long                             0               0               0               0       0
+tail_of_item                         0               1               2               1       4
+garble                               6              37               1               0      44
+ocr_dropout                         12               8              15               7      42
+near_dup                             0               0               4               0       4
+tokens_gt_256                       15              48              29              21     113
+tokens_gt_512                        0               0               0               0       0
+any flag (not tokens)               53              85              56              37     231
+chunks                             126             197             193             149     665

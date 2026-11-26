@@ -1,0 +1,123 @@
+{
+ "task_id": "ns-01",
+ "question": "What is the maximum rupee amount Tata AIG MediCare Plus pays for vitamin injections that the doctor prescribes during my hospital stay?",
+ "profile": {},
+ "final": "Not stated in the provided policy text: I found no rupee maximum for prescribed vitamin injections under Tata AIG MediCare Plus.\n\nWhat I searched: the policy wording for vitamins, tonics and injections prescribed during hospitalisation, and the policy's sub-limits.\n\nWhat the policy does say:\n- Vitamins, minerals and dietary supplements that can be bought without a prescription are excluded, unless a medical practitioner prescribes them as part of a hospitalisation or day care claim [tata_medicare_plus:wording:3.Excl14]. So vitamin injections your doctor prescribes during your stay are not excluded on this ground.\n- The only sub-limit the tool returned is for the Preventive Health Check-up, which is unrelated to vitamin injections [tata_medicare_plus:wording:2.B9].\n\nI found no separate cap for vitamins. I can't say how they are paid beyond this: they would presumably fall under the overall hospitalisation claim and its limits, but that is my inference, not a clause I found. Check the policy schedule or ask the insurer to confirm.",
+ "tool_calls": [
+  {
+   "name": "search_policy",
+   "input": {
+    "policy": "tata_medicare_plus",
+    "query": "vitamins and tonics injections prescribed during hospitalisation limit"
+   }
+  },
+  {
+   "name": "get_params",
+   "input": {
+    "policy": "tata_medicare_plus",
+    "field": "sub_limits"
+   }
+  }
+ ],
+ "results": [
+  {
+   "policy": "tata_medicare_plus",
+   "query": "vitamins and tonics injections prescribed during hospitalisation limit",
+   "passages": [
+    {
+     "chunk_id": "tata_medicare_plus:wording:3.Excl14",
+     "page": 12,
+     "text": "viii. Dietary supplements and substances that can be purchased without prescription, including but not limited to Vitamins, minerals and organic substances unless prescribed by a medical practitioner as part of hospitalization claim or day care procedure. (Code- Excl14):"
+    },
+    {
+     "chunk_id": "tata_medicare_plus:wording:3.ii.1",
+     "page": 13,
+     "text": "i. Alcoholic pancreatitis;\nii. Congenital External Diseases,\ndefects or anomalies;\niii, Stem cell therapy; however\nhematopoietic stem cells for\nbone marrow transplant for\nhaematological conditions will\nbe covered under benefit B1\nor B4 of this policy;\niv. Growth hormone therapy;\nv. Sleep-apnoea;\nvi. Admissionprimarily for\nadministration of Intra-articular\nor intra-lesional injections or\nIntravenous immunoglobulin\ninfusion or supplementary\nmedications like Zolendronic\nAcid;\nvii. Venereal disease, sexually\ntransmitted disease or illness;\nviii. All preventive care, vaccination\nincluding inoculation and\nimmunisations;\nix. Dental treatment or surgery\nof any kind unless as a result\nof Accidental Bodily Injury to\nnatural teeth and also requiring\nhospitalization & any dental\ntreatment other than specified\nin Inpatient Treatment - Dental’;\nx. Any existing disease specifically\nmentioned as Permanent\nexclusionin the Policy Schedule."
+    },
+    {
+     "chunk_id": "tata_medicare_plus:wording:2.B10",
+     "page": 8,
+     "text": "We will pay for expenses incurred, for\nspecified consumables listed in ‘Annexure\n| - List | of Optional Items (Consumables\nBenefit!) which are consumed during\nthe period of hospitalization directiy\nrelated to the insured’s medical or surgical\ntreatment of illness/disease/injury.\nDetails of Annexure |-List |-Optional items\n(Consumables Benefit) are available on our\nwebsite (www.tataaig.com).\nHowever the following items shail be\nexcluded from scope of this coverage:\n. Items of personal comfort, toiletries,\ncosmetics and convenience shail be\nexcluded from scope of this coverage.\n. External durable devices like Bilevel\nPositive Airway Pressure (BIPAP)\nmachine, Continuous Positive Airway\nPressure (CPAP) machine, Peritoneal\nDialysis (PD) equipment and supplies,\nNimbus/water/air bed, dialyzer and\nother medical equipments.\n° Any item which is neither a medical\nconsumable nor medically necessary\nnor prescribed by doctor.\nFor this claim to be paid, the main\nclaim must be admissilole under\nsection B1 or B4 of this policy."
+    },
+    {
+     "chunk_id": "tata_medicare_plus:wording:1.i.25",
+     "page": 5,
+     "text": "Medically necessary treatment means any\ntreatment, tests, medication, or stay in\nhospital or part of a stay in hospital which:\ni. is required for the medical\nmanagement of the illness or injury\nsuffered by the insured;\nii. must not exceed the level of care\nnecessary to provide safe, adequate\nand appropriate medical care in\nscope, duration, or intensity;\niii. must have been prescribed by a\nmedical practitioner;\niv. must conform to the professional\nstandards widely accepted in\ninternational medical practice or by\nthe medical community in India."
+    },
+    {
+     "chunk_id": "tata_medicare_plus:wording:2.B9",
+     "page": 8,
+     "text": "We will cover for expenses for a Preventive\nHealth Check-up upto 1% of previous\nsum insured subject to a maximum of\nRs. 10,000/- per policy. The limit is the\nmaximum per policy and more than one\ninsured can utilize the amount.\nThe benefit is payable once after block\nof every two continuous claim free policy\nyears with us. This benefit has a separate\nlimit (over and above base sum insured)\nand does not affect cumulative bonus.\nDeductible shall not be applicable for this\nbenefit."
+    }
+   ]
+  },
+  {
+   "policy": "tata_medicare_plus",
+   "field": "sub_limits",
+   "entries": [
+    {
+     "value": "Preventive Health Check-up: 1% of previous sum insured, maximum Rs. 10,000/- per policy",
+     "applies_to": "payable once after every block of two continuous claim free policy years",
+     "status": "conditional",
+     "chunk_id": "tata_medicare_plus:wording:2.B9",
+     "page": 8,
+     "quote": "upto 1% of previous\nsum insured subject to a maximum of\nRs. 10,000/- per policy",
+     "source": "wording"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "steps": 3,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 0.0,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. When done, reply with the final answer as plain text (short, plain language).\n\n\nWhat is the maximum rupee amount Tata AIG MediCare Plus pays for vitamin injections that the doctor prescribes during my hospital stay?\n\nProfile known so far: none"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "policy": "tata_medicare_plus",
+      "query": "vitamins and tonics injections prescribed during hospitalisation limit"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "search_policy",
+   "id": null,
+   "content": "{\"policy\": \"tata_medicare_plus\", \"query\": \"vitamins and tonics injections prescribed during hospitalisation limit\", \"passages\": [{\"chunk_id\": \"tata_medicare_plus:wording:3.Excl14\", \"page\": 12, \"text\": \"viii. Dietary supplements and substances that can be purchased without prescription, including but not limited to Vitamins, minerals and organic substances unless prescribed by a medical practitioner as part of hospitalization claim or day care procedure. (Code- Excl14):\"}, {\"chunk_id\": \"tata_medicare_plus:wording:3.ii.1\", \"page\": 13, \"text\": \"i. Alcoholic pancreatitis;\\nii. Congenital External Diseases,\\ndefects or anomalies;\\niii, Stem cell therapy; however\\nhematopoietic stem cells for\\nbone marrow transplant for\\nhaematological conditions will\\nbe covered under benefit B1\\nor B4 of this policy;\\niv. Growth hormone therapy;\\nv. Sleep-apnoea;\\nvi. Admissionprimarily for\\nadministration of Intra-articular\\nor intra-lesional injections or\\nIntravenous immunoglobulin\\ninfusion or supplementary\\nmedications like Zolendronic\\nAcid;\\nvii. Venereal disease, sexually\\ntransmitted disease or illness;\\nviii. All preventive care, vaccination\\nincluding inoculation and\\nimmunisations;\\nix. Dental treatment or surgery\\nof any kind unless as a result\\nof Accidental Bodily Injury to\\nnatural teeth and also requiring\\nhospitalization & any dental\\ntreatment other than specified\\nin Inpatient Treatment - Dental’;\\nx. Any existing disease specifically\\nmentioned as Permanent\\nexclusionin the Policy Schedule.\"}, {\"chunk_id\": \"tata_medicare_plus:wording:2.B10\", \"page\": 8, \"text\": \"We will pay for expenses incurred, for\\nspecified consumables listed in ‘Annexure\\n| - List | of Optional Items (Consumables\\nBenefit!) which are consumed during\\nthe period of hospitalization directiy\\nrelated to the insured’s medical or surgical\\ntreatment of illness/disease/injury.\\nDetails of Annexure |-List |-Optional items\\n(Consumables Benefit) are available on our\\nwebsite (www.tataaig.com).\\nHowever the following items shail be\\nexcluded from scope of this coverage:\\n. Items of personal comfort, toiletries,\\ncosmetics and convenience shail be\\nexcluded from scope of this coverage.\\n. External durable devices like Bilevel\\nPositive Airway Pressure (BIPAP)\\nmachine, Continuous Positive Airway\\nPressure (CPAP) machine, Peritoneal\\nDialysis (PD) equipment and supplies,\\nNimbus/water/air bed, dialyzer and\\nother medical equipments.\\n° Any item which is neither a medical\\nconsumable nor medically necessary\\nnor prescribed by doctor.\\nFor this claim to be paid, the main\\nclaim must be admissilole under\\nsection B1 or B4 of this policy.\"}, {\"chunk_id\": \"tata_medicare_plus:wording:1.i.25\", \"page\": 5, \"text\": \"Medically necessary treatment means any\\ntreatment, tests, medication, or stay in\\nhospital or part of a stay in hospital which:\\ni. is required for the medical\\nmanagement of the illness or injury\\nsuffered by the insured;\\nii. must not exceed the level of care\\nnecessary to provide safe, adequate\\nand appropriate medical care in\\nscope, duration, or intensity;\\niii. must have been prescribed by a\\nmedical practitioner;\\niv. must conform to the professional\\nstandards widely accepted in\\ninternational medical practice or by\\nthe medical community in India.\"}, {\"chunk_id\": \"tata_medicare_plus:wording:2.B9\", \"page\": 8, \"text\": \"We will cover for expenses for a Preventive\\nHealth Check-up upto 1% of previous\\nsum insured subject to a maximum of\\nRs. 10,000/- per policy. The limit is the\\nmaximum per policy and more than one\\ninsured can utilize the amount.\\nThe benefit is payable once after block\\nof every two continuous claim free policy\\nyears with us. This benefit has a separate\\nlimit (over and above base sum insured)\\nand does not affect cumulative bonus.\\nDeductible shall not be applicable for this\\nbenefit.\"}]}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "get_params",
+     "input": {
+      "policy": "tata_medicare_plus",
+      "field": "sub_limits"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "get_params",
+   "id": null,
+   "content": "{\"policy\": \"tata_medicare_plus\", \"field\": \"sub_limits\", \"entries\": [{\"value\": \"Preventive Health Check-up: 1% of previous sum insured, maximum Rs. 10,000/- per policy\", \"applies_to\": \"payable once after every block of two continuous claim free policy years\", \"status\": \"conditional\", \"chunk_id\": \"tata_medicare_plus:wording:2.B9\", \"page\": 8, \"quote\": \"upto 1% of previous\\nsum insured subject to a maximum of\\nRs. 10,000/- per policy\", \"source\": \"wording\"}], \"note\": \"\"}"
+  }
+ ]
+}

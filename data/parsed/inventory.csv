@@ -1,0 +1,295 @@
+policy_id,doc_type,file,page,chars,images,price_numbers,maybe_scanned,producer,ocr_producer,clearscan_fonts,fullpage_image,ocr_page
+tata_medicare_plus,cis,cis.pdf,1,1739,5,0,False,Microsoft® Word LTSC | Microsoft® Word LTSC,False,False,False,False
+tata_medicare_plus,cis,cis.pdf,2,2250,5,0,False,Microsoft® Word LTSC | Microsoft® Word LTSC,False,False,False,False
+tata_medicare_plus,cis,cis.pdf,3,2285,5,1,False,Microsoft® Word LTSC | Microsoft® Word LTSC,False,False,False,False
+tata_medicare_plus,cis,cis.pdf,4,1209,5,0,False,Microsoft® Word LTSC | Microsoft® Word LTSC,False,False,False,False
+tata_medicare_plus,cis,cis.pdf,5,1921,5,1,False,Microsoft® Word LTSC | Microsoft® Word LTSC,False,False,False,False
+tata_medicare_plus,cis,cis.pdf,6,2657,5,0,False,Microsoft® Word LTSC | Microsoft® Word LTSC,False,False,False,False
+tata_medicare_plus,cis,cis.pdf,7,2033,5,0,False,Microsoft® Word LTSC | Microsoft® Word LTSC,False,False,False,False
+tata_medicare_plus,wording,policy_wording.pdf,1,1772,2,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,2,4170,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,3,3521,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,4,3729,1,1,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,5,3957,0,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,False,True
+tata_medicare_plus,wording,policy_wording.pdf,6,3730,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,7,3650,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,8,5823,1,1,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,9,3679,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,10,2811,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,11,2896,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,12,3267,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,13,3213,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,14,3601,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,15,3983,0,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,False,True
+tata_medicare_plus,wording,policy_wording.pdf,16,4106,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,17,3990,0,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,False,True
+tata_medicare_plus,wording,policy_wording.pdf,18,3750,0,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,False,True
+tata_medicare_plus,wording,policy_wording.pdf,19,3158,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,20,3069,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,21,4927,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,22,2624,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,23,2332,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,24,1773,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,25,2036,2,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,wording,policy_wording.pdf,26,1851,1,0,False,Adobe Acrobat (64-bit) 25 Paper Capture Plug-in,True,True,True,True
+tata_medicare_plus,rate_chart,rate_chart.pdf,1,1877,1,80,False,Adobe PDF library 17.00 | Adobe Illustrator 29.1 (Windows),False,False,False,False
+tata_medicare_plus,rate_chart,rate_chart.pdf,2,2024,1,200,False,Adobe PDF library 17.00 | Adobe Illustrator 29.1 (Windows),False,False,False,False
+tata_medicare_plus,rate_chart,rate_chart.pdf,3,1646,1,132,False,Adobe PDF library 17.00 | Adobe Illustrator 29.1 (Windows),False,False,False,False
+tata_medicare_plus,rate_chart,rate_chart.pdf,4,915,1,4,False,Adobe PDF library 17.00 | Adobe Illustrator 29.1 (Windows),False,False,False,False
+care_classic,cis,cis.pdf,1,213,0,0,False,Corel PDF Engine Version 22.0.0.412 | CorelDRAW 2020,False,False,False,False
+care_classic,cis,cis.pdf,2,2212,0,0,False,Corel PDF Engine Version 22.0.0.412 | CorelDRAW 2020,False,False,False,False
+care_classic,cis,cis.pdf,3,2555,0,0,False,Corel PDF Engine Version 22.0.0.412 | CorelDRAW 2020,False,False,False,False
+care_classic,cis,cis.pdf,4,1737,0,3,False,Corel PDF Engine Version 22.0.0.412 | CorelDRAW 2020,False,False,False,False
+care_classic,cis,cis.pdf,5,2165,0,0,False,Corel PDF Engine Version 22.0.0.412 | CorelDRAW 2020,False,False,False,False
+care_classic,cis,cis.pdf,6,2280,0,0,False,Corel PDF Engine Version 22.0.0.412 | CorelDRAW 2020,False,False,False,False
+care_classic,cis,cis.pdf,7,2737,0,0,False,Corel PDF Engine Version 22.0.0.412 | CorelDRAW 2020,False,False,False,False
+care_classic,cis,cis.pdf,8,2493,0,0,False,Corel PDF Engine Version 22.0.0.412 | CorelDRAW 2020,False,False,False,False
+care_classic,cis,cis.pdf,9,1780,0,9,False,Corel PDF Engine Version 22.0.0.412 | CorelDRAW 2020,False,False,False,False
+care_classic,cis,cis.pdf,10,2153,0,0,False,Corel PDF Engine Version 22.0.0.412 | CorelDRAW 2020,False,False,False,False
+care_classic,cis,cis.pdf,11,2672,0,0,False,Corel PDF Engine Version 22.0.0.412 | CorelDRAW 2020,False,False,False,False
+care_classic,cis,cis.pdf,12,1437,0,0,False,Corel PDF Engine Version 22.0.0.412 | CorelDRAW 2020,False,False,False,False
+care_classic,cis,cis.pdf,13,554,0,0,False,Corel PDF Engine Version 22.0.0.412 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,1,40,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,2,6067,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,3,5889,0,1,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,4,5701,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,5,5863,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,6,5858,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,7,5740,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,8,4924,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,9,5037,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,10,5366,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,11,4859,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,12,5456,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,13,5264,0,27,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,14,4829,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,15,5484,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,16,4965,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,17,4556,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,18,5050,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,19,5517,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,20,5341,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,21,5820,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,22,5278,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,23,5800,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,24,5773,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,25,5413,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,26,4889,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,27,2736,0,2,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,28,2029,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,29,2210,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,30,3627,0,1,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,31,3753,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,32,3859,0,1,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,33,1540,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,34,2625,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,35,1892,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,36,1589,0,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,wording,terms_effective_2025-04-09.pdf,37,368,2,0,False,Corel PDF Engine Version 22.1.0.517 | CorelDRAW 2020,False,False,False,False
+care_classic,rate_chart,rate_chart.pdf,1,13473,1,897,False,macOS Version 27.0.1 (Build 26A434) Quartz PDFContext,False,False,False,False
+niva_reassure,cis,cis.pdf,1,1553,0,1,False,Microsoft® Word 2016 | Microsoft® Word 2016,False,False,False,False
+niva_reassure,cis,cis.pdf,2,1877,0,1,False,Microsoft® Word 2016 | Microsoft® Word 2016,False,False,False,False
+niva_reassure,cis,cis.pdf,3,1811,0,2,False,Microsoft® Word 2016 | Microsoft® Word 2016,False,False,False,False
+niva_reassure,cis,cis.pdf,4,1768,0,0,False,Microsoft® Word 2016 | Microsoft® Word 2016,False,False,False,False
+niva_reassure,cis,cis.pdf,5,1722,0,0,False,Microsoft® Word 2016 | Microsoft® Word 2016,False,False,False,False
+niva_reassure,cis,cis.pdf,6,2057,0,0,False,Microsoft® Word 2016 | Microsoft® Word 2016,False,False,False,False
+niva_reassure,cis,cis.pdf,7,1975,0,0,False,Microsoft® Word 2016 | Microsoft® Word 2016,False,False,False,False
+niva_reassure,cis,cis.pdf,8,1674,0,1,False,Microsoft® Word 2016 | Microsoft® Word 2016,False,False,False,False
+niva_reassure,cis,cis.pdf,9,1252,0,0,False,Microsoft® Word 2016 | Microsoft® Word 2016,False,False,False,False
+niva_reassure,cis,cis.pdf,10,1391,0,0,False,Microsoft® Word 2016 | Microsoft® Word 2016,False,False,False,False
+niva_reassure,cis,cis.pdf,11,1842,0,0,False,Microsoft® Word 2016 | Microsoft® Word 2016,False,False,False,False
+niva_reassure,cis,cis.pdf,12,1561,0,0,False,Microsoft® Word 2016 | Microsoft® Word 2016,False,False,False,False
+niva_reassure,cis,cis.pdf,13,378,0,0,False,Microsoft® Word 2016 | Microsoft® Word 2016,False,False,False,False
+niva_reassure,wording,policy_wording.pdf,1,2462,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,2,3876,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,3,3393,0,1,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,4,3396,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,5,3398,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,6,3662,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,7,3858,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,8,2495,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,9,2142,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,10,3057,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,11,2612,0,1,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,12,2836,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,13,2467,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,14,2654,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,15,1345,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,16,1875,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,17,2740,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,18,3438,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,19,1574,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,20,2341,0,1,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,21,2533,0,1,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,22,3114,0,1,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,23,3062,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,24,2909,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,25,2784,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,26,3184,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,27,4201,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,28,2972,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,29,2937,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,30,3693,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,31,3515,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,32,3214,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,33,2782,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,34,3115,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,35,3430,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,36,2848,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,37,2225,0,10,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,38,2212,0,2,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,39,1155,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,40,1250,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,41,1031,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,42,1109,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,43,1071,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,44,1569,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,wording,policy_wording.pdf,45,853,0,0,False,Adobe PDF library 17.00 | Adobe Illustrator 29.0 (Windows),False,False,False,False
+niva_reassure,rate_chart,rate_chart.pdf,1,6568,1,372,False,Adobe PDF library 17.00 | Adobe Illustrator 29.5 (Windows),False,False,False,False
+niva_reassure,rate_chart,rate_chart.pdf,2,6101,1,300,False,Adobe PDF library 17.00 | Adobe Illustrator 29.5 (Windows),False,False,False,False
+niva_reassure,rate_chart,rate_chart.pdf,3,5697,1,276,False,Adobe PDF library 17.00 | Adobe Illustrator 29.5 (Windows),False,False,False,False
+niva_reassure,rate_chart,rate_chart.pdf,4,6935,1,384,False,Adobe PDF library 17.00 | Adobe Illustrator 29.5 (Windows),False,False,False,False
+niva_reassure,rate_chart,rate_chart.pdf,5,5959,1,288,False,Adobe PDF library 17.00 | Adobe Illustrator 29.5 (Windows),False,False,False,False
+niva_reassure,rate_chart,rate_chart.pdf,6,6466,1,312,False,Adobe PDF library 17.00 | Adobe Illustrator 29.5 (Windows),False,False,False,False
+niva_reassure,rate_chart,rate_chart.pdf,7,6453,1,324,False,Adobe PDF library 17.00 | Adobe Illustrator 29.5 (Windows),False,False,False,False
+niva_reassure,rate_chart,rate_chart.pdf,8,6678,1,372,False,Adobe PDF library 17.00 | Adobe Illustrator 29.5 (Windows),False,False,False,False
+niva_reassure,rate_chart,rate_chart.pdf,9,6171,1,288,False,Adobe PDF library 17.00 | Adobe Illustrator 29.5 (Windows),False,False,False,False
+niva_reassure,rate_chart,rate_chart.pdf,10,6443,1,324,False,Adobe PDF library 17.00 | Adobe Illustrator 29.5 (Windows),False,False,False,False
+niva_reassure,rate_chart,rate_chart.pdf,11,6435,1,324,False,Adobe PDF library 17.00 | Adobe Illustrator 29.5 (Windows),False,False,False,False
+niva_reassure,rate_chart,rate_chart.pdf,12,6466,1,360,False,Adobe PDF library 17.00 | Adobe Illustrator 29.5 (Windows),False,False,False,False
+niva_reassure,rate_chart,rate_chart.pdf,13,5909,1,288,False,Adobe PDF library 17.00 | Adobe Illustrator 29.5 (Windows),False,False,False,False
+niva_reassure,rate_chart,rate_chart.pdf,14,6414,1,312,False,Adobe PDF library 17.00 | Adobe Illustrator 29.5 (Windows),False,False,False,False
+niva_reassure,rate_chart,rate_chart.pdf,15,6128,1,264,False,Adobe PDF library 17.00 | Adobe Illustrator 29.5 (Windows),False,False,False,False
+niva_aspire,cis,cis.pdf,1,1488,0,0,False,Microsoft® Word 2019 | Microsoft® Word 2019,False,False,False,False
+niva_aspire,cis,cis.pdf,2,1572,0,0,False,Microsoft® Word 2019 | Microsoft® Word 2019,False,False,False,False
+niva_aspire,cis,cis.pdf,3,1737,0,0,False,Microsoft® Word 2019 | Microsoft® Word 2019,False,False,False,False
+niva_aspire,cis,cis.pdf,4,1779,0,0,False,Microsoft® Word 2019 | Microsoft® Word 2019,False,False,False,False
+niva_aspire,cis,cis.pdf,5,1722,0,0,False,Microsoft® Word 2019 | Microsoft® Word 2019,False,False,False,False
+niva_aspire,cis,cis.pdf,6,1814,0,13,False,Microsoft® Word 2019 | Microsoft® Word 2019,False,False,False,False
+niva_aspire,cis,cis.pdf,7,1579,0,9,False,Microsoft® Word 2019 | Microsoft® Word 2019,False,False,False,False
+niva_aspire,cis,cis.pdf,8,1309,0,0,False,Microsoft® Word 2019 | Microsoft® Word 2019,False,False,False,False
+niva_aspire,cis,cis.pdf,9,1795,0,0,False,Microsoft® Word 2019 | Microsoft® Word 2019,False,False,False,False
+niva_aspire,cis,cis.pdf,10,1954,0,0,False,Microsoft® Word 2019 | Microsoft® Word 2019,False,False,False,False
+niva_aspire,cis,cis.pdf,11,80,0,0,False,Microsoft® Word 2019 | Microsoft® Word 2019,False,False,False,False
+niva_aspire,cis,cis.pdf,12,218,0,0,False,Microsoft® Word 2019 | Microsoft® Word 2019,False,False,False,False
+niva_aspire,cis,cis.pdf,13,1815,0,29,False,Microsoft® Word 2019 | Microsoft® Word 2019,False,False,False,False
+niva_aspire,cis,cis.pdf,14,2807,0,52,False,Microsoft® Word 2019 | Microsoft® Word 2019,False,False,False,False
+niva_aspire,wording,policy_wording.pdf,1,3018,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,2,3900,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,3,3539,0,1,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,4,3480,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,5,3163,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,6,3083,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,7,2441,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,8,2662,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,9,2269,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,10,2829,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,11,2889,0,2,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,12,1475,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,13,2082,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,14,2564,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,15,2388,0,2,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,16,2847,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,17,3268,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,18,2883,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,19,3175,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,20,1054,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,21,2359,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,22,2637,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,23,3246,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,24,1937,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,25,3179,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,26,2790,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,27,2346,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,28,2197,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,29,2236,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,30,1931,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,31,1599,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,32,1265,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,33,1431,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,34,1359,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,35,1948,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,wording,policy_wording.pdf,36,842,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.2 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,1,2393,2,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,2,2911,0,280,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,3,2916,0,280,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,4,2890,0,280,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,5,2897,0,280,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,6,2871,0,280,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,7,2873,0,280,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,8,2862,0,280,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,9,2866,0,280,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,10,2783,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,11,2765,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,12,2771,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,13,2761,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,14,2750,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,15,2744,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,16,2737,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,17,2733,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,18,2791,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,19,2779,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,20,2783,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,21,2769,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,22,2771,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,23,2753,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,24,2765,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,25,2749,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,26,2805,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,27,2797,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,28,2791,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,29,2773,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,30,2777,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,31,2761,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,32,2773,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,33,2761,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,34,2817,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,35,2805,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,36,2807,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,37,2797,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,38,2791,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,39,2773,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,40,2783,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,41,2769,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,42,2807,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,43,2799,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,44,2789,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,45,2783,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,46,2771,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,47,2765,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,48,2760,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,49,2759,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,50,2827,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,51,2813,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,52,2811,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,53,2801,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,54,2793,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,55,2781,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,56,2789,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,57,2769,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,58,2831,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,59,2817,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,60,2817,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,61,2805,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,62,2799,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,63,2791,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,64,2791,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,65,2779,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,66,2851,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,67,2841,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,68,2833,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,69,2819,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,70,2811,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,71,2801,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,72,2807,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,73,2797,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,74,2865,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,75,2853,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,76,2849,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,77,2843,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,78,2827,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,79,2813,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,80,2817,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,81,2805,0,260,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,82,650,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False
+niva_aspire,rate_chart,rate_chart.pdf,83,1811,0,0,False,Adobe PDF Library 17.0 | Adobe InDesign 20.5 (Windows),False,False,False,False

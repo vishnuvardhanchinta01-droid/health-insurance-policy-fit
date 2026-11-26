@@ -1,0 +1,17 @@
+{
+  "policy_id": "niva_aspire",
+  "uin": "NBHHLIP26049V022526",
+  "notes": [
+    "The rate chart PDF also carries an add-on's UIN (NBHHLIA24126V012324, 'Fast Forward'). Only the base product UIN (NBHHLIP26049V022526) is used in rates/niva_aspire.csv -- never mix the add-on UIN in, per the UIN rule in CLAUDE.md.",
+    "Every page states premiums are 'inclusive of First Step Towards Health Insurance Discount' (new-business only). Disclosed but not quantified anywhere in the chart -- recorded here as a fact, not backed out as a number.",
+    "00-17 is only priced for family type 1A (Individual), same pattern as ReAssure -- every Family Floater type starts at 18-25, no 00-17 row.",
+    "4 zones here (not 3 like Care/ReAssure); see 'zones' below for Annexure 1 city lists."
+  ],
+  "zones": {
+    "zone1": "Delhi Ncr (Delhi NCR Includes Delhi, Baghpat, Bulandshahr, Gautam Buddh Nagar, Ghaziabad, Hapur, Meerut, Muzaffarnagar, Shamli, Charkhi Dadri, Faridabad, Gurugram, Jhajjar, Jind, Karnal, Mahendragarh, Nuh, Palwal, Panipat, Rewari, Rohtak, Sonipat, Aligarh, Al- war, Hisar, Kaithal, Kurukshetra, Mathura, Saharanpur, Sirsa), Nasik, Surat, Vadodara",
+    "zone2": "Rest Of Gujarat, Kolkata, Mumbai, Palghar, Raigarh(MH), Thane",
+    "zone3": "Amritsar, Chennai, Rest Of Haryana, Hooghly, Hyderabad, Jaipur, K.V.Rangareddy, Kolkata Ext, Madhya Pradesh, Rest Of Maharashtra, Rest Of Uttar Pradesh",
+    "zone4": "Rest of India,Bengaluru, Pune"
+  },
+  "source": "data/raw/niva_aspire/rate_chart.pdf (83 pages: 1 intro, 80 rate pages, 1 zone-definitions annexure, 1 contact page)"
+}

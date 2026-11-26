@@ -1,0 +1,12 @@
+{
+ "J01-01": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Cashless process under 7.6: the Service Provider must be contacted immediately on the helpline in an Emergency",
+   "The Service Provider evaluates necessity, pre-authorises travel type and hospital information, and arranges transport unless logistical constraints or the medical condition prevent it",
+   "If the insurer approves the request, the Service Provider pre-authorises the travel type"
+  ],
+  "reason": "The system answer gives every material condition in 4.10 and the Policy Schedule limit point, and the return-transport exclusion, all matching the neighbourhood. Its cashless-process details come from the retrieved 7.6 text, which is not in the neighbourhood but does not contradict it."
+ }
+}

@@ -1,0 +1,21 @@
+qid,policy_id,style,original,messy
+aspire-01-q1,niva_aspire,keyword,"I am planning a short procedure under local anaesthesia that should finish in under a day. Under Niva Bupa Aspire, what kind of treatment and what kind of facility count as day care?","{""messy"": ""niva bupa aspire daycare procedure local anaesthesia facility""}"
+aspire-03-q2,niva_aspire,typo,Niva Bupa Aspire permanent partial disability percentages,niva bupa aspire permanant partial disabilty percentges
+aspire-07-q2,niva_aspire,keyword,Niva Bupa Aspire excluded hospitals providers list,niva bupa aspire excluded hospitals providers list
+aspire-10-q1,niva_aspire,typo,I have held my Niva Bupa Aspire policy for six years with no break in cover. Can the insurer still reject a claim I make now over something I did not disclose earlier?,i helf my niva bupa aspire policy for six years with no break in cover. can the insurer still reject a claim i make now over somthing i didnt disclose erlier?
+aspire-10-q2,niva_aspire,keyword,Niva Bupa Aspire how long claim settlement takes,niva bupa aspire claim settlement time
+aspire-12-q2,niva_aspire,typo,Niva Bupa Aspire policy void wrong information given,"{""messy"": ""niva bupa aspire polcy void wrong infomation given""}"
+care-01-q1,care_classic,keyword,"My doctor has advised a treatment and I want it to be considered medically necessary under Care Classic. Who must advise it, and what kind of registration must that person have?","{""messy"": ""care classic medically necessary treatment doctor registration type""}"
+care-01-q2,care_classic,typo,Care Classic transfer waiting period credits,"{""messy"": ""care classic trasfer waitng perid credits""}"
+care-05-q1,care_classic,keyword,"I have a Care Classic policy and my doctor says I am too unwell to be moved, so I would be treated at home. Can I claim for this, and what conditions must be met?","{""messy"": ""care classic home treatment unwell not transportable conditions""}"
+reassure-02-q1,niva_reassure,typo,"If I pay my Niva Bupa ReAssure premium every month, how many days after the due date do I get to pay it without losing continuity benefits?","{""messy"": ""if i pay my niva bupa reassure premuim evry month how many days after due date can i still pay without losing contnuity benefits""}"
+reassure-04-q2,niva_reassure,keyword,Niva Bupa ReAssure air ambulance conditions,niva bupa reassure air ambulance conditions
+reassure-05-q2,niva_reassure,typo,Niva Bupa ReAssure Loyalty Additions Safeguard claim limit,niva bupa reassure loyalty additions safegaurd claim limt
+reassure-12-q1,niva_reassure,keyword,I have held a Niva Bupa ReAssure policy for a long time and just raised my sum insured. When does the protection against claim disputes over non-disclosure begin for the extra amount?,niva bupa reassure si increase nondisclosure dispute date
+tata-01-q2,tata_medicare_plus,typo,Tata MediCare Plus congenital anomaly definition,"{""messy"": ""tata MediCare Plus congenital anomoly defintion""}"
+tata-02-q1,tata_medicare_plus,keyword,What conditions does Tata AIG MediCare Plus set for a treatment or hospital stay to count as medically necessary?,tata aig medicare plus medical necessity treatment hospital
+tata-03-q2,tata_medicare_plus,typo,Tata MediCare Plus cumulative bonus maximum,"{""messy"": ""tata medicre plus cumulatve bonus maxium""}"
+tata-04-q1,tata_medicare_plus,keyword,"I have Tata AIG MediCare Plus and my father may need to be shifted by ambulance between two hospitals. What is the most the plan pays for the ambulance, and what must be true for it to be paid?",tata aig medicare plus ambulance max cover eligibility
+tata-04-q2,tata_medicare_plus,typo,Tata MediCare Plus preventive health check-up limit,"{""messy"": ""whats the preventive helth chekup limt on tata medicare plus""}"
+tata-06-q1,tata_medicare_plus,keyword,"I was discharged last week after a hospital stay under my Tata AIG MediCare Plus policy. For how long afterwards can I claim for my follow-up doctor visits, tests and medicines?","{""messy"": ""tata aig medicare plus discharge followup claim limit""}"
+tata-10-q2,tata_medicare_plus,typo,Tata MediCare Plus claims procedure overview,"{""messy"": ""tata medicare plus claimss procedur overveiw""}"

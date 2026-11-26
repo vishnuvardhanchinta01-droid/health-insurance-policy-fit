@@ -1,0 +1,82 @@
+{
+ "J03-01": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Policy terminates at the end of the 30-day grace period if not renewed, and no cover applies during the grace period after policy end (4.9~1)"
+  ],
+  "reason": "The answer gives both expected facts: cover after 36 months requires the pre-existing disease to be declared and accepted, and a sum insured increase restarts the exclusion for the increase. The grace-period termination point is in the retrieved passages and does not conflict with the neighbourhood."
+ },
+ "J03-02": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Pre-existing disease must have been declared at application and accepted by the insurer (4.Excl01 d)"
+  ],
+  "reason": "The answer reaches the expected conclusion: 26 months exceeds the 24-month reduced wait, and cover is limited to the sum insured chosen at the start. The declared-and-accepted condition comes from the retrieved 4.Excl01 and does not contradict the neighbourhood."
+ },
+ "J03-03": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The answer states that Booster+ is halved when the base falls from INR 10 lakh to INR 5 lakh, and that it continues to grow after a later enhancement up to 10 times the base. Its note that the passages do not say whether lost Booster+ is restored is a hedge, not a claim."
+ },
+ "J03-04": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Risk loading of up to 100% per condition and 150% per person, based on disclosed health status and carried into renewals (8.10)",
+   "Insurer may revise terms and premium rates with prior IRDAI approval (8.6)"
+  ],
+  "reason": "The answer says renewal cannot be refused for prior claims, that no claims-based loading applies, and that fraud, non-disclosure or misrepresentation are the grounds for refusal. The extra loading and revision points come from the retrieved passages and are tied to disclosed health status or regulatory approval, not to claims."
+ },
+ "J03-05": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Self-attested copies and a certificate or settlement letter from the other insurer are needed if original documents are held there (5.4~2)",
+   "The 15/30/45-day periods are the Company's settlement deadlines, not a filing deadline for the insured (4.3)"
+  ],
+  "reason": "The expected answer says the deadline is not stated, and the system says the same without inventing a day count. Its supporting points come from the retrieved passages and do not assert a filing deadline."
+ },
+ "J03-06": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Cashless Facility means the insurer pays the network provider directly, up to the approved pre-authorization amount (3.1.4)"
+  ],
+  "reason": "The expected answer says no processing fee is stated, and the system says the same and gives no rupee amount. The procedural details it gives (72 hours, 15 days, 48 hours, signed form) match the neighbourhood."
+ },
+ "J03-07": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Benefits are indemnified up to Policy Schedule limits, liability is capped at the sum insured, and payment starts only after the deductible (Preamble)",
+   "Admission primarily for intra-articular/intra-lesional injections, IVIG or Zolendronic Acid is excluded (3.ii.1)"
+  ],
+  "reason": "The expected answer says the amount is not stated, and the system says the same without giving a figure. It does not assert anything about vitamin injections, and its supporting text comes from the retrieved passages."
+ },
+ "J03-08": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Free look period of 30 days from receipt of the policy, for individual policies only, with no claims made and deductions for risk premium, medical examination and stamp duty (8.1)",
+   "Coverage ends on the cancellation date (3.2.16)"
+  ],
+  "reason": "The answer gives both expected facts: 7 days' written notice, and proportionate premium refunded for the unexpired period on a policy of up to one year with no claims. Its free-look and cancellation-date points come from the retrieved passages and do not conflict with the neighbourhood."
+ },
+ "J03-09": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The expected answer says no maximum amount is stated, and the system says the same. Its description of the excluded-provider rule and the stabilization wording matches the neighbourhood."
+ },
+ "J03-10": {
+  "verdict": "partly_correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Pre-existing disease waiting period is 36 months (6.Excl01)"
+  ],
+  "reason": "The answer correctly gives hernia as a listed condition with a 24-month wait and the day-one accident exception. It omits the cancer exception (covered after a 30-day wait) that the expected answer includes."
+ }
+}

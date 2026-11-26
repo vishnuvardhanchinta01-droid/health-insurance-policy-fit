@@ -1,0 +1,469 @@
+{
+ "policy_id": "niva_reassure",
+ "uin": "NBHHLIP26050V042526",
+ "fields": {
+  "initial_waiting_days": {
+   "entries": [
+    {
+     "value": "30 days",
+     "unit": "days",
+     "applies_to": "all; except claims arising due to an Accident; does not apply if continuous coverage for more than twelve months",
+     "chunk_id": "niva_reassure:wording:6.Excl03",
+     "quote": "Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except\nclaims arising due to an Accident, provided the same are covered.",
+     "status": "conditional",
+     "page": 23,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "pre_existing_waiting_months": {
+   "entries": [
+    {
+     "value": "36 months",
+     "unit": "months",
+     "applies_to": "all; continuous coverage after inception of first Policy; reduced by prior coverage under portability norms; applies afresh to enhanced Sum Insured",
+     "chunk_id": "niva_reassure:wording:6.Excl01",
+     "quote": "shall be excluded until the expiry of\n36 mo\nnths of continuous coverage after the date of inception of the first Policy .",
+     "status": "conditional",
+     "page": 22,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "specific_disease_waiting_months": {
+   "entries": [
+    {
+     "value": "24 months",
+     "unit": "months",
+     "applies_to": "Listed conditions (pancreatitis and stones in biliary and urinary system; cataract, glaucoma and retinal detachment; hyperplasia of prostate, hydrocele and spermatocele; prolapse uterus or cervix, endometriosis, fibroids, PCOD, hysterectomy; hemorrhoids, fissure, fistula; hernia; osteoarthritis, joint replacement etc.; varicose veins; benign neoplasms/tumours, cyst, polyps; ulcer, erosion or varices of GI tract; middle ear, tonsils, adenoids, nasal septum surgeries); not for Accident (day 1); Cancer after 30-days waiting period",
+     "chunk_id": "niva_reassure:wording:6.Excl02~1",
+     "quote": "shall be excluded until the expiry of 24 months of\ncontinuous coverage after the date of inception of the first Policy.",
+     "status": "conditional",
+     "page": 22,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "List continues in chunk niva_reassure:wording:6.Excl02~2. Where a listed condition is also pre-existing, the longer of the two periods applies."
+  },
+  "maternity_waiting_months": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": "Maternity expenses appear only as an exclusion (Excl18); no maternity waiting period is stated in the chunks."
+  },
+  "maternity_limit": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": "Chunks show maternity expenses as excluded (Code-Excl18); no maternity benefit or limit is stated."
+  },
+  "moratorium_months": {
+   "entries": [
+    {
+     "value": "sixty continuous months",
+     "unit": "months",
+     "applies_to": "all; applies to sums insured of the first policy; for enhanced sum insured counted from date of enhancement on enhanced limits",
+     "chunk_id": "niva_reassure:wording:8.9",
+     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no policy\nand claim shall be contestable by the insurer on the grounds of non-disclosure, misrepresentation, except on grounds of established\nfraud.",
+     "status": "conditional",
+     "page": 33,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "sum_insured_options": {
+   "entries": [
+    {
+     "value": "3 lacs, 4 lacs, 5 lacs, 7.5 lacs, 10 lacs, 12.5 lacs, 15 lacs, 20 lacs, 25 lacs, 50 lacs, 75 lacs, 100 lacs",
+     "unit": "text",
+     "applies_to": "Individual / Family Floater",
+     "chunk_id": "niva_reassure:wording:Annexure I~1",
+     "quote": "Base Sum Insured 3 lacs 4 lacs 5 lacs 7.5 lacs 10 lacs 12.5 lacs 15 lacs 20 lacs 25 lacs 50 lacs 75 lacs 100 lacs",
+     "status": "stated",
+     "page": 37,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "room_rent_limit": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": "Chunks define Room Rent and list it as covered, but state no limit or proportionate deduction."
+  },
+  "icu_limit": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": "ICU charges are covered under Inpatient Care but no separate limit is stated in the chunks."
+  },
+  "co_payment": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": "Only the definition of Co-payment appears; no percent or trigger is stated."
+  },
+  "deductible": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": "Only the definition of Deductible appears; no amount or option is stated."
+  },
+  "sub_limits": {
+   "entries": [
+    {
+     "value": "Rs. 1Lac on few robotic surgeries",
+     "unit": "rupees",
+     "applies_to": "Modern treatments (Section 4.5)",
+     "chunk_id": "niva_reassure:wording:Annexure I~1",
+     "quote": "Modern treatments Covered up to Sum Insured with sub-limit of Rs. 1Lac on few robotic surgeries",
+     "status": "stated",
+     "page": 37,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Rs.2,000 per hospitalization",
+     "unit": "rupees",
+     "applies_to": "Emergency Ambulance",
+     "chunk_id": "niva_reassure:wording:Annexure I~1",
+     "quote": "Emergency Ambulance Covered upto Rs.2,000 per hospitalization",
+     "status": "stated",
+     "page": 37,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Rs. 2.5 Lacs",
+     "unit": "rupees",
+     "applies_to": "Air Ambulance, reimbursement claim (cashless up to Sum Insured)",
+     "chunk_id": "niva_reassure:wording:Annexure I~1",
+     "quote": "Air Ambulance Cashless claim: Covered up to Sum Insured / Reimbursement claim: Covered up to Rs. 2.5 Lacs",
+     "status": "conditional",
+     "page": 37,
+     "source_doc": "wording"
+    },
+    {
+     "value": "up to Rs. 500 for every Rs. 1 Lac Sum Insured (Individual policy: maximum Rs. 5,000 per Insured; Family Floater policy: maximum Rs. 10,000 per policy)",
+     "unit": "rupees",
+     "applies_to": "Health Check-up",
+     "chunk_id": "niva_reassure:wording:Annexure I~1",
+     "quote": "up to Rs. 500 for every Rs. 1 Lac Sum Insured  (Individual policy: maximum Rs. 5,000 per Insured; Family Floater policy: maximum Rs. 10,000 per policy)",
+     "status": "conditional",
+     "page": 37,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Shared accommodation cash benefit is Rs. 800 per day (max Rs. 4,800) or Rs. 1,000 per day (max Rs. 6,000) in the same table; plan mapping unclear."
+  },
+  "restoration": {
+   "entries": [
+    {
+     "value": "Triggered with the first paid claim and available for all subsequent claims in a Policy Year; maximum liability under a single claim not more than Base Sum Insured",
+     "unit": "text",
+     "applies_to": "ReAssure benefit",
+     "chunk_id": "niva_reassure:wording:4.13",
+     "quote": "This benefit is triggered with the first paid claim itself and is available for all subsequent claims in a Policy Year.\na. The maximum liability under a single claim under this benefit shall not be more than Base Sum Insured.",
+     "status": "stated",
+     "page": 13,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "The amount provided under the ReAssure benefit is not stated as a figure in the chunks."
+  },
+  "no_claim_bonus": {
+   "entries": [
+    {
+     "value": "Upon every completion of policy year, increase of 50% of the previous year’s Base Sum insured; maximum up to 100% of the Base Sum Insured",
+     "unit": "percent",
+     "applies_to": "Loyalty Additions",
+     "chunk_id": "niva_reassure:wording:Annexure I~1",
+     "quote": "Upon every completion of policy year, increase of 50% of the previous year’s Base Sum insured; maximum up\nto 100% of the Base Sum Insured",
+     "status": "stated",
+     "page": 37,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Called Loyalty Additions in this policy."
+  },
+  "pre_and_post_hospitalisation_days": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": "Chunk 3.1.36 only says 'pre-defined number of days'; sections 4.6 and 4.7 with the day counts are not in the chunks (likely in the Policy Schedule)."
+  },
+  "day_care": {
+   "entries": [
+    {
+     "value": "Covered if the Insured Person is admitted for more than 2 hours",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "niva_reassure:wording:4.2",
+     "quote": "The Day Care Treatment would be covered if the Insured Person is admitted for more than 2 hours",
+     "status": "stated",
+     "page": 8,
+     "source_doc": "wording"
+    },
+    {
+     "value": "OPD Treatment and Diagnostic Services costs not covered",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "niva_reassure:wording:4.2",
+     "quote": "OPD Treatment and Diagnostic Services costs are not covered under this benefit.",
+     "status": "stated",
+     "page": 8,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "domiciliary": {
+   "entries": [
+    {
+     "value": "Reimbursement basis only",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "niva_reassure:wording:4.4",
+     "quote": "We will indemnify on Reimbursement basis only",
+     "status": "stated",
+     "page": 9,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Hospitalization must continue for at least 3 consecutive days",
+     "unit": "days",
+     "applies_to": "all",
+     "chunk_id": "niva_reassure:wording:4.4",
+     "quote": "The Domiciliary Hospitalization continues for at least 3 consecutive days",
+     "status": "stated",
+     "page": 9,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Treating Medical Practitioner confirms in writing the Insured Person could not be transferred to a Hospital, or a Hospital bed was unavailable",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "niva_reassure:wording:4.4",
+     "quote": "The treating Medical Practitioner confirms in writing that the Insured Person",
+     "status": "stated",
+     "page": 9,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Pre- and post-hospitalization expenses not payable under this benefit",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "niva_reassure:wording:4.4",
+     "quote": "Sections 4.6 (Pre-hospitalization Medical Expenses) and Section 4.7 (Post- hospitalization Medical Expenses) are not payable",
+     "status": "stated",
+     "page": 9,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "ayush": {
+   "entries": [
+    {
+     "value": "AYUSH Treatment means treatments under Ayurveda, Yoga and Naturopathy, Unani, Sidha and Homeopathy",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "niva_reassure:wording:3.1.3",
+     "quote": "AYUSH Treatment refers to the medical and / or hospitalization treatments given under Ayurveda, Yoga and Naturopathy,",
+     "status": "stated",
+     "page": 2,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Only definitions are in the chunks (3.1.2, 3.1.3). The actual cover clause (Section 4.3 Alternative Treatments) and any limit are not in the chunks."
+  },
+  "cashless": {
+   "entries": [
+    {
+     "value": "at least 72 hours prior to the proposed treatment",
+     "unit": "text",
+     "applies_to": "planned treatment",
+     "chunk_id": "niva_reassure:wording:7.2~1",
+     "quote": "for planned treatment at least 72 hours prior to the proposed",
+     "status": "stated",
+     "page": 27,
+     "source_doc": "wording"
+    },
+    {
+     "value": "within 48 hours of hospitalization or before discharge, whichever is earlier",
+     "unit": "text",
+     "applies_to": "emergency hospitalization",
+     "chunk_id": "niva_reassure:wording:7.2~1",
+     "quote": "within 48 hour\ns of the Insured Person",
+     "status": "stated",
+     "page": 27,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "free_look_days": {
+   "entries": [
+    {
+     "value": "thirty days",
+     "unit": "days",
+     "applies_to": "individual health insurance policies, not renewals",
+     "chunk_id": "niva_reassure:wording:8.1",
+     "quote": "free look period of thirty days from date of receipt of the policy document",
+     "status": "conditional",
+     "page": 31,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "grace_period_days": {
+   "entries": [
+    {
+     "value": "30 days",
+     "unit": "days",
+     "applies_to": "all payment modes other than monthly",
+     "chunk_id": "niva_reassure:wording:8.30",
+     "quote": "Grace Period of 30 days in all types of policies, , and a period of 15 days in case of monthly instalments",
+     "status": "conditional",
+     "page": 36,
+     "source_doc": "wording"
+    },
+    {
+     "value": "15 days",
+     "unit": "days",
+     "applies_to": "monthly instalments",
+     "chunk_id": "niva_reassure:wording:8.30",
+     "quote": "a period of 15 days in case of monthly instalments",
+     "status": "conditional",
+     "page": 36,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "renewal_max_age": {
+   "entries": [
+    {
+     "value": "Policy renewable except on grounds of established fraud, non-disclosure or misrepresentation (no maximum age stated)",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "niva_reassure:wording:8.3",
+     "quote": "A health insurance policy shall be renewable except on grounds of established fraud or non-disclosure or misrepresentation by",
+     "status": "stated",
+     "page": 31,
+     "source_doc": "wording"
+    },
+    {
+     "value": "31 years",
+     "unit": "years",
+     "applies_to": "child Insured Person in a Family Floater Policy: must take a separate policy at renewal",
+     "chunk_id": "niva_reassure:wording:8.18",
+     "quote": "has completed Age 31 years at the time of Renewal in a Family Floater Policy",
+     "status": "conditional",
+     "page": 35,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "The word 'lifelong' does not appear in the chunks."
+  },
+  "claim_intimation_deadlines": {
+   "entries": [
+    {
+     "value": "within 48 hours of admission to the Hospital or before discharge, whichever is earlier",
+     "unit": "text",
+     "applies_to": "reimbursement claims (written notice)",
+     "chunk_id": "niva_reassure:wording:7.2~3",
+     "quote": "within 48 hours of admission to the Hospital or before discharge from the Hospital, whichever is earlier",
+     "status": "stated",
+     "page": 28,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Document-submission deadline after discharge is not in the chunks."
+  },
+  "key_exclusions_by_code": {
+   "entries": [
+    {
+     "value": "Excl02 - Specified disease/procedure waiting period",
+     "unit": "list_item",
+     "applies_to": "all",
+     "chunk_id": "niva_reassure:wording:6.Excl02~1",
+     "quote": "6.2. Specified disease/procedure waiting period- Code- Excl02",
+     "status": "stated",
+     "page": 22,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Excl11 - Excluded Providers",
+     "unit": "list_item",
+     "applies_to": "all",
+     "chunk_id": "niva_reassure:wording:6.Excl11",
+     "quote": "6.11. Excluded Providers (Code-Excl11)",
+     "status": "stated",
+     "page": 24,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Only two exclusion codes (Excl02, Excl11) appear in the chunks. Section 6.36 (Personal Accident exclusions) is shown without a code."
+  }
+ }
+}

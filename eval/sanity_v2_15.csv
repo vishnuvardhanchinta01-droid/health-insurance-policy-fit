@@ -1,0 +1,747 @@
+item,kind,qid,policy_id,question,expected_answer,support_ids,needs_multi,text_shown,answer_shown,your_verdict (ok / bad question / wrong expected answer),your_note
+1,answerable,tata-11-q1,tata_medicare_plus,"I am getting older and want to keep my Tata AIG MediCare Plus cover for life. Is there an upper age at which renewal stops, and when do I have to pay the premium for the period I choose?","The policy offers renewal every term without any maximum age, as long as premiums are paid regularly and the Insured Person follows the policy's terms and conditions. The premium for the chosen policy period must be paid before the policy commencement date.",4.16;4.17,True,"[4.15] The policyholder is required at the inception
+i for
+of the policy to make a nom naton
+i i
+the purpose of payment of ca ms under
+l
+the policy in the event of death of the
+policyholder. Any change of nomination
+shall be communicated to the company in
+writing and such change shall be effective
+only when an endorsement on the policy
+is made. In the event of death of the
+policyholder, the Company wil pay the
+l
+nominee {as named in the Policy Schedule/
+Policy Certificate/Endorsement (if any)} and
+in c a se th e re i s n o s u bsi s t in g n om i ne e , t o
+t h e le g a h e i r s o r l e g a r e p re s en ta ti ve s o f
+l l
+the polic yholder whos e discharge shall be
+treated as full and fina discharge of its
+l
+liability under the policy.
+ii. Specific terms and clauses
+(terms and clauses other than those
+mentioned under Section 4 (i) above)
+
+[4.16] i. Premium to be paid for the Policy Period
+before Policy Commencement date as
+opted by You in the proposal form.
+ii. Long term premium discount of 5%
+and 10% is applicable for pol
+icy with
+tenure of 2 and 3 years respectively.
+
+[4.17] i. Only those persons named as an Insured Person in the Schedule shal l be covered under this Policy. ii. Any person may be added durng Policy applicati i the Period after his on has been accepted by Us, additional premium has been paid and We have issued an endorsement confirming the addition of such person as an Insured Person. iii. ri i We will be ofef ng cont nuous renewal with no exit age subject t o re g u la r p re m iu m p a y m e nt a n d c o m p li an c e w it h all p ro v i sio n s a nd condit iii terms & ons of th s pol cy by the Insured Person.",,,
+2,answerable,care-11-q1,care_classic,I hold a Care Classic policy and the insurer has asked me for more medical records. I mentioned my condition once over a phone call but never put it in writing. Can I skip supplying the records because they already know about it?,"No. The insurer is not bound by anything it happens to know about you unless it was expressly disclosed in the proposal form or otherwise in writing. You must also keep accurate medical records, allow inspection, and supply whatever information the insurer asks for during the policy period or until all claims are finally resolved.",5.2.2;5.2.3,True,"[5.2.2] The Policyholder or Insured Person shall keep an
+accurate record containing all relevant medical records
+and shall allow the Company or its representatives to
+inspect such records. The Policyholder or Insured Person
+shall furnish such information as the Company may
+require under this Policy at any time during the Policy
+Period or Policy Year or until final adjustment (if any)
+and resolution of all Claims under this Policy.
+
+[5.2.3] Any knowledge or information of any circumstance or
+condition in relation to the Policyholder or Insured
+Person which is in possession of the Company other than
+that information expressly disclosed in the Proposal
+Form or otherwise in writing to the Company, shall not
+be held to be binding or prejudicially affect the
+Company.
+
+[5.2.4] Any and all disputes or differences under or in relation to
+the validity, construction, interpretation and effect to this
+Policy shall be determined by the Indian Courts and in
+accordance with Indian law.",,,
+3,answerable,reassure-07-q1,niva_reassure,"I want to get admitted to a hospital either just to have a set of tests done, or just to lie in bed and rest. Would my Niva Bupa ReAssure policy pay for either of these stays?","No. Niva Bupa ReAssure excludes expenses for a hospital stay whose main purpose is diagnostics and evaluation only, and also excludes a stay mainly for enforced bed rest rather than for receiving treatment.",6.Excl04;6.Excl05,True,"[6.Excl04] 6.4. Investigation & Evaluation (Code-Excl04)
+a. Expenses related to any admission primarily for diagnostics and evaluation purposes only are excluded.
+b. Any diagnostic expenses which are not related or not incidental to the current diagnosis and treatment are excluded.
+
+[6.Excl05] 6.5. Rest Cure, rehabilitation and respite care (Code-Excl05)
+Expenses related to any admission primarily for enforced bed rest and not for receiving treatment. This also includes:
+a. Custodial care either at home or in a nursing facility for personal care such as help with activities of daily living such as bathing,
+dressing, moving around either by skilled nurses or assistant or non-skilled persons.
+b. Any services for people who are terminally ill to address physical, social, emotional and spiritual needs.
+
+[6.Excl06] 6.6. Obesity/ Weight Control (Code-Excl06)
+Expenses related to the surgical treatment of obesity that does not fulfil all the below conditions:
+a. Surgery to be conducted is upon the advice of the Doctor.
+b. The surgery/Procedure conducted should be supported by clinical protocols.
+c. The member has to be 18 years of age or older and;
+d. Body Mass Index (BMI);
+i. greater than or equal to 40 or
+ii. greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure of less invasive
+methods of weight loss:
+1. Obesity-related cardiomyopathy
+2. Coronary heart disease
+3. Severe Sleep Apnea
+4. Uncontrolled Type2 Diabetes",,,
+4,answerable,tata-12-q1,tata_medicare_plus,"I want to switch my family's Tata AIG MediCare Plus cover to a different insurer. What is the window for applying, and which accrued benefits would move across with me?","The whole policy, with all family members, must be ported by applying to the new insurer at least 30 days before, but not earlier than 60 days from, the renewal date. If continuously covered without lapses, the accrued continuity benefits carry over to the extent of Sum Insured, No Claim Bonus, specific waiting periods, pre-existing disease waiting period and moratorium period, as applicable.",4.9~1,False,"[4.8] The insured person will have the option
+to migrate the policy to other health
+insurance products/plans offered by the
+company by applying for migration of the
+policy at least 30 days before the policy
+renewal date as per IRDAI guidelines. If
+such person is presently covered and
+has been continuously covered without
+any lapses under any health insurance
+product/plan offered by the company,
+the insured person will get the accrued
+continuity benefits to the extent of the
+Sum Insured, No Claim Bonus, Specific
+Waiting periods, waiting period for pre-
+existing diseases, Moratorium period etc.
+in the previous policy to the migrated
+policy, as applicable.
+For Detailed Guidelines on Migration,
+kindly refer Insurance Regulatory and
+Development Authority of India (Insurance
+Products) Regulations, 2024 F. No. IRDAI/
+Reg/8/202/2024 dated 20th March, 2024
+and Master Circular on IRDAI (Insurance
+Products) Regulations 2024- Health
+Insurance Ref: IRDAI/HLT/CIR/PRO/84/5/
+2024 dated 29th May 2024 and subsequent
+amendments thereof.
+
+[4.9~1] The insured person will have the option
+to port the policy to other insurers by
+applying to such insurer to port the entire
+policy along with all the members of the
+family, if any, at least 30 days before, but
+not earlier than 60 days from the policy
+renewal date as per IRDAI guidelines. If
+such person is presently covered and
+has been continuously covered without
+any lapses under any health insurance
+policy with an Indian General/Health
+insurer, the proposed insured person
+will get the accrued continuity
+benefits to the extent of the Sum
+Insured, No Claim Bonus, specific waiting
+periods, waiting period for pre-existing
+disease , Moratorium period etc from the
+Existing Insurer to the Acquiring Insurer
+in the previous policy, as applicable.
+For Detailed Guidelines on Portability,
+kindly refer Insurance Regulatory and
+Development Authority of India (Insurance
+Products) Regulations, 2024 F. No. IRDAI/
+Reg/8/202/2024 dated 20th March, 2024
+and Master Circular on IRDAI (Insurance
+Products) Regulations 2024- Health
+Insurance Ref: IRDAI/HLT/CIR/PRO/84/5/
+2024 dated 29th May 2024 and their
+subsequent amendments thereof.
+Renewal of Policy
+The policy shall ordinarily be renewable
+except on grounds of established fraud,
+non-disclosure or misrepresentation.
+i. Renewal shall not be denied on the
+ground that the insured person
+had made a claim or claims in the
+preceding policy years.
+ii, Request for renewal along with
+requisite premium shall be received
+by the Company before the end of
+the policy period.
+iii. Single premium payment mode
+Policy can be renewed within the
+Grace Period of 30 days to maintain
+continuity of benefits without break
+in policy. Coverage is not available
+during the grace period after the end
+of the policy period. If not renewed
+under the Grace Period, the Policy
+shall terminate at the end of the
+Grace period.
+
+[4.9~2] iv. The grace period for payment of the
+premium during the Policy Period, for
+instalment premium shall be fifteen
+days where premium payment mode
+is monthly and thirty days in all other
+cases (Anually/ Half-Yearly/Quarterly/
+Limited Premium Payment Term).
+v. Coverage during such grace period
+(in case of instalment premium):
+a. Within the policy period -
+coverage will be available from
+the due date of instalment
+premium till the date of receipt
+of premium by Company within
+the grace period.
+b. At the end of the policy period
+- the policy shall terminate
+and can be renewed within
+the Grace Period of 30 days
+to maintain continuity of
+benefits without break in policy.
+Coverage is not available during
+the grace period after the end
+of the policy period.
+c. The insured person will get the
+accrued continuity benefit to
+the extent of Sum Insured, No
+Claim Bonus, Specified Waiting
+Periods, waiting periods for
+pre-existing diseases,
+Moratorium period, as
+applicable, in the event of
+payment of premium within
+the stipulated grace Period.
+vi. No loading shall apply on renewals
+based on individual claims experience.",,,
+5,answerable,care-08-q1,care_classic,"I am 35 and my doctor suggests bariatric surgery for obesity. Under Care Classic, when would this surgery not be excluded, and what BMI do I need?","Obesity surgery is excluded unless all conditions are met: it is advised by the doctor, supported by clinical protocols, and the member is at least 18. The BMI must be 40 or more, or 35 or more together with a severe co-morbidity (obesity-related cardiomyopathy, coronary heart disease, severe sleep apnea or uncontrolled Type 2 diabetes) after less invasive weight-loss methods have failed.",4.Excl06,False,"[4.Excl05] 2. Rest Cure, rehabilitation and respite care: (Code- Excl05):
+a) Expenses related to any admission
+primarily for enforced bed rest and not for
+receiving treatment. This also includes:
+i. Custodial care either at home or in a
+nursing facility for personal care such as
+help with activities of daily living such
+as bathing, dressing, moving around
+either by skilled nurses or assistant or
+non-skilled persons.
+ii. Any services for people who are
+terminally ill to address physical, social,
+emotional and spiritual needs.
+
+[4.Excl06] 3. Obesity/ Weight Control: (Code- Excl06)
+Expenses related to the surgical treatment of
+obesity that does not fulfill all the below
+conditions:
+1) Surgery to be conducted is upon the advice
+of the Doctor
+2) The surgery/Procedure conducted should
+be supported by clinical protocols
+3) The member has to be 18 years of age or
+older and
+4) Body Mass Index (BMI);
+a) greater than or equal to 40 or
+b) greater than or equal to 35 in
+conjunction with any of the following
+severe co- morbidities following failure
+of less invasive methods of weight loss:
+i. Obesity-related cardiomyopathy
+ii. Coronary heart disease
+iii. Severe Sleep Apnea
+iv. Uncontrolled Type2 Diabetes
+
+[4.Excl07] 4. Change-of-Gender treatments: (Code- Excl07)
+Expenses related to any treatment, including
+surgical management, to change characteristics of
+the body to those of the opposite sex.",,,
+6,answerable,reassure-03-q2,niva_reassure,Niva Bupa ReAssure loss of one eye payout,"Under the Permanent Partial Disability grid, total and permanent loss of sight in one eye pays 50% of the Personal Accident Cover Sum Insured.",5.1~5,False,"[5.1~1] If the Insured Person covered under this optional benefit dies or sustains any Injury resulting solely and directly from an Accident
+occurring during the Policy Period at any location worldwide, and while the Policy is in force, We will provide the benefits
+described below.
+a. Accident Death (AD)
+If the Injury due to Accident solely and directly results in the Insured Person’s death within 365 days from the occurrence of the
+Accident, We will make payment of Personal Accident Cover Sum Insured specified in the Policy Schedule. If a claim is made under
+this optional benefit, the coverage for that Insured Person under the Policy shall immediately and automatically cease. Any claim
+incurred before death of such Insured person shall be admissible subject to terms and conditions under this Policy.
+b. Accident Permanent Total Disability (APTD)
+If the Injury due to Accident solely and directly results in the Permanent Total Disability of the Insured Person which means that the
+Injury results in one or more of the following conditions within 365 days from the occurrence of an Accident, We will make payment
+of 125% of the Personal Accident Cover Sum Insured as specified in the Policy Schedule.
+1. Loss of use of limbs or sight
+1. The use of two limbs (including paraplegia and hemiplegia) OR
+2. The sight in both eyes OR
+3. The use of one limb and the sight in one eye
+2. Loss of independent living
+The Insured Person is permanently unable to perform independently three or more of the following six activities of
+daily living.
+1. Washing:  the ability to maintain an adequate level of cleanliness and personal hygiene.
+2.
+medically necessary.
+3. Feeding: the ability to transfer food from a plate or bowl to the mouth once food has been prepared and
+made available.
+
+[5.1~2] 4. Toileting: the ability to manage b owel and bladder function, maintaining an adequate and socially acceptable level
+of hygiene.
+5. Mobility: the ability to move indoors from room to room on level surfaces at the normal place of residence.
+6. Transferring: the ability to move from a lying position in a bed to a sitting position in an upright chair or wheel chair and
+vice versa.
+a. The Permanent Total Disability is pr oved through a disability certificate issued by a Medical Board duly constituted by the
+Central and/or the State Government; and
+b. We will admit a claim under this optional benefit only if the Permanent Total Disability continues for a period of at least 6
+continuous calendar months from the commencement of the Permanent Total Disability unless it is irreversible, such as in
+case of amputation/loss of limbs etc; and
+c. If the Insured Person dies before a claim has been admitted under this optional benefit, no amount will be payable under this
+optional benefit, however We will consider the claim under Section 5.1.a (Accident Death) subject to terms and conditions
+mentioned therein; and
+d. We will not make payment under Accident Permanent Total Disability more than once in the Insured Person’s lifetime for any
+and all Policy Periods.
+e. If a claim under this optional benefit is admitted, then c overage for the Insured Person will immediately and automatically
+cease under Section 5.1(Personal Accident Cover) and this optional benefit shall not be applied in respect of that Insured
+Person on any Renewal thereafter. However, other applicable benefits can be Renewed in respect of the Insured Person.
+
+[5.1~3] c. Accident Permanent Partial Disability (APPD)
+If the Injury due to Accident solely and directly results in the Permanent Partial Disability of the Insured Person which is of the
+nature specified in the table below within 365 days from the occurrence of such Accident, We will make payment under this
+optional benefit in accordance with the table below:
+a. The Permanent Partial Disability is proved through a disability certificate issued by a Medical Board duly constituted by the
+Central and/or the State Government; and
+b. We will admit a claim under this optional benefit only if the Permanent Partial Disability continues for a period of at least 6
+continuous calendar months from the commencement of the Permanent Partial Disability, unless it is irreversible; and
+c. If the Insured Person dies before a claim has been admitted under this optional benefit, no amount will be payable under this
+optional benefit, however We will consider the claim under Section 5.1.a (Accident Death) subject to the terms and conditions
+mentioned therein.
+d. If a claim under this optional benefit has been admitted, then no further claim in respect of the same condition will be
+admitted under this optional benefit.
+
+[5.1~4] e. If a claim under this optional benefit is paid and the entire Personal Accide nt Sum Insured specified in the Policy Schedule
+does
+not get utilized, then the balance Personal Accident Cover Sum Insured shall be available for further claims under Section
+5.1 (Personal Accident C over) until the entire Personal Accident C over Sum Insured is consumed. The Personal Accident
+Cover Sum Insured specified in the first Policy Schedule shall be a lifetime limit for the Insured Person and once this limit is
+exhausted, coverage for the Insured Person will immediately and automatically cease under Section 5.1 (Personal Accident
+Cover) and this optional benefit shall not be applied in respect of that Insured Person on any Renewal thereafter. However,
+other applicable benefits can be Renewed in respect of the Insured Person
+Permanent Partial Disability Grid
+S.
+No. Nature of Disability % of Personal Accident Cover Sum Insured payable
+1 Loss or total and permanent loss of use of
+both the hands from the wrist joint 100%
+2 Loss or total and permanent loss of use of
+both feet from the ankle joint 100%
+3 Loss or total and permanent loss of use of
+one hand from the wrist joint and of one
+foot from the ankle joint
+100%
+4 Loss or total and permanent loss of use of
+one hand from the wrist joint and total and
+permanent loss of sight in one eye
+100%
+5 Loss or total and permanent loss of use of
+one foot from the ankle joint and total and
+permanent loss of sight in one eye
+100%
+6 Total and permanent loss of speech and
+hearing in both ears 100%
+7 Total and permanent loss of hearing in both
+ears 50%
+8 Loss or total and permanent loss of use of
+
+[5.1~5] one hand from wrist joint 50%
+9 Loss or total and permanent loss of use of
+one foot from ankle joint 50%
+10 Total and permanent loss of sight in one eye 50%
+11 Total and permanent loss of speech 50%
+12 Permanent total loss of use of four fingers
+and thumb of either hand 40%
+13 Permanent total loss of use of four fingers
+of either hand 35%
+14 Uniplegia 25%
+15 Permanent total loss of use of one thumb of
+either hand
+a. Both joints 25%
+b. One joint 10%
+16 Permanent total loss of use of fingers of
+either hand
+a.  Three joints 10%
+b. Two joints 8%
+c. One joint 5%
+17 Permanent total loss of use of toes of either
+foot
+a. All toes- one foot 20%
+b. Great toe- both joints 5%
+c. Great toe- one joint 2%
+d. Other than great toe, one toe 1%",,,
+7,answerable,aspire-03-q2,niva_aspire,Niva Bupa Aspire permanent partial disability percentages,"Niva Bupa Aspire pays a set percentage of the Accidental Death Sum Insured for each partial loss, for example 70% for an arm at the shoulder, 50% for an eye, 20% for a thumb and 5% for a big toe. Losses not listed are assessed internally, and the total for several losses cannot exceed the Accidental Death Sum Insured.",4.1.19.3,False,"[4.1.19.2] If the Insured Person suffers Permanent Total Disability, within 365 days from the date of the Accident, within the Policy
+Period, we will pay the benefit as per the below Table:
+Condition for Permanent Total Disability % of Accidental Death Sum Insured
+Complete & Irrecoverable loss of :
+• Any 2 Limbs
+125%
+• Sight of both eyes
+• Speech & hearing of both Ears
+• Combination of One Limb & Sight of One Eye
+Complete & Irrecoverable loss of :
+50%
+• 1 Limb
+• Sight of 1 Eye
+c. Complete & Irrecoverable loss of limb means physical separation or complete loss of functionality of the limb, within 365 days
+from the date of the Accident. This will include Paralysis including Paraplegia, Quadriplegia with loss of functional use of limb.
+The Personal accident benefit will terminate after the Permanent Total Disability benefit is paid for.
+
+[4.1.19.3] If the Insured Person suffers a Permanent Partial Disability, within 365 days from the date of the Accident, within the Policy
+Period, we will pay the benefit as per the below Table.
+Condition for Permanent Partial Disability % of Accidental Death Sum Insured
+Each arm at the shoulder joint 70%
+Each arm to a point above elbow joint 65%
+Each arm below elbow joint 50%
+Each hand at the wrist 50%
+Each Thumb 20%
+Each Index Finger 10%
+Each other Finger 5%
+Each leg above center of the femur 70%
+Each leg up to a point below the femur 65%
+Each leg to a point below the knee 50%
+Each foot at the ankle 40%
+Each big toe 5%
+Each other toe 2%
+Each eye 50%
+Hearing in each ear 30%
+Sense of smell 10%
+Sense of taste 5%
+a. If a Permanent Partial Disability loss is not mentioned in the table above, then we will internally assess the degree of
+disablement and determine the amount of payment to be made.
+b. If there is more than one Permanent Partial Disability loss, then the total claim amount put together for all losses will
+not exceed the total Accidental Death Sum Insured opted. Once Total Sum Insured is paid, the policy will lapse.",,,
+8,answerable,tata-06-q2,tata_medicare_plus,Tata MediCare Plus organ donor expenses conditions,"Tata AIG MediCare Plus covers the medical and surgical expenses of the organ donor for harvesting, where the Insured Person is the recipient. The organ must be made available in compliance with the Transplantation of Human Organs (Amendment) Bill, 2011, be donated for the Insured Person, and an inpatient hospitalization claim under B1 must have been accepted.",2.B5,False,"[2.B3] We will cover for expenses for Post-
+Hospitalization consultations,
+investigations and medicines incurred upto
+90 days after discharge from the hospital.
+The benefit is payable if We have admitted
+a claim under B1 or B4 or B6.
+
+[2.B4] We will cover expenses for listed Day Care
+Treatment due to disease/illness/Injury
+during the policy period taken at a hospital
+or a Day Care Centre. The list of such day
+care procedures covered is available on
+our website (www.tataaig.com).
+Treatment normally taken on out-patient
+basis is not included in the scope of this
+cover.
+
+[2.B5] We will cover for Medical and surgical
+Expenses of the organ donor for harvesting
+the organ where an Insured Person is the
+recipient provided that:
+i. | The organ donor is any person whose
+organ has been made available
+in accordance and in compliance
+with The Transplantation of Human
+Organs (Amendment) Bill, 2011 and
+the organ donated is for the use of
+the Insured Person, and
+ii. We have accepted an inpatient
+Hospitalization claim for the
+insured member under In Patient
+Hospitalization Treatment (section
+B1).",,,
+9,answerable,care-06-q2,care_classic,Care Classic relapse within 45 days claim,"If the insured person suffers a relapse within 45 days of the last discharge or consultation from the hospital for which a claim was made, it is treated as part of the same claim, and the per-claim limits apply as if it were a single claim.",3~3,False,"[3~1] General Conditions Applicable To All The Benefits And
+Optional Benefits
+1. Benefits / Optional Benefits (if opted) shall be
+available to the Insured Person, only if the
+particular Benefit / Optional Benefit are
+specifically mentioned in the Policy Schedule.
+2. The maximum, total and cumulative liability of
+the Company in respect of an Insured Person for
+any and all Claims arising under this Policy during
+the Policy Year shall not exceed the Sum Insured
+as mentioned in the policy schedule against that
+benefit for that Insured Person.
+I. On Floater Basis, the Company's
+maximum, total and cumulative liability,
+for any and all Claims incurred during the
+Policy Year in respect of all Insured
+Persons, shall not exceed the Sum Insured
+as mentioned in the policy schedule.
+II. For any single Claim during a Policy Year,
+the maximum Claim amount payable shall
+be sum total of Sum Insured, No Claims
+Bonus and Optional Benefit: Additional
+S u m  I n s u r e d  f o r  A c c i d e n t a l
+Hospitalization.
+III. All Claims shall be payable subject to the
+terms, conditions, exclusions, sub-limits
+and wait periods of the Policy and subject
+to availability of the Sum Insured.
+
+[3~2] 3. The Co-payment proportion (if applicable) shall
+be borne by the Insured Person on each Claim
+which will be applicable on Benefit namely In-
+patient Care, Day Care Treatment, Pre
+Hospitalization Medical Expenses and Post
+Hospitalization Medical Expenses, AYUSH
+Treatment, Domiciliary Hospitalization, Organ
+Donor Cover, Ambulance Cover, Assisted
+Reproductive Treatment, Optional Benefit:
+Additional Sum Insured for Accidental
+Hospitalization, Optional Benefit: Air Ambulance
+Cover and Optional Benefit: Maternity & New
+Born Cover.
+I. At the time of issue of the first Policy with
+the Company, if Age of Insured Person or
+eldest Insured Person (in case of Floater) is
+61 Years or above, such Insured Person or
+all Insured Person (in case of Floater) shall
+bear a Co-payment of  20% per Claim (over
+& above any other co-payment, if any).
+4. Deductible Option (if opted) is applicable on the
+Benefits namely In-patient Care, Day Care
+Treatment, Pre Hospitalization Medical Expenses
+and Post Hospitalization Medical Expenses,
+AYUSH Treatment, Domiciliary Hospitalization,
+Organ Donor Cover, Ambulance Cover, Assisted
+Reproductive Treatment, Optional Benefit:
+Additional Sum Insured for Accidental
+Hospitalization, Optional Benefit: Air Ambulance
+Cover and Optional Benefit: Maternity & New
+Born Cover.
+5. Any Claim paid for Benefits namely In-patient
+Care, Day Care Treatment, Pre Hospitalization
+Medical Expenses and Post Hospitalization
+Medical Expenses, AYUSH Treatments,
+D o m i c i l i a r y  H o s p i t a l i z a t i o n ,
+Organ Donor Cover, Ambulance Cover, Assisted
+Reproductive Treatment, Compassionate Travel
+and Optional Benefit: Maternity & New Born
+Cover shall reduce the Sum Insured for the Policy
+Year and only the balance shall be available for all
+the future claims for that  Policy Year.
+
+[3~3] 6. Admissibility of a Claim under Benefit “In-patient Care and/or Day Care Treatment” is a pre-condition to the admission of a Claim under Pre-hospitalization Medical Expenses and Post - hospitalization Medical expenses, Organ Donor Cover, Ambulance Cover, Compassionate Travel, Optional Benefit: Additional Sum Insured for Accidental Hospitalization, Optional Benefit: Air Ambulance Cover and Optional Benefit: Maternity & New Born Cover and the event giving rise to a Claim under Benefit “In-patient Care and/or Day Care Treatment” shall be within the Policy Period for the Claim of such Benefit to be accepted. 7. If the Insured Person suffers a relapse within 45 days from the date of last discharge / consultation from the Hospital for which a Claim has been made, then such relapse shall be deemed to be part of the same Claim and all the limits of Per Claim Limit under this Policy shall be applied as if they were under a single Claim. 8. Option of Mid-term inclusion of a Person in the Policy will be only upon marriage or child birth. Additional differential premium will be calculated on a pro rata basis. 9. Coverage amount for Optional Benefit: OPD Care, Optional Benefit: Additional Sum Insured for Accidental Hospitalization, Optional Benefit: Home Care, Optional Benefit : D i s e a s e M a n a g e m e n t P r o g r a m s a n d O p t i o n a l Benefit: Air Ambulance are covered over and above the 'Sum Insured'.
+
+[3~4] 10. Coverage under Optional Benefit: Home Care, Optional Benefit : D i s e a s e M a n a g e m e n t Programs shall be offered on Individual basis",,,
+10,not_stated,ns-tata-04,tata_medicare_plus,Which diagnostic centres or hospitals can I use for the free annual health check-up under Tata AIG MediCare Plus?,not stated in the documents,,,"NEAREST RETRIEVED CHUNKS (BM25 top 3 over the whole policy):
+
+[Front matter] TATA AIG MediCare Plus TATA
+Policy Way: ng Net EASCe
+Wo rd ngs WITH YOU ALWAYS
+TATA AIG General Insurance Company Limited
+(We, Our or Us) will provide the insurance cover,
+described in this Policy and any endorsements
+thereto, for the Insured Period, as defined in the
+Policy schedule. The insurance cover provided
+under this Policy is only with respect to such and so
+many of the benefits upto the Sum Insuredin excess
+of Aggregate Deductible as mentioned in the Policy
+Schedule. Commencement of risk cover under the
+policy is subject to receipt of premium by us.
+The statements contained in the Proposal signed
+by the Policyholder (You) shall be the basis of this
+Policy and are deemed to be incorporated herein.
+The insurance cover is governed by and subject to,
+sete ons and exclusions of this Policy.
+For TATA AIG General Insurance Company Limited
+TATA AIG GENERAL
+Authorized Signatory
+INSURANCE
+COMPANY
+LIMITED
+“Insurance is the subject matter of solicitation”. For more details
+on risk factors, terms and conditions, please read policy document
+carefully before concluding a sale.
+
+[2.B9] We will cover for expenses for a Preventive
+Health Check-up upto 1% of previous
+sum insured subject to a maximum of
+Rs. 10,000/- per policy. The limit is the
+maximum per policy and more than one
+insured can utilize the amount.
+The benefit is payable once after block
+of every two continuous claim free policy
+years with us. This benefit has a separate
+limit (over and above base sum insured)
+and does not affect cumulative bonus.
+Deductible shall not be applicable for this
+benefit.
+
+[1.i.27] Network Provider means hospitals or
+i
+health care providers enl sted by an
+intly by an Insurer and
+insurer, TPA or jo
+i
+TPA to provide medical servces to an
+insured by a cashless facility. The updated
+list of Network Provider is available on Our
+website (www.tataaig.com).",,,
+11,not_stated,ns-care-09,care_classic,How much does Care Classic charge to issue a replacement if I lose my health card?,not stated in the documents,,,"NEAREST RETRIEVED CHUNKS (BM25 top 3 over the whole policy):
+
+[6.1.2~1] (a) Cashless Facility
+The Company extends Cashless Facility as a
+mode to indemnify the medical expenses incurred
+by the Insured Person at a Network Provider. For
+this purpose, the Insured Person will be issued a
+“Health card” at the time of Policy purchase,
+which has to be preserved and produced at any of
+the Network Providers in the event of Claim being
+made, to avail Cashless Facility. The following is
+the process for availing Cashless Facility:-
+(i) Submission of Pre-authorization Form:
+A Pre-authorization form which is
+available on the Company's Website or
+with the Network Provider, has to be duly
+filled and signed by the Insured Person and
+the treating Medical Practitioner, as
+applicable, which has to be submitted
+electronically by the Network Provider to
+the Company for approval. Only upon due
+approval from the Company, Cashless
+Facility can be availed at any Network
+Hospital.
+(ii) Identification Documents: The “Health
+card” provided by the Company under this
+Policy, along with one Valid Photo
+Identification Proof of the Insured Person
+are to be produced at the Network Provider,
+photocopies of which shall be forwarded to
+the Company for authentication purposes.
+Valid Photo Identification Proof
+documents which will be accepted by the
+Company are Voter ID card, Driving
+License, Passport, PAN Card, Aadhar Card
+or any other identification proof as stated
+by the Company.
+(iii) Company's Approval: The Company will
+confirm in writing, authorization or
+rejection of the request to avail Cashless
+Facility for the Insured Person's
+Hospitalization.
+(iv) Company's Authorization:
+
+[3.2.8] If this Optional Benefit is opted, then Policyholder is
+entitled for a discount on the Premium payable and there
+shall be sub-limits on listed treatments and procedures
+up to the amount specified against each treatment and
+procedures in the Policy Schedule and Company's
+liability shall be limited to such extent.
+Listed Treatments and Procedures are as follows:
+i. Treatment of Total Knee Replacement.
+ii. Surgery for treatment of all types of Hernia
+iii. Hysterectomy
+iv. Surgeries for Benign Prostate Hypertrophy (BPH)
+v. Surgical treatment of stones of renal system
+vi. T r e a t m e n t  o f  C e r e b r o v a s c u l a r  a n d
+Cardiovascular disorders
+vii. Treatments/Surgeries for Cancer
+viii. Treatment of other renal complications and
+Disorders
+ix. Treatment for breakage of bones
+Note:  The above Optional Benefit can be opted only if
+this policy is issued for the first time with the Company.
+
+[2.1.3] AYUSH Day Care Centre means and includes C o m m u n i t y H e a l t h C e n t r e ( CHC ) , Primary Health Centre (PHC), Dispensary, Clinic, Polyclinic or any such center which is registered with t h e l o c a l authorities, wherever applicable, and having facilities for carrying out treatment procedures and medical or surgical/para-surgical interventions or both under the supervision of registered AYUSH Medical Practitioner (s) on day care basis without in-patient services and must comply with all the following criterion: i. Having qualified registered AYUSH Medical Practitioner(s) in charge; ii. Having dedicated AYUSH therapy sections as required and/or has equipped operation theatre where surgical procedures are to be carried out; iii. Maintaining daily records of the patients and making them accessible to the insurance company's authorized representative.",,,
+12,not_stated,ns-aspire-09,niva_aspire,How many days after discharge do I have to send my reimbursement claim papers under Niva Bupa Aspire?,not stated in the documents,,,"NEAREST RETRIEVED CHUNKS (BM25 top 3 over the whole policy):
+
+[4.1.3] We will pay expenses incurred on consultations, medicines, physiotherapy, diagnostic tests for 60 days before the date of
+admission and 180 days after date of discharge IF these are related to the condition for which hospitalization claim is paid.
+
+[4.1.7.3~2] e) If the eldest member is no longer part of the Floater plan, then the Floater premium will be calculated as per the original entry
+age of the eldest member in the policy amongst the remaining members and lock at that age, till a claim is paid.
+f) If a floater plan, splits into multiple policies, then we will carry forward the locked age at which the floater policies were taken
+by individuals (as per the claim history) in the policies carried forward, till a claim is paid.
+g) In a multi individual policy, the age will unlock only for the individuals who claim.
+h) In a floater policy, if a claim is paid for anyone in the plan then we will unlock the age for the entire policy.
+i) We will consider a claim, if a claim is paid under the following: Expenses in reaching a Hospital, Expenses during
+Hospitalization, Expenses before and after hospitalization, Home Care / Domiciliary Treatment, Organ Donor, Borderless,
+M-iracle.
+j) Claim paid under the M-iracle benefit will not impact Lock the Clock +
+
+[6.1.2] The policy holder may cancel his/her policy at any time during the term, by You can cancel your policy whenever
+giving 7 days’ notice in writing. The insurer shall: you wish.
+a. Refund proportionate premium for unexpired policy period, if the term Note: We will NOT refund any premium
+of the policy upto one year and there is no claim(s) made during the if we have paid a claim.
+policy period.
+We will refund part of the premium
+b. Refund premium for the unexpired policy period, in respect of policies depending on how many days your
+with term more than 1 year and risk coverage for such policy years are policy has been running for, if there is
+not commenced. no claim.
+Simplified for you
+If we ever cancel your policy, it will
+be for Fraud or Non disclosure only.
+Insurance contract is a legal contract
+too and it’s based on trust.
+Fraud is an action by you or anyone
+acting on your behalf where you
+receive benefits, financial or otherwise,
+for which you are either not eligible at
+all or not to the extent under the policy.",,,
+13,calibration,care-04-q2,care_classic,Care Classic waive diabetes waiting period option,"The Instant Cover optional benefit waives the pre-existing disease waiting period for diabetes, hypertension, hyperlipidemia and asthma if the insured person had them when the first policy with the company was issued. It can be opted only if the policy is issued for the first time with the company.",3.2.10,False,"[3.2.8] If this Optional Benefit is opted, then Policyholder is
+entitled for a discount on the Premium payable and there
+shall be sub-limits on listed treatments and procedures
+up to the amount specified against each treatment and
+procedures in the Policy Schedule and Company's
+liability shall be limited to such extent.
+Listed Treatments and Procedures are as follows:
+i. Treatment of Total Knee Replacement.
+ii. Surgery for treatment of all types of Hernia
+iii. Hysterectomy
+iv. Surgeries for Benign Prostate Hypertrophy (BPH)
+v. Surgical treatment of stones of renal system
+vi. T r e a t m e n t  o f  C e r e b r o v a s c u l a r  a n d
+Cardiovascular disorders
+vii. Treatments/Surgeries for Cancer
+viii. Treatment of other renal complications and
+Disorders
+ix. Treatment for breakage of bones
+Note:  The above Optional Benefit can be opted only if
+this policy is issued for the first time with the Company.
+
+[3.2.9] (a) The Company will indemnify the Insured Person
+for the expenses incurred up to the limit as
+specified in the Policy Schedule towards the
+hiring of a Qualified Nurse with the purpose of
+providing necessary care and convenience to the
+Insured Person to perform his necessary daily
+activities, which facilitate his necessary activities
+of daily living and are recommended and certified
+by a Medical Practitioner to be necessary in
+writing, provided that:
+i. The Company shall not be liable to make
+payment under this Optional Benefit for the
+first day of hiring the Qualified Nurse in
+respect of an Illness/Injury;
+ii. The Company shall not be liable to make
+payment under this Optional Benefit for
+more than 7 consecutive days arising from
+Any One Illness or Injury; and
+iii. The Company shall not be liable to make
+payment under this Optional Benefit for
+more than 45 days per Policy Year per
+Insured Person.
+
+[3.2.10] Notwithstanding anything to the contrary in the Policy, If
+Insured Person has PED (Pre-Existing Disease) related
+to Diabetes/ Hypertension/ Hyperlipidimia/ Asthma at
+the time of issuance of first Policy with the Company,
+then by choosing this Optional Benefit, the applicable
+PED (Pre-Existing Disease) waiting period shall be
+waived off on Diabetes/ Hypertension/ Hyperlipidimia/
+Asthma.
+Note: The above Optional Benefit can be opted only if
+this policy is issued for the first time with the Company.","The Instant Cover optional benefit waives the pre-existing disease waiting period for diabetes, hypertension, hyperlipidemia and asthma if the insured person had them when the first policy with the company was issued. It can be opted only if the policy is issued for the first time with the company.",,
+14,calibration,reassure-07-q1,niva_reassure,"I want to get admitted to a hospital either just to have a set of tests done, or just to lie in bed and rest. Would my Niva Bupa ReAssure policy pay for either of these stays?","No. Niva Bupa ReAssure excludes expenses for a hospital stay whose main purpose is diagnostics and evaluation only, and also excludes a stay mainly for enforced bed rest rather than for receiving treatment.",6.Excl04;6.Excl05,True,"[6.Excl04] 6.4. Investigation & Evaluation (Code-Excl04)
+a. Expenses related to any admission primarily for diagnostics and evaluation purposes only are excluded.
+b. Any diagnostic expenses which are not related or not incidental to the current diagnosis and treatment are excluded.
+
+[6.Excl05] 6.5. Rest Cure, rehabilitation and respite care (Code-Excl05)
+Expenses related to any admission primarily for enforced bed rest and not for receiving treatment. This also includes:
+a. Custodial care either at home or in a nursing facility for personal care such as help with activities of daily living such as bathing,
+dressing, moving around either by skilled nurses or assistant or non-skilled persons.
+b. Any services for people who are terminally ill to address physical, social, emotional and spiritual needs.
+
+[6.Excl06] 6.6. Obesity/ Weight Control (Code-Excl06)
+Expenses related to the surgical treatment of obesity that does not fulfil all the below conditions:
+a. Surgery to be conducted is upon the advice of the Doctor.
+b. The surgery/Procedure conducted should be supported by clinical protocols.
+c. The member has to be 18 years of age or older and;
+d. Body Mass Index (BMI);
+i. greater than or equal to 40 or
+ii. greater than or equal to 35 in conjunction with any of the following severe co-morbidities following failure of less invasive
+methods of weight loss:
+1. Obesity-related cardiomyopathy
+2. Coronary heart disease
+3. Severe Sleep Apnea
+4. Uncontrolled Type2 Diabetes","No. Niva Bupa ReAssure excludes expenses for a hospital stay whose main purpose is diagnostics and evaluation only, and also excludes a stay mainly for enforced bed rest rather than for receiving treatment.",,
+15,calibration,reassure-11-q1,niva_reassure,"I hold a Niva Bupa ReAssure policy that also covers my young child, and I may have to emigrate. Can someone else take over as policyholder, and who must make sure the child's cover rules are followed?","Yes. The policyholder can be changed on request if the current policyholder emigrates, but the new policyholder must be a close family member of an insured person, the change is at the insurer's discretion and the premium must be paid. Because the child is under 18, the policyholder, another adult insured person or a legal guardian is fully responsible for complying with the policy terms on the child's behalf.",8.21;8.22,True,"[8.20] You may opt for enhancement of Sum Insured at the time of Renewal, subject to underwriting. All Waiting Periods as defined in the
+
+[8.21] a. The Policyholder may be changed only at the time of Renewal. The new Policyholder must be a member of the Insured Person’s
+immediate family. Such change would be solely subject to Our discretion and payment of premium by You. The Renewed Policy
+shall be treated as having been Renewed without break. The Policyholder may be changed upon request in case of Your death,
+Your emigration from India or in case of Your divorce during the Policy Period.
+b. Any alteration in the Policy due to unavoidable circumstances as in case of the Policyholder’s death, emigration or divorce during
+the Policy Period should be reported to Us immediately.
+c. Renewal of such Policies will be according to terms and conditions of existing Policy.
+
+[8.22] If an Insured Person is less than 18 years of Age, You or another adult Insured Person or legal guardian (in case of Your and all other
+adult
+Insured Person’s demise) shall be completely responsible for ensuring compliance with all the terms and conditions of this Policy
+on behalf of that minor Insured Person.","Payment is made only on a reimbursement basis. The home treatment must last at least 3 consecutive days, and the treating Medical Practitioner must confirm in writing that the patient could not be transferred to a Hospital, or the Insured Person must satisfy the insurer that no Hospital bed was available.",,

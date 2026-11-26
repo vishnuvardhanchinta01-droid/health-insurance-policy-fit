@@ -1,0 +1,106 @@
+{
+ "task_id": "cost-c02",
+ "question": "What is the 1-year base-plan premium (rupees, before GST) of Niva Bupa Aspire for ages [40] (individual policy) living in Pune, sum insured Rs 500,000? Variant: gold_plus. Give one number.",
+ "profile": {
+  "ages": [
+   40
+  ],
+  "city": "Pune",
+  "sum_insured": 500000
+ },
+ "final": "Rs 7,680. This is the 1-year base-plan premium before GST from the cost engine for Niva Bupa Aspire, variant gold_plus, one person aged 40, sum insured Rs 500,000. The engine placed Pune in zone4 (rate chart p82). GST on individual policies is exempt under the project config, so the total with GST is also Rs 7,680. The figure covers the base plan only, without riders. The chart premium includes an unquantified 'First Step Towards Health Insurance' discount, which applies to new business only.",
+ "tool_calls": [
+  {
+   "name": "premium",
+   "input": {
+    "policy": "niva_aspire",
+    "ages": [
+     40
+    ],
+    "sum_insured": 500000,
+    "city": "Pune",
+    "variant": "gold_plus",
+    "term_years": 1
+   }
+  }
+ ],
+ "results": [
+  {
+   "status": "ok",
+   "policy_id": "niva_aspire",
+   "premium": 7680,
+   "steps": [
+    "rate chart p8: variant=gold_plus zone=zone4 family=1A age_band=36-40 sum_insured=500000 -> Rs 7,680",
+    "GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0"
+   ],
+   "citations": [
+    {
+     "doc": "rate_chart",
+     "file": "data/raw/niva_aspire/rate_chart.pdf",
+     "page": 8,
+     "cell": "variant=gold_plus zone=zone4 family=1A age_band=36-40 sum_insured=500000",
+     "value": 7680
+    }
+   ],
+   "assumptions": [
+    "Pune is named in zone4 (rate_chart p82)"
+   ],
+   "notes": [
+    "Base plan only, rate-chart premium. Riders and optional benefits are not priced.",
+    "Chart premiums are inclusive of an unquantified 'First Step Towards Health Insurance' discount (new business only).",
+    "Variants differ in cover (waiting periods, maternity). Compare variants, not just rupees."
+   ],
+   "inputs": {
+    "ages": [
+     40
+    ],
+    "sum_insured": 500000,
+    "city": "Pune",
+    "zone": "zone4",
+    "term_years": 1,
+    "variant": "gold_plus"
+   },
+   "gst": 0,
+   "total_with_gst": 7680
+  }
+ ],
+ "steps": 2,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 10.9,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. Multi-year totals and break-even bills come only from multi_year_cost and break_even. State the tool's `assumptions` in one sentence (ages rise each year, rate chart unchanged, annual renewal).\n8. When done, reply with the final answer as plain text (short, plain language).\n\n\nWhat is the 1-year base-plan premium (rupees, before GST) of Niva Bupa Aspire for ages [40] (individual policy) living in Pune, sum insured Rs 500,000? Variant: gold_plus. Give one number.\n\nProfile known so far (from the form): {\"ages\": [40], \"city\": \"Pune\", \"sum_insured\": 500000}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "premium",
+     "input": {
+      "policy": "niva_aspire",
+      "ages": [
+       40
+      ],
+      "sum_insured": 500000,
+      "city": "Pune",
+      "variant": "gold_plus",
+      "term_years": 1
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "premium",
+   "id": null,
+   "content": "{\"status\": \"ok\", \"policy_id\": \"niva_aspire\", \"premium\": 7680, \"steps\": [\"rate chart p8: variant=gold_plus zone=zone4 family=1A age_band=36-40 sum_insured=500000 -> Rs 7,680\", \"GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0\"], \"citations\": [{\"doc\": \"rate_chart\", \"file\": \"data/raw/niva_aspire/rate_chart.pdf\", \"page\": 8, \"cell\": \"variant=gold_plus zone=zone4 family=1A age_band=36-40 sum_insured=500000\", \"value\": 7680}], \"assumptions\": [\"Pune is named in zone4 (rate_chart p82)\"], \"notes\": [\"Base plan only, rate-chart premium. Riders and optional benefits are not priced.\", \"Chart premiums are inclusive of an unquantified 'First Step Towards Health Insurance' discount (new business only).\", \"Variants differ in cover (waiting periods, maternity). Compare variants, not just rupees.\"], \"inputs\": {\"ages\": [40], \"sum_insured\": 500000, \"city\": \"Pune\", \"zone\": \"zone4\", \"term_years\": 1, \"variant\": \"gold_plus\"}, \"gst\": 0, \"total_with_gst\": 7680}"
+  }
+ ]
+}

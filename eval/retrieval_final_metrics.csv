@@ -1,0 +1,7 @@
+system,n,hit1,hit3,hit5,recall1,recall3,recall5,mrr5,ndcg5
+Random chunks of the right policy (floor),59,0.009,0.027,0.044,0.009,0.025,0.04,0.02,0.025
+Keyword search (BM25),59,0.22,0.492,0.576,0.195,0.458,0.559,0.354,0.398
+Embedding search (bge-small),59,0.288,0.424,0.593,0.263,0.398,0.542,0.387,0.41
+"Hybrid: BM25 + embeddings, rank fusion",59,0.271,0.559,0.661,0.237,0.508,0.636,0.412,0.453
+Hybrid + chunk titles + cross-references (frozen),59,0.305,0.525,0.661,0.271,0.475,0.636,0.43,0.467
+Final system: HyDE query + frozen retrieval,59,0.831,0.932,0.983,0.78,0.898,0.958,0.884,0.885

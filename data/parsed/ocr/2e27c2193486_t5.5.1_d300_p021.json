@@ -1,0 +1,814 @@
+{
+"columns": [
+107,
+961,
+1652
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"21",
+"} TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Fioor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, India- 24x7 Customer Support No. 022 6489 8282 or 1800 267.1955 (Senior Citizen)",
+"“visit us at www.tataalg.com IIRDA of India Registration No.:108 |CIN: U85110MH2000PLC128425 UIN:",
+"TATHLIP21253V022021 |REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 94.6,
+"left": 368,
+"n_words": 4,
+"text": "accordingiy coverage will be",
+"top": 125
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 368,
+"n_words": 4,
+"text": "determined according to the",
+"top": 163
+},
+{
+"col": 0,
+"conf": 96.0,
+"left": 368,
+"n_words": 5,
+"text": "terms and conditions of this",
+"top": 201
+},
+{
+"col": 0,
+"conf": 95.9,
+"left": 370,
+"n_words": 1,
+"text": "Policy.",
+"top": 238
+},
+{
+"col": 0,
+"conf": 91.6,
+"left": 118,
+"n_words": 5,
+"text": "4. Supp orting Documentation &",
+"top": 288
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 203,
+"n_words": 1,
+"text": "Examination",
+"top": 326
+},
+{
+"col": 0,
+"conf": 89.7,
+"left": 203,
+"n_words": 7,
+"text": "i. We or Our TPA may require",
+"top": 376
+},
+{
+"col": 0,
+"conf": 93.1,
+"left": 285,
+"n_words": 3,
+"text": "documentation, medical records",
+"top": 413
+},
+{
+"col": 0,
+"conf": 94.9,
+"left": 285,
+"n_words": 5,
+"text": "and information to establish the",
+"top": 451
+},
+{
+"col": 0,
+"conf": 83.3,
+"left": 286,
+"n_words": 5,
+"text": "circumstances of the claim, its",
+"top": 489
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 285,
+"n_words": 6,
+"text": "quantum or Our liability for the",
+"top": 526
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 286,
+"n_words": 7,
+"text": "claim within 15 days or earlier of",
+"top": 564
+},
+{
+"col": 0,
+"conf": 72.2,
+"left": 285,
+"n_words": 6,
+"text": "Our request or the Insured Person's",
+"top": 601
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 285,
+"n_words": 4,
+"text": "discharge from Hospitalization or",
+"top": 639
+},
+{
+"col": 0,
+"conf": 93.6,
+"left": 286,
+"n_words": 3,
+"text": "compietion of treatment.",
+"top": 678
+},
+{
+"col": 0,
+"conf": 89.3,
+"left": 203,
+"n_words": 9,
+"text": "ii. Incase the delay is at Your end, failure",
+"top": 728
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 287,
+"n_words": 6,
+"text": "to furnish such evidence within the",
+"top": 766
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 286,
+"n_words": 6,
+"text": "time required shail not invalidate nor",
+"top": 803
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 286,
+"n_words": 8,
+"text": "reduce any claim if You can satisfy Us",
+"top": 843
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 284,
+"n_words": 6,
+"text": "that it was not reasonably possible",
+"top": 880
+},
+{
+"col": 0,
+"conf": 93.9,
+"left": 284,
+"n_words": 8,
+"text": "for You to give proof within such time",
+"top": 918
+},
+{
+"col": 0,
+"conf": 90.5,
+"left": 203,
+"n_words": 6,
+"text": "iii. We may accept claims where",
+"top": 968
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 285,
+"n_words": 4,
+"text": "documents have been provided",
+"top": 1006
+},
+{
+"col": 0,
+"conf": 91.3,
+"left": 285,
+"n_words": 7,
+"text": "after a delayed interval only in special",
+"top": 1044
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 286,
+"n_words": 5,
+"text": "circumstances and for the reasons",
+"top": 1081
+},
+{
+"col": 0,
+"conf": 89.2,
+"left": 286,
+"n_words": 6,
+"text": "beyond the contro! of the Insured",
+"top": 1119
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 287,
+"n_words": 1,
+"text": "Person.",
+"top": 1158
+},
+{
+"col": 0,
+"conf": 94.2,
+"left": 203,
+"n_words": 5,
+"text": "iv. Such documentation will inciude",
+"top": 1205
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 284,
+"n_words": 2,
+"text": "the following:",
+"top": 1249
+},
+{
+"col": 0,
+"conf": 89.3,
+"left": 286,
+"n_words": 5,
+"text": "a. Ourclaim form, duly completed",
+"top": 1298
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 369,
+"n_words": 7,
+"text": "and signed for on behalf of the",
+"top": 1336
+},
+{
+"col": 0,
+"conf": 94.4,
+"left": 369,
+"n_words": 2,
+"text": "Insured Person.",
+"top": 1374
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 368,
+"n_words": 6,
+"text": "We, upon receipt of a notice",
+"top": 1424
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 369,
+"n_words": 5,
+"text": "of claim, will furnish Your",
+"top": 1462
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 369,
+"n_words": 3,
+"text": "representative with such",
+"top": 1499
+},
+{
+"col": 0,
+"conf": 93.5,
+"left": 368,
+"n_words": 6,
+"text": "forms as We may require for",
+"top": 1536
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 368,
+"n_words": 7,
+"text": "filing proofs of loss or you may",
+"top": 1575
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 369,
+"n_words": 5,
+"text": "download the claim form from",
+"top": 1612
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 369,
+"n_words": 3,
+"text": "our Web site.",
+"top": 1650
+},
+{
+"col": 0,
+"conf": 94.6,
+"left": 286,
+"n_words": 4,
+"text": "b. Original Bills (pharmacy",
+"top": 1700
+},
+{
+"col": 0,
+"conf": 94.4,
+"left": 369,
+"n_words": 3,
+"text": "purchase bill, consultation",
+"top": 1738
+},
+{
+"col": 0,
+"conf": 94.5,
+"left": 370,
+"n_words": 5,
+"text": "bill, diagnostic bill) and any",
+"top": 1776
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 368,
+"n_words": 3,
+"text": "attachments thereto like",
+"top": 1813
+},
+{
+"col": 0,
+"conf": 96.0,
+"left": 370,
+"n_words": 4,
+"text": "receipts or prescriptions in",
+"top": 1851
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 368,
+"n_words": 5,
+"text": "support of any amount claimed",
+"top": 1885
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 367,
+"n_words": 5,
+"text": "which will then become Our",
+"top": 1926
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 369,
+"n_words": 1,
+"text": "property.",
+"top": 1968
+},
+{
+"col": 0,
+"conf": 94.1,
+"left": 285,
+"n_words": 5,
+"text": "c. All medical reports, case",
+"top": 2015
+},
+{
+"col": 0,
+"conf": 95.8,
+"left": 369,
+"n_words": 3,
+"text": "histories, investigation reports,",
+"top": 2052
+},
+{
+"col": 0,
+"conf": 94.4,
+"left": 369,
+"n_words": 4,
+"text": "indoor case papers/ treatment",
+"top": 2091
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1156,
+"n_words": 3,
+"text": "papers (in reimbursement",
+"top": 116
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1154,
+"n_words": 4,
+"text": "cases, if available), discharge",
+"top": 153
+},
+{
+"col": 1,
+"conf": 95.8,
+"left": 1154,
+"n_words": 1,
+"text": "summaries.",
+"top": 192
+},
+{
+"col": 1,
+"conf": 94.4,
+"left": 1072,
+"n_words": 6,
+"text": "d. A precise diagnosis of the",
+"top": 240
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1154,
+"n_words": 6,
+"text": "treatment for which a claim is",
+"top": 278
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1156,
+"n_words": 1,
+"text": "made.",
+"top": 315
+},
+{
+"col": 1,
+"conf": 92.3,
+"left": 1072,
+"n_words": 7,
+"text": "e. A detailed list of the individual",
+"top": 364
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1156,
+"n_words": 4,
+"text": "medical services and treatments",
+"top": 404
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1156,
+"n_words": 6,
+"text": "provided and a unit price for",
+"top": 440
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1154,
+"n_words": 7,
+"text": "each in case not available in the",
+"top": 478
+},
+{
+"col": 1,
+"conf": 95.9,
+"left": 1154,
+"n_words": 3,
+"text": "submitted hospital bill.",
+"top": 516
+},
+{
+"col": 1,
+"conf": 74.4,
+"left": 1072,
+"n_words": 6,
+"text": "f. | Prescriptions that name the",
+"top": 562
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1155,
+"n_words": 5,
+"text": "Insured Person and in the",
+"top": 604
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1154,
+"n_words": 5,
+"text": "case of drugs: the drugs",
+"top": 642
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1156,
+"n_words": 5,
+"text": "prescribed, their price and a",
+"top": 679
+},
+{
+"col": 1,
+"conf": 94.4,
+"left": 1156,
+"n_words": 6,
+"text": "receipt for payment. In case of",
+"top": 717
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 1156,
+"n_words": 3,
+"text": "pre/post hospitalization claim",
+"top": 755
+},
+{
+"col": 1,
+"conf": 83.7,
+"left": 1156,
+"n_words": 4,
+"text": "Prescriptions must be submitted",
+"top": 792
+},
+{
+"col": 1,
+"conf": 94.8,
+"left": 1154,
+"n_words": 4,
+"text": "with the corresponding Doctor/",
+"top": 832
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1156,
+"n_words": 2,
+"text": "hospital invoice.",
+"top": 870
+},
+{
+"col": 1,
+"conf": 90.4,
+"left": 1071,
+"n_words": 6,
+"text": "g. All pre and post investigation,",
+"top": 920
+},
+{
+"col": 1,
+"conf": 94.2,
+"left": 1154,
+"n_words": 4,
+"text": "treatiment and follow up",
+"top": 958
+},
+{
+"col": 1,
+"conf": 95.3,
+"left": 1155,
+"n_words": 2,
+"text": "(consultation) records",
+"top": 996
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1156,
+"n_words": 4,
+"text": "pertaining to the present",
+"top": 1033
+},
+{
+"col": 1,
+"conf": 96.0,
+"left": 1155,
+"n_words": 6,
+"text": "ailment for which claim is being",
+"top": 1070
+},
+{
+"col": 1,
+"conf": 89.6,
+"left": 1156,
+"n_words": 5,
+"text": "made, if and where applicable.",
+"top": 1108
+},
+{
+"col": 1,
+"conf": 73.7,
+"left": 1073,
+"n_words": 4,
+"text": "h. Treating doctor's certificate",
+"top": 1158
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 1156,
+"n_words": 3,
+"text": "regarding missing information",
+"top": 1197
+},
+{
+"col": 1,
+"conf": 93.5,
+"left": 1156,
+"n_words": 4,
+"text": "in case histories e.g.",
+"top": 1234
+},
+{
+"col": 1,
+"conf": 95.8,
+"left": 1156,
+"n_words": 4,
+"text": "Circumstance of injury and",
+"top": 1272
+},
+{
+"col": 1,
+"conf": 95.8,
+"left": 1155,
+"n_words": 6,
+"text": "Alcohoi or drug influence at the",
+"top": 1309
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1155,
+"n_words": 5,
+"text": "time of accident, if available.",
+"top": 1346
+},
+{
+"col": 1,
+"conf": 86.0,
+"left": 1073,
+"n_words": 6,
+"text": "i. Stickers and invoice of implants",
+"top": 1396
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1156,
+"n_words": 3,
+"text": "used during surgery.",
+"top": 1441
+},
+{
+"col": 1,
+"conf": 82.5,
+"left": 1069,
+"n_words": 7,
+"text": "j. Copy of MLC (Medico legal case)",
+"top": 1489
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1157,
+"n_words": 6,
+"text": "records, if carried out and FIR",
+"top": 1526
+},
+{
+"col": 1,
+"conf": 87.8,
+"left": 1154,
+"n_words": 4,
+"text": "(First information report), if",
+"top": 1565
+},
+{
+"col": 1,
+"conf": 95.5,
+"left": 1156,
+"n_words": 5,
+"text": "registered, in case of claims",
+"top": 1603
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1156,
+"n_words": 6,
+"text": "arising out of an accident and",
+"top": 1640
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1156,
+"n_words": 4,
+"text": "available with the claimant.",
+"top": 1677
+},
+{
+"col": 1,
+"conf": 73.6,
+"left": 1074,
+"n_words": 4,
+"text": "k. Regulatory requirements as",
+"top": 1728
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1157,
+"n_words": 5,
+"text": "amended from time to time,",
+"top": 1765
+},
+{
+"col": 1,
+"conf": 94.6,
+"left": 1156,
+"n_words": 4,
+"text": "currently mandatory NEFT (to",
+"top": 1803
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1157,
+"n_words": 5,
+"text": "enable direct credit of claim",
+"top": 1841
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1155,
+"n_words": 5,
+"text": "amount in bank account) and",
+"top": 1879
+},
+{
+"col": 1,
+"conf": 83.5,
+"left": 1157,
+"n_words": 4,
+"text": "KYC (recent ID/Address proof",
+"top": 1917
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1155,
+"n_words": 3,
+"text": "and photograph) requirements.",
+"top": 1954
+},
+{
+"col": 1,
+"conf": 85.3,
+"left": 1072,
+"n_words": 4,
+"text": "I. Legal heir/succession certificate,",
+"top": 2004
+},
+{
+"col": 1,
+"conf": 95.7,
+"left": 1156,
+"n_words": 2,
+"text": "if required;",
+"top": 2048
+}
+],
+"mean_conf": 93.2,
+"n_words": 454,
+"page": 21,
+"text": "accordingiy coverage will be\ndetermined according to the\nterms and conditions of this\nPolicy.\n4. Supp orting Documentation &\nExamination\ni. We or Our TPA may require\ndocumentation, medical records\nand information to establish the\ncircumstances of the claim, its\nquantum or Our liability for the\nclaim within 15 days or earlier of\nOur request or the Insured Person's\ndischarge from Hospitalization or\ncompietion of treatment.\nii. Incase the delay is at Your end, failure\nto furnish such evidence within the\ntime required shail not invalidate nor\nreduce any claim if You can satisfy Us\nthat it was not reasonably possible\nfor You to give proof within such time\niii. We may accept claims where\ndocuments have been provided\nafter a delayed interval only in special\ncircumstances and for the reasons\nbeyond the contro! of the Insured\nPerson.\niv. Such documentation will inciude\nthe following:\na. Ourclaim form, duly completed\nand signed for on behalf of the\nInsured Person.\nWe, upon receipt of a notice\nof claim, will furnish Your\nrepresentative with such\nforms as We may require for\nfiling proofs of loss or you may\ndownload the claim form from\nour Web site.\nb. Original Bills (pharmacy\npurchase bill, consultation\nbill, diagnostic bill) and any\nattachments thereto like\nreceipts or prescriptions in\nsupport of any amount claimed\nwhich will then become Our\nproperty.\nc. All medical reports, case\nhistories, investigation reports,\nindoor case papers/ treatment\npapers (in reimbursement\ncases, if available), discharge\nsummaries.\nd. A precise diagnosis of the\ntreatment for which a claim is\nmade.\ne. A detailed list of the individual\nmedical services and treatments\nprovided and a unit price for\neach in case not available in the\nsubmitted hospital bill.\nf. | Prescriptions that name the\nInsured Person and in the\ncase of drugs: the drugs\nprescribed, their price and a\nreceipt for payment. In case of\npre/post hospitalization claim\nPrescriptions must be submitted\nwith the corresponding Doctor/\nhospital invoice.\ng. All pre and post investigation,\ntreatiment and follow up\n(consultation) records\npertaining to the present\nailment for which claim is being\nmade, if and where applicable.\nh. Treating doctor's certificate\nregarding missing information\nin case histories e.g.\nCircumstance of injury and\nAlcohoi or drug influence at the\ntime of accident, if available.\ni. Stickers and invoice of implants\nused during surgery.\nj. Copy of MLC (Medico legal case)\nrecords, if carried out and FIR\n(First information report), if\nregistered, in case of claims\narising out of an accident and\navailable with the claimant.\nk. Regulatory requirements as\namended from time to time,\ncurrently mandatory NEFT (to\nenable direct credit of claim\namount in bank account) and\nKYC (recent ID/Address proof\nand photograph) requirements.\nI. Legal heir/succession certificate,\nif required;"
+}

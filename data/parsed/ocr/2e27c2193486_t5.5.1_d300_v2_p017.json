@@ -1,0 +1,839 @@
+{
+"columns": [
+108,
+883,
+1666
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"17",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com | IRDA of India Registration No.:108 | CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 | REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 84.3,
+"left": 285,
+"n_words": 7,
+"text": "C. Ihe insured person will get the",
+"top": 111
+},
+{
+"col": 0,
+"conf": 92.6,
+"left": 367,
+"n_words": 4,
+"text": "accrued continuity benefit to",
+"top": 154
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 366,
+"n_words": 6,
+"text": "the extent of Sum Insured, No",
+"top": 199
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 369,
+"n_words": 4,
+"text": "Claim Bonus, Specified Waiting",
+"top": 243
+},
+{
+"col": 0,
+"conf": 89.3,
+"left": 369,
+"n_words": 4,
+"text": "Periods, waiting periods for",
+"top": 287
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 369,
+"n_words": 2,
+"text": "pre-existing diseases,",
+"top": 327
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 370,
+"n_words": 3,
+"text": "Moratorium period, as",
+"top": 373
+},
+{
+"col": 0,
+"conf": 91.3,
+"left": 367,
+"n_words": 5,
+"text": "applicable, in the event of",
+"top": 420
+},
+{
+"col": 0,
+"conf": 88.9,
+"left": 369,
+"n_words": 4,
+"text": "payment of premium within",
+"top": 464
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 366,
+"n_words": 4,
+"text": "the stipulated grace Period.",
+"top": 510
+},
+{
+"col": 0,
+"conf": 89.1,
+"left": 209,
+"n_words": 7,
+"text": "vi. No loading shall apply on renewals",
+"top": 546
+},
+{
+"col": 0,
+"conf": 94.1,
+"left": 284,
+"n_words": 2,
+"text": "basedonindividualclaims experience.",
+"top": 581
+},
+{
+"col": 0,
+"conf": 95.8,
+"left": 120,
+"n_words": 4,
+"text": "10. Withdrawal of Policy",
+"top": 629
+},
+{
+"col": 0,
+"conf": 85.4,
+"left": 221,
+"n_words": 7,
+"text": "1. Inthe likelihood of this product being",
+"top": 684
+},
+{
+"col": 0,
+"conf": 91.2,
+"left": 284,
+"n_words": 5,
+"text": "withdrawn In future, the Company",
+"top": 720
+},
+{
+"col": 0,
+"conf": 84.3,
+"left": 286,
+"n_words": 5,
+"text": "will intimate the Insured person",
+"top": 760
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 286,
+"n_words": 7,
+"text": "about the same 90 days prior to",
+"top": 796
+},
+{
+"col": 0,
+"conf": 93.4,
+"left": 285,
+"n_words": 4,
+"text": "expiry of the policy.",
+"top": 837
+},
+{
+"col": 0,
+"conf": 82.9,
+"left": 212,
+"n_words": 7,
+"text": "i. Insured Person will have the option",
+"top": 881
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 284,
+"n_words": 6,
+"text": "to migrate tu similar health insurance",
+"top": 920
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 286,
+"n_words": 5,
+"text": "product available with the Company",
+"top": 956
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 285,
+"n_words": 8,
+"text": "at the time of renewal with all the",
+"top": 994
+},
+{
+"col": 0,
+"conf": 95.6,
+"left": 285,
+"n_words": 5,
+"text": "accrued continuity benefits such as",
+"top": 1032
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 285,
+"n_words": 5,
+"text": "cumulative bonus, waiver of waiting",
+"top": 1069
+},
+{
+"col": 0,
+"conf": 90.2,
+"left": 286,
+"n_words": 5,
+"text": "period as per IRDAI guidelines,",
+"top": 1108
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 286,
+"n_words": 5,
+"text": "provided the policy has been",
+"top": 1145
+},
+{
+"col": 0,
+"conf": 95.7,
+"left": 286,
+"n_words": 4,
+"text": "maintained without a break.",
+"top": 1183
+},
+{
+"col": 0,
+"conf": 85.7,
+"left": 120,
+"n_words": 3,
+"text": "11. Moratorium Period",
+"top": 1232
+},
+{
+"col": 0,
+"conf": 95.8,
+"left": 202,
+"n_words": 6,
+"text": "Atter completion of five continuous years",
+"top": 1276
+},
+{
+"col": 0,
+"conf": 86.9,
+"left": 202,
+"n_words": 5,
+"text": "of coverage (including portability and",
+"top": 1314
+},
+{
+"col": 0,
+"conf": 95.1,
+"left": 203,
+"n_words": 6,
+"text": "migration) in health insurance policy, no",
+"top": 1351
+},
+{
+"col": 0,
+"conf": 95.3,
+"left": 203,
+"n_words": 7,
+"text": "policy and claim shall be contestable by",
+"top": 1389
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 201,
+"n_words": 6,
+"text": "the insurer on grounds of non-disclosure,",
+"top": 1426
+},
+{
+"col": 0,
+"conf": 94.9,
+"left": 203,
+"n_words": 5,
+"text": "misrepresentation, except on grounds of",
+"top": 1464
+},
+{
+"col": 0,
+"conf": 76.9,
+"left": 202,
+"n_words": 5,
+"text": "established traud. This continuous period",
+"top": 1501
+},
+{
+"col": 0,
+"conf": 87.8,
+"left": 202,
+"n_words": 8,
+"text": "of five years IS Called as muraturium period.",
+"top": 1541
+},
+{
+"col": 0,
+"conf": 75.6,
+"left": 208,
+"n_words": 5,
+"text": "The moraturium would be applicable",
+"top": 1577
+},
+{
+"col": 0,
+"conf": 95.8,
+"left": 202,
+"n_words": 8,
+"text": "for the sums insured of the first policy.",
+"top": 1615
+},
+{
+"col": 0,
+"conf": 87.4,
+"left": 202,
+"n_words": 6,
+"text": "Wherever the sum insured is ennanced,",
+"top": 1653
+},
+{
+"col": 0,
+"conf": 95.1,
+"left": 203,
+"n_words": 5,
+"text": "completion of five continuous years",
+"top": 1691
+},
+{
+"col": 0,
+"conf": 86.5,
+"left": 202,
+"n_words": 7,
+"text": "would be applicable frum tne date of",
+"top": 1728
+},
+{
+"col": 0,
+"conf": 93.5,
+"left": 205,
+"n_words": 8,
+"text": "enhancement of sums insured on y on tne",
+"top": 1767
+},
+{
+"col": 0,
+"conf": 90.3,
+"left": 203,
+"n_words": 3,
+"text": "enhanced lim ts.",
+"top": 1805
+},
+{
+"col": 0,
+"conf": 92.2,
+"left": 121,
+"n_words": 8,
+"text": "12. Possibility of Revision of Terms of the",
+"top": 1850
+},
+{
+"col": 0,
+"conf": 94.9,
+"left": 204,
+"n_words": 5,
+"text": "Policy Including the Premium Rates",
+"top": 1891
+},
+{
+"col": 0,
+"conf": 87.6,
+"left": 208,
+"n_words": 8,
+"text": "The Company may revise o” nod ty the",
+"top": 1928
+},
+{
+"col": 0,
+"conf": 71.2,
+"left": 203,
+"n_words": 7,
+"text": "terins of tne Pulicy including the p'em’um",
+"top": 1970
+},
+{
+"col": 0,
+"conf": 77.8,
+"left": 206,
+"n_words": 7,
+"text": "‘ates. The Insured Pe’son snal de notitied",
+"top": 2009
+},
+{
+"col": 0,
+"conf": 68.1,
+"left": 202,
+"n_words": 6,
+"text": "three months befOre the cnanges are",
+"top": 2046
+},
+{
+"col": 0,
+"conf": 0.0,
+"left": 204,
+"n_words": 1,
+"text": "affected.",
+"top": 2084
+},
+{
+"col": 0,
+"conf": 83.8,
+"left": 121,
+"n_words": 4,
+"text": "13. Free look period",
+"top": 2132
+},
+{
+"col": 0,
+"conf": 69.3,
+"left": 208,
+"n_words": 7,
+"text": "The insured De’son shall De povided a",
+"top": 2176
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 988,
+"n_words": 7,
+"text": "free look period of thirty days beginning",
+"top": 61
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 988,
+"n_words": 8,
+"text": "from the date of receipt of the policy",
+"top": 100
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 989,
+"n_words": 4,
+"text": "document, whether received electronically",
+"top": 137
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 7,
+"text": "or otherwise, to review the terms and",
+"top": 176
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 989,
+"n_words": 8,
+"text": "conditions of the policy, and to return the",
+"top": 212
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 989,
+"n_words": 4,
+"text": "same if not acceptable.",
+"top": 251
+},
+{
+"col": 1,
+"conf": 95.9,
+"left": 990,
+"n_words": 8,
+"text": "If the insured has not made any claim",
+"top": 291
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 989,
+"n_words": 7,
+"text": "during the Free Look Period, the insured",
+"top": 329
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 4,
+"text": "shall be entitled to",
+"top": 367
+},
+{
+"col": 1,
+"conf": 83.5,
+"left": 1007,
+"n_words": 7,
+"text": "i. arefund of the premium paid subject",
+"top": 417
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1071,
+"n_words": 5,
+"text": "to deduction of proportionate risk",
+"top": 454
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1073,
+"n_words": 6,
+"text": "premium for the period of cover",
+"top": 492
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1072,
+"n_words": 6,
+"text": "and the expenses, if any, incurred",
+"top": 531
+},
+{
+"col": 1,
+"conf": 95.9,
+"left": 1073,
+"n_words": 7,
+"text": "by Us on medical examination of the",
+"top": 567
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1073,
+"n_words": 5,
+"text": "proposer and stamp duty charges.",
+"top": 605
+},
+{
+"col": 1,
+"conf": 83.1,
+"left": 915,
+"n_words": 4,
+"text": "14. Redressal of Grievance",
+"top": 655
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 986,
+"n_words": 7,
+"text": "At TATA AIG, we strive to provide",
+"top": 692
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 986,
+"n_words": 7,
+"text": "the best service to our customers. If",
+"top": 735
+},
+{
+"col": 1,
+"conf": 89.6,
+"left": 986,
+"n_words": 8,
+"text": "you're not satisfied and wish to lodge a",
+"top": 775
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 987,
+"n_words": 5,
+"text": "complaint, please call our 24/7",
+"top": 819
+},
+{
+"col": 1,
+"conf": 92.8,
+"left": 986,
+"n_words": 6,
+"text": "Customer Suport No. 022 6489 8282/",
+"top": 861
+},
+{
+"col": 1,
+"conf": 92.8,
+"left": 986,
+"n_words": 5,
+"text": "1800 2671955(For Senior Citizens) or",
+"top": 903
+},
+{
+"col": 1,
+"conf": 95.8,
+"left": 987,
+"n_words": 3,
+"text": "email us at",
+"top": 945
+},
+{
+"col": 1,
+"conf": 90.5,
+"left": 1001,
+"n_words": 2,
+"text": "customersupport@tataaig.com. We",
+"top": 1015
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 986,
+"n_words": 6,
+"text": "will investigate and respond within the",
+"top": 1070
+},
+{
+"col": 1,
+"conf": 95.8,
+"left": 989,
+"n_words": 4,
+"text": "regulatory turnaround time (TAT).",
+"top": 1112
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 986,
+"n_words": 3,
+"text": "Escalation Level 1",
+"top": 1153
+},
+{
+"col": 1,
+"conf": 92.6,
+"left": 989,
+"n_words": 7,
+"text": "If you do not receive a response",
+"top": 1189
+},
+{
+"col": 1,
+"conf": 94.2,
+"left": 989,
+"n_words": 8,
+"text": "or are not satis fie d with the",
+"top": 1231
+},
+{
+"col": 1,
+"conf": 96.0,
+"left": 990,
+"n_words": 5,
+"text": "resolution, please contact us at",
+"top": 1270
+},
+{
+"col": 1,
+"conf": 57.4,
+"left": 991,
+"n_words": 1,
+"text": "manager.customersupport@tataaig.com.",
+"top": 1303
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 990,
+"n_words": 3,
+"text": "Escalation Level 2",
+"top": 1350
+},
+{
+"col": 1,
+"conf": 92.2,
+"left": 990,
+"n_words": 7,
+"text": "If you still need assistance, reach out",
+"top": 1399
+},
+{
+"col": 1,
+"conf": 89.3,
+"left": 989,
+"n_words": 7,
+"text": "to the Head of Customer Serv'ces at",
+"top": 1436
+},
+{
+"col": 1,
+"conf": 90.7,
+"left": 991,
+"n_words": 1,
+"text": "head.customerservices@tataaig.com.",
+"top": 1475
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 989,
+"n_words": 7,
+"text": "We will provide our final response within",
+"top": 1513
+},
+{
+"col": 1,
+"conf": 93.6,
+"left": 988,
+"n_words": 3,
+"text": "the regulatury TAT.",
+"top": 1551
+},
+{
+"col": 1,
+"conf": 84.6,
+"left": 990,
+"n_words": 7,
+"text": "If you're still not satisfied after th’s",
+"top": 1600
+},
+{
+"col": 1,
+"conf": 92.8,
+"left": 991,
+"n_words": 6,
+"text": "process, you May approach the Insurance",
+"top": 1638
+},
+{
+"col": 1,
+"conf": 91.3,
+"left": 990,
+"n_words": 4,
+"text": "Ombudsman of concerned jurisdict’on.",
+"top": 1671
+},
+{
+"col": 1,
+"conf": 92.8,
+"left": 989,
+"n_words": 8,
+"text": "You can also lodge a grevance on tne",
+"top": 1725
+},
+{
+"col": 1,
+"conf": 81.2,
+"left": 991,
+"n_words": 6,
+"text": "Bima Bharosa Gr evance Redressal Portal:",
+"top": 1762
+},
+{
+"col": 1,
+"conf": 92.1,
+"left": 992,
+"n_words": 3,
+"text": "nttps://bimabharosa.irda .gov. in",
+"top": 1801
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 990,
+"n_words": 7,
+"text": "The name and address of the Insurance",
+"top": 1850
+},
+{
+"col": 1,
+"conf": 90.3,
+"left": 990,
+"n_words": 5,
+"text": "Ombudsman of competent jurisdict’on is",
+"top": 1884
+},
+{
+"col": 1,
+"conf": 89.7,
+"left": 991,
+"n_words": 7,
+"text": "provided under Annexure A of tnis Policy.",
+"top": 1923
+},
+{
+"col": 1,
+"conf": 94.6,
+"left": 908,
+"n_words": 2,
+"text": "15. Nomination",
+"top": 1976
+},
+{
+"col": 1,
+"conf": 75.6,
+"left": 990,
+"n_words": 8,
+"text": "The poiicynoider s “equ red at the nception",
+"top": 2026
+},
+{
+"col": 1,
+"conf": 90.0,
+"left": 991,
+"n_words": 8,
+"text": "of the policy to make a nom‘nation for",
+"top": 2063
+},
+{
+"col": 1,
+"conf": 82.3,
+"left": 989,
+"n_words": 7,
+"text": "the purpose of payment of clams unde”",
+"top": 2101
+}
+],
+"mean_conf": 90.8,
+"n_words": 560,
+"page": 17,
+"rotated": 0,
+"text": "C. Ihe insured person will get the\naccrued continuity benefit to\nthe extent of Sum Insured, No\nClaim Bonus, Specified Waiting\nPeriods, waiting periods for\npre-existing diseases,\nMoratorium period, as\napplicable, in the event of\npayment of premium within\nthe stipulated grace Period.\nvi. No loading shall apply on renewals\nbasedonindividualclaims experience.\n10. Withdrawal of Policy\n1. Inthe likelihood of this product being\nwithdrawn In future, the Company\nwill intimate the Insured person\nabout the same 90 days prior to\nexpiry of the policy.\ni. Insured Person will have the option\nto migrate tu similar health insurance\nproduct available with the Company\nat the time of renewal with all the\naccrued continuity benefits such as\ncumulative bonus, waiver of waiting\nperiod as per IRDAI guidelines,\nprovided the policy has been\nmaintained without a break.\n11. Moratorium Period\nAtter completion of five continuous years\nof coverage (including portability and\nmigration) in health insurance policy, no\npolicy and claim shall be contestable by\nthe insurer on grounds of non-disclosure,\nmisrepresentation, except on grounds of\nestablished traud. This continuous period\nof five years IS Called as muraturium period.\nThe moraturium would be applicable\nfor the sums insured of the first policy.\nWherever the sum insured is ennanced,\ncompletion of five continuous years\nwould be applicable frum tne date of\nenhancement of sums insured on y on tne\nenhanced lim ts.\n12. Possibility of Revision of Terms of the\nPolicy Including the Premium Rates\nThe Company may revise o” nod ty the\nterins of tne Pulicy including the p'em’um\n‘ates. The Insured Pe’son snal de notitied\nthree months befOre the cnanges are\naffected.\n13. Free look period\nThe insured De’son shall De povided a\nfree look period of thirty days beginning\nfrom the date of receipt of the policy\ndocument, whether received electronically\nor otherwise, to review the terms and\nconditions of the policy, and to return the\nsame if not acceptable.\nIf the insured has not made any claim\nduring the Free Look Period, the insured\nshall be entitled to\ni. arefund of the premium paid subject\nto deduction of proportionate risk\npremium for the period of cover\nand the expenses, if any, incurred\nby Us on medical examination of the\nproposer and stamp duty charges.\n14. Redressal of Grievance\nAt TATA AIG, we strive to provide\nthe best service to our customers. If\nyou're not satisfied and wish to lodge a\ncomplaint, please call our 24/7\nCustomer Suport No. 022 6489 8282/\n1800 2671955(For Senior Citizens) or\nemail us at\ncustomersupport@tataaig.com. We\nwill investigate and respond within the\nregulatory turnaround time (TAT).\nEscalation Level 1\nIf you do not receive a response\nor are not satis fie d with the\nresolution, please contact us at\nmanager.customersupport@tataaig.com.\nEscalation Level 2\nIf you still need assistance, reach out\nto the Head of Customer Serv'ces at\nhead.customerservices@tataaig.com.\nWe will provide our final response within\nthe regulatury TAT.\nIf you're still not satisfied after th’s\nprocess, you May approach the Insurance\nOmbudsman of concerned jurisdict’on.\nYou can also lodge a grevance on tne\nBima Bharosa Gr evance Redressal Portal:\nnttps://bimabharosa.irda .gov. in\nThe name and address of the Insurance\nOmbudsman of competent jurisdict’on is\nprovided under Annexure A of tnis Policy.\n15. Nomination\nThe poiicynoider s “equ red at the nception\nof the policy to make a nom‘nation for\nthe purpose of payment of clams unde”"
+}

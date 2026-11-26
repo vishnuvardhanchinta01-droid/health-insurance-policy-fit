@@ -1,0 +1,172 @@
+{
+ "task_id": "short-02",
+ "question": "Care Classic is cheaper in premium but has a 20% co-payment for us. At what single hospital bill does Niva Bupa ReAssure (no co-payment) become the cheaper choice over 3 years?",
+ "profile": {
+  "ages": [
+   62,
+   60
+  ],
+  "sum_insured": 1000000,
+  "city": "Delhi",
+  "entry_age": 62
+ },
+ "final": "Per the cost engine, Niva Bupa ReAssure becomes the cheaper choice over 3 years once a single hospital bill reaches about ₹281940. Below that, Care Classic stays cheaper.\n\nFor ages 62 and 60 in Delhi with a ₹10,00,000 sum insured:\n- Care Classic premiums over 3 years: ₹159018 (₹53006 per year).\n- Niva Bupa ReAssure premiums over 3 years: ₹215406 (₹71802 per year).\n- Care Classic is cheaper on premiums alone by ₹56388. That gap is what the 20% co-payment has to overtake, and it does so at the ₹281940 bill.\n\nAssumptions from the engine: the rate chart stays unchanged, every member is one year older each year, the policy renews annually, and the bill happens once. For Care, the policy does not state which member's age prices a floater, so the eldest member's age is used.\n\nI did not look up the co-payment clause in the Care Classic wording, so I have no clause citation for it. The 20% figure is the one you gave me, and I did not check it. This is decision support on public documents, not insurance advice.",
+ "tool_calls": [
+  {
+   "name": "break_even",
+   "input": {
+    "policy_a": {
+     "policy": "care_classic"
+    },
+    "policy_b": {
+     "policy": "niva_reassure"
+    },
+    "profile": {
+     "ages": [
+      62,
+      60
+     ],
+     "sum_insured": 1000000,
+     "city": "Delhi",
+     "entry_age": 62
+    },
+    "years": 3
+   }
+  }
+ ],
+ "results": [
+  {
+   "years": 3,
+   "a": {
+    "policy": "care_classic",
+    "status": "ok",
+    "premiums": 159018,
+    "premium_by_year": [
+     {
+      "year": 1,
+      "ages": [
+       62,
+       60
+      ],
+      "premium": 53006
+     },
+     {
+      "year": 2,
+      "ages": [
+       63,
+       61
+      ],
+      "premium": 53006
+     },
+     {
+      "year": 3,
+      "ages": [
+       64,
+       62
+      ],
+      "premium": 53006
+     }
+    ],
+    "out_of_pocket": 0,
+    "scenarios": [],
+    "total": 159018,
+    "exact": true
+   },
+   "b": {
+    "policy": "niva_reassure",
+    "status": "ok",
+    "premiums": 215406,
+    "premium_by_year": [
+     {
+      "year": 1,
+      "ages": [
+       62,
+       60
+      ],
+      "premium": 71802
+     },
+     {
+      "year": 2,
+      "ages": [
+       63,
+       61
+      ],
+      "premium": 71802
+     },
+     {
+      "year": 3,
+      "ages": [
+       64,
+       62
+      ],
+      "premium": 71802
+     }
+    ],
+    "out_of_pocket": 0,
+    "scenarios": [],
+    "total": 215406,
+    "exact": true
+   },
+   "assumptions": [
+    "ASSUMPTIONS: chart unchanged, every member one year older each year, annual renewal, each scenario bill happens once",
+    "ASSUMPTION: Care does not state which member's age prices a floater; the eldest member's age is used"
+   ],
+   "cheaper": "care_classic",
+   "difference": 56388,
+   "exact": true,
+   "single_bill_break_even": {
+    "bill": 281940,
+    "premium_a": 159018,
+    "premium_b": 215406,
+    "years": 3
+   }
+  }
+ ],
+ "steps": 2,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 14.6,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. Multi-year totals and break-even bills come only from multi_year_cost and break_even. State the tool's `assumptions` in one sentence (ages rise each year, rate chart unchanged, annual renewal).\n8. When done, reply with the final answer as plain text (short, plain language).\n\n\nCare Classic is cheaper in premium but has a 20% co-payment for us. At what single hospital bill does Niva Bupa ReAssure (no co-payment) become the cheaper choice over 3 years?\n\nProfile known so far (from the form): {\"ages\": [62, 60], \"sum_insured\": 1000000, \"city\": \"Delhi\", \"entry_age\": 62}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "break_even",
+     "input": {
+      "policy_a": {
+       "policy": "care_classic"
+      },
+      "policy_b": {
+       "policy": "niva_reassure"
+      },
+      "profile": {
+       "ages": [
+        62,
+        60
+       ],
+       "sum_insured": 1000000,
+       "city": "Delhi",
+       "entry_age": 62
+      },
+      "years": 3
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "break_even",
+   "id": null,
+   "content": "{\"years\": 3, \"a\": {\"policy\": \"care_classic\", \"status\": \"ok\", \"premiums\": 159018, \"premium_by_year\": [{\"year\": 1, \"ages\": [62, 60], \"premium\": 53006}, {\"year\": 2, \"ages\": [63, 61], \"premium\": 53006}, {\"year\": 3, \"ages\": [64, 62], \"premium\": 53006}], \"out_of_pocket\": 0, \"scenarios\": [], \"total\": 159018, \"exact\": true}, \"b\": {\"policy\": \"niva_reassure\", \"status\": \"ok\", \"premiums\": 215406, \"premium_by_year\": [{\"year\": 1, \"ages\": [62, 60], \"premium\": 71802}, {\"year\": 2, \"ages\": [63, 61], \"premium\": 71802}, {\"year\": 3, \"ages\": [64, 62], \"premium\": 71802}], \"out_of_pocket\": 0, \"scenarios\": [], \"total\": 215406, \"exact\": true}, \"assumptions\": [\"ASSUMPTIONS: chart unchanged, every member one year older each year, annual renewal, each scenario bill happens once\", \"ASSUMPTION: Care does not state which member's age prices a floater; the eldest member's age is used\"], \"cheaper\": \"care_classic\", \"difference\": 56388, \"exact\": true, \"single_bill_break_even\": {\"bill\": 281940, \"premium_a\": 159018, \"premium_b\": 215406, \"years\": 3}}"
+  }
+ ]
+}

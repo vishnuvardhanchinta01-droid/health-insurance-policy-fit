@@ -1,0 +1,6 @@
+{
+ "pypdf": "6.21.2",
+ "pdfplumber": "0.11.9",
+ "segmentation_dictionary": "/usr/share/dict/words",
+ "segmentation_dictionary_sha256_16": "be41ad97963bf8da"
+}

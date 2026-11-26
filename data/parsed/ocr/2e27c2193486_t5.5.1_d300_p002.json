@@ -1,0 +1,815 @@
+{
+"columns": [
+106,
+877,
+959,
+1650
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"2",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Reporpee Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Mare Lower Parel,",
+"Mumbai- 400013, Maharashtra, India * 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 Oecd Citizen)",
+"Visit us at www.tataaig.com | IRDA of India mee tation No.:108 | CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 | REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 96.3,
+"left": 121,
+"n_words": 1,
+"text": "Preamble",
+"top": 114
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 118,
+"n_words": 10,
+"text": "While the policy is in force, if the Insured Person",
+"top": 165
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 118,
+"n_words": 8,
+"text": "contracts any disease or suffers from any illness",
+"top": 203
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 120,
+"n_words": 8,
+"text": "or sustains bodily injury through accident and if",
+"top": 240
+},
+{
+"col": 0,
+"conf": 94.1,
+"left": 118,
+"n_words": 6,
+"text": "suchevent requires the insured Personto incur",
+"top": 280
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 120,
+"n_words": 5,
+"text": "expenses for Medically Necessary Treatment,",
+"top": 316
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 118,
+"n_words": 8,
+"text": "We will indemnify You for the amount of",
+"top": 355
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 119,
+"n_words": 6,
+"text": "such Reasonable and Customary Charges or",
+"top": 393
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 120,
+"n_words": 8,
+"text": "compensate to the extent agreed, upto the limits",
+"top": 428
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 121,
+"n_words": 7,
+"text": "mentioned, subject to terms and conditions of",
+"top": 469
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 119,
+"n_words": 9,
+"text": "the Policy. Each Benefit is subject to its Sum",
+"top": 507
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 118,
+"n_words": 8,
+"text": "Insured and deductible as specified in the Policy",
+"top": 545
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 119,
+"n_words": 8,
+"text": "Schedule, but Our liability in aggregate to make",
+"top": 583
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 122,
+"n_words": 9,
+"text": "payment in respect of any and all Benefits shall",
+"top": 622
+},
+{
+"col": 0,
+"conf": 89.0,
+"left": 121,
+"n_words": 9,
+"text": "belimited to the Sum Insured and will only begin",
+"top": 659
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 119,
+"n_words": 5,
+"text": "when the deductible is exceeded.",
+"top": 697
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 120,
+"n_words": 9,
+"text": "In case of family floater policy, the sum insured",
+"top": 747
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 120,
+"n_words": 10,
+"text": "& deductible for all or any of the benefits shall",
+"top": 784
+},
+{
+"col": 0,
+"conf": 94.8,
+"left": 121,
+"n_words": 12,
+"text": "be on a per policy per year basis. In case of an",
+"top": 819
+},
+{
+"col": 0,
+"conf": 95.4,
+"left": 120,
+"n_words": 7,
+"text": "individual policy, the sum insured & deductible",
+"top": 862
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 118,
+"n_words": 12,
+"text": "for all or any of the benefits shall be on a per",
+"top": 900
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 120,
+"n_words": 5,
+"text": "insured person per year basis.",
+"top": 938
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 118,
+"n_words": 8,
+"text": "All claims under the policy benefits shall be",
+"top": 987
+},
+{
+"col": 0,
+"conf": 96.0,
+"left": 121,
+"n_words": 8,
+"text": "payable only if the aggregate of covered medical",
+"top": 1025
+},
+{
+"col": 0,
+"conf": 95.2,
+"left": 121,
+"n_words": 7,
+"text": "expenses, in respect to hospitalization(s) in a",
+"top": 1064
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 119,
+"n_words": 9,
+"text": "policy year is in excess of deductible specified in",
+"top": 1101
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 119,
+"n_words": 8,
+"text": "the policy schedule. In case of multi-year policy",
+"top": 1140
+},
+{
+"col": 0,
+"conf": 94.3,
+"left": 119,
+"n_words": 8,
+"text": "(i.e. tenure more than 1 year), such aggregate",
+"top": 1179
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 120,
+"n_words": 7,
+"text": "deductible would be applicable on annual basis.",
+"top": 1216
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 118,
+"n_words": 7,
+"text": "The said Medically Necessary Treatment must be",
+"top": 1265
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 120,
+"n_words": 8,
+"text": "on the advice of a qualified Medical Practitioner.",
+"top": 1300
+},
+{
+"col": 0,
+"conf": 92.7,
+"left": 119,
+"n_words": 4,
+"text": "Section 1 - Definitions",
+"top": 1365
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 118,
+"n_words": 8,
+"text": "The terms defined below and at other junctures",
+"top": 1410
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 120,
+"n_words": 7,
+"text": "in the Policy Wording have the meanings",
+"top": 1453
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 119,
+"n_words": 8,
+"text": "ascribed to them wherever they appear in this",
+"top": 1490
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 121,
+"n_words": 6,
+"text": "Policy and, where appropriate, references to",
+"top": 1530
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 119,
+"n_words": 7,
+"text": "the singular include references to the plural;",
+"top": 1568
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 119,
+"n_words": 8,
+"text": "references to the male include the female and",
+"top": 1606
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 121,
+"n_words": 6,
+"text": "references to any statutory enactment include",
+"top": 1644
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 119,
+"n_words": 5,
+"text": "subsequent changes to the same:",
+"top": 1681
+},
+{
+"col": 0,
+"conf": 86.7,
+"left": 120,
+"n_words": 3,
+"text": "i. Standard Definitions",
+"top": 1730
+},
+{
+"col": 0,
+"conf": 67.9,
+"left": 120,
+"n_words": 2,
+"text": "1. Accident",
+"top": 1780
+},
+{
+"col": 0,
+"conf": 96.0,
+"left": 200,
+"n_words": 5,
+"text": "An accident means sudden, unforeseen",
+"top": 1830
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 6,
+"text": "and involuntary event caused by external,",
+"top": 1867
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 201,
+"n_words": 4,
+"text": "visible and violent means.",
+"top": 1906
+},
+{
+"col": 0,
+"conf": 88.4,
+"left": 119,
+"n_words": 5,
+"text": "2. AYUSH Day Care Centre",
+"top": 1956
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 201,
+"n_words": 6,
+"text": "AYUSH Day Care Centre means and",
+"top": 2005
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 203,
+"n_words": 4,
+"text": "includes Community Health Centre",
+"top": 2044
+},
+{
+"col": 0,
+"conf": 95.9,
+"left": 202,
+"n_words": 5,
+"text": "(CHC), Primary Health Centre (PHC),",
+"top": 2082
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 906,
+"n_words": 1,
+"text": "3.",
+"top": 978
+},
+{
+"col": 2,
+"conf": 96.4,
+"left": 991,
+"n_words": 6,
+"text": "Dispensary, Clinic, Polyclinic or any such",
+"top": 125
+},
+{
+"col": 2,
+"conf": 96.5,
+"left": 992,
+"n_words": 7,
+"text": "health centre which is registered with the",
+"top": 163
+},
+{
+"col": 2,
+"conf": 96.5,
+"left": 990,
+"n_words": 5,
+"text": "local authorities, wherever applicable and",
+"top": 200
+},
+{
+"col": 2,
+"conf": 96.6,
+"left": 991,
+"n_words": 6,
+"text": "having facilities for carrying out treatment",
+"top": 239
+},
+{
+"col": 2,
+"conf": 94.7,
+"left": 991,
+"n_words": 5,
+"text": "procedures and medical or surgical/para-",
+"top": 277
+},
+{
+"col": 2,
+"conf": 96.6,
+"left": 989,
+"n_words": 6,
+"text": "surgical interventions or both under the",
+"top": 315
+},
+{
+"col": 2,
+"conf": 94.5,
+"left": 989,
+"n_words": 5,
+"text": "supervision of registered AYUSH Medical",
+"top": 353
+},
+{
+"col": 2,
+"conf": 93.7,
+"left": 991,
+"n_words": 7,
+"text": "Practitioner (s) on day care basis without",
+"top": 390
+},
+{
+"col": 2,
+"conf": 96.5,
+"left": 990,
+"n_words": 6,
+"text": "in-patient services and must comply with",
+"top": 430
+},
+{
+"col": 2,
+"conf": 96.7,
+"left": 989,
+"n_words": 4,
+"text": "all the following criterion:",
+"top": 468
+},
+{
+"col": 2,
+"conf": 89.7,
+"left": 990,
+"n_words": 5,
+"text": "i. Having qualified registered AYUSH",
+"top": 517
+},
+{
+"col": 2,
+"conf": 94.6,
+"left": 1074,
+"n_words": 4,
+"text": "Medical Practitioner(s) in charge;",
+"top": 561
+},
+{
+"col": 2,
+"conf": 90.4,
+"left": 990,
+"n_words": 5,
+"text": "ii. Having dedicated AYUSH therapy",
+"top": 610
+},
+{
+"col": 2,
+"conf": 96.2,
+"left": 1072,
+"n_words": 5,
+"text": "sections as required and/or has",
+"top": 648
+},
+{
+"col": 2,
+"conf": 96.6,
+"left": 1072,
+"n_words": 4,
+"text": "equipped operation theatre where",
+"top": 686
+},
+{
+"col": 2,
+"conf": 96.3,
+"left": 1072,
+"n_words": 6,
+"text": "surgical procedures are to be carried",
+"top": 724
+},
+{
+"col": 2,
+"conf": 95.2,
+"left": 1072,
+"n_words": 1,
+"text": "out;",
+"top": 766
+},
+{
+"col": 2,
+"conf": 91.1,
+"left": 990,
+"n_words": 6,
+"text": "iii. Maintaining daily records of the",
+"top": 812
+},
+{
+"col": 2,
+"conf": 96.3,
+"left": 1074,
+"n_words": 5,
+"text": "patients and making them accessible",
+"top": 851
+},
+{
+"col": 2,
+"conf": 55.8,
+"left": 1072,
+"n_words": 4,
+"text": "to the insurance company’s",
+"top": 890
+},
+{
+"col": 2,
+"conf": 96.3,
+"left": 1072,
+"n_words": 2,
+"text": "authorized representative.",
+"top": 928
+},
+{
+"col": 2,
+"conf": 94.4,
+"left": 988,
+"n_words": 2,
+"text": "AYUSH Hospital",
+"top": 977
+},
+{
+"col": 2,
+"conf": 94.9,
+"left": 987,
+"n_words": 7,
+"text": "An AYUSH Hospital is a healthcare facility",
+"top": 1027
+},
+{
+"col": 2,
+"conf": 59.4,
+"left": 988,
+"n_words": 2,
+"text": "wherein _medical/surgical/para-surgical",
+"top": 1065
+},
+{
+"col": 2,
+"conf": 96.5,
+"left": 988,
+"n_words": 4,
+"text": "treatment procedures and interventions",
+"top": 1103
+},
+{
+"col": 2,
+"conf": 94.6,
+"left": 991,
+"n_words": 6,
+"text": "are carried out by AYUSH Medical",
+"top": 1140
+},
+{
+"col": 2,
+"conf": 95.6,
+"left": 991,
+"n_words": 6,
+"text": "Practitioner(s) comprising of any of the",
+"top": 1179
+},
+{
+"col": 2,
+"conf": 93.2,
+"left": 988,
+"n_words": 2,
+"text": "following :",
+"top": 1214
+},
+{
+"col": 2,
+"conf": 89.7,
+"left": 989,
+"n_words": 6,
+"text": "a. Central or State Government AYUSH",
+"top": 1267
+},
+{
+"col": 2,
+"conf": 96.6,
+"left": 1074,
+"n_words": 2,
+"text": "Hospital or",
+"top": 1306
+},
+{
+"col": 2,
+"conf": 90.5,
+"left": 990,
+"n_words": 6,
+"text": "b. Teaching hospital attached to AYUSH",
+"top": 1354
+},
+{
+"col": 2,
+"conf": 96.6,
+"left": 1073,
+"n_words": 5,
+"text": "college recognized by the Central",
+"top": 1392
+},
+{
+"col": 2,
+"conf": 93.5,
+"left": 1073,
+"n_words": 4,
+"text": "Government/ Central Council of",
+"top": 1431
+},
+{
+"col": 2,
+"conf": 94.8,
+"left": 1073,
+"n_words": 5,
+"text": "Indian Medicine/ Central Council for",
+"top": 1470
+},
+{
+"col": 2,
+"conf": 96.7,
+"left": 1074,
+"n_words": 2,
+"text": "Homeopathy, or",
+"top": 1508
+},
+{
+"col": 2,
+"conf": 80.3,
+"left": 989,
+"n_words": 7,
+"text": "c. | AYUSH Hospital, standalone or co-",
+"top": 1554
+},
+{
+"col": 2,
+"conf": 95.9,
+"left": 1075,
+"n_words": 4,
+"text": "located with in-patient healthcare",
+"top": 1596
+},
+{
+"col": 2,
+"conf": 96.6,
+"left": 1071,
+"n_words": 6,
+"text": "facility of any recognized system of",
+"top": 1634
+},
+{
+"col": 2,
+"conf": 96.6,
+"left": 1072,
+"n_words": 5,
+"text": "medicine, registered with the local",
+"top": 1672
+},
+{
+"col": 2,
+"conf": 90.1,
+"left": 1072,
+"n_words": 3,
+"text": "authorities, wherever applicable,",
+"top": 1709
+},
+{
+"col": 2,
+"conf": 96.3,
+"left": 1072,
+"n_words": 7,
+"text": "and is under the supervision of a",
+"top": 1748
+},
+{
+"col": 2,
+"conf": 94.2,
+"left": 1072,
+"n_words": 4,
+"text": "qualified registered AYUSH Medical",
+"top": 1786
+},
+{
+"col": 2,
+"conf": 96.3,
+"left": 1074,
+"n_words": 5,
+"text": "Practitioner and must comply with",
+"top": 1824
+},
+{
+"col": 2,
+"conf": 93.7,
+"left": 1072,
+"n_words": 5,
+"text": "all the following criterion :",
+"top": 1862
+},
+{
+"col": 2,
+"conf": 92.1,
+"left": 1090,
+"n_words": 6,
+"text": "i. Having atleast 5 in-patient beds;",
+"top": 1911
+},
+{
+"col": 2,
+"conf": 84.0,
+"left": 1082,
+"n_words": 5,
+"text": "ii. Having qualified AYUSH Medical",
+"top": 1957
+},
+{
+"col": 2,
+"conf": 96.3,
+"left": 1157,
+"n_words": 4,
+"text": "Practitioner round the clock;",
+"top": 2000
+},
+{
+"col": 2,
+"conf": 74.0,
+"left": 1073,
+"n_words": 3,
+"text": "iii, | HavingdedicatedAYUSHtherapy",
+"top": 2045
+},
+{
+"col": 2,
+"conf": 96.1,
+"left": 1155,
+"n_words": 5,
+"text": "sections as required and/or has",
+"top": 2093
+}
+],
+"mean_conf": 94.5,
+"n_words": 572,
+"page": 2,
+"text": "Preamble\nWhile the policy is in force, if the Insured Person\ncontracts any disease or suffers from any illness\nor sustains bodily injury through accident and if\nsuchevent requires the insured Personto incur\nexpenses for Medically Necessary Treatment,\nWe will indemnify You for the amount of\nsuch Reasonable and Customary Charges or\ncompensate to the extent agreed, upto the limits\nmentioned, subject to terms and conditions of\nthe Policy. Each Benefit is subject to its Sum\nInsured and deductible as specified in the Policy\nSchedule, but Our liability in aggregate to make\npayment in respect of any and all Benefits shall\nbelimited to the Sum Insured and will only begin\nwhen the deductible is exceeded.\nIn case of family floater policy, the sum insured\n& deductible for all or any of the benefits shall\nbe on a per policy per year basis. In case of an\nindividual policy, the sum insured & deductible\nfor all or any of the benefits shall be on a per\ninsured person per year basis.\nAll claims under the policy benefits shall be\npayable only if the aggregate of covered medical\nexpenses, in respect to hospitalization(s) in a\npolicy year is in excess of deductible specified in\nthe policy schedule. In case of multi-year policy\n(i.e. tenure more than 1 year), such aggregate\ndeductible would be applicable on annual basis.\nThe said Medically Necessary Treatment must be\non the advice of a qualified Medical Practitioner.\nSection 1 - Definitions\nThe terms defined below and at other junctures\nin the Policy Wording have the meanings\nascribed to them wherever they appear in this\nPolicy and, where appropriate, references to\nthe singular include references to the plural;\nreferences to the male include the female and\nreferences to any statutory enactment include\nsubsequent changes to the same:\ni. Standard Definitions\n1. Accident\nAn accident means sudden, unforeseen\nand involuntary event caused by external,\nvisible and violent means.\n2. AYUSH Day Care Centre\nAYUSH Day Care Centre means and\nincludes Community Health Centre\n(CHC), Primary Health Centre (PHC),\n3.\nDispensary, Clinic, Polyclinic or any such\nhealth centre which is registered with the\nlocal authorities, wherever applicable and\nhaving facilities for carrying out treatment\nprocedures and medical or surgical/para-\nsurgical interventions or both under the\nsupervision of registered AYUSH Medical\nPractitioner (s) on day care basis without\nin-patient services and must comply with\nall the following criterion:\ni. Having qualified registered AYUSH\nMedical Practitioner(s) in charge;\nii. Having dedicated AYUSH therapy\nsections as required and/or has\nequipped operation theatre where\nsurgical procedures are to be carried\nout;\niii. Maintaining daily records of the\npatients and making them accessible\nto the insurance company’s\nauthorized representative.\nAYUSH Hospital\nAn AYUSH Hospital is a healthcare facility\nwherein _medical/surgical/para-surgical\ntreatment procedures and interventions\nare carried out by AYUSH Medical\nPractitioner(s) comprising of any of the\nfollowing :\na. Central or State Government AYUSH\nHospital or\nb. Teaching hospital attached to AYUSH\ncollege recognized by the Central\nGovernment/ Central Council of\nIndian Medicine/ Central Council for\nHomeopathy, or\nc. | AYUSH Hospital, standalone or co-\nlocated with in-patient healthcare\nfacility of any recognized system of\nmedicine, registered with the local\nauthorities, wherever applicable,\nand is under the supervision of a\nqualified registered AYUSH Medical\nPractitioner and must comply with\nall the following criterion :\ni. Having atleast 5 in-patient beds;\nii. Having qualified AYUSH Medical\nPractitioner round the clock;\niii, | HavingdedicatedAYUSHtherapy\nsections as required and/or has"
+}

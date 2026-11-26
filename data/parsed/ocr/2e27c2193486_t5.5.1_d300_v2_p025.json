@@ -1,0 +1,405 @@
+{
+"columns": [
+105,
+1706
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com |IRDA of India Registration No.:108 |CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 |REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 54.1,
+"left": 148,
+"n_words": 10,
+"text": "SN Centre Address & Contact A Tele venresera Disc ee",
+"top": 138
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 1206,
+"n_words": 4,
+"text": "Districts of Uttar Pradesh",
+"top": 255
+},
+{
+"col": 0,
+"conf": 80.5,
+"left": 1207,
+"n_words": 4,
+"text": ": Lalitpur, Jhansi, Mahoba,",
+"top": 294
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 1207,
+"n_words": 2,
+"text": "Hamirpur, Banda,",
+"top": 330
+},
+{
+"col": 0,
+"conf": 94.0,
+"left": 1207,
+"n_words": 2,
+"text": "Chitrakoot, Allahabad,",
+"top": 365
+},
+{
+"col": 0,
+"conf": 91.2,
+"left": 1208,
+"n_words": 2,
+"text": "Mirzapur, Sonbhabdra,",
+"top": 401
+},
+{
+"col": 0,
+"conf": 92.6,
+"left": 1207,
+"n_words": 2,
+"text": "Fatehpur, Pratapgarh,",
+"top": 436
+},
+{
+"col": 0,
+"conf": 64.3,
+"left": 484,
+"n_words": 9,
+"text": "Office of the Insurance Ombudsman, 6th iat enous Laren",
+"top": 472
+},
+{
+"col": 0,
+"conf": 90.5,
+"left": 485,
+"n_words": 8,
+"text": "Floor, Jeevan Bhawan, Phase-ll, Nawal Unnao, Sitapur, Lakhimpur,",
+"top": 531
+},
+{
+"col": 0,
+"conf": 93.9,
+"left": 154,
+"n_words": 7,
+"text": "13 Lucknow Kishore Road, Hazratganj, Bahraich, Barabanki,",
+"top": 575
+},
+{
+"col": 0,
+"conf": 94.2,
+"left": 485,
+"n_words": 6,
+"text": "Lucknow - 226 001. Raebareli, Sravasti,",
+"top": 613
+},
+{
+"col": 0,
+"conf": 92.4,
+"left": 482,
+"n_words": 9,
+"text": "Tel.: 0522 - 4002082 / 3500613 Gonda, Faizabad, Amethi,",
+"top": 648
+},
+{
+"col": 0,
+"conf": 40.4,
+"left": 485,
+"n_words": 4,
+"text": "Email: bimalokpal.lucknow@cioins.co.in peeietleeretll ea",
+"top": 680
+},
+{
+"col": 0,
+"conf": 55.6,
+"left": 1206,
+"n_words": 2,
+"text": "erie Maharajgang,",
+"top": 751
+},
+{
+"col": 0,
+"conf": 82.8,
+"left": 1206,
+"n_words": 2,
+"text": "Santkabirnagar, Azamgarh,",
+"top": 791
+},
+{
+"col": 0,
+"conf": 91.6,
+"left": 1207,
+"n_words": 2,
+"text": "Kushinagar, Gorkhpur,",
+"top": 828
+},
+{
+"col": 0,
+"conf": 91.7,
+"left": 1207,
+"n_words": 3,
+"text": "Deoria, Mau, Ghazipur,",
+"top": 863
+},
+{
+"col": 0,
+"conf": 91.3,
+"left": 1206,
+"n_words": 2,
+"text": "Chandauli, Ballia,",
+"top": 898
+},
+{
+"col": 0,
+"conf": 91.6,
+"left": 1206,
+"n_words": 1,
+"text": "Sidharathnagar",
+"top": 934
+},
+{
+"col": 0,
+"conf": 80.4,
+"left": 484,
+"n_words": 6,
+"text": "Office of the Insurance Ombudsman, .",
+"top": 1037
+},
+{
+"col": 0,
+"conf": 83.9,
+"left": 484,
+"n_words": 8,
+"text": "3rd Floor, Jeevan Seva Annexe, vine et Regi",
+"top": 1057
+},
+{
+"col": 0,
+"conf": 72.7,
+"left": 154,
+"n_words": 17,
+"text": "14 Mumbai | S. V. Road, Santacruz (W), Mumbai - 400 054. | “© he NE Mare",
+"top": 1104
+},
+{
+"col": 0,
+"conf": 69.5,
+"left": 483,
+"n_words": 8,
+"text": "Tel.: 022 - 69038800/27/29/31/32/33 Email: Sane avi Mumbai",
+"top": 1142
+},
+{
+"col": 0,
+"conf": 91.1,
+"left": 485,
+"n_words": 1,
+"text": "bimalokpal.mumbai@cioins.co.in",
+"top": 1202
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 1206,
+"n_words": 3,
+"text": "State of Uttarakhand",
+"top": 1277
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 1206,
+"n_words": 3,
+"text": "and the following",
+"top": 1316
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 1207,
+"n_words": 3,
+"text": "Districts of Uttar",
+"top": 1355
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 1208,
+"n_words": 3,
+"text": "Pradesh: Agra, Aligarh,",
+"top": 1395
+},
+{
+"col": 0,
+"conf": 92.9,
+"left": 1207,
+"n_words": 3,
+"text": "Bagpat, Bareilly, Bijnor,",
+"top": 1434
+},
+{
+"col": 0,
+"conf": 91.7,
+"left": 1207,
+"n_words": 2,
+"text": "Budaun, Bulandshehar,",
+"top": 1473
+},
+{
+"col": 0,
+"conf": 64.6,
+"left": 484,
+"n_words": 8,
+"text": "Office of the Insurance Ombudsman, Fa elle tI",
+"top": 1513
+},
+{
+"col": 0,
+"conf": 95.5,
+"left": 485,
+"n_words": 5,
+"text": "Bhagwan Sahai Palace ainpuri, Mathura,",
+"top": 1560
+},
+{
+"col": 0,
+"conf": 86.6,
+"left": 483,
+"n_words": 10,
+"text": "Ath Floor, Main Road, Naya Bans, Sector 15 Meerut, Moradabad,",
+"top": 1588
+},
+{
+"col": 0,
+"conf": 50.5,
+"left": 154,
+"n_words": 8,
+"text": "15 , ? oy : \"| Muzaffarnagar, Oraiyya",
+"top": 1619
+},
+{
+"col": 0,
+"conf": 86.5,
+"left": 487,
+"n_words": 8,
+"text": "Distt: Gautam Buddh Nagar, U.P-201301. Pilibhit Etawah '",
+"top": 1647
+},
+{
+"col": 0,
+"conf": 91.5,
+"left": 483,
+"n_words": 6,
+"text": "Tel.: 0120-2514252 / 2514253 Farrukhabad Firozbad",
+"top": 1690
+},
+{
+"col": 0,
+"conf": 81.7,
+"left": 485,
+"n_words": 6,
+"text": "Email: bimalokpal.noida@cioins.co.in Gautam Buddh nagar, '",
+"top": 1728
+},
+{
+"col": 0,
+"conf": 93.1,
+"left": 1207,
+"n_words": 2,
+"text": "Ghaziabad, Hardoi,",
+"top": 1789
+},
+{
+"col": 0,
+"conf": 92.1,
+"left": 1207,
+"n_words": 2,
+"text": "Shahjahanpur, Hapur,",
+"top": 1828
+},
+{
+"col": 0,
+"conf": 92.5,
+"left": 1206,
+"n_words": 3,
+"text": "Shamli, Rampur, Kashganj,",
+"top": 1867
+},
+{
+"col": 0,
+"conf": 91.3,
+"left": 1206,
+"n_words": 2,
+"text": "Sambhal, Amroha,",
+"top": 1907
+},
+{
+"col": 0,
+"conf": 92.2,
+"left": 1206,
+"n_words": 2,
+"text": "Hathras, Kanshiramnagar,",
+"top": 1947
+},
+{
+"col": 0,
+"conf": 81.1,
+"left": 1206,
+"n_words": 2,
+"text": "Saharanpur x",
+"top": 1986
+},
+{
+"col": 0,
+"conf": 63.8,
+"left": 1673,
+"n_words": 1,
+"text": "vi",
+"top": 2100
+},
+{
+"col": 0,
+"conf": 88.3,
+"left": 1673,
+"n_words": 1,
+"text": "2",
+"top": 2136
+},
+{
+"col": 0,
+"conf": 92.9,
+"left": 1673,
+"n_words": 1,
+"text": "=",
+"top": 2172
+},
+{
+"col": 0,
+"conf": 36.8,
+"left": 1673,
+"n_words": 1,
+"text": "a",
+"top": 2200
+},
+{
+"col": 0,
+"conf": 83.0,
+"left": 915,
+"n_words": 2,
+"text": "25 te",
+"top": 2233
+}
+],
+"mean_conf": 80.8,
+"n_words": 208,
+"page": 25,
+"rotated": 270,
+"text": "SN Centre Address & Contact A Tele venresera Disc ee\nDistricts of Uttar Pradesh\n: Lalitpur, Jhansi, Mahoba,\nHamirpur, Banda,\nChitrakoot, Allahabad,\nMirzapur, Sonbhabdra,\nFatehpur, Pratapgarh,\nOffice of the Insurance Ombudsman, 6th iat enous Laren\nFloor, Jeevan Bhawan, Phase-ll, Nawal Unnao, Sitapur, Lakhimpur,\n13 Lucknow Kishore Road, Hazratganj, Bahraich, Barabanki,\nLucknow - 226 001. Raebareli, Sravasti,\nTel.: 0522 - 4002082 / 3500613 Gonda, Faizabad, Amethi,\nEmail: bimalokpal.lucknow@cioins.co.in peeietleeretll ea\nerie Maharajgang,\nSantkabirnagar, Azamgarh,\nKushinagar, Gorkhpur,\nDeoria, Mau, Ghazipur,\nChandauli, Ballia,\nSidharathnagar\nOffice of the Insurance Ombudsman, .\n3rd Floor, Jeevan Seva Annexe, vine et Regi\n14 Mumbai | S. V. Road, Santacruz (W), Mumbai - 400 054. | “© he NE Mare\nTel.: 022 - 69038800/27/29/31/32/33 Email: Sane avi Mumbai\nbimalokpal.mumbai@cioins.co.in\nState of Uttarakhand\nand the following\nDistricts of Uttar\nPradesh: Agra, Aligarh,\nBagpat, Bareilly, Bijnor,\nBudaun, Bulandshehar,\nOffice of the Insurance Ombudsman, Fa elle tI\nBhagwan Sahai Palace ainpuri, Mathura,\nAth Floor, Main Road, Naya Bans, Sector 15 Meerut, Moradabad,\n15 , ? oy : \"| Muzaffarnagar, Oraiyya\nDistt: Gautam Buddh Nagar, U.P-201301. Pilibhit Etawah '\nTel.: 0120-2514252 / 2514253 Farrukhabad Firozbad\nEmail: bimalokpal.noida@cioins.co.in Gautam Buddh nagar, '\nGhaziabad, Hardoi,\nShahjahanpur, Hapur,\nShamli, Rampur, Kashganj,\nSambhal, Amroha,\nHathras, Kanshiramnagar,\nSaharanpur x\nvi\n2\n=\na\n25 te"
+}

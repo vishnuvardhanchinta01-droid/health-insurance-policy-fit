@@ -1,0 +1,25 @@
+system,slice,n,section_hit5,section_hit10,anchor_hit5,support_found5,support_found10,coverage10
+plain BM25 (C),all,59,0.593,0.712,0.271,0.525,0.653,0.332
+plain BM25 (C),difficulty=direct,12,0.75,0.917,0.333,0.75,0.917,0.444
+plain BM25 (C),difficulty=indirect,24,0.5,0.542,0.167,0.417,0.5,0.229
+plain BM25 (C),multi,14,0.714,0.857,0.429,0.571,0.679,0.446
+plain BM25 (C),tata_medicare_plus,15,0.667,0.733,0.333,0.633,0.7,0.344
+plain BM25 (C),care_classic,15,0.533,0.6,0.267,0.5,0.567,0.25
+plain BM25 (C),niva_reassure,14,0.571,0.786,0.214,0.429,0.643,0.333
+plain BM25 (C),niva_aspire,15,0.6,0.733,0.267,0.533,0.7,0.4
+hybrid frozen (D-old = D-new retrieval),all,59,0.678,0.881,0.373,0.602,0.814,0.445
+hybrid frozen (D-old = D-new retrieval),difficulty=direct,12,0.75,0.917,0.5,0.75,0.917,0.486
+hybrid frozen (D-old = D-new retrieval),difficulty=indirect,24,0.5,0.75,0.167,0.458,0.708,0.354
+hybrid frozen (D-old = D-new retrieval),multi,14,1.0,1.0,0.643,0.75,0.857,0.595
+hybrid frozen (D-old = D-new retrieval),tata_medicare_plus,15,0.533,0.867,0.467,0.533,0.867,0.478
+hybrid frozen (D-old = D-new retrieval),care_classic,15,0.667,0.867,0.333,0.6,0.767,0.406
+hybrid frozen (D-old = D-new retrieval),niva_reassure,14,0.786,0.857,0.429,0.571,0.714,0.476
+hybrid frozen (D-old = D-new retrieval),niva_aspire,15,0.733,0.933,0.267,0.7,0.9,0.422
+random floor,all,59,0.093,0.175,0.032,0.031,0.062,0.062
+random floor,difficulty=direct,12,0.087,0.165,0.03,0.029,0.065,0.063
+random floor,difficulty=indirect,24,0.091,0.174,0.031,0.033,0.063,0.061
+random floor,multi,14,0.103,0.191,0.032,0.029,0.057,0.062
+random floor,tata_medicare_plus,15,0.101,0.189,0.038,0.041,0.081,0.077
+random floor,care_classic,15,0.081,0.161,0.029,0.023,0.048,0.051
+random floor,niva_reassure,14,0.092,0.162,0.028,0.031,0.052,0.054
+random floor,niva_aspire,15,0.096,0.188,0.034,0.031,0.065,0.067

@@ -1,0 +1,18 @@
+{
+  "policy_id": "niva_reassure",
+  "uin": "NBHHLIP26050V042526",
+  "notes": [
+    "Base plan rates are exclusive of tax, 1-year policy tenure, per the disclaimer repeated on every rate-chart page.",
+    "00-17 (minor, no adult) is only priced for family type 1A -- every other family type shows '-' for 00-17 because the primary member can't be a lone minor once other adults/children are on the policy.",
+    "Zone-1 table's 00-17 row is printed with the row label 'Zone 1' instead of '00-17' on page 1 of the source PDF -- a labelling bug in the insurer's own document, fixed during extraction (see parse_rates_reassure.py docstring).",
+    "The entire 1A4C block (3 zones) is printed twice, byte-for-byte identical, across pages 6-8 of the source PDF -- deduplicated during extraction.",
+    "Age band '60' is consistently priced BELOW age band '56-59' (and still below '61-65') for every family type, zone and sum insured -- 270 out of 270 possible combinations. This is not a parsing error (checked word positions, data is clean); it reads as a deliberate, systematic pricing tier for the single age of 60, not a data error.",
+    "Zone 1 is the most expensive zone and Zone 3 is the base/cheapest zone (same convention as Care Classic) -- premium falls Zone1 -> Zone2 -> Zone3, confirmed with 0 violations across every family/age/sum-insured combination."
+  ],
+  "extraction_counts": {
+    "mislabeled_00_17_rows_fixed": 1,
+    "duplicate_rows_skipped_matching": 432,
+    "duplicate_rows_conflicting": 0
+  },
+  "source": "data/raw/niva_reassure/rate_chart.pdf (15 pages, 2 of them an exact duplicate)"
+}

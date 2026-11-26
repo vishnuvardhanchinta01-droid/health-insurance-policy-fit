@@ -1,0 +1,583 @@
+{
+"columns": [
+107,
+879,
+1648
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"22",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955(Senior Citizen)",
+"Visit us at www.tataaig.com |IRDA of India Registration No.:108 |CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 |REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 92.8,
+"left": 286,
+"n_words": 5,
+"text": "m. PM report (wherever applicable",
+"top": 115
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 367,
+"n_words": 2,
+"text": "and conducted);",
+"top": 153
+},
+{
+"col": 0,
+"conf": 84.7,
+"left": 286,
+"n_words": 7,
+"text": "n. — If the original claim documents",
+"top": 198
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 369,
+"n_words": 4,
+"text": "mentioned above are submitted",
+"top": 241
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 366,
+"n_words": 6,
+"text": "to any other insurer, we would",
+"top": 278
+},
+{
+"col": 0,
+"conf": 96.9,
+"left": 369,
+"n_words": 1,
+"text": "require:",
+"top": 317
+},
+{
+"col": 0,
+"conf": 79.9,
+"left": 369,
+"n_words": 6,
+"text": "° Self -attested copies of the",
+"top": 364
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 452,
+"n_words": 2,
+"text": "claim documents",
+"top": 409
+},
+{
+"col": 0,
+"conf": 58.5,
+"left": 369,
+"n_words": 2,
+"text": "° Certificate/Claim",
+"top": 457
+},
+{
+"col": 0,
+"conf": 90.2,
+"left": 450,
+"n_words": 3,
+"text": "settlement letter from",
+"top": 495
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 451,
+"n_words": 4,
+"text": "other insurer or TPA",
+"top": 529
+},
+{
+"col": 0,
+"conf": 95.4,
+"left": 209,
+"n_words": 8,
+"text": "v. Note: In case You are claiming for",
+"top": 582
+},
+{
+"col": 0,
+"conf": 94.1,
+"left": 284,
+"n_words": 6,
+"text": "the same event under an indemnity-",
+"top": 621
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 286,
+"n_words": 6,
+"text": "based Policy with Us and with",
+"top": 658
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 285,
+"n_words": 5,
+"text": "another Insurer and are required",
+"top": 696
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 284,
+"n_words": 5,
+"text": "to submit the original documents",
+"top": 734
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 286,
+"n_words": 6,
+"text": "related to Your treatment with that",
+"top": 771
+},
+{
+"col": 0,
+"conf": 89.6,
+"left": 286,
+"n_words": 5,
+"text": "particular Insurer, then We will",
+"top": 809
+},
+{
+"col": 0,
+"conf": 96.8,
+"left": 286,
+"n_words": 6,
+"text": "require the attested copies of such",
+"top": 848
+},
+{
+"col": 0,
+"conf": 95.9,
+"left": 285,
+"n_words": 5,
+"text": "documents along with a declaration",
+"top": 886
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 283,
+"n_words": 5,
+"text": "from the particular Insurer specifying",
+"top": 923
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 284,
+"n_words": 6,
+"text": "the availability of the original copies",
+"top": 961
+},
+{
+"col": 0,
+"conf": 96.8,
+"left": 285,
+"n_words": 5,
+"text": "of the specified treatment documents",
+"top": 998
+},
+{
+"col": 0,
+"conf": 95.0,
+"left": 284,
+"n_words": 2,
+"text": "with it.",
+"top": 1037
+},
+{
+"col": 0,
+"conf": 95.6,
+"left": 200,
+"n_words": 7,
+"text": "vi. We at our own expense, shall",
+"top": 1088
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 286,
+"n_words": 6,
+"text": "have the right and opportunity to",
+"top": 1125
+},
+{
+"col": 0,
+"conf": 95.7,
+"left": 285,
+"n_words": 4,
+"text": "examine insured persons through",
+"top": 1162
+},
+{
+"col": 0,
+"conf": 95.7,
+"left": 285,
+"n_words": 4,
+"text": "an independent Medical Practitioner",
+"top": 1201
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 284,
+"n_words": 6,
+"text": "whose details will be notified to",
+"top": 1238
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 286,
+"n_words": 6,
+"text": "insured person when and as often",
+"top": 1277
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 285,
+"n_words": 6,
+"text": "as We may reasonably require during",
+"top": 1314
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 284,
+"n_words": 6,
+"text": "the pendency of a claim hereunder.",
+"top": 1351
+},
+{
+"col": 0,
+"conf": 92.6,
+"left": 119,
+"n_words": 3,
+"text": "5. Claims Payment",
+"top": 1401
+},
+{
+"col": 0,
+"conf": 93.1,
+"left": 211,
+"n_words": 7,
+"text": "i. We shall be under no obligation",
+"top": 1451
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 284,
+"n_words": 6,
+"text": "to make any payment under this",
+"top": 1489
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 287,
+"n_words": 6,
+"text": "Policy unless We have received all",
+"top": 1527
+},
+{
+"col": 0,
+"conf": 95.9,
+"left": 286,
+"n_words": 6,
+"text": "premium payments in full in time",
+"top": 1564
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 285,
+"n_words": 6,
+"text": "and We have been provided with",
+"top": 1602
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 284,
+"n_words": 4,
+"text": "the documentation and information",
+"top": 1639
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 284,
+"n_words": 7,
+"text": "We or Our TPA has requested to",
+"top": 1678
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 285,
+"n_words": 5,
+"text": "establish the circumstances of the",
+"top": 1714
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 285,
+"n_words": 7,
+"text": "claim, its quantum or Our liability for",
+"top": 1748
+},
+{
+"col": 0,
+"conf": 58.7,
+"left": 286,
+"n_words": 7,
+"text": "it, and unless the Insured Person has",
+"top": 1787
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 285,
+"n_words": 5,
+"text": "complied with his obligations under",
+"top": 1828
+},
+{
+"col": 0,
+"conf": 96.9,
+"left": 284,
+"n_words": 2,
+"text": "this Policy.",
+"top": 1866
+},
+{
+"col": 0,
+"conf": 90.6,
+"left": 203,
+"n_words": 7,
+"text": "ii. | Medical Expenses incurred for AYUSH",
+"top": 1913
+},
+{
+"col": 0,
+"conf": 95.6,
+"left": 284,
+"n_words": 5,
+"text": "treatment shall be assessed only",
+"top": 1955
+},
+{
+"col": 0,
+"conf": 95.7,
+"left": 286,
+"n_words": 7,
+"text": "under benefit B7 of this policy and",
+"top": 1991
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 285,
+"n_words": 6,
+"text": "shall be admissible only if incurred",
+"top": 2029
+},
+{
+"col": 0,
+"conf": 76.0,
+"left": 284,
+"n_words": 2,
+"text": "within India.",
+"top": 2068
+},
+{
+"col": 1,
+"conf": 91.3,
+"left": 989,
+"n_words": 6,
+"text": "iii, This Policy only covers medical",
+"top": 125
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1070,
+"n_words": 5,
+"text": "treatment taken within India (except",
+"top": 163
+},
+{
+"col": 1,
+"conf": 95.7,
+"left": 1073,
+"n_words": 7,
+"text": "in case of benefit B13- Global cover,",
+"top": 200
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1073,
+"n_words": 6,
+"text": "if opted), and payments under this",
+"top": 237
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1074,
+"n_words": 7,
+"text": "Policy shall only be made in Indian",
+"top": 276
+},
+{
+"col": 1,
+"conf": 96.0,
+"left": 1074,
+"n_words": 3,
+"text": "Rupees within India.",
+"top": 314
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1071,
+"n_words": 6,
+"text": "Your claim will be processed including",
+"top": 364
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 1072,
+"n_words": 5,
+"text": "cashless and final bill authorization",
+"top": 400
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1072,
+"n_words": 5,
+"text": "as prescribed by the Regulator",
+"top": 440
+},
+{
+"col": 1,
+"conf": 94.7,
+"left": 1073,
+"n_words": 6,
+"text": "under the Master Circular on IRDAI",
+"top": 477
+},
+{
+"col": 1,
+"conf": 96.0,
+"left": 1070,
+"n_words": 3,
+"text": "(Insurance Products) Regulations",
+"top": 515
+},
+{
+"col": 1,
+"conf": 94.1,
+"left": 1072,
+"n_words": 5,
+"text": "2024- Health Insurance Ref: IRDAI/",
+"top": 552
+},
+{
+"col": 1,
+"conf": 52.7,
+"left": 1073,
+"n_words": 5,
+"text": "HLT/CIR/PRO/84/5/ 2024 and _ its",
+"top": 585
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1072,
+"n_words": 3,
+"text": "subsequent amendments thereof.",
+"top": 627
+},
+{
+"col": 1,
+"conf": 95.2,
+"left": 906,
+"n_words": 5,
+"text": "Section 6 - Dispute Resolution",
+"top": 690
+},
+{
+"col": 1,
+"conf": 81.1,
+"left": 907,
+"n_words": 4,
+"text": "1. Dispute Resolution Clause",
+"top": 738
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 987,
+"n_words": 6,
+"text": "Any and all disputes or differences",
+"top": 788
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 990,
+"n_words": 8,
+"text": "under or in relation to this Policy shall",
+"top": 828
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 990,
+"n_words": 7,
+"text": "be determined by the Indian Courts and",
+"top": 866
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 990,
+"n_words": 4,
+"text": "subject to Indian law.",
+"top": 903
+}
+],
+"mean_conf": 93.4,
+"n_words": 361,
+"page": 22,
+"rotated": 0,
+"text": "m. PM report (wherever applicable\nand conducted);\nn. — If the original claim documents\nmentioned above are submitted\nto any other insurer, we would\nrequire:\n° Self -attested copies of the\nclaim documents\n° Certificate/Claim\nsettlement letter from\nother insurer or TPA\nv. Note: In case You are claiming for\nthe same event under an indemnity-\nbased Policy with Us and with\nanother Insurer and are required\nto submit the original documents\nrelated to Your treatment with that\nparticular Insurer, then We will\nrequire the attested copies of such\ndocuments along with a declaration\nfrom the particular Insurer specifying\nthe availability of the original copies\nof the specified treatment documents\nwith it.\nvi. We at our own expense, shall\nhave the right and opportunity to\nexamine insured persons through\nan independent Medical Practitioner\nwhose details will be notified to\ninsured person when and as often\nas We may reasonably require during\nthe pendency of a claim hereunder.\n5. Claims Payment\ni. We shall be under no obligation\nto make any payment under this\nPolicy unless We have received all\npremium payments in full in time\nand We have been provided with\nthe documentation and information\nWe or Our TPA has requested to\nestablish the circumstances of the\nclaim, its quantum or Our liability for\nit, and unless the Insured Person has\ncomplied with his obligations under\nthis Policy.\nii. | Medical Expenses incurred for AYUSH\ntreatment shall be assessed only\nunder benefit B7 of this policy and\nshall be admissible only if incurred\nwithin India.\niii, This Policy only covers medical\ntreatment taken within India (except\nin case of benefit B13- Global cover,\nif opted), and payments under this\nPolicy shall only be made in Indian\nRupees within India.\nYour claim will be processed including\ncashless and final bill authorization\nas prescribed by the Regulator\nunder the Master Circular on IRDAI\n(Insurance Products) Regulations\n2024- Health Insurance Ref: IRDAI/\nHLT/CIR/PRO/84/5/ 2024 and _ its\nsubsequent amendments thereof.\nSection 6 - Dispute Resolution\n1. Dispute Resolution Clause\nAny and all disputes or differences\nunder or in relation to this Policy shall\nbe determined by the Indian Courts and\nsubject to Indian law."
+}

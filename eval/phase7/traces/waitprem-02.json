@@ -1,0 +1,170 @@
+{
+ "task_id": "waitprem-02",
+ "question": "For Tata AIG Medicare Plus (tata_medicare_plus): how long is the pre-existing disease waiting period, and what is our 1-year premium? Use variant deductible_2L.",
+ "profile": {
+  "ages": [
+   62,
+   60
+  ],
+  "city": "Delhi",
+  "sum_insured": 1000000
+ },
+ "final": "**Pre-existing disease waiting period (Tata AIG Medicare Plus):** 36 months of continuous coverage after the inception of the first policy with Tata AIG [tata_medicare_plus:wording:3.Excl01]. It is reduced by any prior continuous coverage carried over under portability (wording, page 9).\n\n**1-year premium:** Rs 27771. This figure comes from the cost engine for tata_medicare_plus. You didn't name a variant, so I used deductible_2L. It is for ages 62 and 60 in Delhi, sum insured 1000000, on a floater basis. The engine's steps show Rs 22035 for the 62-year-old and Rs 12679 for the 60-year-old, a total of Rs 34714, then a floater discount of 20%. GST is Rs 0 because the engine treats individual/floater policies as exempt on or after 2025-09-22, so the total with GST is also Rs 27771.\n\n**Caveats:**\n- This is the base-plan rate-chart premium only. Riders and optional benefits are not priced.\n- Tata prices by deductible variant, and the insurer pays only above the deductible. The premium is therefore not directly comparable with the other policies.\n\nThis is decision support on public documents, not insurance advice.",
+ "tool_calls": [
+  {
+   "name": "get_params",
+   "input": {
+    "policy": "tata_medicare_plus",
+    "field": "pre_existing_waiting_months"
+   }
+  },
+  {
+   "name": "premium",
+   "input": {
+    "policy": "tata_medicare_plus",
+    "ages": [
+     62,
+     60
+    ],
+    "sum_insured": 1000000,
+    "city": "Delhi",
+    "term_years": 1,
+    "variant": "deductible_2L"
+   }
+  }
+ ],
+ "results": [
+  {
+   "policy": "tata_medicare_plus",
+   "field": "pre_existing_waiting_months",
+   "entries": [
+    {
+     "value": "36 months",
+     "applies_to": "all; reduced to the extent of prior continuous coverage under portability",
+     "status": "stated",
+     "chunk_id": "tata_medicare_plus:wording:3.Excl01",
+     "page": 9,
+     "quote": "until the expiry of 36 months of\ncontinuous coverage after the\ndate of inception of the first\npolicy with us.",
+     "source": "wording"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "status": "ok",
+   "policy_id": "tata_medicare_plus",
+   "premium": 27771,
+   "steps": [
+    "member 1, year 1 (age 62): rate chart p1: variant=deductible_2L zone=all family=1A age_band=61-65yrs sum_insured=1000000 -> Rs 22,035",
+    "member 2, year 1 (age 60): rate chart p1: variant=deductible_2L zone=all family=1A age_band=56-60yrs sum_insured=1000000 -> Rs 12,679",
+    "total individual premium over 1 year(s) = Rs 34,714",
+    "x (1 + global 0%) x (1 - term discount 0%) x (1 - floater discount 20%) = 27771.20",
+    "rounded to the nearest rupee (rate chart p3 example: 5180.8 -> 5,181)",
+    "GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0"
+   ],
+   "citations": [
+    {
+     "doc": "rate_chart",
+     "file": "data/raw/tata_medicare_plus/rate_chart.pdf",
+     "page": 1,
+     "cell": "variant=deductible_2L zone=all family=1A age_band=61-65yrs sum_insured=1000000",
+     "value": 22035
+    },
+    {
+     "doc": "rate_chart",
+     "file": "data/raw/tata_medicare_plus/rate_chart.pdf",
+     "page": 1,
+     "cell": "variant=deductible_2L zone=all family=1A age_band=56-60yrs sum_insured=1000000",
+     "value": 12679
+    }
+   ],
+   "assumptions": [
+    "Floater = sum of per-person premiums then floater discount, as in the rate chart's illustrations A to C"
+   ],
+   "notes": [
+    "Base plan only, rate-chart premium. Riders and optional benefits are not priced.",
+    "Tata is priced by deductible variant: the insurer pays only above the deductible. Premium is not comparable one-to-one with the other policies."
+   ],
+   "inputs": {
+    "ages": [
+     62,
+     60
+    ],
+    "sum_insured": 1000000,
+    "city": "Delhi",
+    "zone": null,
+    "term_years": 1,
+    "variant": "deductible_2L"
+   },
+   "gst": 0,
+   "total_with_gst": 27771
+  }
+ ],
+ "steps": 4,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 0.0,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. When done, reply with the final answer as plain text (short, plain language).\n\n\nFor Tata AIG Medicare Plus (tata_medicare_plus): how long is the pre-existing disease waiting period, and what is our 1-year premium? Use variant deductible_2L.\n\nProfile known so far (from the form): {\"ages\": [62, 60], \"city\": \"Delhi\", \"sum_insured\": 1000000}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "get_params",
+     "input": {
+      "policy": "tata_medicare_plus",
+      "field": "pre_existing_waiting_months"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "get_params",
+   "id": null,
+   "content": "{\"policy\": \"tata_medicare_plus\", \"field\": \"pre_existing_waiting_months\", \"entries\": [{\"value\": \"36 months\", \"applies_to\": \"all; reduced to the extent of prior continuous coverage under portability\", \"status\": \"stated\", \"chunk_id\": \"tata_medicare_plus:wording:3.Excl01\", \"page\": 9, \"quote\": \"until the expiry of 36 months of\\ncontinuous coverage after the\\ndate of inception of the first\\npolicy with us.\", \"source\": \"wording\"}], \"note\": \"\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "premium",
+     "input": {
+      "policy": "tata_medicare_plus",
+      "ages": [
+       62,
+       60
+      ],
+      "sum_insured": 1000000,
+      "city": "Delhi",
+      "term_years": 1,
+      "variant": "deductible_2L"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "premium",
+   "id": null,
+   "content": "{\"status\": \"ok\", \"policy_id\": \"tata_medicare_plus\", \"premium\": 27771, \"steps\": [\"member 1, year 1 (age 62): rate chart p1: variant=deductible_2L zone=all family=1A age_band=61-65yrs sum_insured=1000000 -> Rs 22,035\", \"member 2, year 1 (age 60): rate chart p1: variant=deductible_2L zone=all family=1A age_band=56-60yrs sum_insured=1000000 -> Rs 12,679\", \"total individual premium over 1 year(s) = Rs 34,714\", \"x (1 + global 0%) x (1 - term discount 0%) x (1 - floater discount 20%) = 27771.20\", \"rounded to the nearest rupee (rate chart p3 example: 5180.8 -> 5,181)\", \"GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0\"], \"citations\": [{\"doc\": \"rate_chart\", \"file\": \"data/raw/tata_medicare_plus/rate_chart.pdf\", \"page\": 1, \"cell\": \"variant=deductible_2L zone=all family=1A age_band=61-65yrs sum_insured=1000000\", \"value\": 22035}, {\"doc\": \"rate_chart\", \"file\": \"data/raw/tata_medicare_plus/rate_chart.pdf\", \"page\": 1, \"cell\": \"variant=deductible_2L zone=all family=1A age_band=56-60yrs sum_insured=1000000\", \"value\": 12679}], \"assumptions\": [\"Floater = sum of per-person premiums then floater discount, as in the rate chart's illustrations A to C\"], \"notes\": [\"Base plan only, rate-chart premium. Riders and optional benefits are not priced.\", \"Tata is priced by deductible variant: the insurer pays only above the deductible. Premium is not comparable one-to-one with the other policies.\"], \"inputs\": {\"ages\": [62, 60], \"sum_insured\": 1000000, \"city\": \"Delhi\", \"zone\": null, \"term_years\": 1, \"variant\": \"deductible_2L\"}, \"gst\": 0, \"total_with_gst\": 27771}"
+  },
+  {
+   "role": "assistant",
+   "content": "**Pre-existing disease waiting period (Tata AIG Medicare Plus):** 36 months of continuous coverage from the inception of the first policy with Tata AIG [tata_medicare_plus:wording:3.Excl01]. It is reduced by any prior continuous coverage carried over under portability (wording, page 9).\n\n**1-year premium:** Rs 27,771. This comes from the cost engine for tata_medicare_plus, using variant deductible_2L because you didn't name one. It is for ages 62 and 60 in Delhi, sum insured Rs 10,00,000, on a floater basis with the engine's 20% floater discount applied. GST is Rs 0, as the engine treats individual/floater policies as exempt from 2025-09-22, so the total with GST is also Rs 27,771.\n\n**Caveats:**\n- This is the base-plan rate-chart premium only. Riders and optional benefits are not priced.\n- The deductible_2L variant pays only above the Rs 2 lakh deductible, so this premium is not directly comparable with the other policies.\n\nThis is decision support on public documents, not insurance advice."
+  },
+  {
+   "role": "user",
+   "content": "The Verifier rejected your answer:\n(c) rupee figure 200000 does not appear in the tool outputs or retrieved text\nRewrite the answer using only figures and citations from the tool results."
+  }
+ ]
+}

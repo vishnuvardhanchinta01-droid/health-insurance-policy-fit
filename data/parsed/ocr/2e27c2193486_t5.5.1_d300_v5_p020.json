@@ -1,0 +1,718 @@
+{
+"blocks": [
+[
+200,
+112,
+1634,
+634
+],
+[
+119,
+670,
+856,
+2104
+],
+[
+1071,
+672,
+1640,
+2118
+]
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"20",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 (Senior",
+"Citizen) Visit us at www.tataaig.com |IRDA of India Registration No.:108 |CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 |REG-IMP-V1-300924"
+],
+"lines": [
+{
+"block": 0,
+"conf": 73.0,
+"left": 216,
+"n_words": 11,
+"text": "If any planned] Network Hospital We will provide|/At least 48 hours",
+"top": 124
+},
+{
+"block": 0,
+"conf": 86.9,
+"left": 214,
+"n_words": 6,
+"text": "treatment, cashless service by|before the planned",
+"top": 165
+},
+{
+"block": 0,
+"conf": 85.7,
+"left": 216,
+"n_words": 6,
+"text": "consultation or making payment to/treatment or",
+"top": 204
+},
+{
+"block": 0,
+"conf": 93.6,
+"left": 217,
+"n_words": 8,
+"text": "procedure for which the extent of Our| Hospitalisation",
+"top": 241
+},
+{
+"block": 0,
+"conf": 89.9,
+"left": 215,
+"n_words": 9,
+"text": "a claim may be made: liability directly to the",
+"top": 278
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 928,
+"n_words": 2,
+"text": "Network Hospital.",
+"top": 317
+},
+{
+"block": 0,
+"conf": 88.7,
+"left": 216,
+"n_words": 13,
+"text": "If any treatment,| Network Hospital We will provid e| Within 24 hours after",
+"top": 387
+},
+{
+"block": 0,
+"conf": 88.1,
+"left": 218,
+"n_words": 9,
+"text": "co nsultation or cashless service by|/the treat ment or",
+"top": 425
+},
+{
+"block": 0,
+"conf": 91.5,
+"left": 217,
+"n_words": 7,
+"text": "procedure for which making payment to} Hospitalisation",
+"top": 462
+},
+{
+"block": 0,
+"conf": 94.8,
+"left": 215,
+"n_words": 9,
+"text": "a claim may be made, the extent of Our",
+"top": 501
+},
+{
+"block": 0,
+"conf": 90.5,
+"left": 217,
+"n_words": 6,
+"text": "requiring emergency’ liability directly to the",
+"top": 538
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 217,
+"n_words": 3,
+"text": "hospitalisation Network Hospital.",
+"top": 572
+},
+{
+"block": 1,
+"conf": 90.0,
+"left": 119,
+"n_words": 5,
+"text": "3. Procedure for Cashless Service",
+"top": 670
+},
+{
+"block": 1,
+"conf": 84.0,
+"left": 211,
+"n_words": 8,
+"text": "i. | Cashless Service is only available at",
+"top": 715
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 287,
+"n_words": 2,
+"text": "Network Hospitals.",
+"top": 758
+},
+{
+"block": 1,
+"conf": 84.9,
+"left": 203,
+"n_words": 8,
+"text": "ii. In order to avail of cashless treatment,",
+"top": 808
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 284,
+"n_words": 5,
+"text": "the following procedure must be",
+"top": 847
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 285,
+"n_words": 3,
+"text": "followed by You:",
+"top": 884
+},
+{
+"block": 1,
+"conf": 87.9,
+"left": 285,
+"n_words": 6,
+"text": "a. Prior to taking treatment and/",
+"top": 935
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 368,
+"n_words": 4,
+"text": "or incurring Medical Expenses",
+"top": 973
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 367,
+"n_words": 6,
+"text": "at a Network Hospital, You must",
+"top": 1010
+},
+{
+"block": 1,
+"conf": 92.9,
+"left": 371,
+"n_words": 4,
+"text": "notify our designated TPA/Us",
+"top": 1048
+},
+{
+"block": 1,
+"conf": 93.7,
+"left": 367,
+"n_words": 3,
+"text": "and request pre-authorization.",
+"top": 1085
+},
+{
+"block": 1,
+"conf": 91.5,
+"left": 286,
+"n_words": 4,
+"text": "b. For any emergency",
+"top": 1135
+},
+{
+"block": 1,
+"conf": 94.4,
+"left": 370,
+"n_words": 3,
+"text": "Hospitalisation, our designated",
+"top": 1170
+},
+{
+"block": 1,
+"conf": 95.4,
+"left": 366,
+"n_words": 4,
+"text": "TPA/We must be informed",
+"top": 1210
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 369,
+"n_words": 7,
+"text": "no later than 24 hours of the",
+"top": 1248
+},
+{
+"block": 1,
+"conf": 94.2,
+"left": 367,
+"n_words": 4,
+"text": "start of Your hospitalization/",
+"top": 1286
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 366,
+"n_words": 1,
+"text": "treatment.",
+"top": 1327
+},
+{
+"block": 1,
+"conf": 59.0,
+"left": 285,
+"n_words": 4,
+"text": "c. Forany planned hospitalization,",
+"top": 1374
+},
+{
+"block": 1,
+"conf": 94.4,
+"left": 368,
+"n_words": 4,
+"text": "our designated TPA/We must",
+"top": 1412
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 369,
+"n_words": 5,
+"text": "be informed atleast 48 hours",
+"top": 1449
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 369,
+"n_words": 6,
+"text": "prior to the start of your",
+"top": 1487
+},
+{
+"block": 1,
+"conf": 91.3,
+"left": 369,
+"n_words": 1,
+"text": "hospitalization/treatment.",
+"top": 1525
+},
+{
+"block": 1,
+"conf": 94.0,
+"left": 285,
+"n_words": 5,
+"text": "d. Our designated TPA/We will",
+"top": 1575
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 368,
+"n_words": 5,
+"text": "check your coverage as per",
+"top": 1613
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 366,
+"n_words": 5,
+"text": "the eligibility and send an",
+"top": 1649
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 367,
+"n_words": 4,
+"text": "authorization letter to the",
+"top": 1688
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 369,
+"n_words": 5,
+"text": "provider. You have to provide",
+"top": 1726
+},
+{
+"block": 1,
+"conf": 94.2,
+"left": 366,
+"n_words": 7,
+"text": "the ID card issued to You along",
+"top": 1763
+},
+{
+"block": 1,
+"conf": 95.5,
+"left": 366,
+"n_words": 4,
+"text": "with any other information",
+"top": 1801
+},
+{
+"block": 1,
+"conf": 95.6,
+"left": 368,
+"n_words": 4,
+"text": "or documentation that is",
+"top": 1839
+},
+{
+"block": 1,
+"conf": 94.9,
+"left": 369,
+"n_words": 5,
+"text": "requested by the TPA/Us to",
+"top": 1876
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 366,
+"n_words": 3,
+"text": "the Network Hospital.",
+"top": 1914
+},
+{
+"block": 1,
+"conf": 93.2,
+"left": 285,
+"n_words": 7,
+"text": "e. In case of deficiency in the",
+"top": 1964
+},
+{
+"block": 1,
+"conf": 94.3,
+"left": 368,
+"n_words": 4,
+"text": "documents sent to TPA/Us",
+"top": 2003
+},
+{
+"block": 1,
+"conf": 95.5,
+"left": 366,
+"n_words": 4,
+"text": "for cashless authorization or",
+"top": 2039
+},
+{
+"block": 1,
+"conf": 95.0,
+"left": 366,
+"n_words": 5,
+"text": "the ailment /treatment is not",
+"top": 2078
+},
+{
+"block": 2,
+"conf": 96.1,
+"left": 1155,
+"n_words": 5,
+"text": "covered under the policy, the",
+"top": 672
+},
+{
+"block": 2,
+"conf": 95.9,
+"left": 1155,
+"n_words": 4,
+"text": "same shall be communicated",
+"top": 708
+},
+{
+"block": 2,
+"conf": 92.8,
+"left": 1154,
+"n_words": 5,
+"text": "to the Hospital/You by TPA/Us.",
+"top": 746
+},
+{
+"block": 2,
+"conf": 69.8,
+"left": 1071,
+"n_words": 6,
+"text": "f. In case the ailment /treatment",
+"top": 796
+},
+{
+"block": 2,
+"conf": 96.5,
+"left": 1156,
+"n_words": 6,
+"text": "is not covered under the policy",
+"top": 836
+},
+{
+"block": 2,
+"conf": 95.8,
+"left": 1155,
+"n_words": 5,
+"text": "or cashless is rejected due",
+"top": 874
+},
+{
+"block": 2,
+"conf": 96.2,
+"left": 1154,
+"n_words": 3,
+"text": "to insufficient documents",
+"top": 911
+},
+{
+"block": 2,
+"conf": 95.0,
+"left": 1155,
+"n_words": 4,
+"text": "submitted, a rejection letter",
+"top": 948
+},
+{
+"block": 2,
+"conf": 94.8,
+"left": 1154,
+"n_words": 6,
+"text": "would be sent to the Hospital/",
+"top": 986
+},
+{
+"block": 2,
+"conf": 94.3,
+"left": 1154,
+"n_words": 3,
+"text": "You by TPA/Us",
+"top": 1023
+},
+{
+"block": 2,
+"conf": 75.4,
+"left": 1155,
+"n_words": 4,
+"text": "° We/TPA will respond",
+"top": 1074
+},
+{
+"block": 2,
+"conf": 96.5,
+"left": 1237,
+"n_words": 4,
+"text": "within TAT as prescribed",
+"top": 1111
+},
+{
+"block": 2,
+"conf": 95.8,
+"left": 1239,
+"n_words": 4,
+"text": "by the Regulator under",
+"top": 1149
+},
+{
+"block": 2,
+"conf": 96.5,
+"left": 1237,
+"n_words": 3,
+"text": "the Master Circular",
+"top": 1188
+},
+{
+"block": 2,
+"conf": 90.9,
+"left": 1238,
+"n_words": 3,
+"text": "on IRDAI (Insurance",
+"top": 1227
+},
+{
+"block": 2,
+"conf": 96.3,
+"left": 1240,
+"n_words": 2,
+"text": "Products) Regulations",
+"top": 1263
+},
+{
+"block": 2,
+"conf": 94.7,
+"left": 1238,
+"n_words": 3,
+"text": "2024- Health Insurance",
+"top": 1301
+},
+{
+"block": 2,
+"conf": 89.1,
+"left": 1240,
+"n_words": 2,
+"text": "Ref: IRDAI/HLT/CIR/",
+"top": 1339
+},
+{
+"block": 2,
+"conf": 88.7,
+"left": 1240,
+"n_words": 4,
+"text": "PRO/84/5/ 2024 and its",
+"top": 1377
+},
+{
+"block": 2,
+"conf": 94.5,
+"left": 1238,
+"n_words": 2,
+"text": "subsequent amendments",
+"top": 1414
+},
+{
+"block": 2,
+"conf": 95.2,
+"left": 1237,
+"n_words": 1,
+"text": "thereof.",
+"top": 1451
+},
+{
+"block": 2,
+"conf": 89.6,
+"left": 1071,
+"n_words": 7,
+"text": "g. Rejection of cashless in no way",
+"top": 1502
+},
+{
+"block": 2,
+"conf": 96.8,
+"left": 1154,
+"n_words": 5,
+"text": "indicates rejection of the claim.",
+"top": 1540
+},
+{
+"block": 2,
+"conf": 96.4,
+"left": 1154,
+"n_words": 5,
+"text": "You are required to submit",
+"top": 1577
+},
+{
+"block": 2,
+"conf": 96.4,
+"left": 1154,
+"n_words": 5,
+"text": "the claim along with required",
+"top": 1615
+},
+{
+"block": 2,
+"conf": 96.4,
+"left": 1155,
+"n_words": 6,
+"text": "documents for us to decide on",
+"top": 1653
+},
+{
+"block": 2,
+"conf": 96.5,
+"left": 1154,
+"n_words": 5,
+"text": "the admissibility of the claim.",
+"top": 1690
+},
+{
+"block": 2,
+"conf": 92.0,
+"left": 1074,
+"n_words": 6,
+"text": "h. If the cashless is approved,",
+"top": 1740
+},
+{
+"block": 2,
+"conf": 96.3,
+"left": 1154,
+"n_words": 5,
+"text": "the original bills and evidence",
+"top": 1778
+},
+{
+"block": 2,
+"conf": 96.4,
+"left": 1155,
+"n_words": 6,
+"text": "of treatment in respect of the",
+"top": 1816
+},
+{
+"block": 2,
+"conf": 95.9,
+"left": 1155,
+"n_words": 6,
+"text": "same Shall be left with the",
+"top": 1853
+},
+{
+"block": 2,
+"conf": 96.5,
+"left": 1157,
+"n_words": 2,
+"text": "Network Hospital.",
+"top": 1892
+},
+{
+"block": 2,
+"conf": 90.7,
+"left": 1073,
+"n_words": 4,
+"text": "i. Pre-authorization does not",
+"top": 1942
+},
+{
+"block": 2,
+"conf": 96.2,
+"left": 1154,
+"n_words": 5,
+"text": "guarantee that all costs and",
+"top": 1979
+},
+{
+"block": 2,
+"conf": 96.6,
+"left": 1155,
+"n_words": 5,
+"text": "expenses will be covered. We",
+"top": 2016
+},
+{
+"block": 2,
+"conf": 96.1,
+"left": 1157,
+"n_words": 6,
+"text": "reserve the right to review each",
+"top": 2055
+},
+{
+"block": 2,
+"conf": 92.5,
+"left": 1155,
+"n_words": 5,
+"text": "claim for Medical Expenses and",
+"top": 2092
+}
+],
+"mean_conf": 92.1,
+"n_words": 415,
+"page": 20,
+"rotated": 0,
+"text": "If any planned] Network Hospital We will provide|/At least 48 hours\ntreatment, cashless service by|before the planned\nconsultation or making payment to/treatment or\nprocedure for which the extent of Our| Hospitalisation\na claim may be made: liability directly to the\nNetwork Hospital.\nIf any treatment,| Network Hospital We will provid e| Within 24 hours after\nco nsultation or cashless service by|/the treat ment or\nprocedure for which making payment to} Hospitalisation\na claim may be made, the extent of Our\nrequiring emergency’ liability directly to the\nhospitalisation Network Hospital.\n3. Procedure for Cashless Service\ni. | Cashless Service is only available at\nNetwork Hospitals.\nii. In order to avail of cashless treatment,\nthe following procedure must be\nfollowed by You:\na. Prior to taking treatment and/\nor incurring Medical Expenses\nat a Network Hospital, You must\nnotify our designated TPA/Us\nand request pre-authorization.\nb. For any emergency\nHospitalisation, our designated\nTPA/We must be informed\nno later than 24 hours of the\nstart of Your hospitalization/\ntreatment.\nc. Forany planned hospitalization,\nour designated TPA/We must\nbe informed atleast 48 hours\nprior to the start of your\nhospitalization/treatment.\nd. Our designated TPA/We will\ncheck your coverage as per\nthe eligibility and send an\nauthorization letter to the\nprovider. You have to provide\nthe ID card issued to You along\nwith any other information\nor documentation that is\nrequested by the TPA/Us to\nthe Network Hospital.\ne. In case of deficiency in the\ndocuments sent to TPA/Us\nfor cashless authorization or\nthe ailment /treatment is not\ncovered under the policy, the\nsame shall be communicated\nto the Hospital/You by TPA/Us.\nf. In case the ailment /treatment\nis not covered under the policy\nor cashless is rejected due\nto insufficient documents\nsubmitted, a rejection letter\nwould be sent to the Hospital/\nYou by TPA/Us\n° We/TPA will respond\nwithin TAT as prescribed\nby the Regulator under\nthe Master Circular\non IRDAI (Insurance\nProducts) Regulations\n2024- Health Insurance\nRef: IRDAI/HLT/CIR/\nPRO/84/5/ 2024 and its\nsubsequent amendments\nthereof.\ng. Rejection of cashless in no way\nindicates rejection of the claim.\nYou are required to submit\nthe claim along with required\ndocuments for us to decide on\nthe admissibility of the claim.\nh. If the cashless is approved,\nthe original bills and evidence\nof treatment in respect of the\nsame Shall be left with the\nNetwork Hospital.\ni. Pre-authorization does not\nguarantee that all costs and\nexpenses will be covered. We\nreserve the right to review each\nclaim for Medical Expenses and"
+}

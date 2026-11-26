@@ -1,0 +1,797 @@
+{
+"columns": [
+190,
+960,
+1649
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com |IRDA of India Registration No.:108 |ICIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 | REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 96.3,
+"left": 452,
+"n_words": 4,
+"text": "methods of weight loss:",
+"top": 114
+},
+{
+"col": 0,
+"conf": 71.4,
+"left": 452,
+"n_words": 2,
+"text": "1. Obesity-related",
+"top": 164
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 534,
+"n_words": 1,
+"text": "cardiomyopathy",
+"top": 203
+},
+{
+"col": 0,
+"conf": 74.3,
+"left": 450,
+"n_words": 3,
+"text": "2. Coronary heart",
+"top": 253
+},
+{
+"col": 0,
+"conf": 96.9,
+"left": 533,
+"n_words": 1,
+"text": "disease",
+"top": 293
+},
+{
+"col": 0,
+"conf": 90.7,
+"left": 450,
+"n_words": 4,
+"text": "3. Severe Sleep Apnea",
+"top": 343
+},
+{
+"col": 0,
+"conf": 68.7,
+"left": 450,
+"n_words": 3,
+"text": "4. Uncontrolled Type2",
+"top": 393
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 535,
+"n_words": 1,
+"text": "Diabetes",
+"top": 431
+},
+{
+"col": 0,
+"conf": 93.7,
+"left": 220,
+"n_words": 3,
+"text": "iv. Change-of-Gender treatments",
+"top": 483
+},
+{
+"col": 0,
+"conf": 84.7,
+"left": 284,
+"n_words": 3,
+"text": "(Code- Excl 07):",
+"top": 526
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 286,
+"n_words": 5,
+"text": "Expenses related to any treatment,",
+"top": 576
+},
+{
+"col": 0,
+"conf": 96.0,
+"left": 286,
+"n_words": 4,
+"text": "including surgical management, to",
+"top": 615
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 285,
+"n_words": 6,
+"text": "change characteristics of the body to",
+"top": 648
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 283,
+"n_words": 5,
+"text": "those of the opposite sex.",
+"top": 691
+},
+{
+"col": 0,
+"conf": 94.6,
+"left": 226,
+"n_words": 6,
+"text": "v. Cosmetic or Plastic Surgery (Code-",
+"top": 742
+},
+{
+"col": 0,
+"conf": 95.9,
+"left": 287,
+"n_words": 2,
+"text": "Excl 08):",
+"top": 787
+},
+{
+"col": 0,
+"conf": 95.5,
+"left": 288,
+"n_words": 5,
+"text": "Expenses for cosmetic or plastic",
+"top": 837
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 284,
+"n_words": 6,
+"text": "surgery or any treatment to change",
+"top": 875
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 284,
+"n_words": 4,
+"text": "appearance unless for reconstruction",
+"top": 913
+},
+{
+"col": 0,
+"conf": 94.3,
+"left": 283,
+"n_words": 5,
+"text": "following an Accident, Burn(s) or",
+"top": 952
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 285,
+"n_words": 6,
+"text": "Cancer or as part of medically",
+"top": 991
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 286,
+"n_words": 5,
+"text": "necessary treatment to remove a",
+"top": 1033
+},
+{
+"col": 0,
+"conf": 96.8,
+"left": 285,
+"n_words": 6,
+"text": "direct and immediate health risk to",
+"top": 1068
+},
+{
+"col": 0,
+"conf": 95.6,
+"left": 283,
+"n_words": 7,
+"text": "the insured. For this to be considered",
+"top": 1107
+},
+{
+"col": 0,
+"conf": 95.4,
+"left": 284,
+"n_words": 6,
+"text": "a medical necessity, it must be",
+"top": 1145
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 285,
+"n_words": 5,
+"text": "certified by the attending Medical",
+"top": 1184
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 286,
+"n_words": 1,
+"text": "Practitioner.",
+"top": 1225
+},
+{
+"col": 0,
+"conf": 94.0,
+"left": 218,
+"n_words": 6,
+"text": "vi. Treatment for, Alcoholism, drug or",
+"top": 1273
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 284,
+"n_words": 5,
+"text": "substance abuse or any addictive",
+"top": 1311
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 283,
+"n_words": 4,
+"text": "condition and consequences thereof.",
+"top": 1350
+},
+{
+"col": 0,
+"conf": 95.3,
+"left": 285,
+"n_words": 3,
+"text": "(Code- Excl 12)",
+"top": 1389
+},
+{
+"col": 0,
+"conf": 94.9,
+"left": 209,
+"n_words": 5,
+"text": "vii. Treatments received in heath",
+"top": 1439
+},
+{
+"col": 0,
+"conf": 95.4,
+"left": 286,
+"n_words": 6,
+"text": "hydros, nature cure clinics, spas or",
+"top": 1477
+},
+{
+"col": 0,
+"conf": 89.2,
+"left": 284,
+"n_words": 4,
+"text": "similar establishments or private",
+"top": 1516
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 286,
+"n_words": 6,
+"text": "beds registered as a nursing home",
+"top": 1555
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 284,
+"n_words": 5,
+"text": "attached to such establishments or",
+"top": 1594
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 283,
+"n_words": 6,
+"text": "where admission is arranged wholly 3",
+"top": 1632
+},
+{
+"col": 0,
+"conf": 80.9,
+"left": 285,
+"n_words": 6,
+"text": "or partly for domestic reasons. .",
+"top": 1671
+},
+{
+"col": 0,
+"conf": 91.1,
+"left": 284,
+"n_words": 2,
+"text": "(Code -Excl13)",
+"top": 1710
+},
+{
+"col": 0,
+"conf": 91.1,
+"left": 201,
+"n_words": 5,
+"text": "viii. Dietary supplements and substances",
+"top": 1760
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 283,
+"n_words": 5,
+"text": "that can be purchased without",
+"top": 1798
+},
+{
+"col": 0,
+"conf": 96.9,
+"left": 286,
+"n_words": 5,
+"text": "prescription, including but not limited",
+"top": 1836
+},
+{
+"col": 0,
+"conf": 93.4,
+"left": 283,
+"n_words": 5,
+"text": "to Vitamins, minerals and organic",
+"top": 1876
+},
+{
+"col": 0,
+"conf": 92.7,
+"left": 285,
+"n_words": 4,
+"text": "substances unless prescribed by",
+"top": 1915
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 284,
+"n_words": 6,
+"text": "a medical practitioner as part of",
+"top": 1953
+},
+{
+"col": 0,
+"conf": 96.0,
+"left": 286,
+"n_words": 5,
+"text": "hospitalization claim or day care",
+"top": 1991
+},
+{
+"col": 0,
+"conf": 91.9,
+"left": 286,
+"n_words": 3,
+"text": "procedure. (Code- Excl14)",
+"top": 2031
+},
+{
+"col": 0,
+"conf": 94.2,
+"left": 220,
+"n_words": 6,
+"text": "ix. Refractive error (Code- Excl 15):",
+"top": 2081
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 286,
+"n_words": 6,
+"text": "Expenses related to the treatment 12",
+"top": 2233
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1079,
+"n_words": 7,
+"text": "for correction of eye sight due to",
+"top": 114
+},
+{
+"col": 1,
+"conf": 94.6,
+"left": 1078,
+"n_words": 6,
+"text": "refractive error less than 7.5 dioptres",
+"top": 158
+},
+{
+"col": 1,
+"conf": 93.1,
+"left": 1023,
+"n_words": 5,
+"text": "x. Unproven treatments (Code- Excl",
+"top": 208
+},
+{
+"col": 1,
+"conf": 96.8,
+"left": 1073,
+"n_words": 1,
+"text": "16):",
+"top": 254
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1074,
+"n_words": 5,
+"text": "Expenses related to any unproven",
+"top": 302
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1071,
+"n_words": 5,
+"text": "treatment, services and supplies for",
+"top": 340
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1072,
+"n_words": 6,
+"text": "or in connection with any treatment.",
+"top": 378
+},
+{
+"col": 1,
+"conf": 95.2,
+"left": 1073,
+"n_words": 4,
+"text": "Unproven treatments are treatments,",
+"top": 418
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 1073,
+"n_words": 5,
+"text": "procedures or supplies that lack",
+"top": 455
+},
+{
+"col": 1,
+"conf": 86.8,
+"left": 1072,
+"n_words": 3,
+"text": "significant medical documentation",
+"top": 494
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1071,
+"n_words": 4,
+"text": "to support their effectiveness.",
+"top": 533
+},
+{
+"col": 1,
+"conf": 92.3,
+"left": 997,
+"n_words": 6,
+"text": "xi. Sterility and Infertility (Code- Excl",
+"top": 582
+},
+{
+"col": 1,
+"conf": 96.9,
+"left": 1073,
+"n_words": 1,
+"text": "17):",
+"top": 628
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1075,
+"n_words": 5,
+"text": "Expenses related to Sterility and",
+"top": 676
+},
+{
+"col": 1,
+"conf": 96.8,
+"left": 1073,
+"n_words": 3,
+"text": "infertility. This includes:",
+"top": 714
+},
+{
+"col": 1,
+"conf": 93.3,
+"left": 1090,
+"n_words": 5,
+"text": "i. Any type of contraception,",
+"top": 764
+},
+{
+"col": 1,
+"conf": 96.9,
+"left": 1155,
+"n_words": 1,
+"text": "sterilization",
+"top": 802
+},
+{
+"col": 1,
+"conf": 90.5,
+"left": 1081,
+"n_words": 4,
+"text": "ii. Assisted Reproduction services",
+"top": 856
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1154,
+"n_words": 3,
+"text": "including artificial insemination",
+"top": 893
+},
+{
+"col": 1,
+"conf": 80.4,
+"left": 1155,
+"n_words": 3,
+"text": "and advanced reproductive",
+"top": 933
+},
+{
+"col": 1,
+"conf": 95.2,
+"left": 1154,
+"n_words": 5,
+"text": "technologies such as IVF, ZIFT,",
+"top": 970
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 1155,
+"n_words": 2,
+"text": "GIFT, ICSI",
+"top": 1009
+},
+{
+"col": 1,
+"conf": 86.4,
+"left": 1081,
+"n_words": 3,
+"text": "iii. Gestational Surrogacy",
+"top": 1059
+},
+{
+"col": 1,
+"conf": 89.6,
+"left": 1082,
+"n_words": 4,
+"text": "iv. Reversal of sterilization",
+"top": 1108
+},
+{
+"col": 1,
+"conf": 90.6,
+"left": 994,
+"n_words": 7,
+"text": "xii. Maternity (Code - Excl 18) :",
+"top": 1159
+},
+{
+"col": 1,
+"conf": 92.2,
+"left": 1071,
+"n_words": 4,
+"text": "a. Medical treatment expenses",
+"top": 1209
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1154,
+"n_words": 4,
+"text": "traceable to childbirth (including",
+"top": 1247
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1155,
+"n_words": 3,
+"text": "complicated deliveries and",
+"top": 1286
+},
+{
+"col": 1,
+"conf": 86.0,
+"left": 1155,
+"n_words": 3,
+"text": "caesarean sections incurred",
+"top": 1325
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1155,
+"n_words": 3,
+"text": "during hospitalization) except",
+"top": 1362
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1155,
+"n_words": 2,
+"text": "ectopic pregnancy;",
+"top": 1403
+},
+{
+"col": 1,
+"conf": 88.4,
+"left": 1073,
+"n_words": 4,
+"text": "b. Expenses towards miscarriage",
+"top": 1450
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1155,
+"n_words": 6,
+"text": "(unless due to an accident) and",
+"top": 1490
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1155,
+"n_words": 4,
+"text": "lawful medical termination of",
+"top": 1528
+},
+{
+"col": 1,
+"conf": 94.0,
+"left": 1156,
+"n_words": 4,
+"text": "pregnancy during the policy",
+"top": 1567
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 1156,
+"n_words": 1,
+"text": "period.",
+"top": 1606
+},
+{
+"col": 1,
+"conf": 93.8,
+"left": 990,
+"n_words": 2,
+"text": "Non-Medical Exclusions",
+"top": 1655
+},
+{
+"col": 1,
+"conf": 91.8,
+"left": 998,
+"n_words": 5,
+"text": "i. Hazardous or Adventure Sports",
+"top": 1705
+},
+{
+"col": 1,
+"conf": 95.4,
+"left": 1071,
+"n_words": 3,
+"text": "(Code- Excl 09):",
+"top": 1750
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1073,
+"n_words": 5,
+"text": "Expenses related to any treatment",
+"top": 1799
+},
+{
+"col": 1,
+"conf": 90.5,
+"left": 1073,
+"n_words": 4,
+"text": "necessitated due to participation",
+"top": 1837
+},
+{
+"col": 1,
+"conf": 95.7,
+"left": 1071,
+"n_words": 6,
+"text": "as a professional in hazardous or",
+"top": 1875
+},
+{
+"col": 1,
+"conf": 86.9,
+"left": 1073,
+"n_words": 4,
+"text": "adventure sports, including but",
+"top": 1914
+},
+{
+"col": 1,
+"conf": 95.2,
+"left": 1073,
+"n_words": 5,
+"text": "not limited to, para-jumping, rock",
+"top": 1953
+},
+{
+"col": 1,
+"conf": 92.2,
+"left": 1072,
+"n_words": 3,
+"text": "climbing, mountaineering, rafting,",
+"top": 1991
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1073,
+"n_words": 6,
+"text": "motor racing, horse racing or scuba",
+"top": 2030
+},
+{
+"col": 1,
+"conf": 95.4,
+"left": 1070,
+"n_words": 6,
+"text": "diving, hand gliding, sky diving, deep-",
+"top": 2069
+},
+{
+"col": 1,
+"conf": 94.8,
+"left": 1071,
+"n_words": 2,
+"text": "sea diving.",
+"top": 2108
+}
+],
+"mean_conf": 93.9,
+"n_words": 409,
+"page": 12,
+"text": "methods of weight loss:\n1. Obesity-related\ncardiomyopathy\n2. Coronary heart\ndisease\n3. Severe Sleep Apnea\n4. Uncontrolled Type2\nDiabetes\niv. Change-of-Gender treatments\n(Code- Excl 07):\nExpenses related to any treatment,\nincluding surgical management, to\nchange characteristics of the body to\nthose of the opposite sex.\nv. Cosmetic or Plastic Surgery (Code-\nExcl 08):\nExpenses for cosmetic or plastic\nsurgery or any treatment to change\nappearance unless for reconstruction\nfollowing an Accident, Burn(s) or\nCancer or as part of medically\nnecessary treatment to remove a\ndirect and immediate health risk to\nthe insured. For this to be considered\na medical necessity, it must be\ncertified by the attending Medical\nPractitioner.\nvi. Treatment for, Alcoholism, drug or\nsubstance abuse or any addictive\ncondition and consequences thereof.\n(Code- Excl 12)\nvii. Treatments received in heath\nhydros, nature cure clinics, spas or\nsimilar establishments or private\nbeds registered as a nursing home\nattached to such establishments or\nwhere admission is arranged wholly 3\nor partly for domestic reasons. .\n(Code -Excl13)\nviii. Dietary supplements and substances\nthat can be purchased without\nprescription, including but not limited\nto Vitamins, minerals and organic\nsubstances unless prescribed by\na medical practitioner as part of\nhospitalization claim or day care\nprocedure. (Code- Excl14)\nix. Refractive error (Code- Excl 15):\nExpenses related to the treatment 12\nfor correction of eye sight due to\nrefractive error less than 7.5 dioptres\nx. Unproven treatments (Code- Excl\n16):\nExpenses related to any unproven\ntreatment, services and supplies for\nor in connection with any treatment.\nUnproven treatments are treatments,\nprocedures or supplies that lack\nsignificant medical documentation\nto support their effectiveness.\nxi. Sterility and Infertility (Code- Excl\n17):\nExpenses related to Sterility and\ninfertility. This includes:\ni. Any type of contraception,\nsterilization\nii. Assisted Reproduction services\nincluding artificial insemination\nand advanced reproductive\ntechnologies such as IVF, ZIFT,\nGIFT, ICSI\niii. Gestational Surrogacy\niv. Reversal of sterilization\nxii. Maternity (Code - Excl 18) :\na. Medical treatment expenses\ntraceable to childbirth (including\ncomplicated deliveries and\ncaesarean sections incurred\nduring hospitalization) except\nectopic pregnancy;\nb. Expenses towards miscarriage\n(unless due to an accident) and\nlawful medical termination of\npregnancy during the policy\nperiod.\nNon-Medical Exclusions\ni. Hazardous or Adventure Sports\n(Code- Excl 09):\nExpenses related to any treatment\nnecessitated due to participation\nas a professional in hazardous or\nadventure sports, including but\nnot limited to, para-jumping, rock\nclimbing, mountaineering, rafting,\nmotor racing, horse racing or scuba\ndiving, hand gliding, sky diving, deep-\nsea diving."
+}

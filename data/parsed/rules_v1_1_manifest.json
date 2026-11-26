@@ -1,0 +1,22 @@
+{
+ "rules_version": "v1.1",
+ "frozen_on": "2026-11-18",
+ "what_is_new_vs_v1": "index-time structures on top of the v1 chunks: cross-reference graph (annexure edges resolve to the chunk holding the named list, else status external_not_in_corpus) and item-level passages. No chunk id changes.",
+ "scripts_index": {
+  "scripts/index/freeze_index_manifest.py": "e1992c78e15a31605b1ee1ccc0a55811b6725e261e08f6e8fc3ef4483148d497",
+  "scripts/index/passages.py": "055ab9eb55ae3d7e3df714ad0e6cd88354c340596a98f2566fec916eb044c3a6",
+  "scripts/index/xref_graph.py": "99dd7c6ce95e9278f2c7329738b97df671604373f875862c49c649511c8c346c"
+ },
+ "tests_index": {
+  "tests/index/test_evidence.py": "0d34a50e8bf43c4cab8aac62757ce8aec9f32ff375e6e0e7a5994564045adf5e",
+  "tests/index/test_passages.py": "192ede20dfb6b5f13109eb2264caf082a51226d1f8ec91ad885c2bfcf5f8e4bb",
+  "tests/index/test_xref_graph.py": "549ab50c10fdbb2c689b667de89e177bea01f0f36b316c40d8c0ee60d082e147"
+ },
+ "index_outputs": {
+  "data/parsed/xref_edges.csv": "fa0dddf841ea6b1830e0973905f24aa5e2a2e621fb7bb186ffd782869c1c8cd4",
+  "data/parsed/passages.jsonl": "47fc168633b35919178f5ab71e0cd17b0d5fd5a7394afa9cb1e3a1d113719c49"
+ },
+ "built_on_rules_v1_manifest": {
+  "data/parsed/rules_v1_manifest.json": "6481e23821f5e1fb25bc70b3133ea2617a90b0df5e59e6461df8d4bac622e685"
+ }
+}

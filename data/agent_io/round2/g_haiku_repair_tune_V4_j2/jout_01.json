@@ -1,0 +1,54 @@
+{
+ "J01-01": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system answer gives the 125% payout, the automatic cessation of cover and the bar on later renewal, and the other benefits remaining renewable, all as in the expected answer. Its listed conditions (365 days, the two disability heads, Medical Board certificate, 6 months, lifetime limit) all match the neighbourhood."
+ },
+ "J01-02": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Notice timelines of 48 hours before planned admission and 24 hours after emergency admission",
+   "Settlement within 15 days, or 45 days if investigated, with interest at 2% above bank rate for delay",
+   "Treatment must be within India, with AYUSH assessed only under B7",
+   "Original bills stay with the Network Hospital if cashless is approved"
+  ],
+  "reason": "The system answer covers notification, cashless service and payment terms, which are the elements the expected overview names. It says the passages do not list the claim documents, which is accurate for the retrieved text, and its figures match the retrieved passages."
+ },
+ "J01-03": {
+  "verdict": "partly_correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Cancer is covered after a 30-day waiting period",
+   "For day care, treatment must be advised in writing by a Medical Practitioner as Medically Necessary Treatment",
+   "Treatment normally taken on an OPD basis is not included in day care"
+  ],
+  "reason": "The system answer correctly says accident claims are exempt from the specific waiting period and gives the surgery definition, but it omits the expected answer's statement that the specific waiting period otherwise runs up to 36 months, citing only the 24-month period. Nothing it says contradicts the neighbourhood."
+ },
+ "J01-04": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Partner Network is defined as hospitals, diagnostic centres, clinics, doctors and health care workers empanelled by the insurer and/or a consolidated organisation",
+   "Co-payment does not apply to e-consultation"
+  ],
+  "reason": "The expected answer is not stated, and the system says the policy text names no provider, platform or app for e-consultation. Its other statements are either in the neighbourhood or in the retrieved passages."
+ },
+ "J01-05": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "The company may cancel for fraud or non-disclosure only, and may refuse premium refund and take legal action to recover benefits paid",
+   "Fraud-related claim repudiation is barred if the insured proves the misstatement was true to the best of their knowledge or the insurer already knew the fact",
+   "Renewal is barred only on established fraud, non-disclosure or misrepresentation"
+  ],
+  "reason": "The system answer gives the void-and-forfeiture rule and the material-facts definition exactly as the expected answer does. Its additional points on fraud, cancellation and renewal are all in the retrieved passages and do not contradict the neighbourhood."
+ },
+ "J01-06": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system answer gives the expected rule that expenses up to stabilisation are payable after an accident or in a life-threatening situation, and that the complete claim is not paid. It correctly declines to give a figure for the bill because the text defines none."
+ }
+}

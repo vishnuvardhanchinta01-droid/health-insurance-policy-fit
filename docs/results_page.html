@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health Insurance Policy-Fit: results</title>
+<style>
+  :root {
+    --bg: #fcfcfb; --text: #0b0b0b; --muted: #52514e; --line: #e4e3df; --head: #f3f2ef;
+    --accent: #2a78d6; --note-bg: #eef5fd; --note-line: #9ec5f4; --grid: #e4e3df;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a19; --text: #f0efec; --muted: #c3c2b7; --line: #34342f; --head: #242422;
+      --accent: #3987e5; --note-bg: #1c2836; --note-line: #1c5cab; --grid: #34342f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 920px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: 28px; margin: 0 0 8px; }
+  h2 { font-size: 19px; margin: 40px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  p { margin: 8px 0; }
+  .lede { font-size: 17px; }
+  .muted, .src { color: var(--muted); }
+  .src { font-size: 13px; }
+  code { font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .scroll { overflow-x: auto; margin: 12px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; font-variant-numeric: tabular-nums; }
+  th, td { padding: 6px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; white-space: normal; }
+  thead th { background: var(--head); font-weight: 600; vertical-align: bottom; }
+  tr.key td { font-weight: 600; }
+  tr.group td { background: var(--head); color: var(--muted); font-size: 13px; text-align: left; }
+  .note { background: var(--note-bg); border-left: 3px solid var(--note-line); padding: 10px 14px; margin: 14px 0; border-radius: 4px; }
+  ul { padding-left: 20px; }
+  li { margin: 4px 0; }
+  .chart { position: relative; margin: 12px 0; }
+  .chart svg { width: 100%; height: auto; display: block; }
+  .chart text { fill: var(--muted); font-size: 12px; }
+  .tip { position: absolute; pointer-events: none; background: var(--bg); color: var(--text); border: 1px solid var(--line);
+         padding: 6px 9px; border-radius: 6px; font-size: 13px; box-shadow: 0 2px 8px rgba(0,0,0,.12); display: none; white-space: nowrap; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Health Insurance Policy-Fit: results</h1>
+<p class="lede">On the 65 final questions the default pipeline answers 48 correctly and wrongly abstains on 0. The improved-RAG starting point (no HyDE), re-run and judged the same way, answers 31 correctly and wrongly abstains on 17.</p>
+<p>Decision support on public policy documents, not insurance advice. The rows marked as judged by Claude Haiku use the same model family as the answerer, blind to the system. The rows from the earlier round were judged by a Claude-agent judge, so compare within each group, not across. The final set has been looked at twice, so treat it as a seen set. Every number below is read from a result file in the repo, and the source is named under each table.</p>
+
+<div class="note"><strong>Correction, retrieval scoring fixed 20 Nov: piece ids now match parents.</strong> Gold ids that named a piece of a chunk (a <code>~n</code> suffix) could never match the parent chunk ids the search returns, so every retrieval score was understated. Both sides are now scored on parent ids. The final system's Hit@5 is 0.983, not 0.729, and MRR@5 is 0.884, not 0.651. Answer verdicts, cost results and the policy mix-up table do not use the retrieval gold ids, so they are unchanged.</div>
+
+<h2>Retrieval: does the right passage come back?</h2>
+<p>59 answerable final questions. The gold chunks are the question's support chunks, named by the question writer. Every system is cut to its top 5 chunks, the list length the answerer receives. Hit@k is the share of questions with at least one gold chunk in the top k; Recall@k is the mean share of a question's gold chunks found; MRR@5 is the mean of 1 / rank of the first gold chunk.</p>
+<div class="scroll"><table>
+<thead><tr><th>System</th><th>Hit@1</th><th>Hit@3</th><th>Hit@5</th><th>Recall@1</th><th>Recall@3</th><th>Recall@5</th><th>MRR@5</th><th>nDCG@5</th></tr></thead>
+<tbody>
+<tr><td>Random chunks of the right policy (floor)</td><td>0.009</td><td>0.027</td><td>0.044</td><td>0.009</td><td>0.025</td><td>0.040</td><td>0.020</td><td>0.025</td></tr>
+<tr><td>Keyword search (BM25)</td><td>0.220</td><td>0.492</td><td>0.576</td><td>0.195</td><td>0.458</td><td>0.559</td><td>0.354</td><td>0.398</td></tr>
+<tr><td>Embedding search (bge-small)</td><td>0.288</td><td>0.424</td><td>0.593</td><td>0.263</td><td>0.398</td><td>0.542</td><td>0.387</td><td>0.410</td></tr>
+<tr><td>Hybrid: BM25 + embeddings, rank fusion</td><td>0.271</td><td>0.559</td><td>0.661</td><td>0.237</td><td>0.508</td><td>0.636</td><td>0.412</td><td>0.453</td></tr>
+<tr><td>Hybrid + chunk titles + cross-references (frozen)</td><td>0.305</td><td>0.525</td><td>0.661</td><td>0.271</td><td>0.475</td><td>0.636</td><td>0.430</td><td>0.467</td></tr>
+<tr class="key"><td>Final system: HyDE query + frozen retrieval</td><td>0.831</td><td>0.932</td><td>0.983</td><td>0.780</td><td>0.898</td><td>0.958</td><td>0.884</td><td>0.885</td></tr>
+</tbody></table></div>
+<p>The final system finds a gold chunk in its top 5 for 98% of the questions and ranks one first for 83%. The best search without HyDE reaches Hit@5 66%; the random floor is 4%.</p>
+<p>Messy queries (20 tuning questions rewritten in keyword or typo style, share of gold chunks found in the top 5): HyDE alone 0.900, analyzer rewrites + HyDE 0.850. The analyzer does not help retrieval; it is used for routing (right policy on 20 of 20) and for missing-field questions.</p>
+<p class="src">Source: <code>eval/retrieval_final_metrics.csv</code> (<code>scripts/eval/retrieval_metrics.py</code>, no LLM); messy queries from <code>eval/phase9/messy_results.csv</code>, rescored with the fixed scorer from the cached calls.</p>
+
+<h2>Does each step help? One step at a time on the 65 final questions</h2>
+<p>Starting from improved RAG, adding HyDE retrieval gives the final system, which is the default. The rule was that a step stays only if it gains at least 3 more correct answers. The plain-language composer falls short of that, so it is an optional mode. A paraphrase pass and fused query rewrites were tried and left off.</p>
+<div class="scroll"><table>
+<thead><tr><th>System</th><th>Correct</th><th>Partly</th><th>Wrong</th><th>Rightly abstained (of 6)</th><th>Wrongly abstained</th><th>Unsupported addition</th><th>Correct + rightly abstained</th><th>Verifier refusals, first / current</th></tr></thead>
+<tbody>
+<tr class="group"><td colspan="9">Judged by Claude Haiku</td></tr>
+<tr><td>Improved RAG, re-run (starting point, no HyDE)</td><td>31</td><td>6</td><td>6</td><td>5</td><td>17</td><td>3</td><td>36</td><td>3 / 0</td></tr>
+<tr class="key"><td>+ HyDE retrieval = final system (default)</td><td>48</td><td>7</td><td>4</td><td>6</td><td>0</td><td>1</td><td>54</td><td>8 / 3</td></tr>
+<tr><td>+ plain-language composer (optional)</td><td>49</td><td>8</td><td>2</td><td>6</td><td>0</td><td>0</td><td>55</td><td>15 / 5</td></tr>
+<tr><td>+ plain-language composer + paraphrase pass (off)</td><td>48</td><td>6</td><td>5</td><td>6</td><td>0</td><td>2</td><td>54</td><td>15 / 5</td></tr>
+<tr><td>Improved RAG + fused query rewrites (off)</td><td>40</td><td>6</td><td>4</td><td>6</td><td>9</td><td>3</td><td>46</td><td>9 / 6</td></tr>
+<tr><td>Improved RAG (hybrid search, policy filter), stored answers re-judged</td><td>31</td><td>8</td><td>0</td><td>6</td><td>20</td><td>3</td><td>37</td><td></td></tr>
+<tr class="group"><td colspan="9">Round 2, earlier Claude-agent judge</td></tr>
+<tr><td>LLM alone, no documents</td><td>0</td><td>0</td><td>0</td><td>6</td><td>59</td><td>0</td><td>6</td><td></td></tr>
+<tr><td>Naive RAG</td><td>30</td><td>4</td><td>1</td><td>6</td><td>24</td><td>4</td><td>36</td><td></td></tr>
+<tr><td>Improved RAG, first version</td><td>32</td><td>6</td><td>0</td><td>6</td><td>21</td><td>1</td><td>38</td><td></td></tr>
+<tr><td>Improved RAG (hybrid search, policy filter)</td><td>32</td><td>8</td><td>0</td><td>6</td><td>19</td><td>2</td><td>38</td><td></td></tr>
+</tbody></table></div>
+<p>Verifier refusals are not counted as wrong. "First" is the first Verifier as recorded when each step was run; "current" is today's rule (tightened quotes, plus the 24 Nov citation and figure-in-cited-chunk checks) re-run on the same cached answers. Most first-version refusals were false alarms from text handling, which is why the final system keeps the standard composer rather than the plain-language one.</p>
+<p class="src">Source: <code>eval/phase8/final_tables.csv</code>; refusals from <code>eval/phase8/verifier_rerun.csv</code>.</p>
+
+<h2>Pasting the whole wording into the prompt</h2>
+<p>Baseline B puts the policy wording straight into the prompt (about 46,000 input tokens per question), so it was run on a 30-question subset only, and the table repeats every system on those same questions.</p>
+<div class="scroll"><table>
+<thead><tr><th>System</th><th>Questions</th><th>Correct</th><th>Partly</th><th>Wrong</th><th>Rightly abstained (of 6)</th><th>Wrongly abstained</th><th>Correct + rightly abstained</th></tr></thead>
+<tbody>
+<tr><td>LLM alone, no documents</td><td>30</td><td>0</td><td>0</td><td>0</td><td>6</td><td>24</td><td>6</td></tr>
+<tr><td>Whole policy wording pasted in the prompt</td><td>30</td><td>22</td><td>1</td><td>5</td><td>2</td><td>0</td><td>24</td></tr>
+<tr><td>Naive RAG</td><td>30</td><td>11</td><td>3</td><td>2</td><td>5</td><td>9</td><td>16</td></tr>
+<tr><td>Improved RAG, first version</td><td>30</td><td>12</td><td>4</td><td>0</td><td>6</td><td>8</td><td>18</td></tr>
+<tr><td>Improved RAG (hybrid search, policy filter)</td><td>30</td><td>14</td><td>3</td><td>0</td><td>6</td><td>7</td><td>20</td></tr>
+<tr><td>Improved RAG, re-run (starting point, no HyDE)</td><td>30</td><td>14</td><td>1</td><td>3</td><td>5</td><td>7</td><td>19</td></tr>
+<tr class="key"><td>Final system (adds HyDE query rewriting)</td><td>30</td><td>20</td><td>3</td><td>1</td><td>6</td><td>0</td><td>26</td></tr>
+<tr><td>+ plain-language composer (optional)</td><td>30</td><td>20</td><td>2</td><td>2</td><td>6</td><td>0</td><td>26</td></tr>
+<tr><td>+ plain-language composer + paraphrase pass (off)</td><td>30</td><td>20</td><td>2</td><td>2</td><td>6</td><td>0</td><td>26</td></tr>
+<tr><td>Improved RAG + fused query rewrites (off)</td><td>30</td><td>16</td><td>3</td><td>2</td><td>6</td><td>3</td><td>22</td></tr>
+</tbody></table></div>
+<p>Pasting the wording gets the most correct (22) but 5 wrong, and rightly abstains on only 2 of the 6 unanswerable questions. The final system gets 1 wrong and abstains rightly on 6 of 6.</p>
+<p class="src">Source: <code>eval/phase9/baseline_b_table.csv</code>.</p>
+
+<h2>Cost questions: the engine against the model</h2>
+<p>20 cost cases, exact when the rupee figure is within Rs 1 of the gold. The agent calls a plain-code cost engine instead of doing arithmetic itself. The gold answers come from that same engine, so the agent rows check consistency with the engine, not independent truth.</p>
+<div class="scroll"><table>
+<thead><tr><th>System</th><th>Cases</th><th>Exact</th><th>Rate</th><th>95% interval (Wilson)</th></tr></thead>
+<tbody>
+<tr><td>LLM alone</td><td>20</td><td>8</td><td>40%</td><td>22-61%</td></tr>
+<tr><td>Retrieved passages and parameters, no cost engine</td><td>20</td><td>18</td><td>90%</td><td>70-97%</td></tr>
+<tr class="key"><td>Agent with the cost engine</td><td>20</td><td>20</td><td>100%</td><td>84-100%</td></tr>
+<tr><td>Agent with the cost engine, leaving out the 4 cases its tool had no field for</td><td>16</td><td>16</td><td>100%</td><td>81-100%</td></tr>
+</tbody></table></div>
+<p>Re-run on 25 Nov with HyDE clause search in the agent (the first run, 19 Nov, used plain search and gave 20 of 20): the agent was exact on 18 of 20, level with passages without an engine (also 18). Both misses were among the 4 cases its tool had no field for. We then added those inputs to the tool and re-ran only those 4 cases: the agent is now exact on 20 of 20. That fix was made after seeing the re-run, on the same 20 cases, so read 20 of 20 as a development-set number, not a fresh test; the other 16 cases come from the earlier run. One run each, so HyDE and ordinary run-to-run variation cannot be told apart.</p>
+<p class="src">Source: <code>eval/phase9/cost_benchmark.csv</code>, <code>eval/phase9/cost_benchmark_table.md</code>.</p>
+
+<h2>Retrieval mixing up policies</h2>
+<p>A stress test: the frozen search run over all four policies at once, without the policy filter the product uses. It shows how often another policy's passage would come back, which is why the policy filter and the policy-name check exist.</p>
+<div class="scroll"><table>
+<thead><tr><th>Slice</th><th>Questions</th><th>Top-5 passages from another policy</th><th>Questions whose rank-1 passage is from another policy</th></tr></thead>
+<tbody>
+<tr class="key"><td>all</td><td>121</td><td>58.3%</td><td>47.9%</td></tr>
+<tr><td>tune</td><td>56</td><td>63.6%</td><td>62.5%</td></tr>
+<tr><td>final</td><td>65</td><td>53.8%</td><td>35.4%</td></tr>
+<tr><td>tata_medicare_plus</td><td>32</td><td>53.1%</td><td>21.9%</td></tr>
+<tr><td>care_classic</td><td>28</td><td>64.3%</td><td>57.1%</td></tr>
+<tr><td>niva_reassure</td><td>30</td><td>49.3%</td><td>50.0%</td></tr>
+<tr><td>niva_aspire</td><td>31</td><td>67.1%</td><td>64.5%</td></tr>
+<tr class="group"><td colspan="4">The two Niva Bupa policies: passages from the sibling policy only</td></tr>
+<tr><td>ReAssure questions, Aspire passages</td><td>30</td><td>21.3%</td><td>13.3%</td></tr>
+<tr><td>Aspire questions, ReAssure passages</td><td>31</td><td>43.9%</td><td>58.1%</td></tr>
+</tbody></table></div>
+<p class="src">Source: <code>eval/phase8/mixup_summary.csv</code> (<code>scripts/phase8/e1_mixup.py</code>, 5 passages per question).</p>
+
+<h2>Holding back low-confidence answers</h2>
+<p>Could the final system hold back its least confident answers? Measured on its own answers to the 65 final questions (the 59 it answered, Haiku verdicts, accuracy = correct only). The signal is the top fused retrieval score of its HyDE search. Accuracy stays between 80% and 84% whatever share is held back: the fused score saturates (for 39 of the 59 answers both searches rank the same passage first), so this signal cannot pick out the wrong answers. A support check on the cited passage is the better candidate.</p>
+<div class="chart" id="rc">
+  <svg viewBox="0 0 640 300" role="img" aria-label="Accuracy stays between 80% and 84% from full coverage down to 66% coverage">
+    <g id="rc-grid"></g>
+    <path id="rc-line" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></path>
+    <g id="rc-dots"></g>
+  </svg>
+  <div class="tip" id="rc-tip"></div>
+</div>
+<div class="scroll"><table>
+<thead><tr><th>Coverage (share answered)</th><th>Accuracy among answered</th><th>Answered (of 59)</th></tr></thead>
+<tbody>
+<tr><td>100%</td><td>81.4%</td><td>59</td></tr>
+<tr><td>94.9%</td><td>80.4%</td><td>56</td></tr>
+<tr><td>83.1%</td><td>83.7%</td><td>49</td></tr>
+<tr><td>66.1%</td><td>82.1%</td><td>39</td></tr>
+</tbody></table></div>
+<p class="src">Source: <code>eval/phase8/risk_coverage.csv</code> (<code>scripts/phase8/e2_risk_coverage.py</code>, no LLM; final system, top retrieval score). An earlier version of this table used the improved-RAG answers by mistake.</p>
+
+<h2>Does the Verifier catch planted errors?</h2>
+<p>Forty quotes from correct answers each had one error planted, plus 10 unmodified controls. The first Verifier flagged every planted error and no control, but it refused many correct answers when the steps were run. A 12-word window removed most of those refusals but let dropped negations through. The tightened (current) rule was designed after seeing the final-set refusals, so it is labelled as tuned after the fact.</p>
+<div class="scroll"><table>
+<thead><tr><th>Case</th><th>Sentences</th><th>Flagged, first version</th><th>Flagged, 12-word window</th><th>Flagged, tightened (current)</th></tr></thead>
+<tbody>
+<tr><td>dropped "not"</td><td>10</td><td>10</td><td>0</td><td>10</td></tr>
+<tr><td>changed number</td><td>10</td><td>10</td><td>10</td><td>10</td></tr>
+<tr><td>opposite word</td><td>10</td><td>10</td><td>10</td><td>10</td></tr>
+<tr><td>sentence from another policy</td><td>10</td><td>10</td><td>10</td><td>10</td></tr>
+<tr><td>unmodified controls (should not be flagged)</td><td>10</td><td>0</td><td>0</td><td>0</td></tr>
+<tr class="key"><td>all 40 injected errors</td><td>40</td><td>40</td><td>30</td><td>40</td></tr>
+</tbody></table></div>
+<p class="src">Source: <code>eval/phase8/adversarial_results.csv</code>. The 24 Nov checks (a passage-based answer must cite something; each figure must be in the chunk its sentence cites; months and years are checked) keep all 40 caught and all 10 controls passing (<code>tests/verify</code>). They do not catch a right figure attached to the wrong benefit in the same chunk, or an unquoted paraphrase that reverses a clause.</p>
+
+<h2>Agent and clarifying questions</h2>
+<div class="scroll"><table>
+<thead><tr><th>Item</th><th>Strict, as first scored</th><th>After scorer fix</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td>20-task agent set</td><td>18/20</td><td>20/20 (post hoc)</td><td style="text-align:left">fixed policy-name aliases and the Verifier call</td></tr>
+<tr><td>short-01 multi-year cost</td><td>fail</td><td>pass (post hoc)</td><td style="text-align:left">scorer matched only the long policy name</td></tr>
+<tr><td>short-02 break-even</td><td>fail</td><td>pass (post hoc)</td><td style="text-align:left">Verifier was called without the question</td></tr>
+<tr><td>short-03 scenario S3</td><td>fail</td><td>fail</td><td style="text-align:left">task fault: no bill in the profile; the agent asked for it</td></tr>
+<tr><td>short-03b (S3 with the bill)</td><td>pass</td><td>pass</td><td style="text-align:left">new task, reported separately</td></tr>
+<tr><td>clarifying questions</td><td>11/12</td><td></td><td style="text-align:left">one false ask on a compare of clause terms; fixed after the test, not re-scored</td></tr>
+</tbody></table></div>
+
+<h2>Fit reports</h2>
+<p>Automatic checks over the persona reports: every cited passage exists, quotes are verbatim and found in the policy file, and figures match the engine.</p>
+<div class="scroll"><table>
+<thead><tr><th>Check</th><th>Passed</th></tr></thead>
+<tbody>
+<tr><td>cited chunk ids exist</td><td>334/334</td></tr>
+<tr><td>quotes verbatim</td><td>591/591</td></tr>
+<tr><td>quotes found in the policy file</td><td>591/591</td></tr>
+<tr><td>figures match the engine</td><td>409/409</td></tr>
+<tr><td>disclaimer present</td><td>20/20</td></tr>
+</tbody></table></div>
+<p class="src">Source: <code>eval/phase456/report_checks.json</code>.</p>
+
+<h2>What these results do not show</h2>
+<ul>
+  <li><strong>Same-family judge.</strong> The judge (Haiku) is from the same model family as the answerer. A second-family judge did not pass calibration, so there is no independent check of the verdicts.</li>
+  <li><strong>Final set seen twice.</strong> Choices were made on the tuning questions only, but every final-set number comes from a set that has been looked at. One run per row, small n.</li>
+  <li><strong>Retrieval gold is writer-declared.</strong> Support chunks were named by the question writer and not verified by the project owner.</li>
+  <li><strong>Cost gold comes from the engine.</strong> The benchmark checks agreement with the engine, not independent truth. Out-of-pocket cases with a deductible, and cases that need a Policy Schedule value, are not included.</li>
+  <li><strong>Small, self-made tests.</strong> Baseline B ran on 30 questions; the messy-query and clarifying tests are small and self-made.</li>
+  <li><strong>Verifier.</strong> It checks provenance (citations, verbatim quotes, figures in the cited chunk), not meaning. The quote rule was designed after seeing final-set refusals, and the catch rate is measured on 40 hand-built injections inside quotes, not a guarantee.</li>
+  <li><strong>Documents.</strong> Four policies only: Aditya Birla Activ One was dropped because its wording and rate chart carry different UINs. ReAssure's rate chart is non-monotone at age 60 as printed. The agent has no rule for dependent children. "Which policy is best" is not evaluated.</li>
+</ul>
+
+<p class="src">Changes to this page are listed in <code>docs/results_page_changelog.md</code>.</p>
+</main>
+<script>
+(function () {
+  var pts = [[100,81.4,59],[94.9,80.4,56],[83.1,83.7,49],[66.1,82.1,39]];
+  var W = 640, H = 300, L = 52, R = 20, T = 16, B = 44;
+  var xs = function (c) { return L + (100 - c) / (100 - 30) * (W - L - R); };   // coverage falls left to right
+  var ys = function (a) { return T + (100 - a) / (100 - 70) * (H - T - B); };
+  var ns = "http://www.w3.org/2000/svg", grid = document.getElementById("rc-grid");
+  function el(n, a, txt) { var e = document.createElementNS(ns, n); for (var k in a) e.setAttribute(k, a[k]); if (txt) e.textContent = txt; return e; }
+  [70, 80, 90, 100].forEach(function (a) {
+    grid.appendChild(el("line", {x1: L, x2: W - R, y1: ys(a), y2: ys(a), stroke: "var(--grid)", "stroke-width": 1}));
+    grid.appendChild(el("text", {x: L - 8, y: ys(a) + 4, "text-anchor": "end"}, a + "%"));
+  });
+  [100, 80, 60, 40].forEach(function (c) { grid.appendChild(el("text", {x: xs(c), y: H - B + 18, "text-anchor": "middle"}, c + "%")); });
+  grid.appendChild(el("text", {x: (L + W - R) / 2, y: H - 6, "text-anchor": "middle"}, "Coverage: share of questions answered"));
+  grid.appendChild(el("text", {x: 14, y: T + (H - T - B) / 2, "text-anchor": "middle", transform: "rotate(-90 14 " + (T + (H - T - B) / 2) + ")"}, "Accuracy among answered"));
+  document.getElementById("rc-line").setAttribute("d", pts.map(function (p, i) { return (i ? "L" : "M") + xs(p[0]) + " " + ys(p[1]); }).join(" "));
+  var dots = document.getElementById("rc-dots"), tip = document.getElementById("rc-tip"), box = document.getElementById("rc");
+  pts.forEach(function (p) {
+    var g = el("g", {});
+    g.appendChild(el("circle", {cx: xs(p[0]), cy: ys(p[1]), r: 5, fill: "var(--accent)", stroke: "var(--bg)", "stroke-width": 2}));
+    var hit = el("circle", {cx: xs(p[0]), cy: ys(p[1]), r: 14, fill: "transparent", tabindex: 0});
+    function show() {
+      tip.innerHTML = "<b>" + p[1].toFixed(1) + "%</b> accurate<br>coverage " + p[0] + "%, " + p[2] + " answered";
+      tip.style.display = "block";
+      var r = box.getBoundingClientRect(), s = r.width / W;
+      tip.style.left = Math.min(xs(p[0]) * s + 10, r.width - 170) + "px"; tip.style.top = (ys(p[1]) * s - 50) + "px";
+    }
+    hit.addEventListener("mouseenter", show); hit.addEventListener("focus", show);
+    hit.addEventListener("mouseleave", function () { tip.style.display = "none"; }); hit.addEventListener("blur", function () { tip.style.display = "none"; });
+    g.appendChild(hit); dots.appendChild(g);
+  });
+  dots.appendChild(el("text", {x: xs(35) - 6, y: ys(92.9) - 10, "text-anchor": "end"}, "92.9% on 14"));
+  dots.appendChild(el("text", {x: xs(100) + 6, y: ys(80) + 20}, "80% on 40"));
+})();
+</script>
+</body>
+</html>

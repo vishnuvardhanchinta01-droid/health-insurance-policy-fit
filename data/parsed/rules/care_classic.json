@@ -1,0 +1,101 @@
+{
+  "policy_id": "care_classic",
+  "uin": "CHIHLIP26048V022526",
+  "zonal_loading": {
+    "zone1": {
+      "loading": 0.35,
+      "cities": "Mumbai, Thane, Delhi (incl. Faridabad, Gurgaon, Ghaziabad, Noida), Ahmedabad, Baroda, Surat"
+    },
+    "zone2": {
+      "loading": 0.2,
+      "cities": "Bangalore, Pune, Nasik, rest of Gujarat"
+    },
+    "zone3": {
+      "loading": 0.0,
+      "cities": "Rest of India",
+      "note": "This is the base zone -- rates in rates/care_classic.csv are Zone 3 rates; Zone 1/2 premium = Zone 3 premium x (1 + loading)."
+    }
+  },
+  "tenure_discount": {
+    "2": {
+      "rate": 0.075,
+      "label": "d1"
+    },
+    "3": {
+      "rate": 0.1,
+      "label": "d2"
+    },
+    "formula_note": "Multi-year rate is NOT simply annual rate x years. 2-year total = year1 annual rate + year2 annual rate x (1 - d1). 3-year total = year1 + year2 x (1 - d1) + year3 x (1 - d2). Read off a garbled merged-cell block on the source page; formula text was doubled ('2222 yyyyeeeeaaaarrrr...') but the two discount rates were clean."
+  },
+  "instalment_loading": {
+    "note": "Surcharge (not a discount) for paying other than annually, % of gross premium for the chosen tenure.",
+    "1_year": {
+      "monthly": 0.055,
+      "quarterly": 0.03,
+      "half_yearly": 0.02
+    },
+    "2_year": {
+      "monthly": 0.06,
+      "quarterly": 0.045,
+      "half_yearly": 0.03
+    },
+    "3_year": {
+      "monthly": 0.095,
+      "quarterly": 0.075,
+      "half_yearly": 0.06
+    }
+  },
+  "other_discounts": {
+    "employee_discount": {
+      "rate": 0.15,
+      "note": "Employees/dependents of CHIL partner banks (Corporation Bank, Union Bank of India) and subsidiaries."
+    },
+    "nri_policyholder_discount": {
+      "rate_upto": 0.15
+    },
+    "discount_in_lieu_of_commission": {
+      "rate_upto": 0.15
+    },
+    "cross_sell_discount": {
+      "rate_upto": 0.15,
+      "note": "Policyholder has a continuing Care Health policy for the last 6 months."
+    },
+    "renewal_discount": {
+      "within_30_days_before_due": 0.025,
+      "more_than_31_days_before_due": 0.05
+    },
+    "corporate_gmc_policyholder_discount": {
+      "rate_upto": 0.05
+    }
+  },
+  "numbered_list_gap": {
+    "note": "The discounts list on the source page jumps from item 3 (NRI Policyholder Discount) to item 5 (Discount in lieu of commission); item 4 does not exist anywhere on the page.",
+    "checked_by_word_position": true,
+    "item_4_found": false,
+    "conclusion": "Confirmed genuine gap in the insurer's own numbering, not a text-extraction artefact."
+  },
+  "optional_benefits_not_modeled": {
+    "note": "These riders sit below the base table and are outside the age/SI/zone/tenure/family-type schema in docs/phase1_plan.md. Left unparsed in Phase 1 -- flagged here rather than silently dropped. Revisit if the cost engine needs to price riders.",
+    "names": [
+      "Optional Benefits",
+      "Optional Benefit -Smart Select",
+      "Optional Benefit - Deductible Option",
+      "Optional Benefit - Co-payment Waiver",
+      "Optional Benefit - Room Rent & ICU Modification",
+      "Optional Benefit - OPD Care",
+      "Optional Benefit - International Second Opinion",
+      "Optional Benefit - Additional Sum Insured for Accidental Hospitalization",
+      "Optional Benefit - Sublimit on Specified Disease",
+      "Optional Benefit-Home Care",
+      "Optional Benefit - Instant Cover",
+      "Optional Benefit - Disease Management Program",
+      "Optional Benefit - Waiver of Sub-limits on Cataract & Advance Technology Method Treatments",
+      "Optional Benefit - Air Ambulance",
+      "Optional Benefit - Maternity and New Born Cover",
+      "Optional Benefit - Annual Health Check up",
+      "Optional Benefit - Reduction in PED Waiting Period"
+    ],
+    "source": "data/raw/care_classic/rate_chart.pdf, below 'Base Gross Premium' section"
+  },
+  "source": "data/raw/care_classic/rate_chart.pdf, page 1 (single tall page)"
+}

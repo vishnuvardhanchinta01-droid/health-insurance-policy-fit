@@ -1,0 +1,69 @@
+{
+ "J01-01": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system gives the 30-day exclusion, the accident exception and the more-than-twelve-months continuous cover carve-out, and correctly applies them to a three-week-old policy and a viral fever. Its remaining statements are hedges, not claims."
+ },
+ "J01-02": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system gives the automatic reinstatement up to the base Sum Insured, unlimited times per policy year, with the exhaustion, admissibility and no-carry-forward conditions, all matching the neighbourhood. Its 'possibly' framing reflects the Policy Schedule requirement stated in the neighbourhood and does not contradict the expected answer."
+ },
+ "J01-03": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system says probably not, citing the 30-day exclusion, the accident exception and the twelve-month continuous coverage exception, all of which match the expected answer. It applies them correctly to a policy only a week old."
+ },
+ "J01-04": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system applies the proportional reduction rule from the neighbourhood and correctly computes Rs 1,00,000 (2,00,000 \u00d7 0.5). Its note that no worked example is given is accurate."
+ },
+ "J01-05": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Annexure I lists expenses that are not covered or are subsumed into room or procedure charges (niva_aspire:wording:6.2.4~1)"
+  ],
+  "reason": "The system gives the full definition of Medical Expenses, including the necessarily-and-actually-incurred, medical-advice, no-more-than-uninsured and same-locality limits. The Annexure I remark is in the retrieved passages and does not contradict the neighbourhood."
+ },
+ "J01-06": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "The benefit can be used only once per Insured Person per Policy Year for each Major Illness / Injury (care_classic:wording:3.1.4~1)",
+   "The opinion is for additional information only and is based only on the information provided (care_classic:wording:3.1.4~1)"
+  ],
+  "reason": "The system rejects the premise and lists the fifteen Major Illness / Injury conditions, noting that a common fever is not among them, which matches the expected answer. The once-per-year and information-only points come from the retrieved passages and do not contradict the neighbourhood."
+ },
+ "J01-07": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The expected answer says the documents do not state the chains, and the system says the text names none. It only restates the Section 6.11 wording on excluded providers and the life-threatening and accident exception, which are in the neighbourhood."
+ },
+ "J01-08": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system names both expected situations: an accident claim that is otherwise covered, and Continuous Coverage for more than twelve months. It also correctly notes the per-Insured-Person assessment, and its closing remark on portability is a hedge rather than a claim."
+ },
+ "J01-09": {
+  "verdict": "wrong",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system correctly computes 0.75 dioptres above 7.5 but then concludes that the refractive error exclusion does apply to -8.25, contradicting the expected answer that it does not. The conclusion follows from reading the note's example as placing -8.25 in the same category, so the verdict is wrong even though the system flags the wording as inconsistent."
+ },
+ "J01-10": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "A risk loading may be applied to an increased Sum Insured based on medical underwriting (tata_medicare_plus:wording:4.18)"
+  ],
+  "reason": "The system states that both a change of Policyholder and a change in Sum Insured or deductible are allowed only at renewal, with the Sum Insured change subject to underwriting, matching the expected answer. The waiting-period and risk-loading points come from the passages and do not contradict the neighbourhood."
+ }
+}

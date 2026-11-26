@@ -1,0 +1,127 @@
+{
+ "map": {
+  "J01-01": {
+   "qid": "final-aspire-02-q1",
+   "batch": 1
+  },
+  "J01-02": {
+   "qid": "final-care-07-q1",
+   "batch": 1
+  },
+  "J01-03": {
+   "qid": "final-reassure-02-q1",
+   "batch": 1
+  },
+  "J01-04": {
+   "qid": "final-reassure-01-h",
+   "batch": 1
+  },
+  "J01-05": {
+   "qid": "final-aspire-04-q2",
+   "batch": 1
+  },
+  "J01-06": {
+   "qid": "final-care-07-h",
+   "batch": 1
+  },
+  "J01-07": {
+   "qid": "final-ns-05",
+   "batch": 1
+  },
+  "J01-08": {
+   "qid": "final-care-02-h",
+   "batch": 1
+  },
+  "J01-09": {
+   "qid": "final-aspire-03-h",
+   "batch": 1
+  },
+  "J01-10": {
+   "qid": "final-tata-02-q2",
+   "batch": 1
+  },
+  "J02-01": {
+   "qid": "final-care-07-q2",
+   "batch": 2
+  },
+  "J02-02": {
+   "qid": "final-care-04-q1",
+   "batch": 2
+  },
+  "J02-03": {
+   "qid": "final-tata-02-h",
+   "batch": 2
+  },
+  "J02-04": {
+   "qid": "final-tata-03-q2",
+   "batch": 2
+  },
+  "J02-05": {
+   "qid": "final-tata-05-h",
+   "batch": 2
+  },
+  "J02-06": {
+   "qid": "final-ns-03",
+   "batch": 2
+  },
+  "J02-07": {
+   "qid": "final-tata-05-q1",
+   "batch": 2
+  },
+  "J02-08": {
+   "qid": "final-aspire-02-h",
+   "batch": 2
+  },
+  "J02-09": {
+   "qid": "final-reassure-02-h",
+   "batch": 2
+  },
+  "J02-10": {
+   "qid": "final-aspire-07-q1",
+   "batch": 2
+  },
+  "J03-01": {
+   "qid": "final-tata-07-h",
+   "batch": 3
+  },
+  "J03-02": {
+   "qid": "final-care-01-h",
+   "batch": 3
+  },
+  "J03-03": {
+   "qid": "final-aspire-01-h",
+   "batch": 3
+  },
+  "J03-04": {
+   "qid": "final-reassure-06-q1",
+   "batch": 3
+  },
+  "J03-05": {
+   "qid": "final-ns-02",
+   "batch": 3
+  },
+  "J03-06": {
+   "qid": "final-ns-06",
+   "batch": 3
+  },
+  "J03-07": {
+   "qid": "final-ns-01",
+   "batch": 3
+  },
+  "J03-08": {
+   "qid": "final-reassure-06-q2",
+   "batch": 3
+  },
+  "J03-09": {
+   "qid": "final-ns-04",
+   "batch": 3
+  },
+  "J03-10": {
+   "qid": "final-reassure-02-q2",
+   "batch": 3
+  }
+ },
+ "answers": "eval/repeat/judge_input.csv",
+ "label": "rep_B_2",
+ "questions": "eval/questions_v2_final.csv"
+}

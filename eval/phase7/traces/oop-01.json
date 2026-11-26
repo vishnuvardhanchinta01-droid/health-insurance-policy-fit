@@ -1,0 +1,458 @@
+{
+ "task_id": "oop-01",
+ "question": "Under Niva Bupa ReAssure (niva_reassure): Illness admission 200 days after the start, 4 nights, no pre-existing disease. Total sum insured Rs 10 lakh. How much would the insurer pay and how much would we pay? Use the bill in the profile.",
+ "profile": {
+  "ages": [
+   31,
+   29
+  ],
+  "city": "Hyderabad",
+  "sum_insured": 1000000,
+  "bill_items": [
+   {
+    "name": "room and boarding",
+    "amount": 32000,
+    "category": "room_rent"
+   },
+   {
+    "name": "surgeon and doctors' fees",
+    "amount": 50000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 38000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations, OT and other",
+    "amount": 30000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 4,
+  "room_type": "single private ac",
+  "claim_type": "illness",
+  "policy_age_days": 200
+ },
+ "final": "Per the cost engine for Niva Bupa ReAssure, the insurer would pay Rs 150000.0 and you would pay Rs 0.0. This is provisional: the engine marked the result as not exact, and one rule (room rent) could not be resolved.\n\nWhat the engine checked:\n- Initial waiting period: passed. The policy is 200 days old, and the wording excludes illness treatment only within 30 days of the first policy start [niva_reassure:wording:6.Excl03]. You said there is no pre-existing disease, so no other waiting period was applied.\n- Deductible and co-payment: the engine treated both as not applicable, because the CIS summary shows none (CIS summary; wording prevails). The wording applies a deductible and co-payment only 'if applicable' per the Policy Schedule [niva_reassure:wording:7.4~1]. I could not see your Policy Schedule, so please confirm neither is listed there.\n- Sum insured cap: the engine found the claim within the sum insured (cost engine, niva_reassure).\n\nUnresolved: room rent. If the room category is higher than the eligible limit in your Policy Schedule, the Associated Medical Expenses are pro-rated [niva_reassure:wording:7.4~1]. Room Rent is defined to include associated medical expenses [niva_reassure:wording:3.1.41]. The wording states no room-rent limit or deduction formula (get_params room_rent_limit: not stated). So I cannot say whether your single private AC room would reduce the payout. If the Schedule sets a lower room limit, the insurer could pay less than Rs 150000.0 and your share could be more than Rs 0.0. Please check the room-rent limit in your Policy Schedule before relying on the Rs 0.0 figure.\n\nThe engine does not model restoration, bonus or top-up benefits. This is decision support on public documents, not insurance advice.",
+ "tool_calls": [
+  {
+   "name": "out_of_pocket",
+   "input": {
+    "policy": "niva_reassure",
+    "bill_items": [
+     {
+      "name": "room and boarding",
+      "amount": 32000,
+      "category": "room_rent"
+     },
+     {
+      "name": "surgeon and doctors' fees",
+      "amount": 50000,
+      "category": "doctor_fees"
+     },
+     {
+      "name": "medicines and consumables",
+      "amount": 38000,
+      "category": "medicines"
+     },
+     {
+      "name": "investigations, OT and other",
+      "amount": 30000,
+      "category": "other"
+     }
+    ],
+    "days_in_hospital": 4,
+    "policy_age_days": 200,
+    "sum_insured": 1000000,
+    "room_type": "single private ac",
+    "claim_type": "illness"
+   }
+  },
+  {
+   "name": "search_policy",
+   "input": {
+    "policy": "niva_reassure",
+    "query": "room rent limit proportionate deduction associated medical expenses"
+   }
+  },
+  {
+   "name": "get_params",
+   "input": {
+    "policy": "niva_reassure",
+    "field": "room_rent_limit"
+   }
+  },
+  {
+   "name": "search_policy",
+   "input": {
+    "policy": "niva_reassure",
+    "query": "waiting period 30 days from first policy commencement date illness excluded"
+   }
+  },
+  {
+   "name": "search_policy",
+   "input": {
+    "policy": "niva_reassure",
+    "query": "co-payment annual aggregate deductible applicable"
+   }
+  }
+ ],
+ "results": [
+  {
+   "exact": false,
+   "insurer_pays": 150000.0,
+   "person_pays": 0.0,
+   "steps": [
+    {
+     "rule": "initial waiting period",
+     "before": 150000,
+     "after": 150000,
+     "status": "passed",
+     "why": "policy age 200 days >= 30 days: passed",
+     "clause": {
+      "chunk_id": "niva_reassure:wording:6.Excl03",
+      "page": 23,
+      "quote": "Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except\nclaims arising due to an Accident, provided the same are covered."
+     }
+    },
+    {
+     "rule": "room rent",
+     "before": 150000.0,
+     "after": 150000.0,
+     "status": "unresolved",
+     "why": "clause 7.4(d)(i) says Associated Medical Expenses are pro-rated 'in accordance with Section 4.1', but the wording gives no formula or definition of the expenses and the eligible limit is in the Policy Schedule",
+     "clause": {
+      "chunk_id": "niva_reassure:wording:7.4~1",
+      "page": 30,
+      "quote": "the Associated Medical Expenses payable shall be pro-rated as per the applicable limits"
+     }
+    },
+    {
+     "rule": "deductible",
+     "before": 150000.0,
+     "after": 150000.0,
+     "status": "not applicable",
+     "why": "the CIS summary says no annual aggregate deductible (NA); the wording says 'if applicable' in the Policy Schedule",
+     "clause": {
+      "chunk_id": "niva_reassure:cis:all~8",
+      "page": 8,
+      "quote": "Annual Aggregate Deductible - NA"
+     }
+    },
+    {
+     "rule": "co-payment",
+     "before": 150000.0,
+     "after": 150000.0,
+     "status": "not applicable",
+     "why": "the CIS summary says no co-payment (NA); the wording says 'if applicable' in the Policy Schedule",
+     "clause": {
+      "chunk_id": "niva_reassure:cis:all~8",
+      "page": 8,
+      "quote": "Co-payment – NA"
+     }
+    },
+    {
+     "rule": "sum insured cap",
+     "before": 150000.0,
+     "after": 150000.0,
+     "status": "within limit",
+     "why": "within the Rs 1,000,000 sum insured left",
+     "clause": {
+      "chunk_id": "niva_reassure:wording:3.2.22",
+      "page": 7,
+      "quote": "Our maximum, total and cumulative liability for all claims during the Policy Year in respect of the Insured Person will be Sum Insured"
+     }
+    }
+   ],
+   "unresolved": [
+    "room-rent limit / proportionate deduction: clause 7.4(d)(i) says Associated Medical Expenses are pro-rated 'in accordance with Section 4.1', but the wording gives no formula or definition of the expenses and the eligible limit is in the Policy Schedule"
+   ],
+   "assumptions": [
+    "months are compared with days as 1 month = 30.4375 days",
+    "sum-insured cap uses the base sum insured passed in; restoration, bonus and top-up benefits are not modelled"
+   ],
+   "status": "ok",
+   "citations": [
+    {
+     "chunk_id": "niva_reassure:wording:6.Excl03",
+     "page": 23,
+     "quote": "Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except\nclaims arising due to an Accident, provided the same are covered."
+    },
+    {
+     "chunk_id": "niva_reassure:wording:7.4~1",
+     "page": 30,
+     "quote": "the Associated Medical Expenses payable shall be pro-rated as per the applicable limits"
+    },
+    {
+     "chunk_id": "niva_reassure:cis:all~8",
+     "page": 8,
+     "quote": "Annual Aggregate Deductible - NA"
+    },
+    {
+     "chunk_id": "niva_reassure:cis:all~8",
+     "page": 8,
+     "quote": "Co-payment – NA"
+    },
+    {
+     "chunk_id": "niva_reassure:wording:3.2.22",
+     "page": 7,
+     "quote": "Our maximum, total and cumulative liability for all claims during the Policy Year in respect of the Insured Person will be Sum Insured"
+    }
+   ]
+  },
+  {
+   "policy": "niva_reassure",
+   "query": "room rent limit proportionate deduction associated medical expenses",
+   "passages": [
+    {
+     "chunk_id": "niva_reassure:wording:3.1.41",
+     "page": 5,
+     "text": "Room Rent means the amount charged by a Hospital towards Room and Boarding expenses and shall include the associated\nmedical expenses."
+    },
+    {
+     "chunk_id": "niva_reassure:wording:4.1",
+     "page": 7,
+     "text": "We will indemnify the Medical Expenses incurred for one or more of the following due to the Insured Person’s Hospitalization during\nthe Policy Period following an Illness or Injury:\na. Room Rent;\nb. Room boarding and nursing charges during Hospitalization as charged by the Hospital where the Insured Person availed medical\ntreatment;\nc. Medical Practitioners’ fees, excluding any charges or fees for Standby Services;\nd. Investigative tests or diagnostic procedures directly related to the Insured Event which lead to the current Hospitalization;\ne. Medicines, drugs as prescribed by the treating Medical Practitioner related to the Insured Event that led to the current Hospitalization;\nf. Intravenous fluids, blood transfusion, injection administration charges, allowable consumables and /or enteral feedings;\ng. Operation theatre charges;\nh. The cost of prosthetics and other devices or equipment, if implanted internally during Surgery;\ni. Intensive Care Unit Charges.\na. The Hospitalization is for Medically Necessary Treatment and advised in writing by a Medical Practitioner.\nb. We will pay the consultation charges for any Medical Practitioner visiting the Insured Person only if:\ni. The Medical Practitioner’s treatment or advice has been specifically sought by the Hospital; and\nii. The consultation charges are included in the Hospital’s bill"
+    },
+    {
+     "chunk_id": "niva_reassure:wording:4",
+     "page": 7,
+     "text": "The benefits available under this Policy are described below.\na. The Policy c overs Reasonable and Customary Charges incurred towards Medically Necessary Treatment taken by the Insured Person\nduring the Policy Period for an Illness, Injury or condition as described in the sections below and contracted or sustained during the\nPolicy Period. The benefits listed in the sections below will be payable subject to the terms, conditions and exclusions of this Policy and\nthe availability of the Sum Insured and any sub-limits for the benefit as maybe specified in the Policy Schedule.\nb. The expenses that are not covered or subsumed into room charges / procedure charges / costs of treatment are placed as Annexure II\nc. All the benefits (including optional benefits) which are available under the Policy along with the respective limits / amounts applicable\nbased on the Sum Insured have been summarized in the Product Benefit Table in Annexure I.\nd. All claims under the Policy must be made in accordance with the process defined under Section 8 (Claim Process & Requirements).\ne. All claims paid under any benefit except for those admitted under Section 4.14 (Shared accommodation Cash Benefit), Section 4.15\n(Health Checkup), Section 4.16 (Second Medical Opinion), Section 4.17 (Live Healthy benefit), Section 5.1 (Personal Accident Cover) and\nSection 5.2 (Hospital Cash) shall reduce the Sum Insured for the Policy Year in which the Insured Event in relation to which the claim is\nmade has been occurred, unless otherwise specified in the respective section. Thereafter only the balance Sum Insured after payment\nof claim amounts admitted shall be available for future claims arising in that Policy Year."
+    },
+    {
+     "chunk_id": "niva_reassure:wording:Annexure II~1",
+     "page": 38,
+     "text": "List  I – Expenses not covered\nSl. No. Item Sl. No. Item Sl. No. Item\n1 BABY FOOD 24 ATTENDANT CHARGES 47 LUMBO SACRAL BELT\n2 BABY UTILITIES CHARGES 25 EXTRA DIET OF PATIENT (OTHER\nTHAN THAT WHICH FORMS PART\nOF BED CHARGE)\n48 NIMBUS BED OR WATER OR AIR\nBED CHARGES\n3 BEAUTY SERVICES 26 BIRTH CERTIFICATE 49 AMBULANCE COLLAR\n4 BELTS/ BRACES 27 CERTIFICATE CHARGES 50 AMBULANCE EQUIPMENT\n5 BUDS 28 COURIER CHARGES 51 ABDOMINAL BINDER\n6 COLD PACK/HOT PACK 29 CONVEYANCE CHARGES 52 PRIVATE NURSES CHARGES-\nSPECIAL NURSING CHARGES\n7 CARRY BAGS 30 MEDICAL CERTIFICATE 53  SUGAR FREE Tablets\n8 EMAIL / INTERNET CHARGES 31 MEDICAL RECORDS 54 CREAMS POWDERS LO TIONS\n(Toiletries are not payable,\nonly prescribed medical\npharmaceuticals payable)\n9 FOOD CHARGES (OTHER THAN\nPATIENT’s DIET PROVIDED BY\nHOSPITAL)\n32 PHOTOCOPIES CHARGES 55 ECG ELECTRODES\n10 LEGGINGS 33 MORTUARY CHARGES 56 GLOVES\n11 LAUNDRY CHARGES 34 WALKING AIDS CHARGES 57 NEBULISATION KIT\n12 MINERAL WATER 35 OXYGEN CYLINDER (FOR USAGE\nOUTSIDE THE HOSPITAL)\n58 ANY KIT WITH NO DETAILS\nMENTIONED [DELIVERY KIT,\nORTHOKIT, RECOVERY KIT, ETC]\n13 SANITARY PAD 36 SPACER 59 KIDNEY TRAY\n14 TELEPHONE CHARGES 37 SPIROMETRE 60 MASK\n15 GUEST SERVICES 38 NEBULIZER KIT 61 OUNCE GLASS\n16 CREPE BANDAGE 39 STEAM INHALER 62 OXYGEN MASK\n17 DIAPER OF ANY TYPE 40\nARMSLING 63 PELVIC TRACTION BELT\n18 EYELET COLLAR 41 THERMOMETER 64 PAN CAN\n19 SLINGS 42 CERVICAL COLLAR 65 TROLLY COVER\n20 BLOOD GROUPING AND CROSS\nMATCHING OF DONORS SAMPLES\n43 SPLINT 66 UROMETER, URINE JUG\n21 SERVICE CHARGES WHERE\nNURSING CHARGE ALSO\nCHARGED\n44 DIABETIC FOOT WEAR 67 AMBULANCE\n22 TELEVISION CHARGES 45 KNEE BRACES (LONG/ SHORT/\nHINGED)\n68 VASOFIX SAFETY"
+    },
+    {
+     "chunk_id": "niva_reassure:wording:Annexure I~1",
+     "page": 37,
+     "text": "Plan Type (all limits in\nRs unless defined as\npercentage)\nIndividual / Family Floater\nBase Sum Insured 3 lacs 4 lacs 5 lacs 7.5 lacs 10 lacs 12.5 lacs 15 lacs 20 lacs 25 lacs 50 lacs 75 lacs 100 lacs\nBenefits\nInpatient Care Covered up to Sum Insured\nDay Care Treatment Covered up to Sum Insured\nAlternative Treatments Covered up to Sum Insured\nDomiciliary Hospitalization Covered up to Sum Insured\nModern treatments Covered up to Sum Insured with sub-limit of Rs. 1Lac on few robotic surgeries\nPre-Hospitalization\nMedical Expenses\n(60 days)\nCovered up to Sum Insured\nPost-Hospitalization\nMedical Expenses\n(180 days)\nCovered up to Sum Insured\nLiving Organ Donor\nTransplant Covered up to Sum Insured\nEmergency Ambulance Covered upto Rs.2,000 per hospitalization\nAir Ambulance Cashless claim: Covered up to Sum Insured / Reimbursement claim: Covered up to Rs. 2.5 Lacs\nHome care treatment Covered up to Sum Insured\nLoyalty Additions\nUpon every completion of policy year, increase of 50% of the previous year’s Base Sum insured; maximum up\nto 100% of the Base Sum Insured\nReAssure\nShared accommodation\nCash Benefit Rs. 800 per day; maximum Rs. 4,800 Rs. 1,000 per day; maximum Rs. 6,000\nHealth Check-up Annual (From Day 1); For defined list of tests; up to Rs. 500 for every Rs. 1 Lac Sum Insured  (Individual policy: maximum Rs. 5,000 per Insured; Family Floater policy: maximum Rs. 10,000 per policy)\nSecond Medical Opinion Once for any condition for which hospitalization is triggered\nLive healthy benefit Discount on renewal premium basis number of steps taken\nOptional benefits\nHospital Cash (1) 1,000/day 2,000/day 4,000/day\nPersonal Accident cover\n(for insured aged 18 years\n& above on individual\nbasis)"
+    }
+   ]
+  },
+  {
+   "policy": "niva_reassure",
+   "field": "room_rent_limit",
+   "entries": [
+    {
+     "value": "",
+     "applies_to": "all",
+     "status": "not_stated",
+     "chunk_id": "",
+     "page": null,
+     "quote": "",
+     "source": "wording"
+    }
+   ],
+   "note": "Chunks define Room Rent and list it as covered, but state no limit or proportionate deduction."
+  },
+  {
+   "policy": "niva_reassure",
+   "query": "waiting period 30 days from first policy commencement date illness excluded",
+   "passages": [
+    {
+     "chunk_id": "niva_reassure:wording:6.Excl03",
+     "page": 23,
+     "text": "6.3. 30-day waiting period (Code- Excl03):\na. Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except\nclaims arising due to an Accident, provided the same are covered.\nb. This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months\nc.\nThe within referred waiting period is made applicable to the enhanced Sum Insured in the event of granting higher Sum\nInsured subsequently."
+    },
+    {
+     "chunk_id": "niva_reassure:wording:6.Excl02~1",
+     "page": 22,
+     "text": "6.2. Specified disease/procedure waiting period- Code- Excl02\na. Expenses related to the treatment of the listed conditions, surgeries/treatments shall be excluded until the expiry of 24 months of\ncontinuous coverage after the date of inception of the first Policy. This exclusion shall not be applicable for claims arising due to an\nA\nccident (covered from day 1) or Cancer (covered after 30-days waiting period).\nb. In case of enhancement of Sum Insured the exclusion shall apply afresh to the extent of Sum Insured increase.\nc. If any of the specified disease/procedure falls under the waiting period specified for pre-Existing diseases, then the longer of the\ntwo waiting periods shall apply.\nd. The waiting period for listed conditions shall apply even if contracted after the Policy or declared and accepted without a specific\nexclusion.\ne. If the Insured Person is continuously covered without any break as defined under the applicable norms on portability stipulated by\nIRDAI then waiting period for the same would be reduced to the extent of prior coverage.\nf. List of specific diseases/procedures:\na. Pancreatitis and stones in biliary and urinary system\nb. Cataract, glaucoma and retinal detachment\nc. Hyperplasia of prostate, hydrocele and spermatocele\nd. Prolapse uterus or  cervix, endometriosis,  Fibroids, Polycystic ovarian disease (PCOD), hysterectomy (unless necessitated by\nMalignanc\ny)"
+    },
+    {
+     "chunk_id": "niva_reassure:wording:6.19",
+     "page": 25,
+     "text": "Conditions specified for an Insured Person under Personal Waiting Period in the Policy Schedule will be subject to a Waiting Period of\n24 months from the inception of the First Policy with Us for that Insured Person and will be c ov ered from the commencement of the\nthird Policy Year for that Insured Person as long as the Insured Person has been insured continuously under the Policy without any\nbreak."
+    },
+    {
+     "chunk_id": "niva_reassure:wording:3.2.17",
+     "page": 6,
+     "text": "Policy Year means the period of one year commencing on the date of commencement specified in the Policy Schedule or any\nanniversary thereof."
+    },
+    {
+     "chunk_id": "niva_reassure:wording:3.1.43",
+     "page": 5,
+     "text": "Specific Waiting period means a period up to 36 months from the commencement of a health insurance policy during which\nperiod specified diseases/treatments (except due to an accident) are not covered. On completion of the period, diseases/\ntreatments shall be covered provided the policy has been continuously renewed without any break"
+    }
+   ]
+  },
+  {
+   "policy": "niva_reassure",
+   "query": "co-payment annual aggregate deductible applicable",
+   "passages": [
+    {
+     "chunk_id": "niva_reassure:wording:3.1.7",
+     "page": 2,
+     "text": "Co-payment means a cost-sharing requirement under a health insurance policy that provides that the Policyholder/insured\nwill bear a specified percentage of the admissible claim amount. A Co-payment does not reduce the Sum Insured."
+    },
+    {
+     "chunk_id": "niva_reassure:wording:8.9",
+     "page": 33,
+     "text": "After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no policy\nand claim shall be contestable by the insurer on the grounds of non-disclosure, misrepresentation, except on grounds of established\nfraud. The period of sixty continuous months is called as moratorium period. The moratorium will be applicable for the sums insured\nof the first policy. Wherever, the sum insured is enhanced, completion of sixty continuous months would applicable from the date of\nenhancement of sums insured only on the enhanced limits.\nThe policies would however be subject to all limits, sub limits, co-payments, deductibles as per the Policy contract.\nNote: the accrued credits gained under the ported and migrated policies shall be counted for the purpose of calculating the Moratorium\nP\neriod."
+    },
+    {
+     "chunk_id": "niva_reassure:wording:3.1.11",
+     "page": 2,
+     "text": "Deductible means a cost-sharing requirement under a health insurance policy that provides that the Insurer will not be liable\nfor a specified rupee amount in case of indemnity policies and for a specified number of days/hours in case of hospital cash\npolicies which will apply before any benefits are payable by the insurer. A deductible does not reduce the Sum Insured."
+    },
+    {
+     "chunk_id": "niva_reassure:wording:7.4~1",
+     "page": 30,
+     "text": "a. At Our discretion, We may investigate claims to determine the validity of a claim. All costs of investigation will be borne by Us and\nall investigations will be carried out by those individuals/entities that are authorized by Us in writing.\nb. Claim Settlement (provision for Penal Interest):\ni. The Company shall settle or reject a claim, as the case may be, within 15 days from the claim submission date.\nii. In the case of delay in the payment of a claim, the Company shall be liable to pay interest from the date of receipt of claim\nintimation till the date of payment of claim at a rate of 2% above the bank rate.\nc. Complete discharge: Any payment to the Insured Person or his/ her nominees or his/ her legal representative or to the Hospital/\ndischarge towards payment of claim by the Company to the extent of that amount for the particular claim.\nd. All admissible claims under this Policy shall be assessed by Us in the following progressive order:-\ni. If a room has been opted in a Hospital for which the room category is higher than the eligible limit as applicable for that\nInsured Person as specified in the Policy Schedule, then the Associated Medical Expenses payable shall be pro-rated as per the\napplicable limits in accordance with Section 4.1.\nii. The Deductible (if applicable) shall be applied to the aggregate of all claims that are either paid or payable under this Policy.\nOur liability to make payment shall commence only once the aggregate amount of all eligible claims as per policy terms and\nconditions exceeds the Deductible limit within the same Policy Year.\niii. Co-payment (if applicable) as specified in the Policy Schedule shall be applicable on the amount payable by Us."
+    },
+    {
+     "chunk_id": "niva_reassure:wording:4.12~2",
+     "page": 13,
+     "text": "d. If the Insured Persons covered on a Family Floater Policy are reduced at the time of Renewal, the applicable accumulated Loyalty\nAdditions shall remain same under the Policy.\ne. In case the Base Sum Insured under the Policy is reduced at the time of Renewal, the applicable accumulated Loyalty Additions\nshall also be reduced in proportion to the Base Sum Insured.\nf. In case the Base Sum Insured under the Policy is increased at the time of Renewal, the applicable accumulated Loyalty Additions\nshall also be increased in proportion to the Base Sum Insured.\ng. This benefit is not applicable for Health Check-up, Second Medical Opinion, Personal Accident Co ver and Hospital Cash.\nEnhancement of Sum Insured due to Loyalty Additions cannot be utilized for the aforementioned benefits."
+    }
+   ]
+  }
+ ],
+ "steps": 7,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 10.3,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. When done, reply with the final answer as plain text (short, plain language).\n\n\nUnder Niva Bupa ReAssure (niva_reassure): Illness admission 200 days after the start, 4 nights, no pre-existing disease. Total sum insured Rs 10 lakh. How much would the insurer pay and how much would we pay? Use the bill in the profile.\n\nProfile known so far (from the form): {\"ages\": [31, 29], \"city\": \"Hyderabad\", \"sum_insured\": 1000000, \"bill_items\": [{\"name\": \"room and boarding\", \"amount\": 32000, \"category\": \"room_rent\"}, {\"name\": \"surgeon and doctors' fees\", \"amount\": 50000, \"category\": \"doctor_fees\"}, {\"name\": \"medicines and consumables\", \"amount\": 38000, \"category\": \"medicines\"}, {\"name\": \"investigations, OT and other\", \"amount\": 30000, \"category\": \"other\"}], \"days_in_hospital\": 4, \"room_type\": \"single private ac\", \"claim_type\": \"illness\", \"policy_age_days\": 200}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "out_of_pocket",
+     "input": {
+      "policy": "niva_reassure",
+      "bill_items": [
+       {
+        "name": "room and boarding",
+        "amount": 32000,
+        "category": "room_rent"
+       },
+       {
+        "name": "surgeon and doctors' fees",
+        "amount": 50000,
+        "category": "doctor_fees"
+       },
+       {
+        "name": "medicines and consumables",
+        "amount": 38000,
+        "category": "medicines"
+       },
+       {
+        "name": "investigations, OT and other",
+        "amount": 30000,
+        "category": "other"
+       }
+      ],
+      "days_in_hospital": 4,
+      "policy_age_days": 200,
+      "sum_insured": 1000000,
+      "room_type": "single private ac",
+      "claim_type": "illness"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "out_of_pocket",
+   "id": null,
+   "content": "{\"exact\": false, \"insurer_pays\": 150000.0, \"person_pays\": 0.0, \"steps\": [{\"rule\": \"initial waiting period\", \"before\": 150000, \"after\": 150000, \"status\": \"passed\", \"why\": \"policy age 200 days >= 30 days: passed\", \"clause\": {\"chunk_id\": \"niva_reassure:wording:6.Excl03\", \"page\": 23, \"quote\": \"Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except\\nclaims arising due to an Accident, provided the same are covered.\"}}, {\"rule\": \"room rent\", \"before\": 150000.0, \"after\": 150000.0, \"status\": \"unresolved\", \"why\": \"clause 7.4(d)(i) says Associated Medical Expenses are pro-rated 'in accordance with Section 4.1', but the wording gives no formula or definition of the expenses and the eligible limit is in the Policy Schedule\", \"clause\": {\"chunk_id\": \"niva_reassure:wording:7.4~1\", \"page\": 30, \"quote\": \"the Associated Medical Expenses payable shall be pro-rated as per the applicable limits\"}}, {\"rule\": \"deductible\", \"before\": 150000.0, \"after\": 150000.0, \"status\": \"not applicable\", \"why\": \"the CIS summary says no annual aggregate deductible (NA); the wording says 'if applicable' in the Policy Schedule\", \"clause\": {\"chunk_id\": \"niva_reassure:cis:all~8\", \"page\": 8, \"quote\": \"Annual Aggregate Deductible - NA\"}}, {\"rule\": \"co-payment\", \"before\": 150000.0, \"after\": 150000.0, \"status\": \"not applicable\", \"why\": \"the CIS summary says no co-payment (NA); the wording says 'if applicable' in the Policy Schedule\", \"clause\": {\"chunk_id\": \"niva_reassure:cis:all~8\", \"page\": 8, \"quote\": \"Co-payment – NA\"}}, {\"rule\": \"sum insured cap\", \"before\": 150000.0, \"after\": 150000.0, \"status\": \"within limit\", \"why\": \"within the Rs 1,000,000 sum insured left\", \"clause\": {\"chunk_id\": \"niva_reassure:wording:3.2.22\", \"page\": 7, \"quote\": \"Our maximum, total and cumulative liability for all claims during the Policy Year in respect of the Insured Person will be Sum Insured\"}}], \"unresolved\": [\"room-rent limit / proportionate deduction: clause 7.4(d)(i) says Associated Medical Expenses are pro-rated 'in accordance with Section 4.1', but the wording gives no formula or definition of the expenses and the eligible limit is in the Policy Schedule\"], \"assumptions\": [\"months are compared with days as 1 month = 30.4375 days\", \"sum-insured cap uses the base sum insured passed in; restoration, bonus and top-up benefits are not modelled\"], \"status\": \"ok\", \"citations\": [{\"chunk_id\": \"niva_reassure:wording:6.Excl03\", \"page\": 23, \"quote\": \"Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except\\nclaims arising due to an Accident, provided the same are covered.\"}, {\"chunk_id\": \"niva_reassure:wording:7.4~1\", \"page\": 30, \"quote\": \"the Associated Medical Expenses payable shall be pro-rated as per the applicable limits\"}, {\"chunk_id\": \"niva_reassure:cis:all~8\", \"page\": 8, \"quote\": \"Annual Aggregate Deductible - NA\"}, {\"chunk_id\": \"niva_reassure:cis:all~8\", \"page\": 8, \"quote\": \"Co-payment – NA\"}, {\"chunk_id\": \"niva_reassure:wording:3.2.22\", \"page\": 7, \"quote\": \"Our maximum, total and cumulative liability for all claims during the Policy Year in respect of the Insured Person will be Sum Insured\"}]}"
+  },
+  {
+   "role": "assistant",
+   "content": "Per the cost engine for Niva Bupa ReAssure, the insurer would pay Rs 150000.0 and you would pay Rs 0.0. This is provisional, because the engine marked the result as not exact and one rule could not be resolved.\n\nWhat the engine checked:\n- Initial waiting period: passed. The policy is 200 days old, and illness claims are excluded only within the first 30 days [niva_reassure:wording:6.Excl03]. Since there is no pre-existing disease, no other waiting period applies.\n- Deductible: not applicable. CIS summary says 'Annual Aggregate Deductible - NA'; wording prevails [niva_reassure:cis:all~8].\n- Co-payment: not applicable. CIS summary says 'Co-payment – NA'; wording prevails [niva_reassure:cis:all~8].\n- Sum insured cap: the claim is within the Rs 1,000,000 sum insured [niva_reassure:wording:3.2.22].\n\nUnresolved: room rent. The wording says Associated Medical Expenses are pro-rated 'as per the applicable limits' [niva_reassure:wording:7.4~1]. It gives no formula, and the eligible room limit is in your Policy Schedule, which I don't have. If your single private AC room (Rs 32000 for 4 nights) exceeds that limit, the insurer could pay less and your share could rise. Check the room-rent limit in your Policy Schedule before relying on the Rs 0.0 figure.\n\nThe engine does not model restoration, bonus or top-up benefits."
+  },
+  {
+   "role": "user",
+   "content": "The Verifier rejected your answer:\n(a) cited chunk niva_reassure:wording:6.Excl03 is not among the retrieved passages\n(a) cited chunk niva_reassure:cis:all~8 is not among the retrieved passages\n(a) cited chunk niva_reassure:wording:3.2.22 is not among the retrieved passages\n(a) cited chunk niva_reassure:wording:7.4~1 is not among the retrieved passages\n(c) rupee figure 32000 does not appear in the tool outputs or retrieved text\nRewrite the answer using only figures and citations from the tool results."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "policy": "niva_reassure",
+      "query": "room rent limit proportionate deduction associated medical expenses"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "search_policy",
+   "id": null,
+   "content": "{\"policy\": \"niva_reassure\", \"query\": \"room rent limit proportionate deduction associated medical expenses\", \"passages\": [{\"chunk_id\": \"niva_reassure:wording:3.1.41\", \"page\": 5, \"text\": \"Room Rent means the amount charged by a Hospital towards Room and Boarding expenses and shall include the associated\\nmedical expenses.\"}, {\"chunk_id\": \"niva_reassure:wording:4.1\", \"page\": 7, \"text\": \"We will indemnify the Medical Expenses incurred for one or more of the following due to the Insured Person’s Hospitalization during\\nthe Policy Period following an Illness or Injury:\\na. Room Rent;\\nb. Room boarding and nursing charges during Hospitalization as charged by the Hospital where the Insured Person availed medical\\ntreatment;\\nc. Medical Practitioners’ fees, excluding any charges or fees for Standby Services;\\nd. Investigative tests or diagnostic procedures directly related to the Insured Event which lead to the current Hospitalization;\\ne. Medicines, drugs as prescribed by the treating Medical Practitioner related to the Insured Event that led to the current Hospitalization;\\nf. Intravenous fluids, blood transfusion, injection administration charges, allowable consumables and /or enteral feedings;\\ng. Operation theatre charges;\\nh. The cost of prosthetics and other devices or equipment, if implanted internally during Surgery;\\ni. Intensive Care Unit Charges.\\na. The Hospitalization is for Medically Necessary Treatment and advised in writing by a Medical Practitioner.\\nb. We will pay the consultation charges for any Medical Practitioner visiting the Insured Person only if:\\ni. The Medical Practitioner’s treatment or advice has been specifically sought by the Hospital; and\\nii. The consultation charges are included in the Hospital’s bill\"}, {\"chunk_id\": \"niva_reassure:wording:4\", \"page\": 7, \"text\": \"The benefits available under this Policy are described below.\\na. The Policy c overs Reasonable and Customary Charges incurred towards Medically Necessary Treatment taken by the Insured Person\\nduring the Policy Period for an Illness, Injury or condition as described in the sections below and contracted or sustained during the\\nPolicy Period. The benefits listed in the sections below will be payable subject to the terms, conditions and exclusions of this Policy and\\nthe availability of the Sum Insured and any sub-limits for the benefit as maybe specified in the Policy Schedule.\\nb. The expenses that are not covered or subsumed into room charges / procedure charges / costs of treatment are placed as Annexure II\\nc. All the benefits (including optional benefits) which are available under the Policy along with the respective limits / amounts applicable\\nbased on the Sum Insured have been summarized in the Product Benefit Table in Annexure I.\\nd. All claims under the Policy must be made in accordance with the process defined under Section 8 (Claim Process & Requirements).\\ne. All claims paid under any benefit except for those admitted under Section 4.14 (Shared accommodation Cash Benefit), Section 4.15\\n(Health Checkup), Section 4.16 (Second Medical Opinion), Section 4.17 (Live Healthy benefit), Section 5.1 (Personal Accident Cover) and\\nSection 5.2 (Hospital Cash) shall reduce the Sum Insured for the Policy Year in which the Insured Event in relation to which the claim is\\nmade has been occurred, unless otherwise specified in the respective section. Thereafter only the balance Sum Insured after payment\\nof claim amounts admitted shall be available for future claims arising in that Policy Year.\"}, {\"chunk_id\": \"niva_reassure:wording:Annexure II~1\", \"page\": 38, \"text\": \"List  I – Expenses not covered\\nSl. No. Item Sl. No. Item Sl. No. Item\\n1 BABY FOOD 24 ATTENDANT CHARGES 47 LUMBO SACRAL BELT\\n2 BABY UTILITIES CHARGES 25 EXTRA DIET OF PATIENT (OTHER\\nTHAN THAT WHICH FORMS PART\\nOF BED CHARGE)\\n48 NIMBUS BED OR WATER OR AIR\\nBED CHARGES\\n3 BEAUTY SERVICES 26 BIRTH CERTIFICATE 49 AMBULANCE COLLAR\\n4 BELTS/ BRACES 27 CERTIFICATE CHARGES 50 AMBULANCE EQUIPMENT\\n5 BUDS 28 COURIER CHARGES 51 ABDOMINAL BINDER\\n6 COLD PACK/HOT PACK 29 CONVEYANCE CHARGES 52 PRIVATE NURSES CHARGES-\\nSPECIAL NURSING CHARGES\\n7 CARRY BAGS 30 MEDICAL CERTIFICATE 53  SUGAR FREE Tablets\\n8 EMAIL / INTERNET CHARGES 31 MEDICAL RECORDS 54 CREAMS POWDERS LO TIONS\\n(Toiletries are not payable,\\nonly prescribed medical\\npharmaceuticals payable)\\n9 FOOD CHARGES (OTHER THAN\\nPATIENT’s DIET PROVIDED BY\\nHOSPITAL)\\n32 PHOTOCOPIES CHARGES 55 ECG ELECTRODES\\n10 LEGGINGS 33 MORTUARY CHARGES 56 GLOVES\\n11 LAUNDRY CHARGES 34 WALKING AIDS CHARGES 57 NEBULISATION KIT\\n12 MINERAL WATER 35 OXYGEN CYLINDER (FOR USAGE\\nOUTSIDE THE HOSPITAL)\\n58 ANY KIT WITH NO DETAILS\\nMENTIONED [DELIVERY KIT,\\nORTHOKIT, RECOVERY KIT, ETC]\\n13 SANITARY PAD 36 SPACER 59 KIDNEY TRAY\\n14 TELEPHONE CHARGES 37 SPIROMETRE 60 MASK\\n15 GUEST SERVICES 38 NEBULIZER KIT 61 OUNCE GLASS\\n16 CREPE BANDAGE 39 STEAM INHALER 62 OXYGEN MASK\\n17 DIAPER OF ANY TYPE 40\\nARMSLING 63 PELVIC TRACTION BELT\\n18 EYELET COLLAR 41 THERMOMETER 64 PAN CAN\\n19 SLINGS 42 CERVICAL COLLAR 65 TROLLY COVER\\n20 BLOOD GROUPING AND CROSS\\nMATCHING OF DONORS SAMPLES\\n43 SPLINT 66 UROMETER, URINE JUG\\n21 SERVICE CHARGES WHERE\\nNURSING CHARGE ALSO\\nCHARGED\\n44 DIABETIC FOOT WEAR 67 AMBULANCE\\n22 TELEVISION CHARGES 45 KNEE BRACES (LONG/ SHORT/\\nHINGED)\\n68 VASOFIX SAFETY\"}, {\"chunk_id\": \"niva_reassure:wording:Annexure I~1\", \"page\": 37, \"text\": \"Plan Type (all limits in\\nRs unless defined as\\npercentage)\\nIndividual / Family Floater\\nBase Sum Insured 3 lacs 4 lacs 5 lacs 7.5 lacs 10 lacs 12.5 lacs 15 lacs 20 lacs 25 lacs 50 lacs 75 lacs 100 lacs\\nBenefits\\nInpatient Care Covered up to Sum Insured\\nDay Care Treatment Covered up to Sum Insured\\nAlternative Treatments Covered up to Sum Insured\\nDomiciliary Hospitalization Covered up to Sum Insured\\nModern treatments Covered up to Sum Insured with sub-limit of Rs. 1Lac on few robotic surgeries\\nPre-Hospitalization\\nMedical Expenses\\n(60 days)\\nCovered up to Sum Insured\\nPost-Hospitalization\\nMedical Expenses\\n(180 days)\\nCovered up to Sum Insured\\nLiving Organ Donor\\nTransplant Covered up to Sum Insured\\nEmergency Ambulance Covered upto Rs.2,000 per hospitalization\\nAir Ambulance Cashless claim: Covered up to Sum Insured / Reimbursement claim: Covered up to Rs. 2.5 Lacs\\nHome care treatment Covered up to Sum Insured\\nLoyalty Additions\\nUpon every completion of policy year, increase of 50% of the previous year’s Base Sum insured; maximum up\\nto 100% of the Base Sum Insured\\nReAssure\\nShared accommodation\\nCash Benefit Rs. 800 per day; maximum Rs. 4,800 Rs. 1,000 per day; maximum Rs. 6,000\\nHealth Check-up Annual (From Day 1); For defined list of tests; up to Rs. 500 for every Rs. 1 Lac Sum Insured  (Individual policy: maximum Rs. 5,000 per Insured; Family Floater policy: maximum Rs. 10,000 per policy)\\nSecond Medical Opinion Once for any condition for which hospitalization is triggered\\nLive healthy benefit Discount on renewal premium basis number of steps taken\\nOptional benefits\\nHospital Cash (1) 1,000/day 2,000/day 4,000/day\\nPersonal Accident cover\\n(for insured aged 18 years\\n& above on individual\\nbasis)\"}]}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "get_params",
+     "input": {
+      "policy": "niva_reassure",
+      "field": "room_rent_limit"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "get_params",
+   "id": null,
+   "content": "{\"policy\": \"niva_reassure\", \"field\": \"room_rent_limit\", \"entries\": [{\"value\": \"\", \"applies_to\": \"all\", \"status\": \"not_stated\", \"chunk_id\": \"\", \"page\": null, \"quote\": \"\", \"source\": \"wording\"}], \"note\": \"Chunks define Room Rent and list it as covered, but state no limit or proportionate deduction.\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "policy": "niva_reassure",
+      "query": "waiting period 30 days from first policy commencement date illness excluded"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "search_policy",
+   "id": null,
+   "content": "{\"policy\": \"niva_reassure\", \"query\": \"waiting period 30 days from first policy commencement date illness excluded\", \"passages\": [{\"chunk_id\": \"niva_reassure:wording:6.Excl03\", \"page\": 23, \"text\": \"6.3. 30-day waiting period (Code- Excl03):\\na. Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except\\nclaims arising due to an Accident, provided the same are covered.\\nb. This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months\\nc.\\nThe within referred waiting period is made applicable to the enhanced Sum Insured in the event of granting higher Sum\\nInsured subsequently.\"}, {\"chunk_id\": \"niva_reassure:wording:6.Excl02~1\", \"page\": 22, \"text\": \"6.2. Specified disease/procedure waiting period- Code- Excl02\\na. Expenses related to the treatment of the listed conditions, surgeries/treatments shall be excluded until the expiry of 24 months of\\ncontinuous coverage after the date of inception of the first Policy. This exclusion shall not be applicable for claims arising due to an\\nA\\nccident (covered from day 1) or Cancer (covered after 30-days waiting period).\\nb. In case of enhancement of Sum Insured the exclusion shall apply afresh to the extent of Sum Insured increase.\\nc. If any of the specified disease/procedure falls under the waiting period specified for pre-Existing diseases, then the longer of the\\ntwo waiting periods shall apply.\\nd. The waiting period for listed conditions shall apply even if contracted after the Policy or declared and accepted without a specific\\nexclusion.\\ne. If the Insured Person is continuously covered without any break as defined under the applicable norms on portability stipulated by\\nIRDAI then waiting period for the same would be reduced to the extent of prior coverage.\\nf. List of specific diseases/procedures:\\na. Pancreatitis and stones in biliary and urinary system\\nb. Cataract, glaucoma and retinal detachment\\nc. Hyperplasia of prostate, hydrocele and spermatocele\\nd. Prolapse uterus or  cervix, endometriosis,  Fibroids, Polycystic ovarian disease (PCOD), hysterectomy (unless necessitated by\\nMalignanc\\ny)\"}, {\"chunk_id\": \"niva_reassure:wording:6.19\", \"page\": 25, \"text\": \"Conditions specified for an Insured Person under Personal Waiting Period in the Policy Schedule will be subject to a Waiting Period of\\n24 months from the inception of the First Policy with Us for that Insured Person and will be c ov ered from the commencement of the\\nthird Policy Year for that Insured Person as long as the Insured Person has been insured continuously under the Policy without any\\nbreak.\"}, {\"chunk_id\": \"niva_reassure:wording:3.2.17\", \"page\": 6, \"text\": \"Policy Year means the period of one year commencing on the date of commencement specified in the Policy Schedule or any\\nanniversary thereof.\"}, {\"chunk_id\": \"niva_reassure:wording:3.1.43\", \"page\": 5, \"text\": \"Specific Waiting period means a period up to 36 months from the commencement of a health insurance policy during which\\nperiod specified diseases/treatments (except due to an accident) are not covered. On completion of the period, diseases/\\ntreatments shall be covered provided the policy has been continuously renewed without any break\"}]}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "policy": "niva_reassure",
+      "query": "co-payment annual aggregate deductible applicable"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "search_policy",
+   "id": null,
+   "content": "{\"policy\": \"niva_reassure\", \"query\": \"co-payment annual aggregate deductible applicable\", \"passages\": [{\"chunk_id\": \"niva_reassure:wording:3.1.7\", \"page\": 2, \"text\": \"Co-payment means a cost-sharing requirement under a health insurance policy that provides that the Policyholder/insured\\nwill bear a specified percentage of the admissible claim amount. A Co-payment does not reduce the Sum Insured.\"}, {\"chunk_id\": \"niva_reassure:wording:8.9\", \"page\": 33, \"text\": \"After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no policy\\nand claim shall be contestable by the insurer on the grounds of non-disclosure, misrepresentation, except on grounds of established\\nfraud. The period of sixty continuous months is called as moratorium period. The moratorium will be applicable for the sums insured\\nof the first policy. Wherever, the sum insured is enhanced, completion of sixty continuous months would applicable from the date of\\nenhancement of sums insured only on the enhanced limits.\\nThe policies would however be subject to all limits, sub limits, co-payments, deductibles as per the Policy contract.\\nNote: the accrued credits gained under the ported and migrated policies shall be counted for the purpose of calculating the Moratorium\\nP\\neriod.\"}, {\"chunk_id\": \"niva_reassure:wording:3.1.11\", \"page\": 2, \"text\": \"Deductible means a cost-sharing requirement under a health insurance policy that provides that the Insurer will not be liable\\nfor a specified rupee amount in case of indemnity policies and for a specified number of days/hours in case of hospital cash\\npolicies which will apply before any benefits are payable by the insurer. A deductible does not reduce the Sum Insured.\"}, {\"chunk_id\": \"niva_reassure:wording:7.4~1\", \"page\": 30, \"text\": \"a. At Our discretion, We may investigate claims to determine the validity of a claim. All costs of investigation will be borne by Us and\\nall investigations will be carried out by those individuals/entities that are authorized by Us in writing.\\nb. Claim Settlement (provision for Penal Interest):\\ni. The Company shall settle or reject a claim, as the case may be, within 15 days from the claim submission date.\\nii. In the case of delay in the payment of a claim, the Company shall be liable to pay interest from the date of receipt of claim\\nintimation till the date of payment of claim at a rate of 2% above the bank rate.\\nc. Complete discharge: Any payment to the Insured Person or his/ her nominees or his/ her legal representative or to the Hospital/\\ndischarge towards payment of claim by the Company to the extent of that amount for the particular claim.\\nd. All admissible claims under this Policy shall be assessed by Us in the following progressive order:-\\ni. If a room has been opted in a Hospital for which the room category is higher than the eligible limit as applicable for that\\nInsured Person as specified in the Policy Schedule, then the Associated Medical Expenses payable shall be pro-rated as per the\\napplicable limits in accordance with Section 4.1.\\nii. The Deductible (if applicable) shall be applied to the aggregate of all claims that are either paid or payable under this Policy.\\nOur liability to make payment shall commence only once the aggregate amount of all eligible claims as per policy terms and\\nconditions exceeds the Deductible limit within the same Policy Year.\\niii. Co-payment (if applicable) as specified in the Policy Schedule shall be applicable on the amount payable by Us.\"}, {\"chunk_id\": \"niva_reassure:wording:4.12~2\", \"page\": 13, \"text\": \"d. If the Insured Persons covered on a Family Floater Policy are reduced at the time of Renewal, the applicable accumulated Loyalty\\nAdditions shall remain same under the Policy.\\ne. In case the Base Sum Insured under the Policy is reduced at the time of Renewal, the applicable accumulated Loyalty Additions\\nshall also be reduced in proportion to the Base Sum Insured.\\nf. In case the Base Sum Insured under the Policy is increased at the time of Renewal, the applicable accumulated Loyalty Additions\\nshall also be increased in proportion to the Base Sum Insured.\\ng. This benefit is not applicable for Health Check-up, Second Medical Opinion, Personal Accident Co ver and Hospital Cash.\\nEnhancement of Sum Insured due to Loyalty Additions cannot be utilized for the aforementioned benefits.\"}]}"
+  }
+ ]
+}

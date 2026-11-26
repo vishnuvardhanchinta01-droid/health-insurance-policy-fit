@@ -1,0 +1,720 @@
+[
+ {
+  "id": "c01",
+  "kind": "premium",
+  "policy": "tata_medicare_plus",
+  "tests": "rate lookup, age band 19-35",
+  "ages": [
+   31
+  ],
+  "city": "Hyderabad",
+  "sum_insured": 1000000,
+  "variant": "deductible_2L",
+  "gold": {
+   "premium": 4914
+  }
+ },
+ {
+  "id": "c02",
+  "kind": "premium",
+  "policy": "niva_aspire",
+  "tests": "rate lookup, zone and age band",
+  "ages": [
+   40
+  ],
+  "city": "Pune",
+  "sum_insured": 500000,
+  "variant": "gold_plus",
+  "gold": {
+   "premium": 7680
+  }
+ },
+ {
+  "id": "c03",
+  "kind": "premium",
+  "policy": "niva_reassure",
+  "tests": "rate lookup, zone2",
+  "ages": [
+   34
+  ],
+  "city": "Hyderabad",
+  "sum_insured": 1000000,
+  "variant": null,
+  "gold": {
+   "premium": 12410
+  }
+ },
+ {
+  "id": "c04",
+  "kind": "premium",
+  "policy": "niva_reassure",
+  "tests": "floater priced at the eldest member's age band",
+  "ages": [
+   62,
+   60
+  ],
+  "city": "Delhi",
+  "sum_insured": 1000000,
+  "variant": null,
+  "gold": {
+   "premium": 71802
+  }
+ },
+ {
+  "id": "c05",
+  "kind": "premium",
+  "policy": "niva_aspire",
+  "tests": "rate lookup, older age band",
+  "ages": [
+   56
+  ],
+  "city": "Delhi",
+  "sum_insured": 1000000,
+  "variant": "gold_plus",
+  "gold": {
+   "premium": 25412
+  }
+ },
+ {
+  "id": "c06",
+  "kind": "premium",
+  "policy": "tata_medicare_plus",
+  "tests": "rate lookup, senior age band",
+  "ages": [
+   62
+  ],
+  "city": "Delhi",
+  "sum_insured": 1000000,
+  "variant": "deductible_2L",
+  "gold": {
+   "premium": 22035
+  }
+ },
+ {
+  "id": "c07",
+  "kind": "oop",
+  "policy": "care_classic",
+  "tests": "co-payment 20% on the whole bill (room within limit)",
+  "bill_items": [
+   {
+    "name": "room and boarding",
+    "amount": 12000,
+    "category": "room_rent"
+   },
+   {
+    "name": "doctors' fees",
+    "amount": 60000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "nursing",
+    "amount": 8000,
+    "category": "nursing"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 20000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 30000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 3,
+  "policy_age_days": 400,
+  "sum_insured": 1000000,
+  "kwargs": {
+   "entry_age": 62,
+   "room_type": "single private ac"
+  },
+  "gold": {
+   "insurer_pays": 104000.0,
+   "person_pays": 26000.0,
+   "total_bill": 130000
+  }
+ },
+ {
+  "id": "c08",
+  "kind": "oop",
+  "policy": "care_classic",
+  "tests": "proportionate deduction (room above 1% of SI a day) then co-payment",
+  "bill_items": [
+   {
+    "name": "room and boarding",
+    "amount": 18000,
+    "category": "room_rent"
+   },
+   {
+    "name": "doctors' fees",
+    "amount": 50000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "nursing",
+    "amount": 10000,
+    "category": "nursing"
+   },
+   {
+    "name": "operation theatre",
+    "amount": 30000,
+    "category": "ot"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 25000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 20000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 3,
+  "policy_age_days": 400,
+  "sum_insured": 400000,
+  "kwargs": {
+   "entry_age": 62
+  },
+  "gold": {
+   "insurer_pays": 93600.0,
+   "person_pays": 59400.0,
+   "total_bill": 153000
+  }
+ },
+ {
+  "id": "c09",
+  "kind": "oop",
+  "policy": "care_classic",
+  "tests": "proportionate deduction only, no co-payment (entry age under 61)",
+  "bill_items": [
+   {
+    "name": "room and boarding",
+    "amount": 20000,
+    "category": "room_rent"
+   },
+   {
+    "name": "doctors' fees",
+    "amount": 70000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "nursing",
+    "amount": 12000,
+    "category": "nursing"
+   },
+   {
+    "name": "operation theatre",
+    "amount": 20000,
+    "category": "ot"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 30000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 15000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 4,
+  "policy_age_days": 400,
+  "sum_insured": 300000,
+  "kwargs": {
+   "entry_age": 45
+  },
+  "gold": {
+   "insurer_pays": 118200.0,
+   "person_pays": 48800.0,
+   "total_bill": 167000
+  }
+ },
+ {
+  "id": "c10",
+  "kind": "oop",
+  "policy": "care_classic",
+  "tests": "initial waiting period not over (day 20)",
+  "bill_items": [
+   {
+    "name": "room and boarding",
+    "amount": 8000,
+    "category": "room_rent"
+   },
+   {
+    "name": "doctors' fees",
+    "amount": 40000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "nursing",
+    "amount": 5000,
+    "category": "nursing"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 15000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 10000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 2,
+  "policy_age_days": 20,
+  "sum_insured": 1000000,
+  "kwargs": {
+   "entry_age": 45,
+   "room_type": "shared"
+  },
+  "gold": {
+   "insurer_pays": 0,
+   "person_pays": 78000,
+   "total_bill": 78000
+  }
+ },
+ {
+  "id": "c11",
+  "kind": "oop",
+  "policy": "care_classic",
+  "tests": "pre-existing waiting period not over (20 of 36 months)",
+  "bill_items": [
+   {
+    "name": "room and boarding",
+    "amount": 12000,
+    "category": "room_rent"
+   },
+   {
+    "name": "doctors' fees",
+    "amount": 50000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "nursing",
+    "amount": 8000,
+    "category": "nursing"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 20000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 12000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 3,
+  "policy_age_days": 400,
+  "sum_insured": 1000000,
+  "kwargs": {
+   "entry_age": 45,
+   "pre_existing_months": 20,
+   "room_type": "shared"
+  },
+  "gold": {
+   "insurer_pays": 0,
+   "person_pays": 102000,
+   "total_bill": 102000
+  }
+ },
+ {
+  "id": "c12",
+  "kind": "oop",
+  "policy": "care_classic",
+  "tests": "sum insured exhausted (Rs 1 lakh left)",
+  "bill_items": [
+   {
+    "name": "room and boarding",
+    "amount": 12000,
+    "category": "room_rent"
+   },
+   {
+    "name": "doctors' fees",
+    "amount": 90000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "nursing",
+    "amount": 15000,
+    "category": "nursing"
+   },
+   {
+    "name": "operation theatre",
+    "amount": 40000,
+    "category": "ot"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 60000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 45000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 3,
+  "policy_age_days": 400,
+  "sum_insured": 500000,
+  "kwargs": {
+   "entry_age": 40,
+   "sum_insured_used": 400000,
+   "room_type": "shared"
+  },
+  "gold": {
+   "insurer_pays": 100000,
+   "person_pays": 162000,
+   "total_bill": 262000
+  }
+ },
+ {
+  "id": "c13",
+  "kind": "oop",
+  "policy": "care_classic",
+  "tests": "co-payment then sum-insured cap (Rs 1.5 lakh left)",
+  "bill_items": [
+   {
+    "name": "room and boarding",
+    "amount": 10500,
+    "category": "room_rent"
+   },
+   {
+    "name": "doctors' fees",
+    "amount": 120000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "nursing",
+    "amount": 15000,
+    "category": "nursing"
+   },
+   {
+    "name": "operation theatre",
+    "amount": 40000,
+    "category": "ot"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 70000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 55000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 3,
+  "policy_age_days": 400,
+  "sum_insured": 400000,
+  "kwargs": {
+   "entry_age": 62,
+   "sum_insured_used": 250000
+  },
+  "gold": {
+   "insurer_pays": 150000,
+   "person_pays": 160500,
+   "total_bill": 310500
+  }
+ },
+ {
+  "id": "c14",
+  "kind": "oop",
+  "policy": "care_classic",
+  "tests": "control: no rule triggers, insurer pays the whole bill",
+  "bill_items": [
+   {
+    "name": "room and boarding",
+    "amount": 10500,
+    "category": "room_rent"
+   },
+   {
+    "name": "doctors' fees",
+    "amount": 90000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "nursing",
+    "amount": 10000,
+    "category": "nursing"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 40000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 30000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 3,
+  "policy_age_days": 400,
+  "sum_insured": 1000000,
+  "kwargs": {
+   "entry_age": 45,
+   "room_type": "shared"
+  },
+  "gold": {
+   "insurer_pays": 180500.0,
+   "person_pays": 0.0,
+   "total_bill": 180500
+  }
+ },
+ {
+  "id": "c15",
+  "kind": "oop",
+  "policy": "care_classic",
+  "tests": "co-payment 20% on a large bill",
+  "bill_items": [
+   {
+    "name": "room and boarding",
+    "amount": 22500,
+    "category": "room_rent"
+   },
+   {
+    "name": "doctors' fees",
+    "amount": 200000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "nursing",
+    "amount": 30000,
+    "category": "nursing"
+   },
+   {
+    "name": "operation theatre",
+    "amount": 90000,
+    "category": "ot"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 120000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 80000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 5,
+  "policy_age_days": 400,
+  "sum_insured": 1000000,
+  "kwargs": {
+   "entry_age": 64,
+   "room_type": "single private ac"
+  },
+  "gold": {
+   "insurer_pays": 434000.0,
+   "person_pays": 108500.0,
+   "total_bill": 542500
+  }
+ },
+ {
+  "id": "c16",
+  "kind": "oop",
+  "policy": "tata_medicare_plus",
+  "tests": "initial waiting period not over (day 15)",
+  "bill_items": [
+   {
+    "name": "doctors' fees",
+    "amount": 100000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 50000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 50000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 3,
+  "policy_age_days": 15,
+  "sum_insured": 1000000,
+  "kwargs": {
+   "entry_age": 40,
+   "variant": "deductible_2L"
+  },
+  "gold": {
+   "insurer_pays": 0,
+   "person_pays": 200000,
+   "total_bill": 200000
+  }
+ },
+ {
+  "id": "c17",
+  "kind": "oop",
+  "policy": "niva_reassure",
+  "tests": "initial waiting period not over (day 10)",
+  "bill_items": [
+   {
+    "name": "doctors' fees",
+    "amount": 80000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 40000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 30000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 3,
+  "policy_age_days": 10,
+  "sum_insured": 1000000,
+  "kwargs": {
+   "entry_age": 35
+  },
+  "gold": {
+   "insurer_pays": 0,
+   "person_pays": 150000,
+   "total_bill": 150000
+  }
+ },
+ {
+  "id": "c18",
+  "kind": "oop",
+  "policy": "niva_reassure",
+  "tests": "pre-existing waiting period not over (12 of 36 months)",
+  "bill_items": [
+   {
+    "name": "doctors' fees",
+    "amount": 80000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 40000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 30000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 3,
+  "policy_age_days": 400,
+  "sum_insured": 1000000,
+  "kwargs": {
+   "entry_age": 35,
+   "pre_existing_months": 12
+  },
+  "gold": {
+   "insurer_pays": 0,
+   "person_pays": 150000,
+   "total_bill": 150000
+  }
+ },
+ {
+  "id": "c19",
+  "kind": "oop",
+  "policy": "care_classic",
+  "tests": "large proportionate deduction, co-payment, all in one",
+  "bill_items": [
+   {
+    "name": "room and boarding",
+    "amount": 18000,
+    "category": "room_rent"
+   },
+   {
+    "name": "doctors' fees",
+    "amount": 80000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "nursing",
+    "amount": 20000,
+    "category": "nursing"
+   },
+   {
+    "name": "operation theatre",
+    "amount": 60000,
+    "category": "ot"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 40000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 30000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 2,
+  "policy_age_days": 400,
+  "sum_insured": 300000,
+  "kwargs": {
+   "entry_age": 62
+  },
+  "gold": {
+   "insurer_pays": 103466.67,
+   "person_pays": 144533.33,
+   "total_bill": 248000
+  }
+ },
+ {
+  "id": "c20",
+  "kind": "oop",
+  "policy": "care_classic",
+  "tests": "co-payment from the age-61 boundary, room within 1% of SI",
+  "bill_items": [
+   {
+    "name": "room and boarding",
+    "amount": 7500,
+    "category": "room_rent"
+   },
+   {
+    "name": "doctors' fees",
+    "amount": 40000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "nursing",
+    "amount": 6000,
+    "category": "nursing"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 18000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 9000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 3,
+  "policy_age_days": 400,
+  "sum_insured": 250000,
+  "kwargs": {
+   "entry_age": 61
+  },
+  "gold": {
+   "insurer_pays": 64400.0,
+   "person_pays": 16100.0,
+   "total_bill": 80500
+  }
+ }
+]

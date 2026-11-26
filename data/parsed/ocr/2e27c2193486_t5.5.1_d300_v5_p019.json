@@ -1,0 +1,614 @@
+{
+"blocks": [
+[
+119,
+126,
+849,
+1081
+],
+[
+905,
+126,
+1639,
+1165
+],
+[
+119,
+1190,
+1637,
+2169
+]
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"19",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com |IRDA of India Registration No.:108 |CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 | REG-IMP-V1-300924"
+],
+"lines": [
+{
+"block": 0,
+"conf": 85.5,
+"left": 203,
+"n_words": 9,
+"text": "ii. In case of increase in the Sum Insured",
+"top": 126
+},
+{
+"block": 0,
+"conf": 96.1,
+"left": 284,
+"n_words": 5,
+"text": "waiting period and exclusions will",
+"top": 163
+},
+{
+"block": 0,
+"conf": 96.7,
+"left": 285,
+"n_words": 7,
+"text": "apply afresh in relation to the amount",
+"top": 201
+},
+{
+"block": 0,
+"conf": 96.2,
+"left": 286,
+"n_words": 7,
+"text": "by which the Sum Insured has been",
+"top": 238
+},
+{
+"block": 0,
+"conf": 89.7,
+"left": 285,
+"n_words": 5,
+"text": "enhanced. For claims arising in",
+"top": 276
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 286,
+"n_words": 6,
+"text": "respect of accident, injury or illness",
+"top": 314
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 285,
+"n_words": 5,
+"text": "contracted or suffered during a",
+"top": 352
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 286,
+"n_words": 5,
+"text": "preceding Policy period, liability of",
+"top": 388
+},
+{
+"block": 0,
+"conf": 96.3,
+"left": 284,
+"n_words": 7,
+"text": "the Company shall be only to the",
+"top": 426
+},
+{
+"block": 0,
+"conf": 95.9,
+"left": 285,
+"n_words": 7,
+"text": "extent of the Sum Insured under the",
+"top": 465
+},
+{
+"block": 0,
+"conf": 96.7,
+"left": 287,
+"n_words": 9,
+"text": "Policy in force at the time when it was",
+"top": 503
+},
+{
+"block": 0,
+"conf": 96.7,
+"left": 285,
+"n_words": 3,
+"text": "contracted or suffered.",
+"top": 541
+},
+{
+"block": 0,
+"conf": 94.2,
+"left": 119,
+"n_words": 4,
+"text": "21. Change of Policyholder",
+"top": 590
+},
+{
+"block": 0,
+"conf": 94.8,
+"left": 201,
+"n_words": 6,
+"text": "The change of Policyholder is permitted",
+"top": 640
+},
+{
+"block": 0,
+"conf": 96.1,
+"left": 202,
+"n_words": 6,
+"text": "only at the time of renewal.",
+"top": 678
+},
+{
+"block": 0,
+"conf": 93.5,
+"left": 203,
+"n_words": 9,
+"text": "If the Insured Person is no longer eligible on",
+"top": 727
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 201,
+"n_words": 7,
+"text": "grounds of age or dependency, the insured",
+"top": 765
+},
+{
+"block": 0,
+"conf": 96.0,
+"left": 203,
+"n_words": 9,
+"text": "member will be eligible to apply for a new",
+"top": 803
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 203,
+"n_words": 6,
+"text": "policy and enjoy continuity benefits upto",
+"top": 842
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 2,
+"text": "Sum Insured.",
+"top": 880
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 119,
+"n_words": 2,
+"text": "22. Notices",
+"top": 930
+},
+{
+"block": 0,
+"conf": 86.4,
+"left": 203,
+"n_words": 6,
+"text": "Ir Any notice, direction or instruction",
+"top": 979
+},
+{
+"block": 0,
+"conf": 96.3,
+"left": 286,
+"n_words": 7,
+"text": "under this Policy shall be in writing",
+"top": 1016
+},
+{
+"block": 0,
+"conf": 92.9,
+"left": 285,
+"n_words": 5,
+"text": "and if it is to:",
+"top": 1055
+},
+{
+"block": 1,
+"conf": 87.8,
+"left": 1072,
+"n_words": 7,
+"text": "a. Any Insured Person, then it shall",
+"top": 126
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 1156,
+"n_words": 7,
+"text": "be sent to You at Your address",
+"top": 162
+},
+{
+"block": 1,
+"conf": 96.0,
+"left": 1155,
+"n_words": 5,
+"text": "specified in the Schedule to",
+"top": 201
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 1154,
+"n_words": 7,
+"text": "this Policy and You shall act for",
+"top": 239
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 1155,
+"n_words": 5,
+"text": "all Insured Persons for these",
+"top": 276
+},
+{
+"block": 1,
+"conf": 96.8,
+"left": 1155,
+"n_words": 1,
+"text": "purposes.",
+"top": 321
+},
+{
+"block": 1,
+"conf": 93.5,
+"left": 1073,
+"n_words": 7,
+"text": "b. Us, it shall be delivered to",
+"top": 363
+},
+{
+"block": 1,
+"conf": 95.9,
+"left": 1155,
+"n_words": 5,
+"text": "Our address specified in the",
+"top": 401
+},
+{
+"block": 1,
+"conf": 95.7,
+"left": 1155,
+"n_words": 5,
+"text": "Schedule to this Policy. No",
+"top": 439
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 1156,
+"n_words": 3,
+"text": "insurance agents, brokers",
+"top": 476
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 1154,
+"n_words": 6,
+"text": "or other person or entity is",
+"top": 515
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 1155,
+"n_words": 4,
+"text": "authorised to receive any",
+"top": 553
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 1156,
+"n_words": 4,
+"text": "notice, direction or instruction",
+"top": 590
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 1155,
+"n_words": 6,
+"text": "on Our behalf unless We have",
+"top": 627
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 1155,
+"n_words": 5,
+"text": "expressly stated to the contrary",
+"top": 665
+},
+{
+"block": 1,
+"conf": 95.9,
+"left": 1156,
+"n_words": 2,
+"text": "in writing.",
+"top": 704
+},
+{
+"block": 1,
+"conf": 95.4,
+"left": 908,
+"n_words": 7,
+"text": "Section 5 - Claims Procedure and Claims",
+"top": 766
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 908,
+"n_words": 1,
+"text": "Payment",
+"top": 805
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 905,
+"n_words": 6,
+"text": "This section explains about the procedures",
+"top": 866
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 907,
+"n_words": 9,
+"text": "involved to file a valid claim by the insured",
+"top": 904
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 908,
+"n_words": 6,
+"text": "member and processes related in managing",
+"top": 941
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 905,
+"n_words": 10,
+"text": "the claim by TPA or Us. All the procedures and",
+"top": 979
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 908,
+"n_words": 7,
+"text": "processes such as notification of claim, availing",
+"top": 1018
+},
+{
+"block": 1,
+"conf": 94.6,
+"left": 907,
+"n_words": 5,
+"text": "cashless service, supporting claim documents",
+"top": 1055
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 906,
+"n_words": 7,
+"text": "and related claim terms of payment are",
+"top": 1093
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 907,
+"n_words": 4,
+"text": "explained in this section.",
+"top": 1131
+},
+{
+"block": 2,
+"conf": 84.9,
+"left": 119,
+"n_words": 4,
+"text": "1. Notification of Claim",
+"top": 1190
+},
+{
+"block": 2,
+"conf": 95.7,
+"left": 346,
+"n_words": 10,
+"text": "Treatment, Consultation or We or Our TPA* must be informed:",
+"top": 1247
+},
+{
+"block": 2,
+"conf": 96.5,
+"left": 484,
+"n_words": 1,
+"text": "Procedure:",
+"top": 1288
+},
+{
+"block": 2,
+"conf": 87.7,
+"left": 218,
+"n_words": 20,
+"text": "1 | If any treatment for which a claim may | At least 48 hours prior to the Insured Person's",
+"top": 1333
+},
+{
+"block": 2,
+"conf": 84.6,
+"left": 277,
+"n_words": 7,
+"text": "be made and that treatment requires} admission.",
+"top": 1377
+},
+{
+"block": 2,
+"conf": 92.4,
+"left": 277,
+"n_words": 2,
+"text": "planned Hospitalisation:",
+"top": 1418
+},
+{
+"block": 2,
+"conf": 74.2,
+"left": 217,
+"n_words": 17,
+"text": "2 | If any treatment for which a claim may| Within 24 hours of the Insured Person's",
+"top": 1462
+},
+{
+"block": 2,
+"conf": 85.7,
+"left": 277,
+"n_words": 9,
+"text": "be made and that treatment requires] admission to Hospital.",
+"top": 1506
+},
+{
+"block": 2,
+"conf": 92.1,
+"left": 276,
+"n_words": 2,
+"text": "emergency Hospitalisation",
+"top": 1547
+},
+{
+"block": 2,
+"conf": 96.3,
+"left": 205,
+"n_words": 15,
+"text": "Failure to furnish such intimation within the time required shall not invalidate nor reduce any",
+"top": 1607
+},
+{
+"block": 2,
+"conf": 96.7,
+"left": 202,
+"n_words": 19,
+"text": "claim if You can satisfy us that it was not reasonably possible for You to give proof of such",
+"top": 1644
+},
+{
+"block": 2,
+"conf": 96.3,
+"left": 202,
+"n_words": 14,
+"text": "delay within such time. The Company may relax these timelines only in special circumstances",
+"top": 1682
+},
+{
+"block": 2,
+"conf": 96.5,
+"left": 202,
+"n_words": 10,
+"text": "and for the reasons beyond the control of the insured.",
+"top": 1719
+},
+{
+"block": 2,
+"conf": 95.9,
+"left": 202,
+"n_words": 8,
+"text": "* TPA as mentioned in the policy schedule",
+"top": 1764
+},
+{
+"block": 2,
+"conf": 81.2,
+"left": 119,
+"n_words": 3,
+"text": "2. Cashless Service",
+"top": 1819
+},
+{
+"block": 2,
+"conf": 84.6,
+"left": 214,
+"n_words": 10,
+"text": "Treatment,|Treat me nt ,|Cashless Service is |We must be given",
+"top": 1878
+},
+{
+"block": 2,
+"conf": 75.2,
+"left": 216,
+"n_words": 8,
+"text": "Consultation or/Consultation or} Available: notice that the Insured",
+"top": 1919
+},
+{
+"block": 2,
+"conf": 96.1,
+"left": 217,
+"n_words": 7,
+"text": "Procedure: Procedure Taken at: Person wishes to",
+"top": 1954
+},
+{
+"block": 2,
+"conf": 96.7,
+"left": 1279,
+"n_words": 3,
+"text": "take advantage of",
+"top": 1995
+},
+{
+"block": 2,
+"conf": 91.2,
+"left": 1280,
+"n_words": 3,
+"text": "the cashless service",
+"top": 2033
+},
+{
+"block": 2,
+"conf": 95.0,
+"left": 1281,
+"n_words": 3,
+"text": "accompanied by full",
+"top": 2070
+},
+{
+"block": 2,
+"conf": 96.2,
+"left": 1282,
+"n_words": 1,
+"text": "particulars:",
+"top": 2109
+}
+],
+"mean_conf": 93.1,
+"n_words": 461,
+"page": 19,
+"rotated": 0,
+"text": "ii. In case of increase in the Sum Insured\nwaiting period and exclusions will\napply afresh in relation to the amount\nby which the Sum Insured has been\nenhanced. For claims arising in\nrespect of accident, injury or illness\ncontracted or suffered during a\npreceding Policy period, liability of\nthe Company shall be only to the\nextent of the Sum Insured under the\nPolicy in force at the time when it was\ncontracted or suffered.\n21. Change of Policyholder\nThe change of Policyholder is permitted\nonly at the time of renewal.\nIf the Insured Person is no longer eligible on\ngrounds of age or dependency, the insured\nmember will be eligible to apply for a new\npolicy and enjoy continuity benefits upto\nSum Insured.\n22. Notices\nIr Any notice, direction or instruction\nunder this Policy shall be in writing\nand if it is to:\na. Any Insured Person, then it shall\nbe sent to You at Your address\nspecified in the Schedule to\nthis Policy and You shall act for\nall Insured Persons for these\npurposes.\nb. Us, it shall be delivered to\nOur address specified in the\nSchedule to this Policy. No\ninsurance agents, brokers\nor other person or entity is\nauthorised to receive any\nnotice, direction or instruction\non Our behalf unless We have\nexpressly stated to the contrary\nin writing.\nSection 5 - Claims Procedure and Claims\nPayment\nThis section explains about the procedures\ninvolved to file a valid claim by the insured\nmember and processes related in managing\nthe claim by TPA or Us. All the procedures and\nprocesses such as notification of claim, availing\ncashless service, supporting claim documents\nand related claim terms of payment are\nexplained in this section.\n1. Notification of Claim\nTreatment, Consultation or We or Our TPA* must be informed:\nProcedure:\n1 | If any treatment for which a claim may | At least 48 hours prior to the Insured Person's\nbe made and that treatment requires} admission.\nplanned Hospitalisation:\n2 | If any treatment for which a claim may| Within 24 hours of the Insured Person's\nbe made and that treatment requires] admission to Hospital.\nemergency Hospitalisation\nFailure to furnish such intimation within the time required shall not invalidate nor reduce any\nclaim if You can satisfy us that it was not reasonably possible for You to give proof of such\ndelay within such time. The Company may relax these timelines only in special circumstances\nand for the reasons beyond the control of the insured.\n* TPA as mentioned in the policy schedule\n2. Cashless Service\nTreatment,|Treat me nt ,|Cashless Service is |We must be given\nConsultation or/Consultation or} Available: notice that the Insured\nProcedure: Procedure Taken at: Person wishes to\ntake advantage of\nthe cashless service\naccompanied by full\nparticulars:"
+}

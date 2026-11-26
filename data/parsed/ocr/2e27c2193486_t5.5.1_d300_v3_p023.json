@@ -1,0 +1,366 @@
+{
+"columns": [
+105,
+1644
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"23",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com |IRDA of India Registration No.:108 |CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 |REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 95.9,
+"left": 118,
+"n_words": 2,
+"text": "Annexure A",
+"top": 124
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 121,
+"n_words": 8,
+"text": "NAMES OF OMBUDSMAN AND ADDRESSES OF OMBUDSMAN CENTRES",
+"top": 167
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 1203,
+"n_words": 3,
+"text": "Jurisdiction of Office",
+"top": 273
+},
+{
+"col": 0,
+"conf": 95.6,
+"left": 148,
+"n_words": 8,
+"text": "SN Centre Address & Contact Union Territory, District",
+"top": 294
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 484,
+"n_words": 6,
+"text": "Office of the Insurance Ombudsman, Jeevan",
+"top": 384
+},
+{
+"col": 0,
+"conf": 90.8,
+"left": 485,
+"n_words": 9,
+"text": "Prakash Building, 6th floor, Tilak Marg, Guiarat, Dadra &N",
+"top": 428
+},
+{
+"col": 0,
+"conf": 77.6,
+"left": 163,
+"n_words": 11,
+"text": "1 | Ahemdabad | Relief Road, Ahemdabad - 380 001. eeaIDerReclendlnn",
+"top": 451
+},
+{
+"col": 0,
+"conf": 78.6,
+"left": 482,
+"n_words": 5,
+"text": "Tel.: 079 - 25501201/02/05/06 ’",
+"top": 508
+},
+{
+"col": 0,
+"conf": 86.9,
+"left": 485,
+"n_words": 2,
+"text": "Email: bimalokpal.ahmedabad@cioins.co.in",
+"top": 552
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 484,
+"n_words": 5,
+"text": "Office of the Insurance Ombudsman,",
+"top": 624
+},
+{
+"col": 0,
+"conf": 93.9,
+"left": 479,
+"n_words": 6,
+"text": "Jeevan Soudha Building, PID No. 57-27-N-19",
+"top": 664
+},
+{
+"col": 0,
+"conf": 89.4,
+"left": 161,
+"n_words": 9,
+"text": "2 Bengaluru Ground Floor, 19/19, 24th Main Road, Karnataka",
+"top": 703
+},
+{
+"col": 0,
+"conf": 89.9,
+"left": 323,
+"n_words": 9,
+"text": "8 JP Nagar, Ist Phase, Bengaluru - 560 078.",
+"top": 730
+},
+{
+"col": 0,
+"conf": 93.1,
+"left": 482,
+"n_words": 6,
+"text": "Tel.: 080 - 26652048 / 26652049",
+"top": 782
+},
+{
+"col": 0,
+"conf": 91.8,
+"left": 485,
+"n_words": 2,
+"text": "Email: bimalokpal.bengaluru@cioins.co.in",
+"top": 827
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 484,
+"n_words": 5,
+"text": "Office of the Insurance Ombudsman,",
+"top": 904
+},
+{
+"col": 0,
+"conf": 70.4,
+"left": 485,
+"n_words": 5,
+"text": "1st floor,\"Jeevan Shikha”, 60-B, Hoshangabad",
+"top": 946
+},
+{
+"col": 0,
+"conf": 95.8,
+"left": 161,
+"n_words": 11,
+"text": "3 Bhopal Road, Opp. Gayatri Mandir, Bhopal - 462 Madhya Pradesh,",
+"top": 982
+},
+{
+"col": 0,
+"conf": 83.4,
+"left": 352,
+"n_words": 3,
+"text": "P 011. Chhattisgarh",
+"top": 1010
+},
+{
+"col": 0,
+"conf": 93.3,
+"left": 484,
+"n_words": 6,
+"text": "Tel.: 0755 - 2769201 / 2769202",
+"top": 1065
+},
+{
+"col": 0,
+"conf": 87.4,
+"left": 486,
+"n_words": 2,
+"text": "Email: bimalokpal.bhopal@cioins.co.in",
+"top": 1108
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 484,
+"n_words": 5,
+"text": "Office of the Insurance Ombudsman,",
+"top": 1182
+},
+{
+"col": 0,
+"conf": 82.6,
+"left": 484,
+"n_words": 8,
+"text": "62, Forest park, Bhubaneswar - 751 009. ,",
+"top": 1225
+},
+{
+"col": 0,
+"conf": 76.8,
+"left": 240,
+"n_words": 9,
+"text": "Bhubaneswar | 71 - 0674 - 2596461 /2596455 Odisha",
+"top": 1238
+},
+{
+"col": 0,
+"conf": 90.5,
+"left": 485,
+"n_words": 2,
+"text": "Email: bimalokpal.bhubaneswar@cioins.co.in",
+"top": 1310
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 1208,
+"n_words": 2,
+"text": "Punjab, Haryana",
+"top": 1376
+},
+{
+"col": 0,
+"conf": 95.4,
+"left": 484,
+"n_words": 7,
+"text": "Office Of The Insurance Ombudsman, (excluding Gurugram,",
+"top": 1415
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 480,
+"n_words": 7,
+"text": "Jeevan Deep Building SCO 20-27, Faridabad, Sonepat",
+"top": 1455
+},
+{
+"col": 0,
+"conf": 94.7,
+"left": 162,
+"n_words": 9,
+"text": "5 Chandigarh Ground Floor Sector- 17 A, and Bahadurgarh),",
+"top": 1490
+},
+{
+"col": 0,
+"conf": 90.9,
+"left": 361,
+"n_words": 8,
+"text": "8 Chandigarh - 160 017. Himachal Pradesh, Union",
+"top": 1521
+},
+{
+"col": 0,
+"conf": 93.9,
+"left": 483,
+"n_words": 9,
+"text": "Tel.: 0172 - 4646394 / 2706468 Territories of Jammu",
+"top": 1570
+},
+{
+"col": 0,
+"conf": 92.4,
+"left": 486,
+"n_words": 5,
+"text": "Email: bimalokpal.chandigarh@cioins.co.in & Kashmir,Ladakh &",
+"top": 1614
+},
+{
+"col": 0,
+"conf": 96.9,
+"left": 1205,
+"n_words": 1,
+"text": "Chandigarh",
+"top": 1654
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 484,
+"n_words": 8,
+"text": "Office of the Insurance Ombudsman, Fatima Tamil Nadu",
+"top": 1737
+},
+{
+"col": 0,
+"conf": 86.7,
+"left": 400,
+"n_words": 8,
+"text": "; Akhtar Court, 4th Floor, 453, PuducherryTown and",
+"top": 1775
+},
+{
+"col": 0,
+"conf": 78.9,
+"left": 280,
+"n_words": 14,
+"text": "Chennai Anna Salai, Teynampet, CHENNAI - 600 018. | Karaikal (which are part of",
+"top": 1810
+},
+{
+"col": 0,
+"conf": 92.7,
+"left": 482,
+"n_words": 6,
+"text": "Tel.: 044 - 24333668 / 24333678",
+"top": 1863
+},
+{
+"col": 0,
+"conf": 95.5,
+"left": 1208,
+"n_words": 1,
+"text": "Puducherry)",
+"top": 1876
+},
+{
+"col": 0,
+"conf": 92.5,
+"left": 487,
+"n_words": 2,
+"text": "Email: bimalokpal.chennai@cioins.co.in",
+"top": 1908
+},
+{
+"col": 0,
+"conf": 93.9,
+"left": 484,
+"n_words": 12,
+"text": "Office of the Insurance Ombudsman, 2/2 A, | Delhi & following Districts",
+"top": 1969
+},
+{
+"col": 0,
+"conf": 94.0,
+"left": 161,
+"n_words": 13,
+"text": "7 Delhi Universal Insurance Building, Asaf Ali Road, | of Haryana - Gurugram,",
+"top": 2009
+},
+{
+"col": 0,
+"conf": 91.8,
+"left": 485,
+"n_words": 12,
+"text": "New Delhi - 110 002. Tel.: 011 - 23237539 Faridabad, Sonepat &",
+"top": 2052
+},
+{
+"col": 0,
+"conf": 91.3,
+"left": 485,
+"n_words": 3,
+"text": "Email: bimalokpal.delhi@cioins.co.in Bahadurgarh",
+"top": 2091
+}
+],
+"mean_conf": 90.4,
+"n_words": 274,
+"page": 23,
+"rotated": 0,
+"text": "Annexure A\nNAMES OF OMBUDSMAN AND ADDRESSES OF OMBUDSMAN CENTRES\nJurisdiction of Office\nSN Centre Address & Contact Union Territory, District\nOffice of the Insurance Ombudsman, Jeevan\nPrakash Building, 6th floor, Tilak Marg, Guiarat, Dadra &N\n1 | Ahemdabad | Relief Road, Ahemdabad - 380 001. eeaIDerReclendlnn\nTel.: 079 - 25501201/02/05/06 ’\nEmail: bimalokpal.ahmedabad@cioins.co.in\nOffice of the Insurance Ombudsman,\nJeevan Soudha Building, PID No. 57-27-N-19\n2 Bengaluru Ground Floor, 19/19, 24th Main Road, Karnataka\n8 JP Nagar, Ist Phase, Bengaluru - 560 078.\nTel.: 080 - 26652048 / 26652049\nEmail: bimalokpal.bengaluru@cioins.co.in\nOffice of the Insurance Ombudsman,\n1st floor,\"Jeevan Shikha”, 60-B, Hoshangabad\n3 Bhopal Road, Opp. Gayatri Mandir, Bhopal - 462 Madhya Pradesh,\nP 011. Chhattisgarh\nTel.: 0755 - 2769201 / 2769202\nEmail: bimalokpal.bhopal@cioins.co.in\nOffice of the Insurance Ombudsman,\n62, Forest park, Bhubaneswar - 751 009. ,\nBhubaneswar | 71 - 0674 - 2596461 /2596455 Odisha\nEmail: bimalokpal.bhubaneswar@cioins.co.in\nPunjab, Haryana\nOffice Of The Insurance Ombudsman, (excluding Gurugram,\nJeevan Deep Building SCO 20-27, Faridabad, Sonepat\n5 Chandigarh Ground Floor Sector- 17 A, and Bahadurgarh),\n8 Chandigarh - 160 017. Himachal Pradesh, Union\nTel.: 0172 - 4646394 / 2706468 Territories of Jammu\nEmail: bimalokpal.chandigarh@cioins.co.in & Kashmir,Ladakh &\nChandigarh\nOffice of the Insurance Ombudsman, Fatima Tamil Nadu\n; Akhtar Court, 4th Floor, 453, PuducherryTown and\nChennai Anna Salai, Teynampet, CHENNAI - 600 018. | Karaikal (which are part of\nTel.: 044 - 24333668 / 24333678\nPuducherry)\nEmail: bimalokpal.chennai@cioins.co.in\nOffice of the Insurance Ombudsman, 2/2 A, | Delhi & following Districts\n7 Delhi Universal Insurance Building, Asaf Ali Road, | of Haryana - Gurugram,\nNew Delhi - 110 002. Tel.: 011 - 23237539 Faridabad, Sonepat &\nEmail: bimalokpal.delhi@cioins.co.in Bahadurgarh"
+}

@@ -1,0 +1,136 @@
+{
+ "task_id": "cmp-01",
+ "question": "Compare the initial waiting period in days across all four policies.",
+ "profile": {
+  "ages": [
+   31,
+   29
+  ],
+  "city": "Hyderabad",
+  "sum_insured": 1000000
+ },
+ "final": "All four policies have the same initial waiting period: 30 days from the first policy commencement date. During this time, expenses for treating any illness are excluded. These figures come from the policy wordings via the parameter lookup (get_params/compare).\n\n- Tata Medicare Plus: 30 days [tata_medicare_plus:wording:3.Excl03]. It does not apply to accident claims, or if the insured person has had continuous coverage for more than twelve months.\n- Care Classic: 30 days [care_classic:wording:4.Excl03]. It does not apply to accident claims, or with continuous coverage for more than twelve months.\n- Niva Reassure: 30 days [niva_reassure:wording:6.Excl03]. It does not apply to accident claims, or with continuous coverage for more than twelve months.\n- Niva Aspire: 30 days [niva_aspire:wording:5.Excl03]. It does not apply to accident claims, or with continuous coverage for more than twelve months.\n\nSo the initial waiting period does not separate these four policies. Differences will be in other waiting periods, such as pre-existing conditions and specific diseases.",
+ "tool_calls": [
+  {
+   "name": "compare",
+   "input": {
+    "policies": [
+     "tata_medicare_plus",
+     "care_classic",
+     "niva_reassure",
+     "niva_aspire"
+    ],
+    "field": "initial_waiting_days"
+   }
+  }
+ ],
+ "results": [
+  {
+   "field": "initial_waiting_days",
+   "policies": {
+    "tata_medicare_plus": {
+     "policy": "tata_medicare_plus",
+     "field": "initial_waiting_days",
+     "entries": [
+      {
+       "value": "30 days",
+       "applies_to": "all illnesses except accident claims; not applicable if Insured Person has Continuous Coverage for more than twelve months",
+       "status": "conditional",
+       "chunk_id": "tata_medicare_plus:wording:3.Excl03",
+       "page": 11,
+       "quote": "Expenses related to the\ntreatment of any illness within\n30 days from the first policy\ncommencement date shall be\nexcluded except claims arising\ndue to an accident, provided the\nsame are covered.",
+       "source": "wording"
+      }
+     ],
+     "note": ""
+    },
+    "care_classic": {
+     "policy": "care_classic",
+     "field": "initial_waiting_days",
+     "entries": [
+      {
+       "value": "30 days",
+       "applies_to": "all; not applicable for accident claims or if Insured Person has Continuous Coverage for more than twelve months",
+       "status": "conditional",
+       "chunk_id": "care_classic:wording:4.Excl03",
+       "page": 17,
+       "quote": "Expenses related to the treatment of any\nillness within 30 days from the first policy\ncommencement date shall be excluded\nexcept claims arising due to an accident,\nprovided the same are covered.",
+       "source": "wording"
+      }
+     ],
+     "note": ""
+    },
+    "niva_reassure": {
+     "policy": "niva_reassure",
+     "field": "initial_waiting_days",
+     "entries": [
+      {
+       "value": "30 days",
+       "applies_to": "all; except claims arising due to an Accident; does not apply if continuous coverage for more than twelve months",
+       "status": "conditional",
+       "chunk_id": "niva_reassure:wording:6.Excl03",
+       "page": 23,
+       "quote": "Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except\nclaims arising due to an Accident, provided the same are covered.",
+       "source": "wording"
+      }
+     ],
+     "note": ""
+    },
+    "niva_aspire": {
+     "policy": "niva_aspire",
+     "field": "initial_waiting_days",
+     "entries": [
+      {
+       "value": "30 days",
+       "applies_to": "all; not applicable for Accident claims, or if continuous coverage for more than twelve months",
+       "status": "stated",
+       "chunk_id": "niva_aspire:wording:5.Excl03",
+       "page": 18,
+       "quote": "Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded",
+       "source": "wording"
+      }
+     ],
+     "note": ""
+    }
+   }
+  }
+ ],
+ "steps": 2,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 0.0,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. When done, reply with the final answer as plain text (short, plain language).\n\n\nCompare the initial waiting period in days across all four policies.\n\nProfile known so far (from the form): {\"ages\": [31, 29], \"city\": \"Hyderabad\", \"sum_insured\": 1000000}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "compare",
+     "input": {
+      "policies": [
+       "tata_medicare_plus",
+       "care_classic",
+       "niva_reassure",
+       "niva_aspire"
+      ],
+      "field": "initial_waiting_days"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "compare",
+   "id": null,
+   "content": "{\"field\": \"initial_waiting_days\", \"policies\": {\"tata_medicare_plus\": {\"policy\": \"tata_medicare_plus\", \"field\": \"initial_waiting_days\", \"entries\": [{\"value\": \"30 days\", \"applies_to\": \"all illnesses except accident claims; not applicable if Insured Person has Continuous Coverage for more than twelve months\", \"status\": \"conditional\", \"chunk_id\": \"tata_medicare_plus:wording:3.Excl03\", \"page\": 11, \"quote\": \"Expenses related to the\\ntreatment of any illness within\\n30 days from the first policy\\ncommencement date shall be\\nexcluded except claims arising\\ndue to an accident, provided the\\nsame are covered.\", \"source\": \"wording\"}], \"note\": \"\"}, \"care_classic\": {\"policy\": \"care_classic\", \"field\": \"initial_waiting_days\", \"entries\": [{\"value\": \"30 days\", \"applies_to\": \"all; not applicable for accident claims or if Insured Person has Continuous Coverage for more than twelve months\", \"status\": \"conditional\", \"chunk_id\": \"care_classic:wording:4.Excl03\", \"page\": 17, \"quote\": \"Expenses related to the treatment of any\\nillness within 30 days from the first policy\\ncommencement date shall be excluded\\nexcept claims arising due to an accident,\\nprovided the same are covered.\", \"source\": \"wording\"}], \"note\": \"\"}, \"niva_reassure\": {\"policy\": \"niva_reassure\", \"field\": \"initial_waiting_days\", \"entries\": [{\"value\": \"30 days\", \"applies_to\": \"all; except claims arising due to an Accident; does not apply if continuous coverage for more than twelve months\", \"status\": \"conditional\", \"chunk_id\": \"niva_reassure:wording:6.Excl03\", \"page\": 23, \"quote\": \"Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except\\nclaims arising due to an Accident, provided the same are covered.\", \"source\": \"wording\"}], \"note\": \"\"}, \"niva_aspire\": {\"policy\": \"niva_aspire\", \"field\": \"initial_waiting_days\", \"entries\": [{\"value\": \"30 days\", \"applies_to\": \"all; not applicable for Accident claims, or if continuous coverage for more than twelve months\", \"status\": \"stated\", \"chunk_id\": \"niva_aspire:wording:5.Excl03\", \"page\": 18, \"quote\": \"Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded\", \"source\": \"wording\"}], \"note\": \"\"}}}"
+  }
+ ]
+}

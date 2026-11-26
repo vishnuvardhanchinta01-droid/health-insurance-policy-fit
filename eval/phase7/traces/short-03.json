@@ -1,0 +1,30 @@
+{
+ "task_id": "short-03",
+ "question": "Using the other-illness admission scenario (S3 of persona P4) once in 3 years, what is the total cost (premiums plus our share of the bill) under Care Classic and under Niva Bupa ReAssure, and which is lower?",
+ "profile": {
+  "ages": [
+   62,
+   60
+  ],
+  "sum_insured": 1000000,
+  "city": "Delhi",
+  "entry_age": 62
+ },
+ "final": "ASK: bill items and days in hospital for scenario S3 (the other-illness admission)",
+ "tool_calls": [],
+ "results": [],
+ "steps": 1,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": true,
+ "seconds": 6.4,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. Multi-year totals and break-even bills come only from multi_year_cost and break_even. State the tool's `assumptions` in one sentence (ages rise each year, rate chart unchanged, annual renewal).\n8. When done, reply with the final answer as plain text (short, plain language).\n\n\nUsing the other-illness admission scenario (S3 of persona P4) once in 3 years, what is the total cost (premiums plus our share of the bill) under Care Classic and under Niva Bupa ReAssure, and which is lower?\n\nProfile known so far (from the form): {\"ages\": [62, 60], \"sum_insured\": 1000000, \"city\": \"Delhi\", \"entry_age\": 62}"
+  }
+ ]
+}

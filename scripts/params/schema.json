@@ -1,0 +1,149 @@
+{
+ "version": 1,
+ "entry_shape": {
+  "value": "string or number as written in the document",
+  "unit": "days|months|percent|rupees|text|list_item",
+  "applies_to": "plan, age, condition this value applies to ('all' if none)",
+  "chunk_id": "id of the chunk the quote is copied from",
+  "quote": "verbatim text copied from that chunk (a contiguous substring, at most 300 characters)",
+  "status": "stated|conditional|not_stated|in_table"
+ },
+ "status_meaning": {
+  "stated": "plain value in the text",
+  "conditional": "value depends on a condition, which applies_to or value must carry",
+  "in_table": "value is in a table or schedule outside the chunks (say where)",
+  "not_stated": "the chunks do not state it; no quote needed"
+ },
+ "groups": {
+  "waiting": [
+   "initial_waiting_days",
+   "pre_existing_waiting_months",
+   "specific_disease_waiting_months",
+   "maternity_waiting_months",
+   "maternity_limit",
+   "moratorium_months"
+  ],
+  "limits": [
+   "sum_insured_options",
+   "room_rent_limit",
+   "icu_limit",
+   "co_payment",
+   "deductible",
+   "sub_limits",
+   "restoration",
+   "no_claim_bonus"
+  ],
+  "process": [
+   "pre_and_post_hospitalisation_days",
+   "day_care",
+   "domiciliary",
+   "ayush",
+   "cashless",
+   "free_look_days",
+   "grace_period_days",
+   "renewal_max_age",
+   "claim_intimation_deadlines"
+  ],
+  "exclusions": [
+   "key_exclusions_by_code"
+  ]
+ },
+ "fields": {
+  "initial_waiting_days": {
+   "group": "waiting",
+   "description": "Initial (first-policy) waiting period in days, before any claim except accident."
+  },
+  "pre_existing_waiting_months": {
+   "group": "waiting",
+   "description": "Waiting period for pre-existing diseases, in months (give the figure per plan variant or age if several)."
+  },
+  "specific_disease_waiting_months": {
+   "group": "waiting",
+   "description": "Waiting period for specifically listed diseases / procedures (one entry per period, listing the conditions it applies to)."
+  },
+  "maternity_waiting_months": {
+   "group": "waiting",
+   "description": "Waiting period before maternity claims, in months."
+  },
+  "maternity_limit": {
+   "group": "waiting",
+   "description": "Amount limit for maternity / new-born cover (normal and caesarean if given). Mark not_stated if the policy has no maternity benefit."
+  },
+  "moratorium_months": {
+   "group": "waiting",
+   "description": "Moratorium period after which claims cannot be contested (months)."
+  },
+  "sum_insured_options": {
+   "group": "limits",
+   "description": "The sum insured options the wording offers (list of amounts, or the rule if it is a table)."
+  },
+  "room_rent_limit": {
+   "group": "limits",
+   "description": "Room rent limit: type (amount, percent of sum insured, or category), the figure, and whether proportionate deduction applies to the whole claim."
+  },
+  "icu_limit": {
+   "group": "limits",
+   "description": "ICU charges limit."
+  },
+  "co_payment": {
+   "group": "limits",
+   "description": "Co-payment: percent, the conditions and the age or zone triggers."
+  },
+  "deductible": {
+   "group": "limits",
+   "description": "Deductible amount or option."
+  },
+  "sub_limits": {
+   "group": "limits",
+   "description": "Sub-limits (one entry per item: item name, amount or percent)."
+  },
+  "restoration": {
+   "group": "limits",
+   "description": "Restoration / reinstatement / recharge of sum insured: when and how much."
+  },
+  "no_claim_bonus": {
+   "group": "limits",
+   "description": "No-claim bonus or cumulative bonus: rate and cap."
+  },
+  "pre_and_post_hospitalisation_days": {
+   "group": "process",
+   "description": "Pre-hospitalisation days and post-hospitalisation days (two figures)."
+  },
+  "day_care": {
+   "group": "process",
+   "description": "Day-care procedures cover."
+  },
+  "domiciliary": {
+   "group": "process",
+   "description": "Domiciliary hospitalisation cover and its conditions."
+  },
+  "ayush": {
+   "group": "process",
+   "description": "AYUSH treatment cover and its conditions or limits."
+  },
+  "cashless": {
+   "group": "process",
+   "description": "Cashless notice hours: planned and emergency."
+  },
+  "free_look_days": {
+   "group": "process",
+   "description": "Free-look period in days."
+  },
+  "grace_period_days": {
+   "group": "process",
+   "description": "Grace period for renewal premium in days."
+  },
+  "renewal_max_age": {
+   "group": "process",
+   "description": "Renewal: maximum age or lifelong renewability."
+  },
+  "claim_intimation_deadlines": {
+   "group": "process",
+   "description": "Claim intimation and document-submission deadlines."
+  },
+  "key_exclusions_by_code": {
+   "group": "exclusions",
+   "description": "List of exclusion codes with their titles (one entry per exclusion: value = code and title). Include every exclusion code the chunks show."
+  }
+ }
+}

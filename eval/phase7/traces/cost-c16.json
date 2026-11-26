@@ -1,0 +1,217 @@
+{
+ "task_id": "cost-c16",
+ "question": "A person insured under Tata AIG Medicare Plus (sum insured Rs 1,000,000) is admitted to hospital for 3 days for an illness; the policy is 15 days old. Bill: doctors' fees (doctor_fees) Rs 100,000; medicines and consumables (medicines) Rs 50,000; investigations and other (other) Rs 50,000; total Rs 200,000. Also: the eldest insured member's age when the policy was first bought was 40; variant deductible_2L. How much does the insurer pay and how much does the person pay (rupees)? Apply the policy's own rules.",
+ "profile": {
+  "ages": [
+   40
+  ],
+  "sum_insured": 1000000,
+  "bill_items": [
+   {
+    "name": "doctors' fees",
+    "amount": 100000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 50000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 50000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 3,
+  "policy_age_days": 15,
+  "entry_age": 40,
+  "variant": "deductible_2L"
+ },
+ "final": "The insurer pays Rs 0 and the person pays Rs 200000, the full bill. These figures come from the cost engine for Tata AIG Medicare Plus, variant deductible_2L (the variant named in the question).\n\nThe claim falls on day 15 of the policy, inside the 30-day initial waiting period. The policy excludes expenses for treatment of any illness within 30 days from the first policy commencement date, except claims arising from an accident [tata_medicare_plus:wording:3.Excl03]. This is an illness claim, so the whole bill is excluded before any deductible or sum insured cap applies. The same clause says the exclusion does not apply if the insured person has had continuous coverage for more than twelve months [tata_medicare_plus:wording:3.Excl03]. The policy is only 15 days old, and nothing in the profile shows earlier continuous coverage, so I have not applied that exception.\n\nThe engine's only assumption is that months are compared with days as 1 month = 30.4375 days.",
+ "tool_calls": [
+  {
+   "name": "out_of_pocket",
+   "input": {
+    "policy": "tata_medicare_plus",
+    "bill_items": [
+     {
+      "name": "doctors' fees",
+      "amount": 100000,
+      "category": "doctor_fees"
+     },
+     {
+      "name": "medicines and consumables",
+      "amount": 50000,
+      "category": "medicines"
+     },
+     {
+      "name": "investigations and other",
+      "amount": 50000,
+      "category": "other"
+     }
+    ],
+    "days_in_hospital": 3,
+    "policy_age_days": 15,
+    "sum_insured": 1000000,
+    "claim_type": "illness",
+    "entry_age": 40,
+    "variant": "deductible_2L"
+   }
+  },
+  {
+   "name": "search_policy",
+   "input": {
+    "policy": "tata_medicare_plus",
+    "query": "illness within 30 days of first policy commencement date excluded initial waiting period"
+   }
+  }
+ ],
+ "results": [
+  {
+   "exact": true,
+   "insurer_pays": 0,
+   "person_pays": 200000,
+   "steps": [
+    {
+     "rule": "initial waiting period",
+     "before": 200000,
+     "after": 0,
+     "status": "excluded",
+     "why": "claim on day 15 of the policy, before the 30-day initial wait ends",
+     "clause": {
+      "chunk_id": "tata_medicare_plus:wording:3.Excl03",
+      "page": 11,
+      "quote": "Expenses related to the\ntreatment of any illness within\n30 days from the first policy\ncommencement date shall be\nexcluded except claims arising\ndue to an accident, provided the\nsame are covered."
+     }
+    }
+   ],
+   "unresolved": [],
+   "assumptions": [
+    "months are compared with days as 1 month = 30.4375 days"
+   ],
+   "status": "excluded",
+   "citations": [
+    {
+     "chunk_id": "tata_medicare_plus:wording:3.Excl03",
+     "page": 11,
+     "quote": "Expenses related to the\ntreatment of any illness within\n30 days from the first policy\ncommencement date shall be\nexcluded except claims arising\ndue to an accident, provided the\nsame are covered."
+    }
+   ]
+  },
+  {
+   "policy": "tata_medicare_plus",
+   "query": "illness within 30 days of first policy commencement date excluded initial waiting period",
+   "search": "hyde",
+   "passages": [
+    {
+     "chunk_id": "tata_medicare_plus:wording:3.Excl03",
+     "page": 11,
+     "text": "iii. ©30DaysWaiting Period (Code- Excl03):\na. Expenses related to the\ntreatment of any illness within\n30 days from the first policy\ncommencement date shall be\nexcluded except claims arising\ndue to an accident, provided the\nsame are covered.\nb. — This exclusion shall not, however,\napply if the Insured Person has\nContinuous Coverage for more\nthan twelve months.\nc. The within referred waiting\nperiod is made applicable to the\nenhanced sum insured in the\nevent of granting higher sum\ninsured subsequently."
+    },
+    {
+     "chunk_id": "tata_medicare_plus:wording:3.Excl02~1",
+     "page": 10,
+     "text": "ii. Specified Disease/Procedure Waiting Period (Code- Excl02):\na. Expenses related to the\ntreatment of the listed\nConditions, surgeries/\ntreatments shall be excluded\nuntil the expiry of 24 months\nof continuous coverage after\nthe date of inception of the first\npolicy with us. This exclusion\nshall not be applicable for claims\narising due to an accident.\nb. Incase of enhancement of sum\ninsured the exclusion shall\napply afresh to the extent of\nsum insured increase.\nc. If any of the specified disease/\nprocedure falls under the\nwaiting period specified for\npre-Existing diseases, then\nthe longer of the two waiting\nperiods shall apply.\nd. The waiting period for listed\nconditions shall apply even if\ncontracted after the policy or\ndeclared and accepted without\na specific exclusion.\ne. If the Insured Person is\ncontinuously covered without\nany break as defined under the\napplicable norms on portability\nstipulated by IRDAI, then waiting\nperiod for the same would be\nreduced to the extent of prior\ncoverage.\nf. List of Specific Diseases/\nprocedures as furnished below:\n|. Tumors, Cysts, polyps\nincluding breast lumps\n(benign)"
+    },
+    {
+     "chunk_id": "tata_medicare_plus:wording:4.9~2",
+     "page": 16,
+     "text": "iv. The grace period for payment of the\npremium during the Policy Period, for\ninstalment premium shall be fifteen\ndays where premium payment mode\nis monthly and thirty days in all other\ncases (Anually/ Half-Yearly/Quarterly/\nLimited Premium Payment Term).\nv. Coverage during such grace period\n(in case of instalment premium):\na. Within the policy period -\ncoverage will be available from\nthe due date of instalment\npremium till the date of receipt\nof premium by Company within\nthe grace period.\nb. At the end of the policy period\n- the policy shall terminate\nand can be renewed within\nthe Grace Period of 30 days\nto maintain continuity of\nbenefits without break in policy.\nCoverage is not available during\nthe grace period after the end\nof the policy period.\nc. The insured person will get the\naccrued continuity benefit to\nthe extent of Sum Insured, No\nClaim Bonus, Specified Waiting\nPeriods, waiting periods for\npre-existing diseases,\nMoratorium period, as\napplicable, in the event of\npayment of premium within\nthe stipulated grace Period.\nvi. No loading shall apply on renewals\nbased on individual claims experience."
+    },
+    {
+     "chunk_id": "tata_medicare_plus:wording:3.Excl01",
+     "page": 9,
+     "text": "i. Pre-existing Diseases Waiting Period (Code- Excl01):\na. Expenses related to the\ntreatment of a_ pre-existing\nDisease (PED) and its direct\ncomplications shall be excluded\nuntil the expiry of 36 months of\ncontinuous coverage after the\ndate of inception of the first\npolicy with us.\nb. Incase of enhancement of sum\ninsured the exclusion shall\napply afresh to the extent of\nsum insured increase.\nc. If the Insured Person is\ncontinuously covered without\nany break as defined under\nthe portability norms of the\nextant IRDAI (Health Insurance)\nRegulations, then waiting period\nfor the same would be reduced\nto the extent of prior coverage.\nd. Coverage under the policy after\nthe expiry of 36 months for any\npre-existing disease is subject\nto the same being declared\nat the time of application and\naccepted by us."
+    },
+    {
+     "chunk_id": "tata_medicare_plus:wording:4.9~1",
+     "page": 16,
+     "text": "The insured person will have the option\nto port the policy to other insurers by\napplying to such insurer to port the entire\npolicy along with all the members of the\nfamily, if any, at least 30 days before, but\nnot earlier than 60 days from the policy\nrenewal date as per IRDAI guidelines. If\nsuch person is presently covered and\nhas been continuously covered without\nany lapses under any health insurance\npolicy with an Indian General/Health\ninsurer, the proposed insured person\nwill get the accrued continuity\nbenefits to the extent of the Sum\nInsured, No Claim Bonus, specific waiting\nperiods, waiting period for pre-existing\ndisease , Moratorium period etc from the\nExisting Insurer to the Acquiring Insurer\nin the previous policy, as applicable.\nFor Detailed Guidelines on Portability,\nkindly refer Insurance Regulatory and\nDevelopment Authority of India (Insurance\nProducts) Regulations, 2024 F. No. IRDAI/\nReg/8/202/2024 dated 20th March, 2024\nand Master Circular on IRDAI (Insurance\nProducts) Regulations 2024- Health\nInsurance Ref: IRDAI/HLT/CIR/PRO/84/5/\n2024 dated 29th May 2024 and their\nsubsequent amendments thereof.\nRenewal of Policy\nThe policy shall ordinarily be renewable\nexcept on grounds of established fraud,\nnon-disclosure or misrepresentation.\ni. Renewal shall not be denied on the\nground that the insured person\nhad made a claim or claims in the\npreceding policy years.\nii, Request for renewal along with\nrequisite premium shall be received\nby the Company before the end of\nthe policy period.\niii. Single premium payment mode\nPolicy can be renewed within the\nGrace Period of 30 days to maintain\ncontinuity of benefits without break\nin policy. Coverage is not available\nduring the grace period after the end\nof the policy period. If not renewed\nunder the Grace Period, the Polic"
+    }
+   ]
+  }
+ ],
+ "steps": 4,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 31.1,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. Multi-year totals and break-even bills come only from multi_year_cost and break_even. State the tool's `assumptions` in one sentence (ages rise each year, rate chart unchanged, annual renewal).\n8. When done, reply with the final answer as plain text (short, plain language).\n\n\nA person insured under Tata AIG Medicare Plus (sum insured Rs 1,000,000) is admitted to hospital for 3 days for an illness; the policy is 15 days old. Bill: doctors' fees (doctor_fees) Rs 100,000; medicines and consumables (medicines) Rs 50,000; investigations and other (other) Rs 50,000; total Rs 200,000. Also: the eldest insured member's age when the policy was first bought was 40; variant deductible_2L. How much does the insurer pay and how much does the person pay (rupees)? Apply the policy's own rules.\n\nProfile known so far (from the form): {\"ages\": [40], \"sum_insured\": 1000000, \"bill_items\": [{\"name\": \"doctors' fees\", \"amount\": 100000, \"category\": \"doctor_fees\"}, {\"name\": \"medicines and consumables\", \"amount\": 50000, \"category\": \"medicines\"}, {\"name\": \"investigations and other\", \"amount\": 50000, \"category\": \"other\"}], \"days_in_hospital\": 3, \"policy_age_days\": 15, \"entry_age\": 40, \"variant\": \"deductible_2L\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "out_of_pocket",
+     "input": {
+      "policy": "tata_medicare_plus",
+      "bill_items": [
+       {
+        "name": "doctors' fees",
+        "amount": 100000,
+        "category": "doctor_fees"
+       },
+       {
+        "name": "medicines and consumables",
+        "amount": 50000,
+        "category": "medicines"
+       },
+       {
+        "name": "investigations and other",
+        "amount": 50000,
+        "category": "other"
+       }
+      ],
+      "days_in_hospital": 3,
+      "policy_age_days": 15,
+      "sum_insured": 1000000,
+      "claim_type": "illness",
+      "entry_age": 40,
+      "variant": "deductible_2L"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "out_of_pocket",
+   "id": null,
+   "content": "{\"exact\": true, \"insurer_pays\": 0, \"person_pays\": 200000, \"steps\": [{\"rule\": \"initial waiting period\", \"before\": 200000, \"after\": 0, \"status\": \"excluded\", \"why\": \"claim on day 15 of the policy, before the 30-day initial wait ends\", \"clause\": {\"chunk_id\": \"tata_medicare_plus:wording:3.Excl03\", \"page\": 11, \"quote\": \"Expenses related to the\\ntreatment of any illness within\\n30 days from the first policy\\ncommencement date shall be\\nexcluded except claims arising\\ndue to an accident, provided the\\nsame are covered.\"}}], \"unresolved\": [], \"assumptions\": [\"months are compared with days as 1 month = 30.4375 days\"], \"status\": \"excluded\", \"citations\": [{\"chunk_id\": \"tata_medicare_plus:wording:3.Excl03\", \"page\": 11, \"quote\": \"Expenses related to the\\ntreatment of any illness within\\n30 days from the first policy\\ncommencement date shall be\\nexcluded except claims arising\\ndue to an accident, provided the\\nsame are covered.\"}]}"
+  },
+  {
+   "role": "assistant",
+   "content": "The insurer pays Rs 0 and the person pays Rs 200000 (the full bill). These figures come from the cost engine for Tata AIG Medicare Plus (variant deductible_2L, as no variant was named beyond that).\n\nThe claim is made on day 15 of the policy, which is inside the 30-day initial waiting period. The policy excludes treatment of any illness within 30 days of the first policy commencement date, except claims arising from an accident [tata_medicare_plus:wording:3.Excl03]. This is an illness claim, so the whole Rs 200000 is excluded before any deductible or sum insured cap is applied.\n\nThe engine's only assumption is that months are compared with days as 1 month = 30.4375 days."
+  },
+  {
+   "role": "user",
+   "content": "The Verifier rejected your answer:\n(a) cited chunk tata_medicare_plus:wording:3.Excl03 is not among the retrieved passages\nRewrite the answer using only figures and citations from the tool results."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "policy": "tata_medicare_plus",
+      "query": "illness within 30 days of first policy commencement date excluded initial waiting period"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "search_policy",
+   "id": null,
+   "content": "{\"policy\": \"tata_medicare_plus\", \"query\": \"illness within 30 days of first policy commencement date excluded initial waiting period\", \"search\": \"hyde\", \"passages\": [{\"chunk_id\": \"tata_medicare_plus:wording:3.Excl03\", \"page\": 11, \"text\": \"iii. ©30DaysWaiting Period (Code- Excl03):\\na. Expenses related to the\\ntreatment of any illness within\\n30 days from the first policy\\ncommencement date shall be\\nexcluded except claims arising\\ndue to an accident, provided the\\nsame are covered.\\nb. — This exclusion shall not, however,\\napply if the Insured Person has\\nContinuous Coverage for more\\nthan twelve months.\\nc. The within referred waiting\\nperiod is made applicable to the\\nenhanced sum insured in the\\nevent of granting higher sum\\ninsured subsequently.\"}, {\"chunk_id\": \"tata_medicare_plus:wording:3.Excl02~1\", \"page\": 10, \"text\": \"ii. Specified Disease/Procedure Waiting Period (Code- Excl02):\\na. Expenses related to the\\ntreatment of the listed\\nConditions, surgeries/\\ntreatments shall be excluded\\nuntil the expiry of 24 months\\nof continuous coverage after\\nthe date of inception of the first\\npolicy with us. This exclusion\\nshall not be applicable for claims\\narising due to an accident.\\nb. Incase of enhancement of sum\\ninsured the exclusion shall\\napply afresh to the extent of\\nsum insured increase.\\nc. If any of the specified disease/\\nprocedure falls under the\\nwaiting period specified for\\npre-Existing diseases, then\\nthe longer of the two waiting\\nperiods shall apply.\\nd. The waiting period for listed\\nconditions shall apply even if\\ncontracted after the policy or\\ndeclared and accepted without\\na specific exclusion.\\ne. If the Insured Person is\\ncontinuously covered without\\nany break as defined under the\\napplicable norms on portability\\nstipulated by IRDAI, then waiting\\nperiod for the same would be\\nreduced to the extent of prior\\ncoverage.\\nf. List of Specific Diseases/\\nprocedures as furnished below:\\n|. Tumors, Cysts, polyps\\nincluding breast lumps\\n(benign)\"}, {\"chunk_id\": \"tata_medicare_plus:wording:4.9~2\", \"page\": 16, \"text\": \"iv. The grace period for payment of the\\npremium during the Policy Period, for\\ninstalment premium shall be fifteen\\ndays where premium payment mode\\nis monthly and thirty days in all other\\ncases (Anually/ Half-Yearly/Quarterly/\\nLimited Premium Payment Term).\\nv. Coverage during such grace period\\n(in case of instalment premium):\\na. Within the policy period -\\ncoverage will be available from\\nthe due date of instalment\\npremium till the date of receipt\\nof premium by Company within\\nthe grace period.\\nb. At the end of the policy period\\n- the policy shall terminate\\nand can be renewed within\\nthe Grace Period of 30 days\\nto maintain continuity of\\nbenefits without break in policy.\\nCoverage is not available during\\nthe grace period after the end\\nof the policy period.\\nc. The insured person will get the\\naccrued continuity benefit to\\nthe extent of Sum Insured, No\\nClaim Bonus, Specified Waiting\\nPeriods, waiting periods for\\npre-existing diseases,\\nMoratorium period, as\\napplicable, in the event of\\npayment of premium within\\nthe stipulated grace Period.\\nvi. No loading shall apply on renewals\\nbased on individual claims experience.\"}, {\"chunk_id\": \"tata_medicare_plus:wording:3.Excl01\", \"page\": 9, \"text\": \"i. Pre-existing Diseases Waiting Period (Code- Excl01):\\na. Expenses related to the\\ntreatment of a_ pre-existing\\nDisease (PED) and its direct\\ncomplications shall be excluded\\nuntil the expiry of 36 months of\\ncontinuous coverage after the\\ndate of inception of the first\\npolicy with us.\\nb. Incase of enhancement of sum\\ninsured the exclusion shall\\napply afresh to the extent of\\nsum insured increase.\\nc. If the Insured Person is\\ncontinuously covered without\\nany break as defined under\\nthe portability norms of the\\nextant IRDAI (Health Insurance)\\nRegulations, then waiting period\\nfor the same would be reduced\\nto the extent of prior coverage.\\nd. Coverage under the policy after\\nthe expiry of 36 months for any\\npre-existing disease is subject\\nto the same being declared\\nat the time of application and\\naccepted by us.\"}, {\"chunk_id\": \"tata_medicare_plus:wording:4.9~1\", \"page\": 16, \"text\": \"The insured person will have the option\\nto port the policy to other insurers by\\napplying to such insurer to port the entire\\npolicy along with all the members of the\\nfamily, if any, at least 30 days before, but\\nnot earlier than 60 days from the policy\\nrenewal date as per IRDAI guidelines. If\\nsuch person is presently covered and\\nhas been continuously covered without\\nany lapses under any health insurance\\npolicy with an Indian General/Health\\ninsurer, the proposed insured person\\nwill get the accrued continuity\\nbenefits to the extent of the Sum\\nInsured, No Claim Bonus, specific waiting\\nperiods, waiting period for pre-existing\\ndisease , Moratorium period etc from the\\nExisting Insurer to the Acquiring Insurer\\nin the previous policy, as applicable.\\nFor Detailed Guidelines on Portability,\\nkindly refer Insurance Regulatory and\\nDevelopment Authority of India (Insurance\\nProducts) Regulations, 2024 F. No. IRDAI/\\nReg/8/202/2024 dated 20th March, 2024\\nand Master Circular on IRDAI (Insurance\\nProducts) Regulations 2024- Health\\nInsurance Ref: IRDAI/HLT/CIR/PRO/84/5/\\n2024 dated 29th May 2024 and their\\nsubsequent amendments thereof.\\nRenewal of Policy\\nThe policy shall ordinarily be renewable\\nexcept on grounds of established fraud,\\nnon-disclosure or misrepresentation.\\ni. Renewal shall not be denied on the\\nground that the insured person\\nhad made a claim or claims in the\\npreceding policy years.\\nii, Request for renewal along with\\nrequisite premium shall be received\\nby the Company before the end of\\nthe policy period.\\niii. Single premium payment mode\\nPolicy can be renewed within the\\nGrace Period of 30 days to maintain\\ncontinuity of benefits without break\\nin policy. Coverage is not available\\nduring the grace period after the end\\nof the policy period. If not renewed\\nunder the Grace Period, the Polic\"}]}"
+  }
+ ]
+}

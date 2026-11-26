@@ -1,0 +1,750 @@
+{
+"columns": [
+106,
+879,
+1650
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"7",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7Customer Support No. 022 6489 8282/1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com |IRDA of India Registration No.:108 |CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 |REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 95.2,
+"left": 204,
+"n_words": 8,
+"text": "Person on his / her most recent birthday",
+"top": 114
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 7,
+"text": "as per the English calendar, regardless of",
+"top": 152
+},
+{
+"col": 0,
+"conf": 96.8,
+"left": 201,
+"n_words": 5,
+"text": "the actual time of birth.",
+"top": 190
+},
+{
+"col": 0,
+"conf": 39.3,
+"left": 119,
+"n_words": 2,
+"text": "2. Policy",
+"top": 264
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 205,
+"n_words": 6,
+"text": "Policy means the contract of insurance",
+"top": 336
+},
+{
+"col": 0,
+"conf": 96.8,
+"left": 203,
+"n_words": 7,
+"text": "including but not limited to Policy Schedule,",
+"top": 374
+},
+{
+"col": 0,
+"conf": 90.6,
+"left": 204,
+"n_words": 6,
+"text": "Endorsements , Policy Wordings and Riders.",
+"top": 408
+},
+{
+"col": 0,
+"conf": 77.3,
+"left": 119,
+"n_words": 3,
+"text": "3. Policy period",
+"top": 485
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 204,
+"n_words": 6,
+"text": "Policy Period means the time during",
+"top": 558
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 201,
+"n_words": 8,
+"text": "which this Policy is in effect. Such period",
+"top": 597
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 202,
+"n_words": 4,
+"text": "commences from Commencement Date",
+"top": 633
+},
+{
+"col": 0,
+"conf": 91.8,
+"left": 200,
+"n_words": 8,
+"text": "and ends on the Expiry Date and specifically",
+"top": 671
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 203,
+"n_words": 5,
+"text": "appears in the Policy Schedule.",
+"top": 710
+},
+{
+"col": 0,
+"conf": 88.7,
+"left": 118,
+"n_words": 3,
+"text": "4. Policy Schedule",
+"top": 782
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 204,
+"n_words": 6,
+"text": "Policy Schedule means the Policy Schedule",
+"top": 858
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 203,
+"n_words": 7,
+"text": "attached to and forming part of Policy.",
+"top": 900
+},
+{
+"col": 0,
+"conf": 85.0,
+"left": 119,
+"n_words": 3,
+"text": "5. Policy year",
+"top": 973
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 204,
+"n_words": 7,
+"text": "Policy Year means a period of twelve",
+"top": 1046
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 203,
+"n_words": 6,
+"text": "months beginning from the date of",
+"top": 1083
+},
+{
+"col": 0,
+"conf": 95.4,
+"left": 202,
+"n_words": 5,
+"text": "commencement of the Policy period",
+"top": 1121
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 8,
+"text": "and ending on the last day of such",
+"top": 1158
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 201,
+"n_words": 6,
+"text": "twelve-month period. For the purpose of",
+"top": 1196
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 202,
+"n_words": 6,
+"text": "subsequent years, policy year shall mean",
+"top": 1234
+},
+{
+"col": 0,
+"conf": 95.9,
+"left": 202,
+"n_words": 6,
+"text": "a period of twelve months commencing",
+"top": 1272
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 201,
+"n_words": 8,
+"text": "from the end of the previous policy year",
+"top": 1309
+},
+{
+"col": 0,
+"conf": 94.8,
+"left": 202,
+"n_words": 9,
+"text": "and lapsing on the last day of such twelve-",
+"top": 1347
+},
+{
+"col": 0,
+"conf": 94.8,
+"left": 203,
+"n_words": 7,
+"text": "month period, till the Policy Expiry date.",
+"top": 1386
+},
+{
+"col": 0,
+"conf": 94.3,
+"left": 120,
+"n_words": 4,
+"text": "Section 2 - Benefits",
+"top": 1459
+},
+{
+"col": 0,
+"conf": 96.8,
+"left": 118,
+"n_words": 7,
+"text": "The following benefits are payable subject to",
+"top": 1508
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 118,
+"n_words": 6,
+"text": "Terms and Conditions of the policy:",
+"top": 1546
+},
+{
+"col": 0,
+"conf": 92.4,
+"left": 121,
+"n_words": 3,
+"text": "B1. In-Patient Treatment",
+"top": 1596
+},
+{
+"col": 0,
+"conf": 94.5,
+"left": 201,
+"n_words": 5,
+"text": "Wewill cover for expenses for",
+"top": 1645
+},
+{
+"col": 0,
+"conf": 94.5,
+"left": 203,
+"n_words": 4,
+"text": "hospitalization due to disease/illness/Injury",
+"top": 1683
+},
+{
+"col": 0,
+"conf": 96.8,
+"left": 203,
+"n_words": 7,
+"text": "during the policy period that requires an",
+"top": 1721
+},
+{
+"col": 0,
+"conf": 80.4,
+"left": 203,
+"n_words": 6,
+"text": "Insured Person's admission in a hospital",
+"top": 1759
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 3,
+"text": "as an inpatient.",
+"top": 1797
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 204,
+"n_words": 6,
+"text": "Medical expenses directly related to the",
+"top": 1846
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 203,
+"n_words": 4,
+"text": "hospitalization would be payable.",
+"top": 1889
+},
+{
+"col": 0,
+"conf": 93.5,
+"left": 121,
+"n_words": 3,
+"text": "B2. Pre-Hospitalization expenses",
+"top": 1938
+},
+{
+"col": 0,
+"conf": 95.6,
+"left": 201,
+"n_words": 7,
+"text": "We will cover for expenses for Pre-",
+"top": 1987
+},
+{
+"col": 0,
+"conf": 95.8,
+"left": 204,
+"n_words": 2,
+"text": "Hospitalization consultations,",
+"top": 2025
+},
+{
+"col": 0,
+"conf": 94.7,
+"left": 203,
+"n_words": 4,
+"text": "investigations and medicines incurred",
+"top": 2063
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 203,
+"n_words": 8,
+"text": "upto 60 days before the date of admission",
+"top": 2100
+},
+{
+"col": 1,
+"conf": 96.8,
+"left": 988,
+"n_words": 3,
+"text": "to the hospital.",
+"top": 115
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 988,
+"n_words": 8,
+"text": "The benefit is payable if We have admitted",
+"top": 164
+},
+{
+"col": 1,
+"conf": 92.0,
+"left": 989,
+"n_words": 8,
+"text": "a claim under B1 or B4 or B6.",
+"top": 204
+},
+{
+"col": 1,
+"conf": 92.6,
+"left": 908,
+"n_words": 3,
+"text": "B3. Post-Hospitalization expenses",
+"top": 253
+},
+{
+"col": 1,
+"conf": 95.2,
+"left": 988,
+"n_words": 7,
+"text": "We will cover for expenses for Post-",
+"top": 303
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 991,
+"n_words": 2,
+"text": "Hospitalization consultations,",
+"top": 342
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 990,
+"n_words": 5,
+"text": "investigations and medicines incurred upto",
+"top": 380
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 989,
+"n_words": 7,
+"text": "90 days after discharge from the hospital.",
+"top": 418
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 988,
+"n_words": 8,
+"text": "The benefit is payable if We have admitted",
+"top": 469
+},
+{
+"col": 1,
+"conf": 85.0,
+"left": 989,
+"n_words": 8,
+"text": "a claim under B1 or B4 or B6.",
+"top": 508
+},
+{
+"col": 1,
+"conf": 94.8,
+"left": 908,
+"n_words": 4,
+"text": "B4. Day Care Procedures",
+"top": 557
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 988,
+"n_words": 8,
+"text": "We will cover expenses for listed Day Care",
+"top": 607
+},
+{
+"col": 1,
+"conf": 94.2,
+"left": 988,
+"n_words": 4,
+"text": "Treatment due to disease/illness/Injury",
+"top": 647
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 8,
+"text": "during the policy period taken at a hospital",
+"top": 685
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 10,
+"text": "or a Day Care Centre. The list of such day",
+"top": 723
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 989,
+"n_words": 6,
+"text": "care procedures covered is available on",
+"top": 761
+},
+{
+"col": 1,
+"conf": 93.3,
+"left": 989,
+"n_words": 3,
+"text": "our website (www.tataaig.com).",
+"top": 800
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 988,
+"n_words": 5,
+"text": "Treatment normally taken on out-patient",
+"top": 852
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 990,
+"n_words": 9,
+"text": "basis is not included in the scope of this",
+"top": 890
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 988,
+"n_words": 1,
+"text": "cover.",
+"top": 937
+},
+{
+"col": 1,
+"conf": 86.7,
+"left": 908,
+"n_words": 3,
+"text": "B5. Organ Donor",
+"top": 980
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 988,
+"n_words": 7,
+"text": "We will cover for Medical and surgical",
+"top": 1028
+},
+{
+"col": 1,
+"conf": 96.0,
+"left": 991,
+"n_words": 7,
+"text": "Expenses of the organ donor for harvesting",
+"top": 1067
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 988,
+"n_words": 8,
+"text": "the organ where an Insured Person is the",
+"top": 1106
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 990,
+"n_words": 3,
+"text": "recipient provided that:",
+"top": 1145
+},
+{
+"col": 1,
+"conf": 62.0,
+"left": 990,
+"n_words": 9,
+"text": "i. | The organ donor is any person whose",
+"top": 1191
+},
+{
+"col": 1,
+"conf": 87.9,
+"left": 1072,
+"n_words": 5,
+"text": "organ has been made available",
+"top": 1233
+},
+{
+"col": 1,
+"conf": 95.9,
+"left": 1073,
+"n_words": 5,
+"text": "in accordance and in compliance",
+"top": 1272
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1071,
+"n_words": 5,
+"text": "with The Transplantation of Human",
+"top": 1310
+},
+{
+"col": 1,
+"conf": 95.7,
+"left": 1072,
+"n_words": 5,
+"text": "Organs (Amendment) Bill, 2011 and",
+"top": 1349
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1072,
+"n_words": 8,
+"text": "the organ donated is for the use of",
+"top": 1387
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1071,
+"n_words": 4,
+"text": "the Insured Person, and",
+"top": 1427
+},
+{
+"col": 1,
+"conf": 90.2,
+"left": 990,
+"n_words": 6,
+"text": "ii. We have accepted an inpatient",
+"top": 1476
+},
+{
+"col": 1,
+"conf": 95.9,
+"left": 1074,
+"n_words": 4,
+"text": "Hospitalization claim for the",
+"top": 1513
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 1073,
+"n_words": 5,
+"text": "insured member under In Patient",
+"top": 1552
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1074,
+"n_words": 3,
+"text": "Hospitalization Treatment (section",
+"top": 1592
+},
+{
+"col": 1,
+"conf": 88.6,
+"left": 1074,
+"n_words": 1,
+"text": "B1).",
+"top": 1631
+},
+{
+"col": 1,
+"conf": 94.4,
+"left": 908,
+"n_words": 3,
+"text": "B6. Domiciliary Treatment",
+"top": 1680
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 988,
+"n_words": 7,
+"text": "We will cover for expenses related to",
+"top": 1729
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 991,
+"n_words": 5,
+"text": "Domiciliary Hospitalization of the insured",
+"top": 1767
+},
+{
+"col": 1,
+"conf": 95.7,
+"left": 990,
+"n_words": 6,
+"text": "person if the treatment exceeds beyond",
+"top": 1806
+},
+{
+"col": 1,
+"conf": 96.0,
+"left": 988,
+"n_words": 7,
+"text": "three days. The treatment must be for",
+"top": 1845
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 990,
+"n_words": 7,
+"text": "management of an illness and not for",
+"top": 1884
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 988,
+"n_words": 7,
+"text": "enteral feedings or end of life care.",
+"top": 1922
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 988,
+"n_words": 8,
+"text": "At the time of claiming under this benefit,",
+"top": 1967
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 988,
+"n_words": 6,
+"text": "we shall require certification from the",
+"top": 2010
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 988,
+"n_words": 6,
+"text": "treating doctor fulfilling the conditions as",
+"top": 2049
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 990,
+"n_words": 5,
+"text": "mentioned under the general definitions",
+"top": 2087
+}
+],
+"mean_conf": 94.2,
+"n_words": 513,
+"page": 7,
+"text": "Person on his / her most recent birthday\nas per the English calendar, regardless of\nthe actual time of birth.\n2. Policy\nPolicy means the contract of insurance\nincluding but not limited to Policy Schedule,\nEndorsements , Policy Wordings and Riders.\n3. Policy period\nPolicy Period means the time during\nwhich this Policy is in effect. Such period\ncommences from Commencement Date\nand ends on the Expiry Date and specifically\nappears in the Policy Schedule.\n4. Policy Schedule\nPolicy Schedule means the Policy Schedule\nattached to and forming part of Policy.\n5. Policy year\nPolicy Year means a period of twelve\nmonths beginning from the date of\ncommencement of the Policy period\nand ending on the last day of such\ntwelve-month period. For the purpose of\nsubsequent years, policy year shall mean\na period of twelve months commencing\nfrom the end of the previous policy year\nand lapsing on the last day of such twelve-\nmonth period, till the Policy Expiry date.\nSection 2 - Benefits\nThe following benefits are payable subject to\nTerms and Conditions of the policy:\nB1. In-Patient Treatment\nWewill cover for expenses for\nhospitalization due to disease/illness/Injury\nduring the policy period that requires an\nInsured Person's admission in a hospital\nas an inpatient.\nMedical expenses directly related to the\nhospitalization would be payable.\nB2. Pre-Hospitalization expenses\nWe will cover for expenses for Pre-\nHospitalization consultations,\ninvestigations and medicines incurred\nupto 60 days before the date of admission\nto the hospital.\nThe benefit is payable if We have admitted\na claim under B1 or B4 or B6.\nB3. Post-Hospitalization expenses\nWe will cover for expenses for Post-\nHospitalization consultations,\ninvestigations and medicines incurred upto\n90 days after discharge from the hospital.\nThe benefit is payable if We have admitted\na claim under B1 or B4 or B6.\nB4. Day Care Procedures\nWe will cover expenses for listed Day Care\nTreatment due to disease/illness/Injury\nduring the policy period taken at a hospital\nor a Day Care Centre. The list of such day\ncare procedures covered is available on\nour website (www.tataaig.com).\nTreatment normally taken on out-patient\nbasis is not included in the scope of this\ncover.\nB5. Organ Donor\nWe will cover for Medical and surgical\nExpenses of the organ donor for harvesting\nthe organ where an Insured Person is the\nrecipient provided that:\ni. | The organ donor is any person whose\norgan has been made available\nin accordance and in compliance\nwith The Transplantation of Human\nOrgans (Amendment) Bill, 2011 and\nthe organ donated is for the use of\nthe Insured Person, and\nii. We have accepted an inpatient\nHospitalization claim for the\ninsured member under In Patient\nHospitalization Treatment (section\nB1).\nB6. Domiciliary Treatment\nWe will cover for expenses related to\nDomiciliary Hospitalization of the insured\nperson if the treatment exceeds beyond\nthree days. The treatment must be for\nmanagement of an illness and not for\nenteral feedings or end of life care.\nAt the time of claiming under this benefit,\nwe shall require certification from the\ntreating doctor fulfilling the conditions as\nmentioned under the general definitions"
+}

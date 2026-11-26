@@ -1,0 +1,22 @@
+qid,policy_id,style,flagged_by_owner,linted,reason,question
+final-tata-02-q2,tata_medicare_plus,keyword,0,1,no_verb (keyword-only); typo 'chnage' (did you mean 'chainage'),Tata MediCare Plus chnage policyholder and sum insured timing
+final-tata-03-q2,tata_medicare_plus,keyword,0,1,short (6 words); vague_list in gold: 'prescribed' not followed by items,Tata MediCare Plus vitamin tablets covered
+final-tata-04-q2,tata_medicare_plus,keyword,0,1,short (6 words); no_verb (keyword-only); typo 'experimantal' (did you mean 'experimental'),Tata MediCare Plus experimantal treatment meaning
+final-tata-05-q2,tata_medicare_plus,keyword,0,1,short (6 words); no_verb (keyword-only),Tata MediCare Plus claim intimation timelins
+final-tata-06-q2,tata_medicare_plus,keyword,0,1,no_verb (keyword-only); typo 'forfiet' (did you mean 'forfeit'),Tata MediCare Plus fraud forfiet premium honest misstatement
+final-care-02-q1,care_classic,persona,0,1,vague_list in gold: 'listed' not followed by items,I raised my cover amount on my Care Classic plan this year. Will the wait before certain listed ailments get paid for start over again?
+final-care-02-q2,care_classic,keyword,0,1,short (6 words); typo 'catarct' (did you mean 'cataract'),Care Classic catarct surgery wait months
+final-care-03-q1,care_classic,persona,0,1,typo 'blacklisted' (did you mean 'blackseed'),My uncle was hit by a car and rushed to a hospital that the insurer behind Care Classic had blacklisted. Will any of his bill be paid?
+final-care-03-q2,care_classic,keyword,0,1,no_verb (keyword-only),Care Classic criminal act or pro adventure sport exclusion
+final-care-06-q2,care_classic,keyword,1,1,short (7 words); typo 'recieve' (did you mean 'reachieve'),Care Classic can agent recieve my notice
+final-care-07-q2,care_classic,keyword,0,1,short (6 words); no_verb (keyword-only),Care Classic online doctor chat consulation
+final-reassure-01-q2,niva_reassure,keyword,0,1,no_verb (keyword-only); typo 'additons' (did you mean 'additions'),Niva Bupa ReAssure loyalty additons usage order claim
+final-reassure-04-q2,niva_reassure,keyword,1,1,no_verb (keyword-only),Niva Bupa ReAssure floater max claim all members
+final-reassure-05-q2,niva_reassure,keyword,0,1,no_verb (keyword-only),Niva Bupa ReAssure cashles approval validity mismatch details
+final-reassure-05-h,niva_reassure,hard,1,1,vague_list in gold: 'listed' not followed by items,"Under Niva Bupa ReAssure, suppose the insurer declines my request for direct hospital settlement because the long-term nature of my condition is not backed by clinical evidence. What can I do instead, does sending those papers mean the insurer accepts it must pay, and by when must the insurer be notified in writing?"
+final-reassure-06-q2,niva_reassure,keyword,0,1,short (7 words),Niva Bupa ReAssure cancel policy refund notice
+final-aspire-02-q2,niva_aspire,keyword,0,1,no_verb (keyword-only),Niva Bupa Aspire hernia claim in first month
+final-aspire-03-q2,niva_aspire,keyword,0,1,no_verb (keyword-only); typo 'treatmnts' (did you mean 'treatments'),Niva Bupa Aspire spa nature cure unproven treatmnts
+final-aspire-04-q2,niva_aspire,keyword,0,1,short (6 words); no_verb (keyword-only); typo 'expences' (did you mean 'expenses'),Niva Bupa Aspire medical expences definition
+final-aspire-06-q2,niva_aspire,keyword,0,1,short (7 words); no_verb (keyword-only); typo 'portabilty' (did you mean 'portability'),Niva Bupa Aspire portabilty waiting period credits
+final-aspire-07-q2,niva_aspire,keyword,0,1,no_verb (keyword-only); typo 'admision' (did you mean 'admission'),Niva Bupa Aspire ICU admision limit shared room

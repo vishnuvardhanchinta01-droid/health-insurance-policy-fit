@@ -1,0 +1,13 @@
+question,form_profile,gold_missing,intent,cost_kind,got_missing,clarifying_question,asked,correct,right_field
+What would the yearly premium be on Niva Bupa ReAssure? We live in Pune and want 10 lakh cover.,{},ages,cost,premium,ages,What are the ages of everyone who would be covered?,True,True,True
+What would Niva Bupa Aspire cost for me per year? I am 40 and want 5 lakh cover.,{},zone,cost,premium,zone,Which city do you live in?,True,True,True
+"What would Care Classic cost per year for my wife and me, ages 45 and 42, in Delhi?",{},sum_insured,cost,premium,sum_insured,What sum insured (cover amount) are you considering?,True,True,True
+"We are 35 and 33, live in Mumbai and have a 10 lakh policy. How much will the insurer pay for a hospital stay?",{},bill,cost,claim,bill,What is the hospital bill amount (and the number of days in hospital)?,True,True,True
+"Which policy suits us best? We are 30 and 28, live in Hyderabad and want 10 lakh cover.",{},needs,fit,none,needs,"What do you most need the policy to cover (for example maternity, a pre-existing condition, a room type)?",True,True,True
+Compare Care Classic and Niva Bupa ReAssure for me.,{},parameter,compare,none,parameter,"Which feature should I compare (for example waiting period, co-payment, room rent)?",True,True,True
+Does Care Classic cover AYUSH treatment?,{},,clause,none,,,False,True,True
+What is the yearly premium for Niva Bupa ReAssure for ages 31 and 29 in Hyderabad with a 10 lakh sum insured?,{},,cost,premium,,,False,True,True
+How much would Niva Bupa ReAssure cost per year?,"{""ages"": [31, 29], ""city"": ""Hyderabad"", ""sum_insured"": 1000000}",,cost,premium,,,False,True,True
+Compare the pre-existing disease waiting period across all four policies.,{},,compare,none,parameter,"Which feature should I compare (for example waiting period, co-payment, room rent)?",True,False,False
+"We are 62 and 60 in Delhi, want 10 lakh cover and Mr Sharma has type 2 diabetes. Which of the four policies fits us?",{},,fit,none,,,False,True,True
+What is the free-look period of Niva Bupa Aspire?,{},,clause,none,,,False,True,True

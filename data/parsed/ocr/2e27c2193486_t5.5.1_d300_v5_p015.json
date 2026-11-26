@@ -1,0 +1,831 @@
+{
+"blocks": [
+[
+119,
+115,
+849,
+2111
+],
+[
+905,
+115,
+1639,
+2113
+]
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com | IRDA of India Registration No.:108 | CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 | REG-IMP-V1-300924"
+],
+"lines": [
+{
+"block": 0,
+"conf": 96.5,
+"left": 284,
+"n_words": 5,
+"text": "treatment costs, the insured person",
+"top": 115
+},
+{
+"block": 0,
+"conf": 96.2,
+"left": 285,
+"n_words": 7,
+"text": "shall have the right to require a",
+"top": 154
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 285,
+"n_words": 6,
+"text": "settlement of his/her claim in terms",
+"top": 193
+},
+{
+"block": 0,
+"conf": 96.3,
+"left": 285,
+"n_words": 8,
+"text": "of any of his/her policies. In all such",
+"top": 232
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 285,
+"n_words": 6,
+"text": "cases the insurer chosen by the",
+"top": 270
+},
+{
+"block": 0,
+"conf": 94.4,
+"left": 286,
+"n_words": 6,
+"text": "Insured person shall be obliged to",
+"top": 309
+},
+{
+"block": 0,
+"conf": 96.2,
+"left": 283,
+"n_words": 8,
+"text": "settle the claim as long as the claim",
+"top": 347
+},
+{
+"block": 0,
+"conf": 95.9,
+"left": 286,
+"n_words": 7,
+"text": "Is within the limits of and according",
+"top": 386
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 284,
+"n_words": 7,
+"text": "to the terms of the chosen policy.",
+"top": 425
+},
+{
+"block": 0,
+"conf": 78.0,
+"left": 203,
+"n_words": 5,
+"text": "ll. Insured person having multiple",
+"top": 476
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 286,
+"n_words": 7,
+"text": "policies shall also have the right to",
+"top": 515
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 286,
+"n_words": 6,
+"text": "preter claims under this policy for",
+"top": 553
+},
+{
+"block": 0,
+"conf": 96.2,
+"left": 284,
+"n_words": 5,
+"text": "the amounts disallowed under any",
+"top": 592
+},
+{
+"block": 0,
+"conf": 93.9,
+"left": 285,
+"n_words": 8,
+"text": "other policy / policies even if the sum",
+"top": 630
+},
+{
+"block": 0,
+"conf": 87.9,
+"left": 284,
+"n_words": 6,
+"text": "Insured Is not exhausted. Then the",
+"top": 669
+},
+{
+"block": 0,
+"conf": 89.3,
+"left": 286,
+"n_words": 4,
+"text": "Insurer shall independently settle",
+"top": 708
+},
+{
+"block": 0,
+"conf": 96.3,
+"left": 284,
+"n_words": 7,
+"text": "the claim subject to the terms and",
+"top": 746
+},
+{
+"block": 0,
+"conf": 96.7,
+"left": 286,
+"n_words": 4,
+"text": "conditions of this policy.",
+"top": 785
+},
+{
+"block": 0,
+"conf": 81.5,
+"left": 203,
+"n_words": 8,
+"text": "i. If the amount tu be claimed exceeds",
+"top": 838
+},
+{
+"block": 0,
+"conf": 96.2,
+"left": 284,
+"n_words": 6,
+"text": "the Sum Insured under a single",
+"top": 872
+},
+{
+"block": 0,
+"conf": 94.3,
+"left": 286,
+"n_words": 5,
+"text": "Policy, the Insured Person shall",
+"top": 915
+},
+{
+"block": 0,
+"conf": 96.1,
+"left": 286,
+"n_words": 6,
+"text": "have the right to choose Insurer",
+"top": 954
+},
+{
+"block": 0,
+"conf": 94.8,
+"left": 286,
+"n_words": 6,
+"text": "trum whom he/she wants to claim",
+"top": 992
+},
+{
+"block": 0,
+"conf": 94.1,
+"left": 283,
+"n_words": 7,
+"text": "the balance amount and we will assist",
+"top": 1031
+},
+{
+"block": 0,
+"conf": 93.5,
+"left": 284,
+"n_words": 6,
+"text": "the insured person tn facilitating the",
+"top": 1069
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 285,
+"n_words": 1,
+"text": "same.",
+"top": 1116
+},
+{
+"block": 0,
+"conf": 90.4,
+"left": 203,
+"n_words": 7,
+"text": "lv. Where an insured person has policies",
+"top": 1159
+},
+{
+"block": 0,
+"conf": 85.3,
+"left": 286,
+"n_words": 6,
+"text": "trum more than one insurer to",
+"top": 1198
+},
+{
+"block": 0,
+"conf": 95.3,
+"left": 287,
+"n_words": 6,
+"text": "cover the same risk on Indemnity",
+"top": 1237
+},
+{
+"block": 0,
+"conf": 95.5,
+"left": 286,
+"n_words": 6,
+"text": "basis, the Insured person shall only",
+"top": 1275
+},
+{
+"block": 0,
+"conf": 73.6,
+"left": 286,
+"n_words": 5,
+"text": "be indemnitied the treatment costs",
+"top": 1314
+},
+{
+"block": 0,
+"conf": 73.1,
+"left": 286,
+"n_words": 6,
+"text": "In accurdance with the terms and",
+"top": 1352
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 285,
+"n_words": 5,
+"text": "conditions of the chosen policy.",
+"top": 1391
+},
+{
+"block": 0,
+"conf": 92.4,
+"left": 119,
+"n_words": 2,
+"text": "6. Fraud",
+"top": 1443
+},
+{
+"block": 0,
+"conf": 95.0,
+"left": 203,
+"n_words": 8,
+"text": "If any claim made by the insured person,",
+"top": 1493
+},
+{
+"block": 0,
+"conf": 90.3,
+"left": 203,
+"n_words": 9,
+"text": "Is IN any respect fraudulent, or if any false",
+"top": 1531
+},
+{
+"block": 0,
+"conf": 94.1,
+"left": 202,
+"n_words": 7,
+"text": "statement, or declaration is made or used",
+"top": 1570
+},
+{
+"block": 0,
+"conf": 86.2,
+"left": 203,
+"n_words": 7,
+"text": "In support thereof, or f any fraudulent",
+"top": 1608
+},
+{
+"block": 0,
+"conf": 94.6,
+"left": 204,
+"n_words": 8,
+"text": "means or devices are used by the insured",
+"top": 1647
+},
+{
+"block": 0,
+"conf": 93.7,
+"left": 204,
+"n_words": 7,
+"text": "person or anyune acting on his/her behalf",
+"top": 1685
+},
+{
+"block": 0,
+"conf": 92.8,
+"left": 201,
+"n_words": 8,
+"text": "tu obtain any benefit under tnis policy, al",
+"top": 1724
+},
+{
+"block": 0,
+"conf": 80.3,
+"left": 205,
+"n_words": 9,
+"text": "benefits under tn s pul cy and the premium",
+"top": 1763
+},
+{
+"block": 0,
+"conf": 89.7,
+"left": 204,
+"n_words": 7,
+"text": "pa d shall be fo te ted.",
+"top": 1801
+},
+{
+"block": 0,
+"conf": 82.7,
+"left": 202,
+"n_words": 6,
+"text": "Ally amount already paid against claims",
+"top": 1852
+},
+{
+"block": 0,
+"conf": 82.1,
+"left": 204,
+"n_words": 7,
+"text": "made unde” tns policy but wnicn are",
+"top": 1891
+},
+{
+"block": 0,
+"conf": 69.6,
+"left": 202,
+"n_words": 9,
+"text": "found traudu exc ate’ snail De repad 92y all",
+"top": 1930
+},
+{
+"block": 0,
+"conf": 84.7,
+"left": 206,
+"n_words": 5,
+"text": "reciplent(s)/pulicyno de(s), wno has made",
+"top": 1968
+},
+{
+"block": 0,
+"conf": 57.0,
+"left": 202,
+"n_words": 7,
+"text": "that particula’ claim, wno sna be jo'ntly",
+"top": 2008
+},
+{
+"block": 0,
+"conf": 83.8,
+"left": 203,
+"n_words": 9,
+"text": "and severa ly iab e fo” sucn repayment to",
+"top": 2046
+},
+{
+"block": 0,
+"conf": 60.4,
+"left": 202,
+"n_words": 2,
+"text": "tne Insurer.",
+"top": 2089
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 991,
+"n_words": 7,
+"text": "For the purpose of this clause, the",
+"top": 115
+},
+{
+"block": 1,
+"conf": 93.2,
+"left": 989,
+"n_words": 6,
+"text": "expression “fraud” means any of the",
+"top": 153
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 988,
+"n_words": 6,
+"text": "following acts committed by the insured",
+"top": 191
+},
+{
+"block": 1,
+"conf": 95.2,
+"left": 990,
+"n_words": 8,
+"text": "person or by his agent or the hospital/",
+"top": 229
+},
+{
+"block": 1,
+"conf": 95.8,
+"left": 991,
+"n_words": 7,
+"text": "doctor/any other party acting on behalf of",
+"top": 267
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 988,
+"n_words": 7,
+"text": "the insured person, with intent to deceive",
+"top": 305
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 988,
+"n_words": 9,
+"text": "the insurer or to induce the insurer to issue",
+"top": 339
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 989,
+"n_words": 3,
+"text": "an insurance policy:",
+"top": 382
+},
+{
+"block": 1,
+"conf": 91.5,
+"left": 988,
+"n_words": 9,
+"text": "a) the suggestion, as a fact of that which",
+"top": 429
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 1072,
+"n_words": 7,
+"text": "is not true and which the insured",
+"top": 468
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 1073,
+"n_words": 7,
+"text": "person does not believe to be true;",
+"top": 507
+},
+{
+"block": 1,
+"conf": 82.9,
+"left": 990,
+"n_words": 8,
+"text": "b) —theactive concealment of a fact by the",
+"top": 555
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 1072,
+"n_words": 5,
+"text": "insured person having knowledge or",
+"top": 594
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 1072,
+"n_words": 4,
+"text": "belief of the fact;",
+"top": 632
+},
+{
+"block": 1,
+"conf": 93.0,
+"left": 989,
+"n_words": 7,
+"text": "c) anyother act fitted to deceive; and",
+"top": 681
+},
+{
+"block": 1,
+"conf": 87.5,
+"left": 989,
+"n_words": 9,
+"text": "d) any such act or omission as the law",
+"top": 731
+},
+{
+"block": 1,
+"conf": 96.8,
+"left": 1071,
+"n_words": 5,
+"text": "specially declares to be fraudulent.",
+"top": 769
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 987,
+"n_words": 6,
+"text": "The Company shall not repudiate the",
+"top": 819
+},
+{
+"block": 1,
+"conf": 94.0,
+"left": 989,
+"n_words": 8,
+"text": "claim and / or forfeit the policy benefits",
+"top": 859
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 8,
+"text": "on the ground of Fraud, if the insured",
+"top": 897
+},
+{
+"block": 1,
+"conf": 95.4,
+"left": 990,
+"n_words": 7,
+"text": "person / beneficiary can prove that the",
+"top": 935
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 988,
+"n_words": 8,
+"text": "misstatement was true to the best of his",
+"top": 973
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 990,
+"n_words": 6,
+"text": "knowledge and there was no deliberate",
+"top": 1010
+},
+{
+"block": 1,
+"conf": 96.1,
+"left": 989,
+"n_words": 7,
+"text": "intention to suppress the fact or that",
+"top": 1049
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 988,
+"n_words": 6,
+"text": "such misstatement of or suppression of",
+"top": 1087
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 990,
+"n_words": 7,
+"text": "material fact are within the knowledge of",
+"top": 1125
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 987,
+"n_words": 2,
+"text": "the insurer.",
+"top": 1163
+},
+{
+"block": 1,
+"conf": 68.8,
+"left": 905,
+"n_words": 2,
+"text": "7. Cancellation",
+"top": 1211
+},
+{
+"block": 1,
+"conf": 89.5,
+"left": 989,
+"n_words": 6,
+"text": "i. The policyholder may cancel this",
+"top": 1261
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 1073,
+"n_words": 7,
+"text": "policy by giving 7 days written notice",
+"top": 1299
+},
+{
+"block": 1,
+"conf": 95.8,
+"left": 1071,
+"n_words": 7,
+"text": "and in such an event, the Company",
+"top": 1337
+},
+{
+"block": 1,
+"conf": 95.9,
+"left": 1071,
+"n_words": 4,
+"text": "shall refund proportionate premium",
+"top": 1375
+},
+{
+"block": 1,
+"conf": 87.6,
+"left": 1071,
+"n_words": 6,
+"text": "for the unexpired pol'cy period. No",
+"top": 1413
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 1074,
+"n_words": 6,
+"text": "refunds of premium shall be made",
+"top": 1450
+},
+{
+"block": 1,
+"conf": 86.9,
+"left": 1073,
+"n_words": 5,
+"text": "‘n respect of Cancellat‘on where",
+"top": 1489
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 1072,
+"n_words": 7,
+"text": "any claim has been admitted or has",
+"top": 1526
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 1073,
+"n_words": 6,
+"text": "been lodged or any benefit under",
+"top": 1565
+},
+{
+"block": 1,
+"conf": 85.7,
+"left": 1071,
+"n_words": 7,
+"text": "th’s Policy has been ava'led by the",
+"top": 1603
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 1073,
+"n_words": 2,
+"text": "Insured Person.",
+"top": 1642
+},
+{
+"block": 1,
+"conf": 85.1,
+"left": 990,
+"n_words": 7,
+"text": "ii. ©The Company may cancel the policy",
+"top": 1689
+},
+{
+"block": 1,
+"conf": 84.6,
+"left": 1072,
+"n_words": 7,
+"text": "at ary time on grounds of established",
+"top": 1727
+},
+{
+"block": 1,
+"conf": 73.8,
+"left": 1073,
+"n_words": 4,
+"text": "fraud, misrepresentat’‘on or non-",
+"top": 1765
+},
+{
+"block": 1,
+"conf": 96.0,
+"left": 1075,
+"n_words": 6,
+"text": "disclosure of material facts by the",
+"top": 1803
+},
+{
+"block": 1,
+"conf": 80.3,
+"left": 1074,
+"n_words": 4,
+"text": "Po icyholder/iInsured Person oy",
+"top": 1841
+},
+{
+"block": 1,
+"conf": 80.5,
+"left": 1071,
+"n_words": 6,
+"text": "giv'ng 15 days’ written notice. There",
+"top": 1879
+},
+{
+"block": 1,
+"conf": 81.8,
+"left": 1073,
+"n_words": 7,
+"text": "would be no refund of p‘em’um on",
+"top": 1918
+},
+{
+"block": 1,
+"conf": 76.2,
+"left": 1075,
+"n_words": 4,
+"text": "canceilation on estaplisned fraud,",
+"top": 1956
+},
+{
+"block": 1,
+"conf": 83.2,
+"left": 1074,
+"n_words": 4,
+"text": "misrepresentation o” non-d sclosure",
+"top": 1994
+},
+{
+"block": 1,
+"conf": 82.3,
+"left": 1073,
+"n_words": 3,
+"text": "of material facts.",
+"top": 2031
+},
+{
+"block": 1,
+"conf": 76.1,
+"left": 906,
+"n_words": 2,
+"text": "8. Migration",
+"top": 2080
+}
+],
+"mean_conf": 90.8,
+"n_words": 613,
+"page": 15,
+"rotated": 0,
+"text": "treatment costs, the insured person\nshall have the right to require a\nsettlement of his/her claim in terms\nof any of his/her policies. In all such\ncases the insurer chosen by the\nInsured person shall be obliged to\nsettle the claim as long as the claim\nIs within the limits of and according\nto the terms of the chosen policy.\nll. Insured person having multiple\npolicies shall also have the right to\npreter claims under this policy for\nthe amounts disallowed under any\nother policy / policies even if the sum\nInsured Is not exhausted. Then the\nInsurer shall independently settle\nthe claim subject to the terms and\nconditions of this policy.\ni. If the amount tu be claimed exceeds\nthe Sum Insured under a single\nPolicy, the Insured Person shall\nhave the right to choose Insurer\ntrum whom he/she wants to claim\nthe balance amount and we will assist\nthe insured person tn facilitating the\nsame.\nlv. Where an insured person has policies\ntrum more than one insurer to\ncover the same risk on Indemnity\nbasis, the Insured person shall only\nbe indemnitied the treatment costs\nIn accurdance with the terms and\nconditions of the chosen policy.\n6. Fraud\nIf any claim made by the insured person,\nIs IN any respect fraudulent, or if any false\nstatement, or declaration is made or used\nIn support thereof, or f any fraudulent\nmeans or devices are used by the insured\nperson or anyune acting on his/her behalf\ntu obtain any benefit under tnis policy, al\nbenefits under tn s pul cy and the premium\npa d shall be fo te ted.\nAlly amount already paid against claims\nmade unde” tns policy but wnicn are\nfound traudu exc ate’ snail De repad 92y all\nreciplent(s)/pulicyno de(s), wno has made\nthat particula’ claim, wno sna be jo'ntly\nand severa ly iab e fo” sucn repayment to\ntne Insurer.\nFor the purpose of this clause, the\nexpression “fraud” means any of the\nfollowing acts committed by the insured\nperson or by his agent or the hospital/\ndoctor/any other party acting on behalf of\nthe insured person, with intent to deceive\nthe insurer or to induce the insurer to issue\nan insurance policy:\na) the suggestion, as a fact of that which\nis not true and which the insured\nperson does not believe to be true;\nb) —theactive concealment of a fact by the\ninsured person having knowledge or\nbelief of the fact;\nc) anyother act fitted to deceive; and\nd) any such act or omission as the law\nspecially declares to be fraudulent.\nThe Company shall not repudiate the\nclaim and / or forfeit the policy benefits\non the ground of Fraud, if the insured\nperson / beneficiary can prove that the\nmisstatement was true to the best of his\nknowledge and there was no deliberate\nintention to suppress the fact or that\nsuch misstatement of or suppression of\nmaterial fact are within the knowledge of\nthe insurer.\n7. Cancellation\ni. The policyholder may cancel this\npolicy by giving 7 days written notice\nand in such an event, the Company\nshall refund proportionate premium\nfor the unexpired pol'cy period. No\nrefunds of premium shall be made\n‘n respect of Cancellat‘on where\nany claim has been admitted or has\nbeen lodged or any benefit under\nth’s Policy has been ava'led by the\nInsured Person.\nii. ©The Company may cancel the policy\nat ary time on grounds of established\nfraud, misrepresentat’‘on or non-\ndisclosure of material facts by the\nPo icyholder/iInsured Person oy\ngiv'ng 15 days’ written notice. There\nwould be no refund of p‘em’um on\ncanceilation on estaplisned fraud,\nmisrepresentation o” non-d sclosure\nof material facts.\n8. Migration"
+}

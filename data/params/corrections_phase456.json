@@ -1,0 +1,104 @@
+{
+ "_about": "Corrections found after the parameter extraction was frozen (checker agent flag, 2026-11-19). The extraction input for niva_reassure/process did not include chunks 4.6 and 4.7, so the field was recorded as not_stated. Quotes are verbatim from data/parsed/chunks/niva_reassure.jsonl (checked by scripts/report/check_reports.py). data/params/<policy>.json is left unchanged. Second correction (C1 audit, 2026-11-19): niva_aspire icu_limit was recorded not_stated but chunk 4.1.18 says ICU admission is paid up to Sum Insured. Third correction (C2): niva_reassure renewal_max_age: the extractor wrote '(no maximum age stated)', which clause 8.3 does not say; reworded to what the clause says. Fourth correction (cleanup2 D3): tata and care sum_insured_options marked in_table with the rate-chart pages (lists from eval/phase456/inventory.md and the parsed rate CSVs).",
+ "niva_reassure": {
+  "pre_and_post_hospitalisation_days": {
+   "entries": [
+    {
+     "value": "60 days",
+     "unit": "days",
+     "applies_to": "pre-hospitalization (immediately before admission); reimbursement basis only",
+     "chunk_id": "niva_reassure:wording:4.6",
+     "quote": "We will pay above mentioned Pre-hospitalization Medical Expenses only for period up to 60 days immediately preceding",
+     "status": "stated",
+     "page": 10
+    },
+    {
+     "value": "180 days",
+     "unit": "days",
+     "applies_to": "post-hospitalization (immediately after discharge); reimbursement basis only",
+     "chunk_id": "niva_reassure:wording:4.7",
+     "quote": "We will pay Post-hospitalization Medical Expenses only for up to 180 days immediately following",
+     "status": "stated",
+     "page": 10
+    }
+   ],
+   "note": "added in phase 4-6 step 3; see _about"
+  },
+  "renewal_max_age": {
+   "entries": [
+    {
+     "value": "Renewable except on grounds of established fraud, non-disclosure or misrepresentation; renewal cannot be denied because of claims in earlier years. This clause gives no maximum renewal age.",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "niva_reassure:wording:8.3",
+     "quote": "A health insurance policy shall be renewable except on grounds of established fraud or non-disclosure or misrepresentation by the insured.",
+     "status": "stated",
+     "page": 31,
+     "source_doc": "wording"
+    },
+    {
+     "value": "31 years",
+     "unit": "years",
+     "applies_to": "child Insured Person in a Family Floater Policy: must take a separate policy at renewal",
+     "chunk_id": "niva_reassure:wording:8.18",
+     "quote": "has completed Age 31 years at the time of Renewal in a Family Floater Policy",
+     "status": "conditional",
+     "page": 35,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "reworded in phase 4-6 cleanup C2; see _about"
+  }
+ },
+ "niva_aspire": {
+  "icu_limit": {
+   "entries": [
+    {
+     "value": "no separate ICU limit: ICU admission is paid up to the Sum Insured, irrespective of room type",
+     "unit": "text",
+     "applies_to": "ICU admission, any room type chosen",
+     "chunk_id": "niva_aspire:wording:4.1.18",
+     "quote": "Irrespective of the Room type you choose, ICU admission will always be paid up to Sum Insured.",
+     "status": "stated",
+     "page": 14,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "added in phase 4-6 cleanup C1; see _about"
+  }
+ },
+ "tata_medicare_plus": {
+  "sum_insured_options": {
+   "entries": [
+    {
+     "value": "3L, 5L, 10L, 15L, 20L, 25L, 50L, 1Cr",
+     "unit": "Rs",
+     "applies_to": "rate chart columns (base plan)",
+     "chunk_id": "",
+     "quote": "",
+     "status": "in_table",
+     "page": "rate_chart pp 1-3",
+     "source_doc": "rate_chart"
+    }
+   ],
+   "note": "The wording gives no list; the options are the sum-insured columns of the rate chart (data/parsed/rates). Set in cleanup2 D3."
+  }
+ },
+ "care_classic": {
+  "sum_insured_options": {
+   "entries": [
+    {
+     "value": "1L, 2L, 3L, 4L, 5L, 7L, 10L, 15L, 20L, 25L",
+     "unit": "Rs",
+     "applies_to": "rate chart columns (base plan)",
+     "chunk_id": "",
+     "quote": "",
+     "status": "in_table",
+     "page": "rate_chart p 1",
+     "source_doc": "rate_chart"
+    }
+   ],
+   "note": "The wording gives no list; the options are the sum-insured columns of the rate chart (data/parsed/rates). Set in cleanup2 D3."
+  }
+ }
+}

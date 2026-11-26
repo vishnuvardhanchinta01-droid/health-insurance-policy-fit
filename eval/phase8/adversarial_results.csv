@@ -1,0 +1,7 @@
+kind,n,v1_before_fix,v2_window12,v3_tightened
+drop_not,10,10,0,10
+change_number,10,10,10,10
+opposite_word,10,10,10,10
+cross_policy,10,10,10,10
+control,10,0,0,0
+ALL injected,40,40,30,40

@@ -1,0 +1,267 @@
+{
+ "task_id": "cost-c11",
+ "question": "A person insured under Care Classic (Care Health) (sum insured Rs 1,000,000) is admitted to hospital for 3 days for an illness; the policy is 400 days old. Bill: room and boarding (room_rent) Rs 12,000; doctors' fees (doctor_fees) Rs 50,000; nursing (nursing) Rs 8,000; medicines and consumables (medicines) Rs 20,000; investigations and other (other) Rs 12,000; total Rs 102,000. Also: the eldest insured member's age when the policy was first bought was 45; room taken: shared; the claim is for a pre-existing disease and the policy has been in force for 20 months. How much does the insurer pay and how much does the person pay (rupees)? Apply the policy's own rules.",
+ "profile": {
+  "ages": [
+   45
+  ],
+  "sum_insured": 1000000,
+  "bill_items": [
+   {
+    "name": "room and boarding",
+    "amount": 12000,
+    "category": "room_rent"
+   },
+   {
+    "name": "doctors' fees",
+    "amount": 50000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "nursing",
+    "amount": 8000,
+    "category": "nursing"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 20000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 12000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 3,
+  "policy_age_days": 400,
+  "entry_age": 45,
+  "room_type": "shared",
+  "pre_existing_months": 20
+ },
+ "final": "The insurer pays Rs 0 and the person pays Rs 102000. These figures come from the cost engine for Care Classic.\n\nThe claim is excluded because it is for a pre-existing disease. The wording excludes treatment of a pre-existing disease and its direct complications until 36 months of continuous coverage have passed since the first policy began [care_classic:wording:4.Excl01]. The policy has been in force for 20 months, so the waiting period has not ended. The cost engine also reports that the initial waiting period check passed at 400 days of policy age, so the pre-existing waiting period is what excludes the claim.\n\nThe wording says the 36 months is reduced by any prior continuous cover under portability rules [care_classic:wording:4.Excl01]. The 20 months given is the only cover period I used. If the person had earlier continuous cover, the result could change.\n\nBecause the claim is excluded, room type, sub-limits and the sum insured of Rs 1000000 do not affect the result. The whole Rs 102000 bill falls on the person.\n\nThe engine compares months with days using 1 month = 30.4375 days. This is decision support on public documents, not insurance advice.",
+ "tool_calls": [
+  {
+   "name": "out_of_pocket",
+   "input": {
+    "policy": "care_classic",
+    "bill_items": [
+     {
+      "name": "room and boarding",
+      "amount": 12000,
+      "category": "room_rent"
+     },
+     {
+      "name": "doctors' fees",
+      "amount": 50000,
+      "category": "doctor_fees"
+     },
+     {
+      "name": "nursing",
+      "amount": 8000,
+      "category": "nursing"
+     },
+     {
+      "name": "medicines and consumables",
+      "amount": 20000,
+      "category": "medicines"
+     },
+     {
+      "name": "investigations and other",
+      "amount": 12000,
+      "category": "other"
+     }
+    ],
+    "days_in_hospital": 3,
+    "policy_age_days": 400,
+    "sum_insured": 1000000,
+    "room_type": "shared",
+    "claim_type": "illness",
+    "entry_age": 45,
+    "pre_existing_months": 20
+   }
+  },
+  {
+   "name": "search_policy",
+   "input": {
+    "policy": "care_classic",
+    "query": "pre-existing diseases waiting period 36 months continuous coverage exclusion"
+   }
+  }
+ ],
+ "results": [
+  {
+   "exact": true,
+   "insurer_pays": 0,
+   "person_pays": 102000,
+   "steps": [
+    {
+     "rule": "initial waiting period",
+     "before": 102000,
+     "after": 102000,
+     "status": "passed",
+     "why": "policy age 400 days >= 30 days: passed",
+     "clause": {
+      "chunk_id": "care_classic:wording:4.Excl03",
+      "page": 17,
+      "quote": "Expenses related to the treatment of any\nillness within 30 days from the first policy\ncommencement date shall be excluded\nexcept claims arising due to an accident,\nprovided the same are covered."
+     }
+    },
+    {
+     "rule": "pre-existing waiting period",
+     "before": 102000,
+     "after": 0,
+     "status": "excluded",
+     "why": "20 months of cover, 36 required",
+     "clause": {
+      "chunk_id": "care_classic:wording:4.Excl01",
+      "page": 16,
+      "quote": "until the\nexpiry of 36 months of continuous\ncoverage after the date of inception of the\nfirst policy with insurer."
+     }
+    }
+   ],
+   "unresolved": [],
+   "assumptions": [
+    "months are compared with days as 1 month = 30.4375 days"
+   ],
+   "status": "excluded",
+   "citations": [
+    {
+     "chunk_id": "care_classic:wording:4.Excl03",
+     "page": 17,
+     "quote": "Expenses related to the treatment of any\nillness within 30 days from the first policy\ncommencement date shall be excluded\nexcept claims arising due to an accident,\nprovided the same are covered."
+    },
+    {
+     "chunk_id": "care_classic:wording:4.Excl01",
+     "page": 16,
+     "quote": "until the\nexpiry of 36 months of continuous\ncoverage after the date of inception of the\nfirst policy with insurer."
+    }
+   ]
+  },
+  {
+   "policy": "care_classic",
+   "query": "pre-existing diseases waiting period 36 months continuous coverage exclusion",
+   "search": "hyde",
+   "passages": [
+    {
+     "chunk_id": "care_classic:wording:3.2.16",
+     "page": 16,
+     "text": "Choosing this Optional Cover reduces the applicable\nwait period of 36 months for Claims related to Pre-\nexisting diseases, to 24 months.\nHence all the provisions stated under Clause 4.1 (i) and\nDefinition 2.1.37 holds good for this benefit as well,\nexcept that the claims will be admissible for any Medical\nExpenses incurred for Hospitalization in respect of\ndiagnosis/treatment of any Pre-existing Disease after\njust 24 months of continuous coverage has elapsed, since\nthe inception of the first Policy with the Company and\nonly for the Sum Insured chosen at that time."
+    },
+    {
+     "chunk_id": "care_classic:wording:4.1",
+     "page": 16,
+     "text": "Waiting Periods:"
+    },
+    {
+     "chunk_id": "care_classic:wording:2.1.37",
+     "page": 4,
+     "text": "Pre-existing Disease means any condition, ailment, injury or disease i. That is/are diagnosed by a physician not more than 3 6 m o n t h s p r i o r t o t h e d a t e o f commencement of the policy issued by the insurer; or ii. For which medical advice or treatment was recommended by, or received from, a physician, not more than 36 months prior to the date of commencement of the policy."
+    },
+    {
+     "chunk_id": "care_classic:wording:4.Excl01",
+     "page": 16,
+     "text": "(i) Pre-Existing Diseases: Code- Excl01\na. Expenses related to the treatment of a pre-\nexisting Disease (PED) and its direct\ncomplications shall be excluded until the\nexpiry of 36 months of continuous\ncoverage after the date of inception of the\nfirst policy with insurer.\nb. In case of enhancement of sum insured the\nexclusion shall apply afresh to the extent of\nsum insured increase.\nc. If the Insured Person is continuously\ncovered without any break as defined under\nthe portability norms of the extant IRDAI\n(Health Insurance) Regulations, then\nwaiting period for the same would be\nreduced to the extent of prior coverage.\nd. Coverage under the policy after the expiry\nof 36 months for any pre-existing disease is\nsubject to the same being declared at the\ntime of application and accepted by Insurer."
+    },
+    {
+     "chunk_id": "care_classic:wording:4.Excl02~1",
+     "page": 16,
+     "text": "(ii) Specific Waiting Period: Code- Excl02\na. Expenses related to the treatment of the\nlisted Conditions, surgeries/treatments\nshall be excluded until the expiry of 24\nmonths of continuous coverage, as may be\nthe case after the date of inception of the\nfirst policy with the Company. This\nexclusion shall not be applicable for claims\narising due to an accident.\nb. In case of enhancement of sum insured the\nexclusion shall apply afresh to the extent of\nsum insured increase.\nc. If any of the specified disease/procedure\nfalls under the waiting period specified for\npre-Existing diseases, then the longer of the\ntwo waiting periods shall apply.\nd. The waiting period for listed conditions\nshall apply even if contracted after the\npolicy or declared and accepted without a\nspecific exclusion.\ne. If the Insured Person is continuously\ncovered without any break as defined under\nthe applicable norms on portability\nstipulated by IRDAI, then waiting period\nfor the same would be reduced to the extent\nof prior coverage."
+    }
+   ]
+  }
+ ],
+ "steps": 4,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 66.0,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. Multi-year totals and break-even bills come only from multi_year_cost and break_even. State the tool's `assumptions` in one sentence (ages rise each year, rate chart unchanged, annual renewal).\n8. When done, reply with the final answer as plain text (short, plain language).\n\n\nA person insured under Care Classic (Care Health) (sum insured Rs 1,000,000) is admitted to hospital for 3 days for an illness; the policy is 400 days old. Bill: room and boarding (room_rent) Rs 12,000; doctors' fees (doctor_fees) Rs 50,000; nursing (nursing) Rs 8,000; medicines and consumables (medicines) Rs 20,000; investigations and other (other) Rs 12,000; total Rs 102,000. Also: the eldest insured member's age when the policy was first bought was 45; room taken: shared; the claim is for a pre-existing disease and the policy has been in force for 20 months. How much does the insurer pay and how much does the person pay (rupees)? Apply the policy's own rules.\n\nProfile known so far (from the form): {\"ages\": [45], \"sum_insured\": 1000000, \"bill_items\": [{\"name\": \"room and boarding\", \"amount\": 12000, \"category\": \"room_rent\"}, {\"name\": \"doctors' fees\", \"amount\": 50000, \"category\": \"doctor_fees\"}, {\"name\": \"nursing\", \"amount\": 8000, \"category\": \"nursing\"}, {\"name\": \"medicines and consumables\", \"amount\": 20000, \"category\": \"medicines\"}, {\"name\": \"investigations and other\", \"amount\": 12000, \"category\": \"other\"}], \"days_in_hospital\": 3, \"policy_age_days\": 400, \"entry_age\": 45, \"room_type\": \"shared\", \"pre_existing_months\": 20}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "out_of_pocket",
+     "input": {
+      "policy": "care_classic",
+      "bill_items": [
+       {
+        "name": "room and boarding",
+        "amount": 12000,
+        "category": "room_rent"
+       },
+       {
+        "name": "doctors' fees",
+        "amount": 50000,
+        "category": "doctor_fees"
+       },
+       {
+        "name": "nursing",
+        "amount": 8000,
+        "category": "nursing"
+       },
+       {
+        "name": "medicines and consumables",
+        "amount": 20000,
+        "category": "medicines"
+       },
+       {
+        "name": "investigations and other",
+        "amount": 12000,
+        "category": "other"
+       }
+      ],
+      "days_in_hospital": 3,
+      "policy_age_days": 400,
+      "sum_insured": 1000000,
+      "room_type": "shared",
+      "claim_type": "illness",
+      "entry_age": 45,
+      "pre_existing_months": 20
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "out_of_pocket",
+   "id": null,
+   "content": "{\"exact\": true, \"insurer_pays\": 0, \"person_pays\": 102000, \"steps\": [{\"rule\": \"initial waiting period\", \"before\": 102000, \"after\": 102000, \"status\": \"passed\", \"why\": \"policy age 400 days >= 30 days: passed\", \"clause\": {\"chunk_id\": \"care_classic:wording:4.Excl03\", \"page\": 17, \"quote\": \"Expenses related to the treatment of any\\nillness within 30 days from the first policy\\ncommencement date shall be excluded\\nexcept claims arising due to an accident,\\nprovided the same are covered.\"}}, {\"rule\": \"pre-existing waiting period\", \"before\": 102000, \"after\": 0, \"status\": \"excluded\", \"why\": \"20 months of cover, 36 required\", \"clause\": {\"chunk_id\": \"care_classic:wording:4.Excl01\", \"page\": 16, \"quote\": \"until the\\nexpiry of 36 months of continuous\\ncoverage after the date of inception of the\\nfirst policy with insurer.\"}}], \"unresolved\": [], \"assumptions\": [\"months are compared with days as 1 month = 30.4375 days\"], \"status\": \"excluded\", \"citations\": [{\"chunk_id\": \"care_classic:wording:4.Excl03\", \"page\": 17, \"quote\": \"Expenses related to the treatment of any\\nillness within 30 days from the first policy\\ncommencement date shall be excluded\\nexcept claims arising due to an accident,\\nprovided the same are covered.\"}, {\"chunk_id\": \"care_classic:wording:4.Excl01\", \"page\": 16, \"quote\": \"until the\\nexpiry of 36 months of continuous\\ncoverage after the date of inception of the\\nfirst policy with insurer.\"}]}"
+  },
+  {
+   "role": "assistant",
+   "content": "The insurer pays Rs 0 and the person pays Rs 102000. These figures come from the cost engine for Care Classic.\n\nThe claim is excluded because it is for a pre-existing disease. The policy has 20 months of continuous cover, and the wording requires 36 months before such conditions are covered [care_classic:wording:4.Excl01]. The initial 30-day waiting period is not the problem. At 400 days, the policy has passed it [care_classic:wording:4.Excl03].\n\nBecause the claim is excluded, the room type, sub-limits and sum insured of Rs 1,000,000 never come into play. The whole Rs 102000 bill falls on the person.\n\nThe engine compares months with days using 1 month = 30.4375 days. This is decision support on public documents, not insurance advice."
+  },
+  {
+   "role": "user",
+   "content": "The Verifier rejected your answer:\n(a) cited chunk care_classic:wording:4.Excl01 is not among the retrieved passages\n(a) cited chunk care_classic:wording:4.Excl03 is not among the retrieved passages\nRewrite the answer using only figures and citations from the tool results."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "policy": "care_classic",
+      "query": "pre-existing diseases waiting period 36 months continuous coverage exclusion"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "search_policy",
+   "id": null,
+   "content": "{\"policy\": \"care_classic\", \"query\": \"pre-existing diseases waiting period 36 months continuous coverage exclusion\", \"search\": \"hyde\", \"passages\": [{\"chunk_id\": \"care_classic:wording:3.2.16\", \"page\": 16, \"text\": \"Choosing this Optional Cover reduces the applicable\\nwait period of 36 months for Claims related to Pre-\\nexisting diseases, to 24 months.\\nHence all the provisions stated under Clause 4.1 (i) and\\nDefinition 2.1.37 holds good for this benefit as well,\\nexcept that the claims will be admissible for any Medical\\nExpenses incurred for Hospitalization in respect of\\ndiagnosis/treatment of any Pre-existing Disease after\\njust 24 months of continuous coverage has elapsed, since\\nthe inception of the first Policy with the Company and\\nonly for the Sum Insured chosen at that time.\"}, {\"chunk_id\": \"care_classic:wording:4.1\", \"page\": 16, \"text\": \"Waiting Periods:\"}, {\"chunk_id\": \"care_classic:wording:2.1.37\", \"page\": 4, \"text\": \"Pre-existing Disease means any condition, ailment, injury or disease i. That is/are diagnosed by a physician not more than 3 6 m o n t h s p r i o r t o t h e d a t e o f commencement of the policy issued by the insurer; or ii. For which medical advice or treatment was recommended by, or received from, a physician, not more than 36 months prior to the date of commencement of the policy.\"}, {\"chunk_id\": \"care_classic:wording:4.Excl01\", \"page\": 16, \"text\": \"(i) Pre-Existing Diseases: Code- Excl01\\na. Expenses related to the treatment of a pre-\\nexisting Disease (PED) and its direct\\ncomplications shall be excluded until the\\nexpiry of 36 months of continuous\\ncoverage after the date of inception of the\\nfirst policy with insurer.\\nb. In case of enhancement of sum insured the\\nexclusion shall apply afresh to the extent of\\nsum insured increase.\\nc. If the Insured Person is continuously\\ncovered without any break as defined under\\nthe portability norms of the extant IRDAI\\n(Health Insurance) Regulations, then\\nwaiting period for the same would be\\nreduced to the extent of prior coverage.\\nd. Coverage under the policy after the expiry\\nof 36 months for any pre-existing disease is\\nsubject to the same being declared at the\\ntime of application and accepted by Insurer.\"}, {\"chunk_id\": \"care_classic:wording:4.Excl02~1\", \"page\": 16, \"text\": \"(ii) Specific Waiting Period: Code- Excl02\\na. Expenses related to the treatment of the\\nlisted Conditions, surgeries/treatments\\nshall be excluded until the expiry of 24\\nmonths of continuous coverage, as may be\\nthe case after the date of inception of the\\nfirst policy with the Company. This\\nexclusion shall not be applicable for claims\\narising due to an accident.\\nb. In case of enhancement of sum insured the\\nexclusion shall apply afresh to the extent of\\nsum insured increase.\\nc. If any of the specified disease/procedure\\nfalls under the waiting period specified for\\npre-Existing diseases, then the longer of the\\ntwo waiting periods shall apply.\\nd. The waiting period for listed conditions\\nshall apply even if contracted after the\\npolicy or declared and accepted without a\\nspecific exclusion.\\ne. If the Insured Person is continuously\\ncovered without any break as defined under\\nthe applicable norms on portability\\nstipulated by IRDAI, then waiting period\\nfor the same would be reduced to the extent\\nof prior coverage.\"}]}"
+  }
+ ]
+}

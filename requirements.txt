@@ -1,0 +1,26 @@
+# Text extraction stack, pinned: the extracted text, and so every chunk and test result, depends on these exact versions
+# (pypdf 6.9.1 and 6.21.2 extract different text; see docs/data_notes/parse_comparison.md).
+pypdf==6.21.2
+pdfplumber==0.11.9
+pdfminer.six==20251230
+pypdfium2==5.15.2        # renders pages for OCR (pulled in by pdfplumber; pinned because the OCR input depends on it)
+pillow==13.0.0
+fonttools
+# OCR also needs the tesseract program (not a pip package): Homebrew `tesseract` 5.5.1 with the `eng` traineddata.
+
+# Retrieval stack (embedding model: BAAI/bge-small-en-v1.5; scripts/retrieval/build_index.py -> data/index/dense_{plain,prefix}.npz)
+sentence-transformers==6.3.0
+torch==2.15.0
+transformers==5.23.0
+numpy==2.5.5
+scikit-learn==1.9.1
+scipy==1.18.1
+huggingface-hub==2.4.0
+
+# Apps, tests, LLM clients
+streamlit==1.67.0
+pandas==3.1.1
+pytest==9.2.0
+anthropic==2.8.0
+pyyaml==6.0.3
+requests==2.34.2

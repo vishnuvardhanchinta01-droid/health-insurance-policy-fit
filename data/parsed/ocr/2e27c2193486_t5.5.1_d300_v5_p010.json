@@ -1,0 +1,784 @@
+{
+"blocks": [
+[
+209,
+114,
+851,
+2098
+],
+[
+1074,
+121,
+1642,
+2090
+]
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"10",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com | IRDA of India Registration No.:108 | CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 | REG-IMP-V1-300924"
+],
+"lines": [
+{
+"block": 0,
+"conf": 96.8,
+"left": 367,
+"n_words": 6,
+"text": "apply afresh to the extent of",
+"top": 114
+},
+{
+"block": 0,
+"conf": 95.6,
+"left": 367,
+"n_words": 3,
+"text": "sum insured increase.",
+"top": 159
+},
+{
+"block": 0,
+"conf": 82.9,
+"left": 285,
+"n_words": 6,
+"text": "c. If the Insured Person is",
+"top": 207
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 368,
+"n_words": 3,
+"text": "continuously covered without",
+"top": 245
+},
+{
+"block": 0,
+"conf": 95.9,
+"left": 367,
+"n_words": 5,
+"text": "any break as defined under",
+"top": 281
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 367,
+"n_words": 5,
+"text": "the portability norms of the",
+"top": 319
+},
+{
+"block": 0,
+"conf": 93.8,
+"left": 368,
+"n_words": 4,
+"text": "extant IRDAI (Health Insurance)",
+"top": 358
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 369,
+"n_words": 4,
+"text": "Regulations, then waiting period",
+"top": 395
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 368,
+"n_words": 6,
+"text": "for the same would be reduced",
+"top": 433
+},
+{
+"block": 0,
+"conf": 96.7,
+"left": 367,
+"n_words": 6,
+"text": "to the extent of prior coverage.",
+"top": 471
+},
+{
+"block": 0,
+"conf": 93.5,
+"left": 285,
+"n_words": 6,
+"text": "d. Coverage under the policy after",
+"top": 522
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 367,
+"n_words": 7,
+"text": "the expiry of 36 months for any",
+"top": 559
+},
+{
+"block": 0,
+"conf": 95.9,
+"left": 369,
+"n_words": 4,
+"text": "pre-existing disease is subject",
+"top": 596
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 367,
+"n_words": 5,
+"text": "to the same being declared",
+"top": 633
+},
+{
+"block": 0,
+"conf": 96.8,
+"left": 367,
+"n_words": 6,
+"text": "at the time of application and",
+"top": 673
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 367,
+"n_words": 3,
+"text": "accepted by us.",
+"top": 709
+},
+{
+"block": 0,
+"conf": 85.7,
+"left": 209,
+"n_words": 3,
+"text": "ii. Specified Disease/Procedure",
+"top": 759
+},
+{
+"block": 0,
+"conf": 94.8,
+"left": 286,
+"n_words": 5,
+"text": "Waiting Period (Code- Excl 02):",
+"top": 803
+},
+{
+"block": 0,
+"conf": 94.6,
+"left": 285,
+"n_words": 5,
+"text": "a. Expenses related to the",
+"top": 854
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 367,
+"n_words": 4,
+"text": "treatment of the listed",
+"top": 892
+},
+{
+"block": 0,
+"conf": 91.6,
+"left": 368,
+"n_words": 2,
+"text": "Conditions, surgeries/",
+"top": 929
+},
+{
+"block": 0,
+"conf": 95.2,
+"left": 367,
+"n_words": 4,
+"text": "treatments shall be excluded",
+"top": 966
+},
+{
+"block": 0,
+"conf": 95.9,
+"left": 368,
+"n_words": 6,
+"text": "until the expiry of 24 months",
+"top": 1004
+},
+{
+"block": 0,
+"conf": 95.7,
+"left": 368,
+"n_words": 4,
+"text": "of continuous coverage after",
+"top": 1042
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 367,
+"n_words": 7,
+"text": "the date of inception of the first",
+"top": 1075
+},
+{
+"block": 0,
+"conf": 96.3,
+"left": 369,
+"n_words": 5,
+"text": "policy with us. This exclusion",
+"top": 1117
+},
+{
+"block": 0,
+"conf": 95.9,
+"left": 366,
+"n_words": 6,
+"text": "shall not be applicable for claims",
+"top": 1154
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 367,
+"n_words": 5,
+"text": "arising due to an accident.",
+"top": 1193
+},
+{
+"block": 0,
+"conf": 91.9,
+"left": 286,
+"n_words": 6,
+"text": "b. Incase of enhancement of sum",
+"top": 1243
+},
+{
+"block": 0,
+"conf": 88.6,
+"left": 368,
+"n_words": 4,
+"text": "insured the exclusion shall",
+"top": 1281
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 367,
+"n_words": 6,
+"text": "apply afresh to the extent of",
+"top": 1318
+},
+{
+"block": 0,
+"conf": 96.1,
+"left": 367,
+"n_words": 3,
+"text": "sum insured increase.",
+"top": 1357
+},
+{
+"block": 0,
+"conf": 82.0,
+"left": 285,
+"n_words": 8,
+"text": "c. _ If any of the specified disease/",
+"top": 1403
+},
+{
+"block": 0,
+"conf": 96.3,
+"left": 369,
+"n_words": 4,
+"text": "procedure falls under the",
+"top": 1443
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 366,
+"n_words": 4,
+"text": "waiting period specified for",
+"top": 1482
+},
+{
+"block": 0,
+"conf": 92.2,
+"left": 369,
+"n_words": 3,
+"text": "pre-Existing diseases, then",
+"top": 1519
+},
+{
+"block": 0,
+"conf": 96.7,
+"left": 367,
+"n_words": 6,
+"text": "the longer of the two waiting",
+"top": 1558
+},
+{
+"block": 0,
+"conf": 95.6,
+"left": 369,
+"n_words": 3,
+"text": "periods shall apply.",
+"top": 1595
+},
+{
+"block": 0,
+"conf": 94.1,
+"left": 285,
+"n_words": 6,
+"text": "d. The waiting period for listed",
+"top": 1645
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 368,
+"n_words": 5,
+"text": "conditions shall apply even if",
+"top": 1683
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 368,
+"n_words": 5,
+"text": "contracted after the policy or",
+"top": 1721
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 368,
+"n_words": 4,
+"text": "declared and accepted without",
+"top": 1758
+},
+{
+"block": 0,
+"conf": 95.9,
+"left": 367,
+"n_words": 3,
+"text": "a specific exclusion.",
+"top": 1795
+},
+{
+"block": 0,
+"conf": 86.3,
+"left": 285,
+"n_words": 6,
+"text": "e. If the Insured Person is",
+"top": 1846
+},
+{
+"block": 0,
+"conf": 96.3,
+"left": 368,
+"n_words": 3,
+"text": "continuously covered without",
+"top": 1884
+},
+{
+"block": 0,
+"conf": 95.7,
+"left": 367,
+"n_words": 6,
+"text": "any break as defined under the",
+"top": 1917
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 366,
+"n_words": 4,
+"text": "applicable norms on portability",
+"top": 1958
+},
+{
+"block": 0,
+"conf": 94.7,
+"left": 367,
+"n_words": 5,
+"text": "stipulated by IRDAI, then waiting",
+"top": 1996
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 369,
+"n_words": 6,
+"text": "period for the same would be",
+"top": 2033
+},
+{
+"block": 0,
+"conf": 92.4,
+"left": 369,
+"n_words": 6,
+"text": "reduced to the extent of prior",
+"top": 2072
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 1155,
+"n_words": 1,
+"text": "coverage.",
+"top": 122
+},
+{
+"block": 1,
+"conf": 83.4,
+"left": 1074,
+"n_words": 5,
+"text": "f. List of Specific Diseases/",
+"top": 165
+},
+{
+"block": 1,
+"conf": 92.5,
+"left": 1156,
+"n_words": 4,
+"text": "procedures as furnished below:",
+"top": 197
+},
+{
+"block": 1,
+"conf": 90.0,
+"left": 1193,
+"n_words": 4,
+"text": "|. Tumors, Cysts, polyps",
+"top": 252
+},
+{
+"block": 1,
+"conf": 92.8,
+"left": 1238,
+"n_words": 3,
+"text": "including breast lumps",
+"top": 288
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 1237,
+"n_words": 1,
+"text": "(benign)",
+"top": 327
+},
+{
+"block": 1,
+"conf": 87.2,
+"left": 1184,
+"n_words": 4,
+"text": "ll. Polycystic ovarian disease",
+"top": 376
+},
+{
+"block": 1,
+"conf": 54.8,
+"left": 1175,
+"n_words": 2,
+"text": "lll. Fibromyoma",
+"top": 424
+},
+{
+"block": 1,
+"conf": 83.5,
+"left": 1174,
+"n_words": 2,
+"text": "IV. Adenomyosis",
+"top": 475
+},
+{
+"block": 1,
+"conf": 93.6,
+"left": 1181,
+"n_words": 2,
+"text": "V. Endometriosis",
+"top": 525
+},
+{
+"block": 1,
+"conf": 83.6,
+"left": 1171,
+"n_words": 3,
+"text": "Vi. Prolapsed Uterus",
+"top": 573
+},
+{
+"block": 1,
+"conf": 84.4,
+"left": 1162,
+"n_words": 3,
+"text": "Vil. Non-infective arthritis",
+"top": 623
+},
+{
+"block": 1,
+"conf": 83.2,
+"left": 1153,
+"n_words": 4,
+"text": "Vill. Gout and Rheumatism",
+"top": 672
+},
+{
+"block": 1,
+"conf": 86.5,
+"left": 1175,
+"n_words": 2,
+"text": "IX. Osteoporosis",
+"top": 721
+},
+{
+"block": 1,
+"conf": 94.9,
+"left": 1182,
+"n_words": 4,
+"text": "X. Ligament, Tendon or",
+"top": 770
+},
+{
+"block": 1,
+"conf": 94.8,
+"left": 1239,
+"n_words": 4,
+"text": "Meniscal tear (due to",
+"top": 809
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 1238,
+"n_words": 3,
+"text": "injury or otherwise)",
+"top": 848
+},
+{
+"block": 1,
+"conf": 85.2,
+"left": 1172,
+"n_words": 4,
+"text": "Xl. Prolapsed Inter Vertebral",
+"top": 896
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 1239,
+"n_words": 5,
+"text": "Disc (due to injury or",
+"top": 936
+},
+{
+"block": 1,
+"conf": 95.9,
+"left": 1237,
+"n_words": 1,
+"text": "otherwise)",
+"top": 973
+},
+{
+"block": 1,
+"conf": 29.6,
+"left": 1163,
+"n_words": 2,
+"text": "XII. Cholelithiasis",
+"top": 1022
+},
+{
+"block": 1,
+"conf": 79.8,
+"left": 1154,
+"n_words": 2,
+"text": "XIll. Pancreatitis",
+"top": 1073
+},
+{
+"block": 1,
+"conf": 75.3,
+"left": 1153,
+"n_words": 4,
+"text": "XIV. Fissure/fistula in anus,",
+"top": 1121
+},
+{
+"block": 1,
+"conf": 63.1,
+"left": 1239,
+"n_words": 3,
+"text": "haemorrhoids, _ pilonidal",
+"top": 1155
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 1236,
+"n_words": 1,
+"text": "sinus",
+"top": 1198
+},
+{
+"block": 1,
+"conf": 90.6,
+"left": 1162,
+"n_words": 6,
+"text": "XV. Ulcer & erosion of stomach",
+"top": 1247
+},
+{
+"block": 1,
+"conf": 94.8,
+"left": 1238,
+"n_words": 2,
+"text": "& duodenum",
+"top": 1285
+},
+{
+"block": 1,
+"conf": 89.4,
+"left": 1153,
+"n_words": 4,
+"text": "XVI. Gastro Esophageal Reflux",
+"top": 1333
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 1239,
+"n_words": 2,
+"text": "Disorder (GERD)",
+"top": 1377
+},
+{
+"block": 1,
+"conf": 83.7,
+"left": 1143,
+"n_words": 3,
+"text": "XVII. Liver Cirrhosis",
+"top": 1421
+},
+{
+"block": 1,
+"conf": 74.3,
+"left": 1134,
+"n_words": 3,
+"text": "XVIII. Perineal Abscesses",
+"top": 1473
+},
+{
+"block": 1,
+"conf": 82.0,
+"left": 1153,
+"n_words": 5,
+"text": "XIX. Perianal / Anal Abscesses",
+"top": 1523
+},
+{
+"block": 1,
+"conf": 92.8,
+"left": 1162,
+"n_words": 4,
+"text": "XX. Calculus diseases of",
+"top": 1574
+},
+{
+"block": 1,
+"conf": 94.4,
+"left": 1239,
+"n_words": 2,
+"text": "Urogenital system",
+"top": 1611
+},
+{
+"block": 1,
+"conf": 91.8,
+"left": 1239,
+"n_words": 3,
+"text": "Example: Kidney stone,",
+"top": 1649
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 1239,
+"n_words": 3,
+"text": "Urinary bladder stone.",
+"top": 1686
+},
+{
+"block": 1,
+"conf": 91.1,
+"left": 1153,
+"n_words": 4,
+"text": "XXI. Benign Hyperplasia of",
+"top": 1736
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 1239,
+"n_words": 1,
+"text": "prostate",
+"top": 1783
+},
+{
+"block": 1,
+"conf": 76.3,
+"left": 1144,
+"n_words": 2,
+"text": "XXII. Varicocele",
+"top": 1828
+},
+{
+"block": 1,
+"conf": 57.0,
+"left": 1135,
+"n_words": 2,
+"text": "XXII. Cataract",
+"top": 1878
+},
+{
+"block": 1,
+"conf": 93.4,
+"left": 1134,
+"n_words": 3,
+"text": "XXIV. Retinal detachment",
+"top": 1922
+},
+{
+"block": 1,
+"conf": 94.7,
+"left": 1143,
+"n_words": 2,
+"text": "XXV. Glaucoma",
+"top": 1976
+},
+{
+"block": 1,
+"conf": 21.4,
+"left": 1133,
+"n_words": 3,
+"text": "XXVI. Congenital Internal",
+"top": 2026
+},
+{
+"block": 1,
+"conf": 96.1,
+"left": 1239,
+"n_words": 1,
+"text": "Diseases",
+"top": 2065
+}
+],
+"mean_conf": 91.1,
+"n_words": 369,
+"page": 10,
+"rotated": 0,
+"text": "apply afresh to the extent of\nsum insured increase.\nc. If the Insured Person is\ncontinuously covered without\nany break as defined under\nthe portability norms of the\nextant IRDAI (Health Insurance)\nRegulations, then waiting period\nfor the same would be reduced\nto the extent of prior coverage.\nd. Coverage under the policy after\nthe expiry of 36 months for any\npre-existing disease is subject\nto the same being declared\nat the time of application and\naccepted by us.\nii. Specified Disease/Procedure\nWaiting Period (Code- Excl 02):\na. Expenses related to the\ntreatment of the listed\nConditions, surgeries/\ntreatments shall be excluded\nuntil the expiry of 24 months\nof continuous coverage after\nthe date of inception of the first\npolicy with us. This exclusion\nshall not be applicable for claims\narising due to an accident.\nb. Incase of enhancement of sum\ninsured the exclusion shall\napply afresh to the extent of\nsum insured increase.\nc. _ If any of the specified disease/\nprocedure falls under the\nwaiting period specified for\npre-Existing diseases, then\nthe longer of the two waiting\nperiods shall apply.\nd. The waiting period for listed\nconditions shall apply even if\ncontracted after the policy or\ndeclared and accepted without\na specific exclusion.\ne. If the Insured Person is\ncontinuously covered without\nany break as defined under the\napplicable norms on portability\nstipulated by IRDAI, then waiting\nperiod for the same would be\nreduced to the extent of prior\ncoverage.\nf. List of Specific Diseases/\nprocedures as furnished below:\n|. Tumors, Cysts, polyps\nincluding breast lumps\n(benign)\nll. Polycystic ovarian disease\nlll. Fibromyoma\nIV. Adenomyosis\nV. Endometriosis\nVi. Prolapsed Uterus\nVil. Non-infective arthritis\nVill. Gout and Rheumatism\nIX. Osteoporosis\nX. Ligament, Tendon or\nMeniscal tear (due to\ninjury or otherwise)\nXl. Prolapsed Inter Vertebral\nDisc (due to injury or\notherwise)\nXII. Cholelithiasis\nXIll. Pancreatitis\nXIV. Fissure/fistula in anus,\nhaemorrhoids, _ pilonidal\nsinus\nXV. Ulcer & erosion of stomach\n& duodenum\nXVI. Gastro Esophageal Reflux\nDisorder (GERD)\nXVII. Liver Cirrhosis\nXVIII. Perineal Abscesses\nXIX. Perianal / Anal Abscesses\nXX. Calculus diseases of\nUrogenital system\nExample: Kidney stone,\nUrinary bladder stone.\nXXI. Benign Hyperplasia of\nprostate\nXXII. Varicocele\nXXII. Cataract\nXXIV. Retinal detachment\nXXV. Glaucoma\nXXVI. Congenital Internal\nDiseases"
+}

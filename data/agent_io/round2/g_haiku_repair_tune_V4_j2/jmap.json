@@ -1,0 +1,31 @@
+{
+ "map": {
+  "J01-01": {
+   "qid": "reassure-03-q1",
+   "batch": 1
+  },
+  "J01-02": {
+   "qid": "tata-10-q2",
+   "batch": 1
+  },
+  "J01-03": {
+   "qid": "reassure-01-q1",
+   "batch": 1
+  },
+  "J01-04": {
+   "qid": "ns-aspire-04",
+   "batch": 1
+  },
+  "J01-05": {
+   "qid": "aspire-12-q2",
+   "batch": 1
+  },
+  "J01-06": {
+   "qid": "aspire-07-q1",
+   "batch": 1
+  }
+ },
+ "answers": "eval/phase10/repair_answers.csv",
+ "label": "repair_tune_V4",
+ "questions": "eval/questions_v2.csv"
+}

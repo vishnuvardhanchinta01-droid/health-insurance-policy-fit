@@ -1,0 +1,666 @@
+chunk_id,policy,section_top,chunk_type,piece,page_start,text_quality,n_words,est_tokens,garble_score,flags,near_dup_ids,nearest_jaccard,nearest_id
+tata_medicare_plus:wording:Front matter,tata_medicare_plus,Front matter - Cover page,clause,1/1,1,ocr,178,240,0.017,ocr_dropout,,0.02,tata_medicare_plus:wording:Preamble
+tata_medicare_plus:wording:Preamble,tata_medicare_plus,Preamble,clause,1/1,2,ocr,239,323,0.004,tokens_gt_256,,0.03,tata_medicare_plus:wording:2
+tata_medicare_plus:wording:1,tata_medicare_plus,1. Definitions,clause,1/1,2,ocr,55,74,0.0,,,0.01,tata_medicare_plus:wording:Front matter
+tata_medicare_plus:wording:1.i.1,tata_medicare_plus,1. Definitions,clause,1/1,2,ocr,15,20,0.0,,,0.03,tata_medicare_plus:wording:1.i.19
+tata_medicare_plus:wording:1.i.2,tata_medicare_plus,1. Definitions,clause,1/1,2,ocr,119,161,0.008,,,0.22,tata_medicare_plus:wording:1.i.3
+tata_medicare_plus:wording:1.i.3,tata_medicare_plus,1. Definitions,clause,1/1,2,ocr,154,208,0.006,,,0.22,tata_medicare_plus:wording:1.i.2
+tata_medicare_plus:wording:1.i.4,tata_medicare_plus,1. Definitions,clause,1/1,3,ocr,19,26,0.0,,,0.0,
+tata_medicare_plus:wording:1.i.5,tata_medicare_plus,1. Definitions,clause,1/1,3,ocr,48,65,0.0,,,0.02,tata_medicare_plus:wording:1.ii.5
+tata_medicare_plus:wording:1.i.6,tata_medicare_plus,1. Definitions,clause,1/1,3,ocr,48,65,0.0,,,0.03,tata_medicare_plus:wording:4.2
+tata_medicare_plus:wording:1.i.7,tata_medicare_plus,1. Definitions,clause,1/1,3,ocr,56,76,0.018,,,0.02,tata_medicare_plus:wording:1.i.39
+tata_medicare_plus:wording:1.i.8,tata_medicare_plus,1. Definitions,clause,1/1,3,ocr,19,26,0.0,,,0.02,tata_medicare_plus:wording:4.2
+tata_medicare_plus:wording:1.i.9,tata_medicare_plus,1. Definitions,clause,1/1,3,ocr,21,28,0.0,,,0.03,tata_medicare_plus:wording:1.i.12
+tata_medicare_plus:wording:1.i.10,tata_medicare_plus,1. Definitions,clause,1/1,3,ocr,102,138,0.0,,,0.26,tata_medicare_plus:wording:1.i.16
+tata_medicare_plus:wording:1.i.11,tata_medicare_plus,1. Definitions,clause,1/1,3,ocr,62,84,0.0,,,0.12,tata_medicare_plus:wording:2.B4
+tata_medicare_plus:wording:1.i.12,tata_medicare_plus,1. Definitions,clause,1/1,3,ocr,62,84,0.0,,,0.03,tata_medicare_plus:wording:Annexure A.2
+tata_medicare_plus:wording:1.i.13,tata_medicare_plus,1. Definitions,clause,1/1,4,ocr,21,28,0.0,,,0.0,
+tata_medicare_plus:wording:1.i.14,tata_medicare_plus,1. Definitions,clause,1/1,4,ocr,73,99,0.0,,,0.02,tata_medicare_plus:wording:3
+tata_medicare_plus:wording:1.i.15,tata_medicare_plus,1. Definitions,clause,1/1,4,ocr,110,148,0.0,,,0.15,tata_medicare_plus:wording:4.9~2
+tata_medicare_plus:wording:1.i.16,tata_medicare_plus,1. Definitions,clause,1/1,4,ocr,139,188,0.0,,,0.26,tata_medicare_plus:wording:1.i.10
+tata_medicare_plus:wording:1.i.17,tata_medicare_plus,1. Definitions,clause,1/1,4,ocr,35,47,0.0,,,0.04,tata_medicare_plus:wording:1.i.20
+tata_medicare_plus:wording:1.i.18,tata_medicare_plus,1. Definitions,clause,1/1,4,ocr,147,198,0.007,,,0.01,tata_medicare_plus:wording:2.B1
+tata_medicare_plus:wording:1.i.19,tata_medicare_plus,1. Definitions,clause,1/1,5,ocr,30,40,0.0,,,0.03,tata_medicare_plus:wording:3.Excl14
+tata_medicare_plus:wording:1.i.20,tata_medicare_plus,1. Definitions,clause,1/1,5,ocr,24,32,0.0,,,0.04,tata_medicare_plus:wording:1.i.31
+tata_medicare_plus:wording:1.i.21,tata_medicare_plus,1. Definitions,clause,1/1,5,ocr,69,93,0.0,,,0.01,tata_medicare_plus:wording:1.i.3
+tata_medicare_plus:wording:1.i.22,tata_medicare_plus,1. Definitions,clause,1/1,5,ocr,21,28,0.0,,,0.02,tata_medicare_plus:wording:1.i.19
+tata_medicare_plus:wording:1.i.23,tata_medicare_plus,1. Definitions,clause,1/1,5,ocr,72,97,0.0,,,0.05,tata_medicare_plus:wording:1.i.29
+tata_medicare_plus:wording:1.i.24,tata_medicare_plus,1. Definitions,clause,1/1,5,ocr,61,82,0.0,,,0.18,tata_medicare_plus:wording:1.i.34
+tata_medicare_plus:wording:1.i.25,tata_medicare_plus,1. Definitions,clause,1/1,5,ocr,87,117,0.0,,,0.03,tata_medicare_plus:wording:3.Excl14
+tata_medicare_plus:wording:1.i.26,tata_medicare_plus,1. Definitions,clause,1/1,5,ocr,39,53,0.0,,,0.42,tata_medicare_plus:wording:1.i.32
+tata_medicare_plus:wording:1.i.27,tata_medicare_plus,1. Definitions,clause,1/1,5,ocr,47,63,0.021,ocr_dropout,,0.06,tata_medicare_plus:wording:2.B4
+tata_medicare_plus:wording:1.i.28,tata_medicare_plus,1. Definitions,clause,1/1,5,ocr,31,42,0.097,,,0.01,tata_medicare_plus:wording:3
+tata_medicare_plus:wording:1.i.29,tata_medicare_plus,1. Definitions,clause,1/1,5,ocr,47,63,0.021,,,0.05,tata_medicare_plus:wording:1.i.23
+tata_medicare_plus:wording:1.i.30,tata_medicare_plus,1. Definitions,clause,1/1,6,ocr,65,88,0.015,,,0.05,tata_medicare_plus:wording:1.ii.5
+tata_medicare_plus:wording:1.i.31,tata_medicare_plus,1. Definitions,clause,1/1,6,ocr,55,74,0.0,,,0.54,tata_medicare_plus:wording:1.i.33
+tata_medicare_plus:wording:1.i.32,tata_medicare_plus,1. Definitions,clause,1/1,6,ocr,34,46,0.0,,,0.42,tata_medicare_plus:wording:1.i.26
+tata_medicare_plus:wording:1.i.33,tata_medicare_plus,1. Definitions,clause,1/1,6,ocr,56,76,0.0,,,0.54,tata_medicare_plus:wording:1.i.31
+tata_medicare_plus:wording:1.i.34,tata_medicare_plus,1. Definitions,clause,1/1,6,ocr,25,34,0.0,,,0.18,tata_medicare_plus:wording:1.i.24
+tata_medicare_plus:wording:1.i.35,tata_medicare_plus,1. Definitions,clause,1/1,6,ocr,46,62,0.0,,,0.01,tata_medicare_plus:wording:1.i.25
+tata_medicare_plus:wording:1.i.36,tata_medicare_plus,1. Definitions,clause,1/1,6,ocr,44,59,0.0,,,0.04,tata_medicare_plus:wording:1.ii.2
+tata_medicare_plus:wording:1.i.37,tata_medicare_plus,1. Definitions,clause,1/1,6,ocr,21,28,0.0,,,0.0,
+tata_medicare_plus:wording:1.i.38,tata_medicare_plus,1. Definitions,clause,1/1,6,ocr,49,66,0.02,,,0.04,tata_medicare_plus:wording:3.Excl14
+tata_medicare_plus:wording:1.i.39,tata_medicare_plus,1. Definitions,clause,1/1,6,ocr,24,32,0.0,,,0.02,tata_medicare_plus:wording:1.i.7
+tata_medicare_plus:wording:1.ii,tata_medicare_plus,1. Definitions,clause,1/1,6,ocr,7,9,0.0,starts_mid_sentence;too_short,,0.22,tata_medicare_plus:wording:3.ii
+tata_medicare_plus:wording:1.ii.1,tata_medicare_plus,1. Definitions,clause,1/1,6,ocr,27,36,0.0,,,0.03,tata_medicare_plus:wording:1.i.31
+tata_medicare_plus:wording:1.ii.2,tata_medicare_plus,1. Definitions,clause,1/1,7,ocr,19,26,0.0,,,0.06,tata_medicare_plus:wording:3.Excl14
+tata_medicare_plus:wording:1.ii.3,tata_medicare_plus,1. Definitions,clause,1/1,7,ocr,31,42,0.0,,,0.03,tata_medicare_plus:wording:1.ii.4
+tata_medicare_plus:wording:1.ii.4,tata_medicare_plus,1. Definitions,clause,1/1,7,ocr,13,18,0.0,too_short,,0.03,tata_medicare_plus:wording:1.ii.3
+tata_medicare_plus:wording:1.ii.5,tata_medicare_plus,1. Definitions,clause,1/1,7,ocr,68,92,0.0,,,0.05,tata_medicare_plus:wording:1.i.30
+tata_medicare_plus:wording:2,tata_medicare_plus,2. Benefits,clause,1/1,7,ocr,13,18,0.0,too_short,,0.12,tata_medicare_plus:wording:4.2
+tata_medicare_plus:wording:2.B1,tata_medicare_plus,2. Benefits,clause,1/1,7,ocr,35,47,0.0,,,0.08,tata_medicare_plus:wording:2.B4
+tata_medicare_plus:wording:2.B2,tata_medicare_plus,2. Benefits,clause,1/1,7,ocr,40,54,0.075,,,0.52,tata_medicare_plus:wording:2.B3
+tata_medicare_plus:wording:2.B3,tata_medicare_plus,2. Benefits,clause,1/1,7,ocr,37,50,0.081,,,0.52,tata_medicare_plus:wording:2.B2
+tata_medicare_plus:wording:2.B4,tata_medicare_plus,2. Benefits,clause,1/1,7,ocr,54,73,0.0,,,0.12,tata_medicare_plus:wording:1.i.11
+tata_medicare_plus:wording:2.B5,tata_medicare_plus,2. Benefits,clause,1/1,7,ocr,85,115,0.012,,,0.04,tata_medicare_plus:wording:1.i.31
+tata_medicare_plus:wording:2.B6,tata_medicare_plus,2. Benefits,clause,1/1,7,ocr,69,93,0.0,,,0.03,tata_medicare_plus:wording:2.B8
+tata_medicare_plus:wording:2.B7,tata_medicare_plus,2. Benefits,clause,1/1,8,ocr,122,165,0.008,ocr_dropout,,0.06,tata_medicare_plus:wording:2.B2
+tata_medicare_plus:wording:2.B8,tata_medicare_plus,2. Benefits,clause,1/1,8,ocr,63,85,0.048,,,0.07,tata_medicare_plus:wording:2.B10
+tata_medicare_plus:wording:2.B9,tata_medicare_plus,2. Benefits,clause,1/1,8,ocr,84,113,0.012,,,0.05,tata_medicare_plus:wording:2.B3
+tata_medicare_plus:wording:2.B10,tata_medicare_plus,2. Benefits,clause,1/1,8,ocr,149,201,0.02,,,0.07,tata_medicare_plus:wording:2.B8
+tata_medicare_plus:wording:2.B11,tata_medicare_plus,2. Benefits,clause,1/1,8,ocr,19,26,0.0,,,0.04,tata_medicare_plus:wording:2.B3
+tata_medicare_plus:wording:2.B12,tata_medicare_plus,2. Benefits,list,1/1,8,ocr,82,111,0.0,,,0.03,tata_medicare_plus:wording:2.B1
+tata_medicare_plus:wording:2.B13,tata_medicare_plus,2. Benefits,clause,1/1,9,ocr,166,224,0.0,,,0.03,tata_medicare_plus:wording:2.B6
+tata_medicare_plus:wording:2.B14,tata_medicare_plus,2. Benefits,clause,1/1,9,ocr,237,320,0.0,starts_list_marker;tokens_gt_256,,0.02,tata_medicare_plus:wording:2.B9
+tata_medicare_plus:wording:3,tata_medicare_plus,3. Exclusions,clause,1/1,9,ocr,44,59,0.0,,,0.04,tata_medicare_plus:wording:4.22
+tata_medicare_plus:wording:3.Excl01,tata_medicare_plus,3. Exclusions,clause,1/1,9,ocr,134,181,0.0,starts_list_marker,,0.28,tata_medicare_plus:wording:3.Excl02~1
+tata_medicare_plus:wording:3.Excl02~1,tata_medicare_plus,3. Exclusions,clause,1/2,10,ocr,178,240,0.0,starts_list_marker,,0.28,tata_medicare_plus:wording:3.Excl01
+tata_medicare_plus:wording:3.Excl02~2,tata_medicare_plus,3. Exclusions,clause,2/2,10,ocr,190,256,0.037,starts_list_marker;ocr_dropout;tokens_gt_256,,0.0,tata_medicare_plus:wording:1.i.35
+tata_medicare_plus:wording:3.Excl03,tata_medicare_plus,3. Exclusions,clause,1/1,11,ocr,81,109,0.0,starts_list_marker,,0.06,tata_medicare_plus:wording:3.Excl02~1
+tata_medicare_plus:wording:3.Excl04,tata_medicare_plus,3. Exclusions,clause,1/1,11,ocr,39,53,0.0,starts_list_marker,,0.04,tata_medicare_plus:wording:3.Excl05
+tata_medicare_plus:wording:3.Excl05,tata_medicare_plus,3. Exclusions,clause,1/1,11,ocr,82,111,0.0,starts_list_marker,,0.04,tata_medicare_plus:wording:3.Excl04
+tata_medicare_plus:wording:3.Excl06,tata_medicare_plus,3. Exclusions,list,1/1,11,ocr,109,147,0.009,starts_list_marker,,0.01,tata_medicare_plus:wording:3
+tata_medicare_plus:wording:3.Excl07,tata_medicare_plus,3. Exclusions,clause,1/1,12,ocr,25,34,0.0,starts_list_marker,,0.04,tata_medicare_plus:wording:3.Excl09
+tata_medicare_plus:wording:3.Excl08,tata_medicare_plus,3. Exclusions,clause,1/1,12,ocr,63,85,0.0,starts_list_marker,,0.01,tata_medicare_plus:wording:3.Excl14
+tata_medicare_plus:wording:3.Excl12,tata_medicare_plus,3. Exclusions,clause,1/1,12,ocr,17,23,0.0,starts_list_marker,,0.0,
+tata_medicare_plus:wording:3.Excl13,tata_medicare_plus,3. Exclusions,clause,1/1,12,ocr,40,54,0.0,starts_list_marker,,0.01,tata_medicare_plus:wording:1.i.16
+tata_medicare_plus:wording:3.Excl14,tata_medicare_plus,3. Exclusions,clause,1/1,12,ocr,38,51,0.0,starts_list_marker,,0.06,tata_medicare_plus:wording:1.ii.2
+tata_medicare_plus:wording:3.Excl15,tata_medicare_plus,3. Exclusions,clause,1/1,12,ocr,23,31,0.0,starts_list_marker,,0.03,tata_medicare_plus:wording:3.Excl03
+tata_medicare_plus:wording:3.Excl16,tata_medicare_plus,3. Exclusions,clause,1/1,12,ocr,37,50,0.0,starts_list_marker,,0.03,tata_medicare_plus:wording:3.Excl07
+tata_medicare_plus:wording:3.Excl17,tata_medicare_plus,3. Exclusions,list,1/1,12,ocr,44,59,0.023,starts_list_marker,,0.02,tata_medicare_plus:wording:3.Excl15
+tata_medicare_plus:wording:3.Excl18,tata_medicare_plus,3. Exclusions,clause,1/1,12,ocr,42,57,0.0,starts_list_marker,,0.04,tata_medicare_plus:wording:2.B11
+tata_medicare_plus:wording:3.Excl09,tata_medicare_plus,3. Exclusions,clause,1/1,12,ocr,48,65,0.0,starts_list_marker,,0.05,tata_medicare_plus:wording:1.ii.2
+tata_medicare_plus:wording:3.Excl10,tata_medicare_plus,3. Exclusions,clause,1/1,13,ocr,30,40,0.0,starts_list_marker,,0.03,tata_medicare_plus:wording:3
+tata_medicare_plus:wording:3.Excl11,tata_medicare_plus,3. Exclusions,clause,1/1,13,ocr,64,86,0.0,starts_list_marker,,0.02,tata_medicare_plus:wording:1.i.12
+tata_medicare_plus:wording:3.ii,tata_medicare_plus,3. Exclusions,clause,1/1,13,ocr,8,11,0.0,starts_mid_sentence;too_short,,0.22,tata_medicare_plus:wording:1.ii
+tata_medicare_plus:wording:3.ii.1,tata_medicare_plus,3. Exclusions,clause,1/1,13,ocr,125,169,0.016,starts_list_marker;ocr_dropout,,0.02,tata_medicare_plus:wording:2.B8
+tata_medicare_plus:wording:3.ii.2,tata_medicare_plus,3. Exclusions,clause,1/1,13,ocr,278,375,0.004,starts_list_marker;ocr_dropout;tokens_gt_256,,0.01,tata_medicare_plus:wording:1.i.25
+tata_medicare_plus:wording:4,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,14,ocr,5,7,0.0,too_short,,0.01,tata_medicare_plus:wording:4.15
+tata_medicare_plus:wording:4.1,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,14,ocr,73,99,0.0,,,0.03,tata_medicare_plus:wording:4.4
+tata_medicare_plus:wording:4.2,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,14,ocr,27,36,0.0,,,0.12,tata_medicare_plus:wording:2
+tata_medicare_plus:wording:4.3,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,14,ocr,212,286,0.0,starts_list_marker;tokens_gt_256,,0.03,tata_medicare_plus:wording:4.4
+tata_medicare_plus:wording:4.4,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,14,ocr,55,74,0.0,,,0.03,tata_medicare_plus:wording:4.2
+tata_medicare_plus:wording:4.5,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,14,ocr,217,293,0.0,starts_list_marker;tokens_gt_256,,0.04,tata_medicare_plus:wording:5.3~2
+tata_medicare_plus:wording:4.6~1,tata_medicare_plus,4. General Terms and Clauses,clause,1/2,15,ocr,241,325,0.212,garble;tokens_gt_256,,0.02,tata_medicare_plus:wording:4.17
+tata_medicare_plus:wording:4.6~2,tata_medicare_plus,4. General Terms and Clauses,clause,2/2,15,ocr,87,117,0.023,starts_list_marker,,0.02,tata_medicare_plus:wording:4.21
+tata_medicare_plus:wording:4.7,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,15,ocr,145,196,0.159,starts_list_marker;garble,,0.02,tata_medicare_plus:wording:4.4
+tata_medicare_plus:wording:4.8,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,16,ocr,152,205,0.013,,,0.34,tata_medicare_plus:wording:4.9~1
+tata_medicare_plus:wording:4.9~1,tata_medicare_plus,4. General Terms and Clauses,clause,1/2,16,ocr,294,397,0.007,tokens_gt_256,,0.34,tata_medicare_plus:wording:4.8
+tata_medicare_plus:wording:4.9~2,tata_medicare_plus,4. General Terms and Clauses,clause,2/2,16,ocr,183,247,0.0,starts_list_marker,,0.15,tata_medicare_plus:wording:1.i.15
+tata_medicare_plus:wording:4.10,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,17,ocr,79,107,0.0,starts_list_marker,,0.06,tata_medicare_plus:wording:4.8
+tata_medicare_plus:wording:4.11,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,17,ocr,92,124,0.022,,,0.02,tata_medicare_plus:wording:1.i.12
+tata_medicare_plus:wording:4.12,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,17,ocr,32,43,0.094,,,0.04,tata_medicare_plus:wording:4.2
+tata_medicare_plus:wording:4.13,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,17,ocr,101,136,0.0,,,0.05,tata_medicare_plus:wording:4.2
+tata_medicare_plus:wording:4.14,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,17,ocr,179,242,0.056,ocr_dropout,,0.0,tata_medicare_plus:wording:5.3~2
+tata_medicare_plus:wording:4.15,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,17,ocr,186,251,0.285,garble;ocr_dropout,,0.02,tata_medicare_plus:wording:4.1
+tata_medicare_plus:wording:4.16,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,18,ocr,43,58,0.0,starts_list_marker,,0.02,tata_medicare_plus:wording:4.1
+tata_medicare_plus:wording:4.17,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,18,ocr,132,178,0.295,starts_list_marker;garble;ocr_dropout,,0.02,tata_medicare_plus:wording:4.6~1
+tata_medicare_plus:wording:4.18,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,18,ocr,250,338,0.18,starts_list_marker;garble;tokens_gt_256,,0.01,tata_medicare_plus:wording:4.13
+tata_medicare_plus:wording:4.19,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,18,ocr,118,159,0.381,starts_list_marker;garble;ocr_dropout,,0.01,tata_medicare_plus:wording:6.1
+tata_medicare_plus:wording:4.20,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,18,ocr,100,135,0.0,starts_mid_sentence,,0.03,tata_medicare_plus:wording:4.21
+tata_medicare_plus:wording:4.21,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,19,ocr,45,61,0.0,,,0.03,tata_medicare_plus:wording:4.10
+tata_medicare_plus:wording:4.22,tata_medicare_plus,4. General Terms and Clauses,clause,1/1,19,ocr,97,131,0.01,,,0.04,tata_medicare_plus:wording:3
+tata_medicare_plus:wording:5,tata_medicare_plus,5. Claims Procedure and Claims Payment,clause,1/1,19,ocr,54,73,0.0,,,0.01,tata_medicare_plus:wording:4.2
+tata_medicare_plus:wording:5.1,tata_medicare_plus,5. Claims Procedure and Claims Payment,clause,1/1,19,ocr,134,181,0.0,,,0.12,tata_medicare_plus:wording:5.4~1
+tata_medicare_plus:wording:5.2,tata_medicare_plus,5. Claims Procedure and Claims Payment,clause,1/1,19,ocr,124,167,0.032,,,0.02,tata_medicare_plus:wording:5.1
+tata_medicare_plus:wording:5.3~1,tata_medicare_plus,5. Claims Procedure and Claims Payment,clause,1/2,20,ocr,296,400,0.003,starts_list_marker;tokens_gt_256,,0.07,tata_medicare_plus:wording:5.5
+tata_medicare_plus:wording:5.3~2,tata_medicare_plus,5. Claims Procedure and Claims Payment,clause,2/2,20,ocr,39,53,0.0,starts_list_marker,,0.05,tata_medicare_plus:wording:4.2
+tata_medicare_plus:wording:5.4~1,tata_medicare_plus,5. Claims Procedure and Claims Payment,clause,1/3,21,ocr,265,358,0.0,ocr_dropout;tokens_gt_256,,0.12,tata_medicare_plus:wording:5.1
+tata_medicare_plus:wording:5.4~2,tata_medicare_plus,5. Claims Procedure and Claims Payment,clause,2/3,21,ocr,281,379,0.007,starts_list_marker;ocr_dropout;tokens_gt_256,,0.01,tata_medicare_plus:wording:3.Excl01
+tata_medicare_plus:wording:5.4~3,tata_medicare_plus,5. Claims Procedure and Claims Payment,clause,3/3,22,ocr,45,61,0.0,starts_list_marker,,0.01,tata_medicare_plus:wording:4.5
+tata_medicare_plus:wording:5.5,tata_medicare_plus,5. Claims Procedure and Claims Payment,clause,1/1,22,ocr,166,224,0.012,starts_list_marker,,0.07,tata_medicare_plus:wording:5.3~1
+tata_medicare_plus:wording:6.1,tata_medicare_plus,6. Dispute Resolution,clause,1/1,22,ocr,25,34,0.0,,,0.03,tata_medicare_plus:wording:4.22
+tata_medicare_plus:wording:Annexure A~1,tata_medicare_plus,Annexure A - Annexure,table,1/3,23,ocr,242,327,0.033,tokens_gt_256,,0.05,tata_medicare_plus:wording:Annexure A~3
+tata_medicare_plus:wording:Annexure A~2,tata_medicare_plus,Annexure A - Annexure,table,2/3,23,ocr,277,374,0.058,ends_mid_sentence;tokens_gt_256,,0.05,tata_medicare_plus:wording:Annexure A~1
+tata_medicare_plus:wording:Annexure A~3,tata_medicare_plus,Annexure A - Annexure,table,3/3,25,ocr,291,393,0.058,tokens_gt_256,,0.05,tata_medicare_plus:wording:Annexure A~1
+tata_medicare_plus:wording:Annexure A.1,tata_medicare_plus,Annexure A - Annexure,clause,1/1,26,ocr,87,117,0.0,starts_mid_sentence,,0.02,tata_medicare_plus:wording:3
+tata_medicare_plus:wording:Annexure A.2,tata_medicare_plus,Annexure A - Annexure,clause,1/1,26,ocr,19,26,0.0,starts_mid_sentence,,0.03,tata_medicare_plus:wording:1.i.12
+care_classic:wording:1~1,care_classic,1. Preamble,clause,1/2,2,ok,285,385,0.0,tokens_gt_256,,0.03,care_classic:wording:3.1.1~2
+care_classic:wording:1~2,care_classic,1. Preamble,clause,2/2,2,ok,201,271,0.0,tokens_gt_256,,0.02,care_classic:wording:2.2.4
+care_classic:wording:2.1.1,care_classic,2. Definitions,clause,1/1,2,ok,17,23,0.0,,,0.02,care_classic:wording:2.1.21
+care_classic:wording:2.1.2,care_classic,2. Definitions,clause,1/1,2,suspect,177,239,0.136,garble,,0.17,care_classic:wording:2.1.3
+care_classic:wording:2.1.3,care_classic,2. Definitions,clause,1/1,2,suspect,144,194,0.188,garble,,0.17,care_classic:wording:2.1.2
+care_classic:wording:2.1.4,care_classic,2. Definitions,clause,1/1,2,suspect,39,53,0.231,garble,,0.03,care_classic:wording:3~3
+care_classic:wording:2.1.5,care_classic,2. Definitions,clause,1/1,2,ok,52,70,0.0,,,0.07,care_classic:wording:2.2.10
+care_classic:wording:2.1.6,care_classic,2. Definitions,clause,1/1,3,ok,20,27,0.0,,,0.04,care_classic:wording:5.2.1
+care_classic:wording:2.1.7,care_classic,2. Definitions,clause,1/1,3,ok,60,81,0.0,,,0.03,care_classic:wording:2.2.10
+care_classic:wording:2.1.8,care_classic,2. Definitions,clause,1/1,3,ok,34,46,0.0,,,0.21,care_classic:wording:2.1.12
+care_classic:wording:2.1.9,care_classic,2. Definitions,clause,1/1,3,ok,21,28,0.0,,,0.03,care_classic:wording:2.1.12
+care_classic:wording:2.1.10,care_classic,2. Definitions,clause,1/1,3,ok,103,139,0.0,,,0.26,care_classic:wording:2.1.18
+care_classic:wording:2.1.11,care_classic,2. Definitions,clause,1/1,3,ok,65,88,0.0,,,0.04,care_classic:wording:2.1.19
+care_classic:wording:2.1.12,care_classic,2. Definitions,clause,1/1,3,ok,61,82,0.0,,,0.21,care_classic:wording:2.1.8
+care_classic:wording:2.1.13,care_classic,2. Definitions,clause,1/1,3,ok,22,30,0.0,,,0.05,care_classic:wording:2.1.46
+care_classic:wording:2.1.14,care_classic,2. Definitions,clause,1/1,3,ok,33,45,0.0,,,0.28,care_classic:wording:5.1.1
+care_classic:wording:2.1.15,care_classic,2. Definitions,clause,1/1,3,ok,73,99,0.0,,,0.02,care_classic:wording:2.1.45
+care_classic:wording:2.1.16,care_classic,2. Definitions,clause,1/1,3,ok,40,54,0.0,,,0.05,care_classic:wording:2.1.45
+care_classic:wording:2.1.17,care_classic,2. Definitions,clause,1/1,3,ok,109,147,0.0,,,0.07,care_classic:wording:5.1.13
+care_classic:wording:2.1.18,care_classic,2. Definitions,clause,1/1,3,ok,138,186,0.0,starts_mid_sentence,,0.26,care_classic:wording:2.1.10
+care_classic:wording:2.1.19,care_classic,2. Definitions,clause,1/1,3,ok,34,46,0.0,,,0.04,care_classic:wording:2.1.11
+care_classic:wording:2.1.20,care_classic,2. Definitions,list,1/1,3,ok,148,200,0.034,,,0.01,care_classic:wording:6.1.4~1
+care_classic:wording:2.1.21,care_classic,2. Definitions,clause,1/1,4,suspect,37,50,0.135,garble,,0.02,care_classic:wording:2.1.1
+care_classic:wording:2.1.22,care_classic,2. Definitions,clause,1/1,4,ok,23,31,0.0,,,0.04,care_classic:wording:2.1.38
+care_classic:wording:2.1.23,care_classic,2. Definitions,clause,1/1,4,ok,70,94,0.0,,,0.02,care_classic:wording:2.1.10
+care_classic:wording:2.1.24,care_classic,2. Definitions,clause,1/1,4,ok,41,55,0.0,,,0.14,care_classic:wording:2.1.43
+care_classic:wording:2.1.25,care_classic,2. Definitions,clause,1/1,4,suspect,55,74,0.455,starts_list_marker;garble,,0.22,care_classic:wording:4.Excl18
+care_classic:wording:2.1.26,care_classic,2. Definitions,clause,1/1,4,ok,20,27,0.0,,,0.02,care_classic:wording:2.1.16
+care_classic:wording:2.1.27,care_classic,2. Definitions,clause,1/1,4,ok,70,94,0.0,,,0.06,care_classic:wording:2.1.35
+care_classic:wording:2.1.28,care_classic,2. Definitions,clause,1/1,4,ok,61,82,0.0,,,0.2,care_classic:wording:2.1.40
+care_classic:wording:2.1.29,care_classic,2. Definitions,list,1/1,4,ok,88,119,0.0,,,0.03,care_classic:wording:2.1.16
+care_classic:wording:2.1.30,care_classic,2. Definitions,clause,1/1,4,ok,39,53,0.0,,,0.42,care_classic:wording:2.1.36
+care_classic:wording:2.1.31,care_classic,2. Definitions,clause,1/1,4,ok,27,36,0.0,,,0.02,care_classic:wording:2.1.41
+care_classic:wording:2.1.32,care_classic,2. Definitions,clause,1/1,4,ok,16,22,0.0,,,0.04,care_classic:wording:4.Excl18
+care_classic:wording:2.1.33,care_classic,2. Definitions,clause,1/1,4,ok,21,28,0.0,,,0.02,care_classic:wording:2.1.11
+care_classic:wording:2.1.34,care_classic,2. Definitions,clause,1/1,4,ok,23,31,0.0,,,0.01,care_classic:wording:2.1.15
+care_classic:wording:2.1.35,care_classic,2. Definitions,clause,1/1,4,ok,42,57,0.0,,,0.06,care_classic:wording:2.1.27
+care_classic:wording:2.1.36,care_classic,2. Definitions,clause,1/1,4,ok,34,46,0.0,,,0.42,care_classic:wording:2.1.30
+care_classic:wording:2.1.37,care_classic,2. Definitions,clause,1/1,4,suspect,81,109,0.247,garble,,0.02,care_classic:wording:2.1.4
+care_classic:wording:2.1.38,care_classic,2. Definitions,clause,1/1,5,ok,55,74,0.0,,,0.56,care_classic:wording:2.1.39
+care_classic:wording:2.1.39,care_classic,2. Definitions,clause,1/1,5,ok,56,76,0.0,,,0.56,care_classic:wording:2.1.38
+care_classic:wording:2.1.40,care_classic,2. Definitions,clause,1/1,5,ok,24,32,0.0,,,0.2,care_classic:wording:2.1.28
+care_classic:wording:2.1.41,care_classic,2. Definitions,clause,1/1,5,ok,45,61,0.0,starts_mid_sentence,,0.02,care_classic:wording:2.1.29
+care_classic:wording:2.1.42,care_classic,2. Definitions,clause,1/1,5,ok,44,59,0.0,,,0.03,care_classic:wording:2.1.36
+care_classic:wording:2.1.43,care_classic,2. Definitions,clause,1/1,5,ok,21,28,0.0,,,0.14,care_classic:wording:2.1.24
+care_classic:wording:2.1.44,care_classic,2. Definitions,clause,1/1,5,ok,38,51,0.026,starts_mid_sentence,,0.04,care_classic:wording:2.2.1
+care_classic:wording:2.1.45,care_classic,2. Definitions,clause,1/1,5,ok,45,61,0.0,,,0.05,care_classic:wording:2.1.16
+care_classic:wording:2.1.46,care_classic,2. Definitions,clause,1/1,5,ok,24,32,0.0,,,0.05,care_classic:wording:2.1.13
+care_classic:wording:2.1.47,care_classic,2. Definitions,clause,1/1,5,ok,22,30,0.0,,,0.0,
+care_classic:wording:2.1.48,care_classic,2. Definitions,clause,1/1,5,ok,48,65,0.0,,,0.03,care_classic:wording:5.1.10
+care_classic:wording:2.1.49,care_classic,2. Definitions,clause,1/1,5,ok,50,68,0.0,,,0.02,care_classic:wording:4.Excl02~1
+care_classic:wording:2.2.1,care_classic,2. Definitions,clause,1/1,5,ok,14,19,0.0,too_short,,0.06,care_classic:wording:2.2.4
+care_classic:wording:2.2.2,care_classic,2. Definitions,clause,1/1,5,ok,24,32,0.0,,,0.01,care_classic:wording:2.1.23
+care_classic:wording:2.2.3,care_classic,2. Definitions,clause,1/1,5,ok,12,16,0.0,too_short,,0.03,care_classic:wording:5.2.4
+care_classic:wording:2.2.4,care_classic,2. Definitions,clause,1/1,5,ok,27,36,0.0,,,0.13,care_classic:wording:5.1.2
+care_classic:wording:2.2.5,care_classic,2. Definitions,clause,1/1,5,ok,32,43,0.0,,,0.04,care_classic:wording:6.1
+care_classic:wording:2.2.6,care_classic,2. Definitions,clause,1/1,5,ok,10,14,0.0,too_short,,0.04,care_classic:wording:2.2.18
+care_classic:wording:2.2.7,care_classic,2. Definitions,clause,1/1,5,suspect,31,42,0.355,garble,,0.02,care_classic:wording:2.2.25
+care_classic:wording:2.2.8,care_classic,2. Definitions,clause,1/1,5,suspect,174,235,0.063,garble;ocr_dropout,,0.01,care_classic:wording:4.Excl08
+care_classic:wording:2.2.9,care_classic,2. Definitions,clause,1/1,6,ok,37,50,0.054,,,0.03,care_classic:wording:2.1.16
+care_classic:wording:2.2.10,care_classic,2. Definitions,clause,1/1,6,ok,22,30,0.0,,,0.07,care_classic:wording:2.1.5
+care_classic:wording:2.2.11,care_classic,2. Definitions,clause,1/1,6,ok,45,61,0.0,,,0.04,care_classic:wording:2.2.18
+care_classic:wording:2.2.12,care_classic,2. Definitions,clause,1/1,6,suspect,76,103,0.118,garble,,0.02,care_classic:wording:4.2~2
+care_classic:wording:2.2.13,care_classic,2. Definitions,clause,1/1,6,ok,39,53,0.0,,,0.13,care_classic:wording:2.2.18
+care_classic:wording:2.2.14,care_classic,2. Definitions,clause,1/1,6,ok,23,31,0.0,,,0.01,care_classic:wording:2.1.20
+care_classic:wording:2.2.15,care_classic,2. Definitions,clause,1/1,6,ok,31,42,0.0,,,0.04,care_classic:wording:5.2.8
+care_classic:wording:2.2.16,care_classic,2. Definitions,clause,1/1,6,ok,13,18,0.0,too_short,,0.01,care_classic:wording:4.Excl03
+care_classic:wording:2.2.17,care_classic,2. Definitions,clause,1/1,6,ok,19,26,0.0,,,0.1,care_classic:wording:2.2.19
+care_classic:wording:2.2.18,care_classic,2. Definitions,clause,1/1,6,ok,16,22,0.0,,,0.13,care_classic:wording:2.2.13
+care_classic:wording:2.2.19,care_classic,2. Definitions,clause,1/1,6,ok,30,40,0.0,,,0.19,care_classic:wording:2.2.20
+care_classic:wording:2.2.20,care_classic,2. Definitions,clause,1/1,6,ok,19,26,0.0,,,0.48,care_classic:wording:2.2.21
+care_classic:wording:2.2.21,care_classic,2. Definitions,clause,1/1,6,ok,19,26,0.0,,,0.48,care_classic:wording:2.2.20
+care_classic:wording:2.2.22,care_classic,2. Definitions,clause,1/1,6,ok,38,51,0.0,,,0.01,care_classic:wording:2.1.27
+care_classic:wording:2.2.23,care_classic,2. Definitions,clause,1/1,6,ok,18,24,0.0,,,0.07,care_classic:wording:2.2.18
+care_classic:wording:2.2.24,care_classic,2. Definitions,clause,1/1,6,suspect,61,82,0.131,garble,,0.02,care_classic:wording:3.2.4
+care_classic:wording:2.2.25,care_classic,2. Definitions,clause,1/1,6,suspect,60,81,0.15,garble,,0.02,care_classic:wording:2.2.7
+care_classic:wording:2.2.26,care_classic,2. Definitions,clause,1/1,6,ok,89,120,0.011,,,0.05,care_classic:wording:3.1.1~4
+care_classic:wording:3~1,care_classic,3. Benefits Covered Under The Policy,clause,1/4,6,suspect,205,277,0.093,garble;tokens_gt_256,,0.05,care_classic:wording:3.2.7
+care_classic:wording:3~2,care_classic,3. Benefits Covered Under The Policy,clause,2/4,7,suspect,280,378,0.061,starts_list_marker;garble;tokens_gt_256,,0.1,care_classic:wording:3.1.3~2
+care_classic:wording:3~3,care_classic,3. Benefits Covered Under The Policy,clause,3/4,7,suspect,255,344,0.11,starts_list_marker;garble;tokens_gt_256,,0.13,care_classic:wording:6.1.7~1
+care_classic:wording:3~4,care_classic,3. Benefits Covered Under The Policy,clause,4/4,7,suspect,34,46,0.382,starts_list_marker;garble,,0.09,care_classic:wording:3~3
+care_classic:wording:3.1.1~1,care_classic,3. Benefits Covered Under The Policy,clause,1/7,7,suspect,300,405,0.073,garble;tokens_gt_256,,0.17,care_classic:wording:3.1.1~2
+care_classic:wording:3.1.1~2,care_classic,3. Benefits Covered Under The Policy,clause,2/7,8,suspect,280,378,0.086,starts_list_marker;garble;tokens_gt_256,,0.17,care_classic:wording:3.1.1~1
+care_classic:wording:3.1.1~3,care_classic,3. Benefits Covered Under The Policy,clause,3/7,8,ok,300,405,0.003,starts_list_marker;tokens_gt_256,,0.09,care_classic:wording:3.1.1~1
+care_classic:wording:3.1.1~4,care_classic,3. Benefits Covered Under The Policy,clause,4/7,8,suspect,285,385,0.147,starts_list_marker;garble;tokens_gt_256,,0.08,care_classic:wording:3.1.1~3
+care_classic:wording:3.1.1~5,care_classic,3. Benefits Covered Under The Policy,clause,5/7,9,ok,268,362,0.011,starts_list_marker;tokens_gt_256,,0.12,care_classic:wording:3.1.1~6
+care_classic:wording:3.1.1~6,care_classic,3. Benefits Covered Under The Policy,clause,6/7,9,ok,174,235,0.006,starts_list_marker,,0.12,care_classic:wording:3.1.1~5
+care_classic:wording:3.1.1~7,care_classic,3. Benefits Covered Under The Policy,clause,7/7,10,suspect,137,185,0.124,starts_list_marker;garble,,0.04,care_classic:wording:3.2.9
+care_classic:wording:3.1.2,care_classic,3. Benefits Covered Under The Policy,clause,1/1,10,ok,130,176,0.0,,,0.17,care_classic:wording:3.2.13~1
+care_classic:wording:3.1.3~1,care_classic,3. Benefits Covered Under The Policy,clause,1/3,10,ok,273,369,0.0,tokens_gt_256,,0.06,care_classic:wording:3.1.3~2
+care_classic:wording:3.1.3~2,care_classic,3. Benefits Covered Under The Policy,clause,2/3,10,ok,229,309,0.004,starts_list_marker;tokens_gt_256,,0.1,care_classic:wording:3~2
+care_classic:wording:3.1.3~3,care_classic,3. Benefits Covered Under The Policy,clause,3/3,10,ok,194,262,0.01,starts_list_marker;tokens_gt_256,,0.02,care_classic:wording:5.1.13
+care_classic:wording:3.1.4~1,care_classic,3. Benefits Covered Under The Policy,list,1/2,11,ok,249,336,0.016,tokens_gt_256,,0.05,care_classic:wording:3.1.4~2
+care_classic:wording:3.1.4~2,care_classic,3. Benefits Covered Under The Policy,list,2/2,11,suspect,248,335,0.161,starts_list_marker;garble;tokens_gt_256,,0.05,care_classic:wording:3.1.4~1
+care_classic:wording:3.1.5,care_classic,3. Benefits Covered Under The Policy,clause,1/1,11,ok,207,279,0.0,tokens_gt_256,,0.07,care_classic:wording:3.1.3~2
+care_classic:wording:3.1.6,care_classic,3. Benefits Covered Under The Policy,clause,1/1,12,ok,27,36,0.0,,,0.02,care_classic:wording:2.1.32
+care_classic:wording:3.1.7,care_classic,3. Benefits Covered Under The Policy,list,1/1,12,ok,264,356,0.0,ocr_dropout;tokens_gt_256,,0.09,care_classic:wording:3.1.1~3
+care_classic:wording:3.1.8,care_classic,3. Benefits Covered Under The Policy,clause,1/1,12,ok,182,246,0.0,,,0.07,care_classic:wording:3.1.2
+care_classic:wording:3.1.9,care_classic,3. Benefits Covered Under The Policy,clause,1/1,12,ok,63,85,0.0,,,0.02,care_classic:wording:6.1.4~2
+care_classic:wording:3.2,care_classic,3. Benefits Covered Under The Policy,clause,1/1,12,ok,40,54,0.0,,,0.04,care_classic:wording:5.2.7
+care_classic:wording:3.2.1,care_classic,3. Benefits Covered Under The Policy,clause,1/1,12,suspect,172,232,0.035,garble,,0.08,care_classic:wording:3.2.2
+care_classic:wording:3.2.2,care_classic,3. Benefits Covered Under The Policy,clause,1/1,13,ok,101,136,0.0,,,0.08,care_classic:wording:3.2.1
+care_classic:wording:3.2.3,care_classic,3. Benefits Covered Under The Policy,clause,1/1,13,ok,31,42,0.032,,,0.04,care_classic:wording:3.2.6
+care_classic:wording:3.2.4,care_classic,3. Benefits Covered Under The Policy,clause,1/1,13,ok,66,89,0.061,,,0.09,care_classic:wording:3.2.12
+care_classic:wording:3.2.5,care_classic,3. Benefits Covered Under The Policy,clause,1/1,13,suspect,152,205,0.164,garble,,0.07,care_classic:wording:3.1.1~3
+care_classic:wording:3.2.6,care_classic,3. Benefits Covered Under The Policy,clause,1/1,13,ok,45,61,0.0,,,0.1,care_classic:wording:3.2.16
+care_classic:wording:3.2.7,care_classic,3. Benefits Covered Under The Policy,clause,1/1,13,suspect,226,305,0.115,garble;tokens_gt_256,,0.05,care_classic:wording:3~1
+care_classic:wording:3.2.8,care_classic,3. Benefits Covered Under The Policy,list,1/1,14,suspect,160,216,0.15,garble,,0.1,care_classic:wording:3.2.10
+care_classic:wording:3.2.9,care_classic,3. Benefits Covered Under The Policy,clause,1/1,14,ok,153,207,0.0,starts_list_marker,,0.06,care_classic:wording:3.1.2
+care_classic:wording:3.2.10,care_classic,3. Benefits Covered Under The Policy,clause,1/1,14,ok,75,101,0.0,,,0.24,care_classic:wording:3.2.12
+care_classic:wording:3.2.11,care_classic,3. Benefits Covered Under The Policy,list,1/1,14,ok,243,328,0.0,ocr_dropout;tokens_gt_256,,0.08,care_classic:wording:3.2.15
+care_classic:wording:3.2.12,care_classic,3. Benefits Covered Under The Policy,clause,1/1,14,ok,91,123,0.0,,,0.24,care_classic:wording:3.2.10
+care_classic:wording:3.2.13~1,care_classic,3. Benefits Covered Under The Policy,clause,1/2,15,ok,284,383,0.0,tokens_gt_256,,0.17,care_classic:wording:3.1.2
+care_classic:wording:3.2.13~2,care_classic,3. Benefits Covered Under The Policy,clause,2/2,15,ok,56,76,0.036,starts_list_marker,,0.03,care_classic:wording:2.2.1
+care_classic:wording:3.2.14~1,care_classic,3. Benefits Covered Under The Policy,clause,1/2,15,ok,291,393,0.024,tokens_gt_256,,0.06,care_classic:wording:3.1.1~3
+care_classic:wording:3.2.14~2,care_classic,3. Benefits Covered Under The Policy,clause,2/2,15,ok,84,113,0.024,starts_list_marker,,0.06,care_classic:wording:3.2.5
+care_classic:wording:3.2.15,care_classic,3. Benefits Covered Under The Policy,clause,1/1,16,ok,150,202,0.007,,,0.08,care_classic:wording:3.2.11
+care_classic:wording:3.2.16,care_classic,3. Benefits Covered Under The Policy,clause,1/1,16,ok,92,124,0.0,,,0.1,care_classic:wording:3.2.6
+care_classic:wording:4.1,care_classic,4. Exclusions,clause,1/1,16,ok,2,3,0.0,too_short,,0.0,
+care_classic:wording:4.Excl01,care_classic,4. Exclusions,clause,1/1,16,ok,134,181,0.0,starts_list_marker,,0.28,care_classic:wording:4.Excl02~1
+care_classic:wording:4.Excl02~1,care_classic,4. Exclusions,clause,1/3,16,ok,165,223,0.0,starts_list_marker,,0.28,care_classic:wording:4.Excl01
+care_classic:wording:4.Excl02~2,care_classic,4. Exclusions,clause,2/3,16,ok,151,204,0.02,,,0.02,care_classic:wording:3.2.15
+care_classic:wording:4.Excl02~3,care_classic,4. Exclusions,clause,3/3,17,suspect,177,239,0.079,starts_list_marker;garble;ocr_dropout,,0.02,care_classic:wording:3.2.8
+care_classic:wording:4.Excl03,care_classic,4. Exclusions,clause,1/1,17,ok,186,251,0.0,starts_list_marker,,0.18,care_classic:wording:4.2~1
+care_classic:wording:4.Excl04,care_classic,4. Exclusions,list,1/1,17,ok,47,63,0.021,starts_list_marker,,0.05,care_classic:wording:4.Excl05
+care_classic:wording:4.Excl05,care_classic,4. Exclusions,clause,1/1,17,ok,75,101,0.0,,,0.05,care_classic:wording:4.Excl04
+care_classic:wording:4.Excl06,care_classic,4. Exclusions,list,1/1,17,ok,111,150,0.018,starts_list_marker,,0.02,care_classic:wording:4.Excl15
+care_classic:wording:4.Excl07,care_classic,4. Exclusions,clause,1/1,18,ok,25,34,0.0,starts_list_marker,,0.03,care_classic:wording:4.Excl16
+care_classic:wording:4.Excl08,care_classic,4. Exclusions,clause,1/1,18,ok,109,147,0.0,starts_list_marker,,0.02,care_classic:wording:4.Excl07
+care_classic:wording:4.Excl10,care_classic,4. Exclusions,clause,1/1,18,ok,30,40,0.0,starts_list_marker,,0.0,care_classic:wording:4.Excl03
+care_classic:wording:4.Excl11,care_classic,4. Exclusions,clause,1/1,18,ok,93,126,0.0,starts_list_marker;ends_mid_sentence,,0.02,care_classic:wording:2.2.10
+care_classic:wording:4.Excl12,care_classic,4. Exclusions,clause,1/1,18,ok,76,103,0.0,starts_mid_sentence,,0.02,care_classic:wording:4.Excl08
+care_classic:wording:4.Excl14,care_classic,4. Exclusions,clause,1/1,18,ok,4,5,0.0,starts_mid_sentence;too_short;tail_of_item,,0.0,
+care_classic:wording:4.Excl15,care_classic,4. Exclusions,clause,1/1,18,ok,23,31,0.0,starts_list_marker,,0.02,care_classic:wording:4.Excl07
+care_classic:wording:4.Excl16,care_classic,4. Exclusions,clause,1/1,18,ok,37,50,0.0,starts_list_marker,,0.03,care_classic:wording:4.Excl07
+care_classic:wording:4.Excl17,care_classic,4. Exclusions,list,1/1,18,ok,44,59,0.0,starts_list_marker,,0.02,care_classic:wording:4.Excl15
+care_classic:wording:4.Excl18,care_classic,4. Exclusions,list,1/1,18,ok,42,57,0.0,starts_list_marker,,0.22,care_classic:wording:2.1.25
+care_classic:wording:4.2~1,care_classic,4. Exclusions,clause,1/4,18,ok,255,344,0.0,tokens_gt_256,,0.18,care_classic:wording:4.Excl03
+care_classic:wording:4.2~2,care_classic,4. Exclusions,clause,2/4,19,ok,286,386,0.0,starts_list_marker;ocr_dropout;tokens_gt_256,,0.02,care_classic:wording:2.2.12
+care_classic:wording:4.2~3,care_classic,4. Exclusions,clause,3/4,19,suspect,272,367,0.077,starts_list_marker;garble;ocr_dropout;tokens_gt_256,,0.03,care_classic:wording:4.2~4
+care_classic:wording:4.2~4,care_classic,4. Exclusions,clause,4/4,19,suspect,255,344,0.2,starts_list_marker;garble;ocr_dropout;tokens_gt_256,,0.03,care_classic:wording:4.2~3
+care_classic:wording:5.1.1,care_classic,5. General Terms and Clauses,clause,1/1,20,ok,98,132,0.0,,,0.28,care_classic:wording:2.1.14
+care_classic:wording:5.1.2,care_classic,5. General Terms and Clauses,clause,1/1,20,ok,27,36,0.0,,,0.13,care_classic:wording:2.2.4
+care_classic:wording:5.1.3,care_classic,5. General Terms and Clauses,clause,1/1,20,ok,90,122,0.0,starts_list_marker,,0.03,care_classic:wording:6.1.7~1
+care_classic:wording:5.1.4,care_classic,5. General Terms and Clauses,clause,1/1,20,ok,54,73,0.0,,,0.03,care_classic:wording:5.1.3
+care_classic:wording:5.1.5,care_classic,5. General Terms and Clauses,clause,1/1,20,ok,207,279,0.0,starts_list_marker;tokens_gt_256,,0.04,care_classic:wording:2.2.4
+care_classic:wording:5.1.6,care_classic,5. General Terms and Clauses,clause,1/1,20,ok,284,383,0.011,tokens_gt_256,,0.02,care_classic:wording:5.1.1
+care_classic:wording:5.1.7~1,care_classic,5. General Terms and Clauses,clause,1/2,21,suspect,251,339,0.052,starts_list_marker;garble;tokens_gt_256,,0.05,care_classic:wording:5.1.15
+care_classic:wording:5.1.7~2,care_classic,5. General Terms and Clauses,clause,2/2,21,ok,142,192,0.0,starts_list_marker,,0.03,care_classic:wording:3.2.11
+care_classic:wording:5.1.8,care_classic,5. General Terms and Clauses,clause,1/1,21,ok,80,108,0.0,,,0.32,care_classic:wording:5.1.9
+care_classic:wording:5.1.9,care_classic,5. General Terms and Clauses,clause,1/1,21,ok,98,132,0.01,,,0.32,care_classic:wording:5.1.8
+care_classic:wording:5.1.10,care_classic,5. General Terms and Clauses,clause,1/1,21,ok,117,158,0.0,,,0.03,care_classic:wording:2.1.48
+care_classic:wording:5.1.11,care_classic,5. General Terms and Clauses,list,1/1,21,ok,182,246,0.038,starts_list_marker,,0.05,care_classic:wording:5.1.8
+care_classic:wording:5.1.12,care_classic,5. General Terms and Clauses,clause,1/1,22,ok,103,139,0.0,,,0.03,care_classic:wording:4.Excl01
+care_classic:wording:5.1.13,care_classic,5. General Terms and Clauses,clause,1/1,22,suspect,265,358,0.079,starts_mid_sentence;garble;tokens_gt_256,,0.07,care_classic:wording:2.1.17
+care_classic:wording:5.1.14,care_classic,5. General Terms and Clauses,clause,1/1,22,ok,30,40,0.0,,,0.07,care_classic:wording:2.2.13
+care_classic:wording:5.1.15,care_classic,5. General Terms and Clauses,clause,1/1,22,ok,163,220,0.0,,,0.05,care_classic:wording:5.1.7~1
+care_classic:wording:5.1.16,care_classic,5. General Terms and Clauses,clause,1/1,22,suspect,187,252,0.118,garble,,0.02,care_classic:wording:Annexure V~2
+care_classic:wording:5.1.17,care_classic,5. General Terms and Clauses,clause,1/1,23,ok,117,158,0.0,,,0.26,care_classic:wording:6.1.2~5
+care_classic:wording:5.2.1,care_classic,5. General Terms and Clauses,clause,1/1,23,ok,60,81,0.0,,,0.11,care_classic:wording:5.1.1
+care_classic:wording:5.2.2,care_classic,5. General Terms and Clauses,clause,1/1,23,ok,68,92,0.0,,,0.03,care_classic:wording:5.2.3
+care_classic:wording:5.2.3,care_classic,5. General Terms and Clauses,clause,1/1,23,ok,53,72,0.0,,,0.03,care_classic:wording:5.2.2
+care_classic:wording:5.2.4,care_classic,5. General Terms and Clauses,clause,1/1,23,ok,33,45,0.0,,,0.03,care_classic:wording:2.2.3
+care_classic:wording:5.2.5,care_classic,5. General Terms and Clauses,clause,1/1,23,ok,54,73,0.0,,,0.02,care_classic:wording:3.2.13~1
+care_classic:wording:5.2.6,care_classic,5. General Terms and Clauses,clause,1/1,23,ok,109,147,0.0,starts_list_marker,,0.03,care_classic:wording:5.1.4
+care_classic:wording:5.2.7,care_classic,5. General Terms and Clauses,clause,1/1,23,ok,64,86,0.0,,,0.04,care_classic:wording:3.2
+care_classic:wording:5.2.8,care_classic,5. General Terms and Clauses,clause,1/1,23,ok,22,30,0.0,starts_mid_sentence,,0.05,care_classic:wording:2.1.5
+care_classic:wording:5.2.9,care_classic,5. General Terms and Clauses,clause,1/1,23,ok,146,197,0.0,,,0.02,care_classic:wording:2.2.4
+care_classic:wording:6.1,care_classic,6. Other Terms and Clauses,clause,1/1,23,ok,26,35,0.0,,,0.04,care_classic:wording:5.1.2
+care_classic:wording:6.1.1,care_classic,6. Other Terms and Clauses,clause,1/1,23,ok,157,212,0.0,,,0.03,care_classic:wording:6.1.2~1
+care_classic:wording:6.1.2~1,care_classic,6. Other Terms and Clauses,clause,1/5,24,ok,249,336,0.004,starts_list_marker;tokens_gt_256,,0.03,care_classic:wording:6.1.2~3
+care_classic:wording:6.1.2~2,care_classic,6. Other Terms and Clauses,clause,2/5,24,suspect,261,352,0.234,starts_list_marker;garble;tokens_gt_256,,0.07,care_classic:wording:6.1.2~4
+care_classic:wording:6.1.2~3,care_classic,6. Other Terms and Clauses,clause,3/5,24,suspect,229,309,0.079,starts_list_marker;garble;tokens_gt_256,,0.03,care_classic:wording:6.1.2~1
+care_classic:wording:6.1.2~4,care_classic,6. Other Terms and Clauses,clause,4/5,25,suspect,290,392,0.424,starts_list_marker;garble;tokens_gt_256,,0.07,care_classic:wording:6.1.2~2
+care_classic:wording:6.1.2~5,care_classic,6. Other Terms and Clauses,clause,5/5,25,suspect,110,148,0.191,starts_list_marker;garble,,0.26,care_classic:wording:5.1.17
+care_classic:wording:6.1.3,care_classic,6. Other Terms and Clauses,clause,1/1,25,ok,221,298,0.005,tokens_gt_256,,0.04,care_classic:wording:6.1.5~1
+care_classic:wording:6.1.4~1,care_classic,6. Other Terms and Clauses,clause,1/2,25,suspect,287,387,0.07,garble;tokens_gt_256,,0.07,care_classic:wording:6.1.4~2
+care_classic:wording:6.1.4~2,care_classic,6. Other Terms and Clauses,clause,2/2,26,ok,33,45,0.0,starts_list_marker,,0.07,care_classic:wording:6.1.4~1
+care_classic:wording:6.1.5~1,care_classic,6. Other Terms and Clauses,list,1/2,26,suspect,286,386,0.091,garble;ocr_dropout;tokens_gt_256,,0.04,care_classic:wording:6.1.3
+care_classic:wording:6.1.5~2,care_classic,6. Other Terms and Clauses,list,2/2,26,ok,74,100,0.0,starts_list_marker,,0.01,care_classic:wording:6.1.2~5
+care_classic:wording:6.1.6,care_classic,6. Other Terms and Clauses,clause,1/1,26,ok,257,347,0.004,starts_list_marker;tokens_gt_256,,0.04,care_classic:wording:3.1.1~5
+care_classic:wording:6.1.7~1,care_classic,6. Other Terms and Clauses,clause,1/2,27,ok,272,367,0.022,starts_list_marker;tokens_gt_256,,0.13,care_classic:wording:3~3
+care_classic:wording:6.1.7~2,care_classic,6. Other Terms and Clauses,clause,2/2,27,ok,158,213,0.019,starts_list_marker,,0.03,care_classic:wording:4.Excl03
+care_classic:wording:Annexure I~1,care_classic,"Annexure I - List of Expenses Generally Excluded (""Non-medical"") in Hospital Indemnity Policy",table,1/3,28,suspect,283,382,0.046,starts_list_marker;garble;tokens_gt_256,,0.01,care_classic:wording:Annexure I~3
+care_classic:wording:Annexure I~2,care_classic,"Annexure I - List of Expenses Generally Excluded (""Non-medical"") in Hospital Indemnity Policy",table,2/3,28,ok,299,404,0.023,starts_list_marker;tokens_gt_256,,0.01,care_classic:wording:Annexure I~3
+care_classic:wording:Annexure I~3,care_classic,"Annexure I - List of Expenses Generally Excluded (""Non-medical"") in Hospital Indemnity Policy",table,3/3,29,ok,72,97,0.014,starts_list_marker,,0.01,care_classic:wording:Annexure I~2
+care_classic:wording:Annexure II~1,care_classic,Annexure II - List of Hospitals where Claim will not be admitted,table,1/6,30,ok,295,398,0.027,tokens_gt_256,,0.02,care_classic:wording:Annexure II~2
+care_classic:wording:Annexure II~2,care_classic,Annexure II - List of Hospitals where Claim will not be admitted,table,2/6,30,ok,288,389,0.042,tokens_gt_256,,0.02,care_classic:wording:Annexure II~1
+care_classic:wording:Annexure II~3,care_classic,Annexure II - List of Hospitals where Claim will not be admitted,table,3/6,31,ok,294,397,0.034,tokens_gt_256,,0.02,care_classic:wording:Annexure II~2
+care_classic:wording:Annexure II~4,care_classic,Annexure II - List of Hospitals where Claim will not be admitted,table,4/6,31,ok,295,398,0.037,tokens_gt_256,,0.01,care_classic:wording:3.2.1
+care_classic:wording:Annexure II~5,care_classic,Annexure II - List of Hospitals where Claim will not be admitted,table,5/6,32,ok,298,402,0.023,tokens_gt_256,,0.01,care_classic:wording:Annexure III
+care_classic:wording:Annexure II~6,care_classic,Annexure II - List of Hospitals where Claim will not be admitted,table,6/6,32,ok,41,55,0.024,,,0.01,care_classic:wording:Annexure II~4
+care_classic:wording:Annexure III,care_classic,Annexure III - List of Hospitals where Co-Payment of 20% is not applicable under Optional Cover “Smart Select”,clause,1/1,32,ok,77,104,0.026,,,0.01,care_classic:wording:Annexure II~5
+care_classic:wording:Annexure IV~1,care_classic,Annexure IV - Service Request Form,clause,1/2,33,ok,300,405,0.043,tokens_gt_256,,0.02,care_classic:wording:6.1.1
+care_classic:wording:Annexure IV~2,care_classic,Annexure IV - Service Request Form,clause,2/2,34,ok,282,381,0.028,tokens_gt_256,,0.03,care_classic:wording:Annexure V~1
+care_classic:wording:Annexure V~1,care_classic,Annexure V - Office of the Ombudsman,table,1/2,35,ok,283,382,0.035,tokens_gt_256,,0.06,care_classic:wording:Annexure V~2
+care_classic:wording:Annexure V~2,care_classic,Annexure V - Office of the Ombudsman,table,2/2,36,ok,188,254,0.032,,,0.06,care_classic:wording:Annexure V~1
+niva_reassure:wording:1,niva_reassure,1. Preamble,clause,1/1,1,ok,78,105,0.0,,,0.04,niva_reassure:wording:7
+niva_reassure:wording:2,niva_reassure,2. Definitions & Interpretation,clause,1/1,1,ok,96,130,0.0,,,0.04,niva_reassure:wording:3.2.7
+niva_reassure:wording:3.1.1,niva_reassure,3. Defined Terms,clause,1/1,1,ok,17,23,0.0,,,0.02,niva_reassure:wording:3.1.19
+niva_reassure:wording:3.1.2,niva_reassure,3. Defined Terms,list,1/1,1,ok,211,285,0.0,ocr_dropout;tokens_gt_256,,0.09,niva_reassure:wording:3.1.9
+niva_reassure:wording:3.1.3,niva_reassure,3. Defined Terms,clause,1/1,2,ok,22,30,0.0,,,0.01,niva_reassure:wording:3.1.10
+niva_reassure:wording:3.1.4,niva_reassure,3. Defined Terms,clause,1/1,2,ok,49,66,0.02,,,0.03,niva_reassure:wording:8.13
+niva_reassure:wording:3.1.5,niva_reassure,3. Defined Terms,clause,1/1,2,ok,20,27,0.0,,,0.02,niva_reassure:wording:8.13
+niva_reassure:wording:3.1.6,niva_reassure,3. Defined Terms,clause,1/1,2,ok,58,78,0.0,,,0.03,niva_reassure:wording:6.32
+niva_reassure:wording:3.1.7,niva_reassure,3. Defined Terms,clause,1/1,2,ok,33,45,0.0,,,0.21,niva_reassure:wording:3.1.11
+niva_reassure:wording:3.1.8,niva_reassure,3. Defined Terms,clause,1/1,2,ok,21,28,0.0,,,0.03,niva_reassure:wording:3.1.11
+niva_reassure:wording:3.1.9,niva_reassure,3. Defined Terms,list,1/1,2,ok,95,128,0.0,,,0.26,niva_reassure:wording:3.1.17
+niva_reassure:wording:3.1.10,niva_reassure,3. Defined Terms,clause,1/1,2,ok,63,85,0.0,,,0.04,niva_reassure:wording:3.2.10
+niva_reassure:wording:3.1.11,niva_reassure,3. Defined Terms,clause,1/1,2,ok,61,82,0.0,,,0.21,niva_reassure:wording:3.1.7
+niva_reassure:wording:3.1.12,niva_reassure,3. Defined Terms,clause,1/1,2,ok,22,30,0.0,,,0.04,niva_reassure:wording:6.23
+niva_reassure:wording:3.1.13,niva_reassure,3. Defined Terms,clause,1/1,2,ok,75,101,0.0,,,0.69,niva_reassure:wording:8.12
+niva_reassure:wording:3.1.14,niva_reassure,3. Defined Terms,clause,1/1,3,ok,74,100,0.0,,,0.02,niva_reassure:wording:3.1.42
+niva_reassure:wording:3.1.15,niva_reassure,3. Defined Terms,clause,1/1,3,ok,40,54,0.0,,,0.06,niva_reassure:wording:3.1.42
+niva_reassure:wording:3.1.16,niva_reassure,3. Defined Terms,clause,1/1,3,ok,90,122,0.0,,,0.02,niva_reassure:wording:8.16
+niva_reassure:wording:3.1.17,niva_reassure,3. Defined Terms,list,1/1,3,ok,131,177,0.0,,,0.26,niva_reassure:wording:3.1.9
+niva_reassure:wording:3.1.18,niva_reassure,3. Defined Terms,clause,1/1,3,ok,37,50,0.0,,,0.07,niva_reassure:wording:5.2
+niva_reassure:wording:3.1.19,niva_reassure,3. Defined Terms,clause,1/1,3,ok,31,42,0.0,,,0.04,niva_reassure:wording:3.1.42
+niva_reassure:wording:3.1.20,niva_reassure,3. Defined Terms,clause,1/1,3,ok,42,57,0.024,,,0.13,niva_reassure:wording:3.1.41
+niva_reassure:wording:3.1.21,niva_reassure,3. Defined Terms,list,1/1,3,ok,126,170,0.0,,,0.02,niva_reassure:wording:3.2.14
+niva_reassure:wording:3.1.22,niva_reassure,3. Defined Terms,clause,1/1,4,ok,69,93,0.0,,,0.02,niva_reassure:wording:3.1.9
+niva_reassure:wording:3.1.23,niva_reassure,3. Defined Terms,clause,1/1,4,ok,25,34,0.04,,,0.23,niva_reassure:wording:3.2.10
+niva_reassure:wording:3.1.24,niva_reassure,3. Defined Terms,clause,1/1,4,ok,29,39,0.0,starts_list_marker,,0.42,niva_reassure:wording:6.Excl18
+niva_reassure:wording:3.1.25,niva_reassure,3. Defined Terms,clause,1/1,4,ok,20,27,0.0,,,0.02,niva_reassure:wording:3.1.42
+niva_reassure:wording:3.1.26,niva_reassure,3. Defined Terms,clause,1/1,4,ok,70,94,0.0,,,0.05,niva_reassure:wording:3.1.33
+niva_reassure:wording:3.1.27,niva_reassure,3. Defined Terms,clause,1/1,4,ok,63,85,0.0,,,0.18,niva_reassure:wording:3.1.38
+niva_reassure:wording:3.1.28,niva_reassure,3. Defined Terms,list,1/1,4,ok,72,97,0.0,,,0.03,niva_reassure:wording:6.14
+niva_reassure:wording:3.1.29,niva_reassure,3. Defined Terms,clause,1/1,4,ok,40,54,0.025,,,0.29,niva_reassure:wording:3.1.37
+niva_reassure:wording:3.1.30,niva_reassure,3. Defined Terms,clause,1/1,4,ok,27,36,0.0,,,0.0,niva_reassure:wording:7.2~2
+niva_reassure:wording:3.1.31,niva_reassure,3. Defined Terms,clause,1/1,4,suspect,18,24,0.111,garble,,0.01,niva_reassure:wording:6.31
+niva_reassure:wording:3.1.32,niva_reassure,3. Defined Terms,clause,1/1,4,ok,23,31,0.0,,,0.01,niva_reassure:wording:3.1.34
+niva_reassure:wording:3.1.33,niva_reassure,3. Defined Terms,clause,1/1,5,ok,44,59,0.0,,,0.05,niva_reassure:wording:3.1.26
+niva_reassure:wording:3.1.34,niva_reassure,3. Defined Terms,clause,1/1,5,ok,64,86,0.0,,,0.03,niva_reassure:wording:3.2.17
+niva_reassure:wording:3.1.35,niva_reassure,3. Defined Terms,clause,1/1,5,ok,55,74,0.018,,,0.62,niva_reassure:wording:3.1.36
+niva_reassure:wording:3.1.36,niva_reassure,3. Defined Terms,clause,1/1,5,ok,56,76,0.0,,,0.62,niva_reassure:wording:3.1.35
+niva_reassure:wording:3.1.37,niva_reassure,3. Defined Terms,clause,1/1,5,ok,34,46,0.029,,,0.29,niva_reassure:wording:3.1.29
+niva_reassure:wording:3.1.38,niva_reassure,3. Defined Terms,clause,1/1,5,ok,25,34,0.0,,,0.18,niva_reassure:wording:3.1.27
+niva_reassure:wording:3.1.39,niva_reassure,3. Defined Terms,clause,1/1,5,ok,46,62,0.0,,,0.02,niva_reassure:wording:7.3~1
+niva_reassure:wording:3.1.40,niva_reassure,3. Defined Terms,clause,1/1,5,ok,44,59,0.0,,,0.02,niva_reassure:wording:8.28
+niva_reassure:wording:3.1.41,niva_reassure,3. Defined Terms,clause,1/1,5,ok,21,28,0.0,,,0.13,niva_reassure:wording:3.1.20
+niva_reassure:wording:3.1.42,niva_reassure,3. Defined Terms,clause,1/1,5,ok,31,42,0.032,,,0.06,niva_reassure:wording:3.1.15
+niva_reassure:wording:3.1.43,niva_reassure,3. Defined Terms,clause,1/1,5,ok,51,69,0.0,,,0.04,niva_reassure:wording:6.19
+niva_reassure:wording:3.1.44,niva_reassure,3. Defined Terms,clause,1/1,5,ok,24,32,0.0,,,0.03,niva_reassure:wording:6.32
+niva_reassure:wording:3.2.1,niva_reassure,3. Defined Terms,clause,1/1,6,ok,7,9,0.0,too_short,,0.0,
+niva_reassure:wording:3.2.2,niva_reassure,3. Defined Terms,clause,1/1,6,ok,11,15,0.0,too_short,,0.11,niva_reassure:wording:3.2.13
+niva_reassure:wording:3.2.3,niva_reassure,3. Defined Terms,clause,1/1,6,ok,49,66,0.0,,,0.01,niva_reassure:wording:3.1.33
+niva_reassure:wording:3.2.4,niva_reassure,3. Defined Terms,clause,1/1,6,ok,48,65,0.0,,,0.03,niva_reassure:wording:3.2.17
+niva_reassure:wording:3.2.5,niva_reassure,3. Defined Terms,clause,1/1,6,ok,22,30,0.0,,,0.03,niva_reassure:wording:6.21
+niva_reassure:wording:3.2.6,niva_reassure,3. Defined Terms,clause,1/1,6,ok,31,42,0.032,,,0.33,niva_reassure:wording:3.2.8
+niva_reassure:wording:3.2.7,niva_reassure,3. Defined Terms,clause,1/1,6,ok,32,43,0.0,,,0.06,niva_reassure:wording:3.2.2
+niva_reassure:wording:3.2.8,niva_reassure,3. Defined Terms,clause,1/1,6,ok,29,39,0.0,,,0.33,niva_reassure:wording:3.2.6
+niva_reassure:wording:3.2.9,niva_reassure,3. Defined Terms,clause,1/1,6,ok,35,47,0.0,,,0.03,niva_reassure:wording:3.2.7
+niva_reassure:wording:3.2.10,niva_reassure,3. Defined Terms,clause,1/1,6,ok,17,23,0.0,,,0.23,niva_reassure:wording:3.1.23
+niva_reassure:wording:3.2.11,niva_reassure,3. Defined Terms,clause,1/1,6,ok,10,14,0.0,too_short,,0.0,
+niva_reassure:wording:3.2.12,niva_reassure,3. Defined Terms,clause,1/1,6,ok,13,18,0.077,too_short,,0.03,niva_reassure:wording:3.2.8
+niva_reassure:wording:3.2.13,niva_reassure,3. Defined Terms,clause,1/1,6,ok,12,16,0.0,too_short,,0.11,niva_reassure:wording:3.2.2
+niva_reassure:wording:3.2.14,niva_reassure,3. Defined Terms,clause,1/1,6,ok,63,85,0.0,,,0.03,niva_reassure:wording:3.1.15
+niva_reassure:wording:3.2.15,niva_reassure,3. Defined Terms,clause,1/1,6,ok,38,51,0.0,,,0.05,niva_reassure:wording:3.2.19
+niva_reassure:wording:3.2.16,niva_reassure,3. Defined Terms,clause,1/1,6,ok,34,46,0.059,,,0.08,niva_reassure:wording:3.2.23
+niva_reassure:wording:3.2.17,niva_reassure,3. Defined Terms,clause,1/1,6,ok,23,31,0.0,,,0.08,niva_reassure:wording:3.2.16
+niva_reassure:wording:3.2.18,niva_reassure,3. Defined Terms,clause,1/1,6,ok,39,53,0.0,,,0.03,niva_reassure:wording:3.1.7
+niva_reassure:wording:3.2.19,niva_reassure,3. Defined Terms,clause,1/1,6,ok,13,18,0.0,too_short,,0.05,niva_reassure:wording:3.2.15
+niva_reassure:wording:3.2.20,niva_reassure,3. Defined Terms,clause,1/1,6,ok,24,32,0.0,,,0.03,niva_reassure:wording:3.2.14
+niva_reassure:wording:3.2.21,niva_reassure,3. Defined Terms,clause,1/1,7,ok,24,32,0.0,,,0.01,niva_reassure:wording:3.1.9
+niva_reassure:wording:3.2.22,niva_reassure,3. Defined Terms,clause,1/1,7,ok,137,185,0.0,,,0.04,niva_reassure:wording:3.2.2
+niva_reassure:wording:3.2.23,niva_reassure,3. Defined Terms,clause,1/1,7,ok,31,42,0.0,,,0.08,niva_reassure:wording:3.2.16
+niva_reassure:wording:3.2.24,niva_reassure,3. Defined Terms,clause,1/1,7,ok,8,11,0.0,too_short,,0.03,niva_reassure:wording:8.26
+niva_reassure:wording:3.2.25,niva_reassure,3. Defined Terms,clause,1/1,7,ok,16,22,0.0,,,0.09,niva_reassure:wording:3.2.2
+niva_reassure:wording:4,niva_reassure,4. Benefits available under the Policy,list,1/1,7,ok,272,367,0.004,tokens_gt_256,,0.09,niva_reassure:wording:5
+niva_reassure:wording:4.1,niva_reassure,4. Benefits available under the Policy,list,1/1,7,ok,199,269,0.0,tokens_gt_256,,0.07,niva_reassure:wording:4.2
+niva_reassure:wording:4.2,niva_reassure,4. Benefits available under the Policy,list,1/1,8,ok,119,161,0.0,,,0.22,niva_reassure:wording:4.3
+niva_reassure:wording:4.3,niva_reassure,4. Benefits available under the Policy,list,1/1,8,ok,119,161,0.0,,,0.22,niva_reassure:wording:4.2
+niva_reassure:wording:4.4,niva_reassure,4. Benefits available under the Policy,list,1/1,9,ok,115,155,0.0,,,0.17,niva_reassure:wording:4.11
+niva_reassure:wording:4.5,niva_reassure,4. Benefits available under the Policy,list,1/1,9,ok,181,244,0.011,starts_list_marker;ocr_dropout,,0.12,niva_reassure:wording:4.2
+niva_reassure:wording:4.6,niva_reassure,4. Benefits available under the Policy,list,1/1,10,ok,241,325,0.0,tokens_gt_256,,0.54,niva_reassure:wording:4.7
+niva_reassure:wording:4.7,niva_reassure,4. Benefits available under the Policy,list,1/1,10,ok,196,265,0.005,tokens_gt_256,,0.54,niva_reassure:wording:4.6
+niva_reassure:wording:4.8,niva_reassure,4. Benefits available under the Policy,list,1/1,11,ok,184,248,0.0,,,0.07,niva_reassure:wording:4.2
+niva_reassure:wording:4.9,niva_reassure,4. Benefits available under the Policy,list,1/1,11,ok,152,205,0.007,,,0.1,niva_reassure:wording:4.10
+niva_reassure:wording:4.10,niva_reassure,4. Benefits available under the Policy,list,1/1,11,ok,161,217,0.006,,,0.1,niva_reassure:wording:4.9
+niva_reassure:wording:4.11,niva_reassure,4. Benefits available under the Policy,clause,1/1,12,ok,48,65,0.0,,,0.17,niva_reassure:wording:4.4
+niva_reassure:wording:4.12~1,niva_reassure,4. Benefits available under the Policy,list,1/2,12,ok,277,374,0.007,starts_list_marker;tokens_gt_256,,0.03,niva_reassure:wording:Annexure I~1
+niva_reassure:wording:4.12~2,niva_reassure,4. Benefits available under the Policy,list,2/2,13,ok,129,174,0.008,starts_list_marker,,0.05,niva_reassure:wording:8.20
+niva_reassure:wording:4.13,niva_reassure,4. Benefits available under the Policy,list,1/1,13,ok,161,217,0.0,,,0.07,niva_reassure:wording:4.7
+niva_reassure:wording:4.14,niva_reassure,4. Benefits available under the Policy,clause,1/1,13,ok,95,128,0.0,,,0.3,niva_reassure:wording:5.2
+niva_reassure:wording:4.15,niva_reassure,4. Benefits available under the Policy,list,1/1,14,ok,143,193,0.021,ocr_dropout,,0.02,niva_reassure:wording:4.13
+niva_reassure:wording:4.16,niva_reassure,4. Benefits available under the Policy,list,1/1,14,ok,120,162,0.0,,,0.09,niva_reassure:wording:4.9
+niva_reassure:wording:4.17~1,niva_reassure,4. Benefits available under the Policy,clause,1/2,14,ok,298,402,0.02,starts_mid_sentence;tokens_gt_256,,0.27,niva_reassure:wording:4.17~2
+niva_reassure:wording:4.17~2,niva_reassure,4. Benefits available under the Policy,clause,2/2,15,ok,232,313,0.052,tokens_gt_256,,0.27,niva_reassure:wording:4.17~1
+niva_reassure:wording:5,niva_reassure,5. Optional Benefits,clause,1/1,16,ok,150,202,0.013,,,0.09,niva_reassure:wording:4
+niva_reassure:wording:5.1~1,niva_reassure,5. Optional Benefits,list,1/5,17,ok,300,405,0.003,ocr_dropout;tokens_gt_256,,0.07,niva_reassure:wording:5.1~3
+niva_reassure:wording:5.1~2,niva_reassure,5. Optional Benefits,list,2/5,17,ok,270,364,0.011,starts_list_marker;ocr_dropout;tokens_gt_256,,0.29,niva_reassure:wording:5.1~3
+niva_reassure:wording:5.1~3,niva_reassure,5. Optional Benefits,list,3/5,18,ok,196,265,0.0,starts_list_marker;tokens_gt_256,,0.29,niva_reassure:wording:5.1~2
+niva_reassure:wording:5.1~4,niva_reassure,5. Optional Benefits,list,4/5,18,ok,298,402,0.01,starts_list_marker;ends_mid_sentence;ocr_dropout;tokens_gt_256,,0.12,niva_reassure:wording:5.1~2
+niva_reassure:wording:5.1~5,niva_reassure,5. Optional Benefits,list,5/5,19,ok,152,205,0.0,starts_mid_sentence;ocr_dropout,,0.05,niva_reassure:wording:5.1~4
+niva_reassure:wording:5.2,niva_reassure,5. Optional Benefits,clause,1/1,19,ok,75,101,0.0,,,0.3,niva_reassure:wording:4.14
+niva_reassure:wording:5.3~1,niva_reassure,5. Optional Benefits,clause,1/2,20,ok,277,374,0.004,starts_list_marker;ocr_dropout;tokens_gt_256;near_dup,niva_reassure:wording:5.4~1,0.94,niva_reassure:wording:5.4~1
+niva_reassure:wording:5.3~2,niva_reassure,5. Optional Benefits,clause,2/2,20,ok,177,239,0.006,starts_list_marker;near_dup,niva_reassure:wording:5.4~2,0.93,niva_reassure:wording:5.4~2
+niva_reassure:wording:5.4~1,niva_reassure,5. Optional Benefits,clause,1/2,21,ok,275,371,0.004,starts_list_marker;ocr_dropout;tokens_gt_256;near_dup,niva_reassure:wording:5.3~1,0.94,niva_reassure:wording:5.3~1
+niva_reassure:wording:5.4~2,niva_reassure,5. Optional Benefits,clause,2/2,21,ok,191,258,0.005,starts_list_marker;tokens_gt_256;near_dup,niva_reassure:wording:5.3~2,0.93,niva_reassure:wording:5.3~2
+niva_reassure:wording:5.5,niva_reassure,5. Optional Benefits,clause,1/1,22,ok,39,53,0.0,,,0.09,niva_reassure:wording:Annexure I~2
+niva_reassure:wording:6,niva_reassure,6. Exclusions,clause,1/1,22,ok,132,178,0.0,,,0.04,niva_reassure:wording:6.36
+niva_reassure:wording:6.Excl01,niva_reassure,6. Exclusions,list,1/1,22,ok,134,181,0.022,,,0.21,niva_reassure:wording:6.Excl02~1
+niva_reassure:wording:6.Excl02~1,niva_reassure,6. Exclusions,list,1/2,22,ok,214,289,0.005,tokens_gt_256,,0.21,niva_reassure:wording:6.Excl01
+niva_reassure:wording:6.Excl02~2,niva_reassure,6. Exclusions,list,2/2,23,ok,96,130,0.0,starts_list_marker,,0.0,
+niva_reassure:wording:6.Excl03,niva_reassure,6. Exclusions,clause,1/1,23,ok,81,109,0.0,,,0.05,niva_reassure:wording:6.Excl02~1
+niva_reassure:wording:6.Excl04,niva_reassure,6. Exclusions,clause,1/1,23,ok,39,53,0.0,,,0.04,niva_reassure:wording:6.Excl05
+niva_reassure:wording:6.Excl05,niva_reassure,6. Exclusions,clause,1/1,23,ok,80,108,0.0,,,0.04,niva_reassure:wording:6.Excl04
+niva_reassure:wording:6.Excl06,niva_reassure,6. Exclusions,list,1/1,24,ok,109,147,0.0,,,0.02,niva_reassure:wording:6.Excl15
+niva_reassure:wording:6.Excl07,niva_reassure,6. Exclusions,clause,1/1,24,ok,24,32,0.0,,,0.04,niva_reassure:wording:6.Excl09
+niva_reassure:wording:6.Excl08,niva_reassure,6. Exclusions,clause,1/1,24,ok,63,85,0.016,,,0.01,niva_reassure:wording:3.2.20
+niva_reassure:wording:6.Excl09,niva_reassure,6. Exclusions,clause,1/1,24,ok,46,62,0.0,,,0.04,niva_reassure:wording:6.Excl07
+niva_reassure:wording:6.Excl10,niva_reassure,6. Exclusions,clause,1/1,24,ok,29,39,0.0,,,0.01,niva_reassure:wording:8.17
+niva_reassure:wording:6.Excl11,niva_reassure,6. Exclusions,clause,1/1,24,ok,62,84,0.0,,,0.01,niva_reassure:wording:3.2.9
+niva_reassure:wording:6.Excl12,niva_reassure,6. Exclusions,clause,1/1,24,ok,16,22,0.0,,,0.0,
+niva_reassure:wording:6.13,niva_reassure,6. Exclusions,clause,1/1,24,ok,20,27,0.0,,,0.01,niva_reassure:wording:3.1.17
+niva_reassure:wording:6.Excl13,niva_reassure,6. Exclusions,clause,1/1,24,ok,16,22,0.0,starts_mid_sentence;tail_of_item,,0.0,
+niva_reassure:wording:6.14,niva_reassure,6. Exclusions,clause,1/1,24,ok,35,47,0.0,,,0.05,niva_reassure:wording:3.1.42
+niva_reassure:wording:6.Excl14,niva_reassure,6. Exclusions,clause,1/1,24,ok,1,1,0.0,too_short;tail_of_item,,0.0,
+niva_reassure:wording:6.Excl15,niva_reassure,6. Exclusions,clause,1/1,25,ok,22,30,0.0,,,0.03,niva_reassure:wording:6.Excl03
+niva_reassure:wording:6.Excl16,niva_reassure,6. Exclusions,clause,1/1,25,ok,23,31,0.0,ends_mid_sentence,,0.04,niva_reassure:wording:6.Excl07
+niva_reassure:wording:6.Excl17,niva_reassure,6. Exclusions,list,1/1,25,ok,43,58,0.0,,,0.02,niva_reassure:wording:6.Excl15
+niva_reassure:wording:6.Excl18,niva_reassure,6. Exclusions,clause,1/1,25,ok,44,59,0.0,,,0.42,niva_reassure:wording:3.1.24
+niva_reassure:wording:6.19,niva_reassure,6. Exclusions,clause,1/1,25,ok,71,96,0.028,,,0.05,niva_reassure:wording:3.2.7
+niva_reassure:wording:6.20,niva_reassure,6. Exclusions,clause,1/1,25,ok,27,36,0.0,,,0.01,niva_reassure:wording:Annexure II~2
+niva_reassure:wording:6.21,niva_reassure,6. Exclusions,clause,1/1,25,ok,14,19,0.0,too_short,,0.03,niva_reassure:wording:3.2.5
+niva_reassure:wording:6.22,niva_reassure,6. Exclusions,clause,1/1,25,ok,39,53,0.0,,,0.13,niva_reassure:wording:6.36
+niva_reassure:wording:6.23,niva_reassure,6. Exclusions,clause,1/1,25,ok,9,12,0.0,too_short,,0.06,niva_reassure:wording:6.33
+niva_reassure:wording:6.24,niva_reassure,6. Exclusions,clause,1/1,25,ok,34,46,0.029,,,0.03,niva_reassure:wording:6.Excl18
+niva_reassure:wording:6.25,niva_reassure,6. Exclusions,clause,1/1,25,ok,11,15,0.0,too_short,,0.06,niva_reassure:wording:6.28
+niva_reassure:wording:6.26,niva_reassure,6. Exclusions,clause,1/1,25,ok,25,34,0.0,,,0.0,niva_reassure:wording:6.36
+niva_reassure:wording:6.27,niva_reassure,6. Exclusions,clause,1/1,26,ok,15,20,0.0,,,0.0,
+niva_reassure:wording:6.28,niva_reassure,6. Exclusions,clause,1/1,26,ok,13,18,0.0,too_short,,0.06,niva_reassure:wording:6.25
+niva_reassure:wording:6.29,niva_reassure,6. Exclusions,clause,1/1,26,ok,12,16,0.0,too_short,,0.01,niva_reassure:wording:6.31
+niva_reassure:wording:6.31,niva_reassure,6. Exclusions,list,1/1,26,ok,75,101,0.0,starts_list_marker,,0.05,niva_reassure:wording:3.1.15
+niva_reassure:wording:6.32,niva_reassure,6. Exclusions,clause,1/1,26,ok,18,24,0.0,,,0.03,niva_reassure:wording:3.1.6
+niva_reassure:wording:6.33,niva_reassure,6. Exclusions,clause,1/1,26,ok,13,18,0.0,too_short,,0.06,niva_reassure:wording:6.23
+niva_reassure:wording:6.34,niva_reassure,6. Exclusions,list,1/1,26,ok,47,63,0.0,,,0.02,niva_reassure:wording:5.2
+niva_reassure:wording:6.35,niva_reassure,6. Exclusions,list,1/1,26,ok,85,115,0.0,,,0.01,niva_reassure:wording:7.7
+niva_reassure:wording:6.36,niva_reassure,6. Exclusions,list,1/1,26,ok,291,393,0.003,ocr_dropout;tokens_gt_256,,0.13,niva_reassure:wording:6.22
+niva_reassure:wording:7,niva_reassure,7. Claims Process & Requirements,clause,1/1,27,ok,67,90,0.015,,,0.04,niva_reassure:wording:8.22
+niva_reassure:wording:7.1,niva_reassure,7. Claims Process & Requirements,list,1/1,27,ok,192,259,0.0,tokens_gt_256,,0.04,niva_reassure:wording:7.2~1
+niva_reassure:wording:7.2~1,niva_reassure,7. Claims Process & Requirements,clause,1/3,27,ok,296,400,0.014,tokens_gt_256,,0.04,niva_reassure:wording:7.1
+niva_reassure:wording:7.2~2,niva_reassure,7. Claims Process & Requirements,clause,2/3,28,ok,269,363,0.004,starts_list_marker;ocr_dropout;tokens_gt_256,,0.06,niva_reassure:wording:7.2~3
+niva_reassure:wording:7.2~3,niva_reassure,7. Claims Process & Requirements,clause,3/3,28,ok,186,251,0.0,starts_list_marker,,0.06,niva_reassure:wording:7.2~2
+niva_reassure:wording:7.3~1,niva_reassure,7. Claims Process & Requirements,list,1/2,29,ok,300,405,0.003,tokens_gt_256,,0.02,niva_reassure:wording:3.1.39
+niva_reassure:wording:7.3~2,niva_reassure,7. Claims Process & Requirements,list,2/2,29,ok,135,182,0.007,starts_list_marker,,0.06,niva_reassure:wording:5.1~3
+niva_reassure:wording:7.4~1,niva_reassure,7. Claims Process & Requirements,list,1/2,30,ok,296,400,0.0,starts_list_marker;tokens_gt_256,,0.02,niva_reassure:wording:5.2
+niva_reassure:wording:7.4~2,niva_reassure,7. Claims Process & Requirements,list,2/2,30,ok,39,53,0.051,starts_list_marker,,0.06,niva_reassure:wording:3.2.16
+niva_reassure:wording:7.5,niva_reassure,7. Claims Process & Requirements,clause,1/1,30,ok,212,286,0.005,ocr_dropout;tokens_gt_256,,0.1,niva_reassure:wording:7.8
+niva_reassure:wording:7.7,niva_reassure,7. Claims Process & Requirements,list,1/1,31,ok,34,46,0.0,starts_list_marker,,0.08,niva_reassure:wording:7.8
+niva_reassure:wording:7.8,niva_reassure,7. Claims Process & Requirements,clause,1/1,31,ok,58,78,0.0,starts_list_marker,,0.1,niva_reassure:wording:7.5
+niva_reassure:wording:8,niva_reassure,8. General Terms and Conditions,clause,1/1,31,ok,5,7,0.0,too_short,,0.0,
+niva_reassure:wording:8.1,niva_reassure,8. General Terms and Conditions,clause,1/1,31,ok,160,216,0.006,,,0.03,niva_reassure:wording:8.13
+niva_reassure:wording:8.2,niva_reassure,8. General Terms and Conditions,clause,1/1,31,ok,79,107,0.013,,,0.02,niva_reassure:wording:8.1
+niva_reassure:wording:8.3,niva_reassure,8. General Terms and Conditions,list,1/1,31,ok,188,254,0.0,,,0.02,niva_reassure:wording:8.30
+niva_reassure:wording:8.4,niva_reassure,8. General Terms and Conditions,clause,1/1,32,ok,131,177,0.0,,,0.04,niva_reassure:wording:3.2.7
+niva_reassure:wording:8.5,niva_reassure,8. General Terms and Conditions,clause,1/1,32,ok,272,367,0.004,ocr_dropout;tokens_gt_256,,0.02,niva_reassure:wording:8.12
+niva_reassure:wording:8.6,niva_reassure,8. General Terms and Conditions,clause,1/1,32,ok,22,30,0.0,,,0.02,niva_reassure:wording:8.13
+niva_reassure:wording:8.7,niva_reassure,8. General Terms and Conditions,clause,1/1,32,ok,100,135,0.0,starts_list_marker,,0.03,niva_reassure:wording:8.18
+niva_reassure:wording:8.8,niva_reassure,8. General Terms and Conditions,clause,1/1,33,ok,170,230,0.029,ends_mid_sentence,,0.09,niva_reassure:wording:8.26
+niva_reassure:wording:8.9,niva_reassure,8. General Terms and Conditions,clause,1/1,33,ok,129,174,0.008,,,0.02,niva_reassure:wording:8.28
+niva_reassure:wording:8.10,niva_reassure,8. General Terms and Conditions,list,1/1,33,ok,133,180,0.0,starts_list_marker,,0.02,niva_reassure:wording:6.19
+niva_reassure:wording:8.11,niva_reassure,8. General Terms and Conditions,clause,1/1,34,ok,176,238,0.011,starts_list_marker;ocr_dropout,,0.02,niva_reassure:wording:6.19
+niva_reassure:wording:8.12,niva_reassure,8. General Terms and Conditions,clause,1/1,34,ok,71,96,0.0,,,0.69,niva_reassure:wording:3.1.13
+niva_reassure:wording:8.13,niva_reassure,8. General Terms and Conditions,clause,1/1,34,ok,27,36,0.0,,,0.04,niva_reassure:wording:8.22
+niva_reassure:wording:8.14,niva_reassure,8. General Terms and Conditions,clause,1/1,34,ok,81,109,0.037,,,0.18,niva_reassure:wording:8.15
+niva_reassure:wording:8.15,niva_reassure,8. General Terms and Conditions,clause,1/1,34,ok,78,105,0.0,,,0.18,niva_reassure:wording:8.14
+niva_reassure:wording:8.16,niva_reassure,8. General Terms and Conditions,clause,1/1,35,ok,28,38,0.0,,,0.02,niva_reassure:wording:3.1.16
+niva_reassure:wording:8.17,niva_reassure,8. General Terms and Conditions,clause,1/1,35,ok,53,72,0.0,,,0.04,niva_reassure:wording:3.2.7
+niva_reassure:wording:8.18,niva_reassure,8. General Terms and Conditions,clause,1/1,35,ok,88,119,0.011,,,0.04,niva_reassure:wording:4.12~2
+niva_reassure:wording:8.19,niva_reassure,8. General Terms and Conditions,clause,1/1,35,ok,50,68,0.0,,,0.05,niva_reassure:wording:6.19
+niva_reassure:wording:8.20,niva_reassure,8. General Terms and Conditions,table,1/1,35,ok,23,31,0.0,ends_mid_sentence,,0.05,niva_reassure:wording:4.12~2
+niva_reassure:wording:8.21,niva_reassure,8. General Terms and Conditions,list,1/1,35,ok,123,166,0.0,starts_list_marker,,0.04,niva_reassure:wording:6.31
+niva_reassure:wording:8.22,niva_reassure,8. General Terms and Conditions,clause,1/1,35,ok,54,73,0.0,,,0.04,niva_reassure:wording:7
+niva_reassure:wording:8.23,niva_reassure,8. General Terms and Conditions,clause,1/1,35,ok,54,73,0.0,,,0.04,niva_reassure:wording:7
+niva_reassure:wording:8.24,niva_reassure,8. General Terms and Conditions,table,1/1,35,ok,31,42,0.0,,,0.01,niva_reassure:wording:5
+niva_reassure:wording:8.25,niva_reassure,8. General Terms and Conditions,clause,1/1,36,ok,19,26,0.0,,,0.01,niva_reassure:wording:7
+niva_reassure:wording:8.26,niva_reassure,8. General Terms and Conditions,list,1/1,36,ok,120,162,0.017,,,0.09,niva_reassure:wording:8.8
+niva_reassure:wording:8.27,niva_reassure,8. General Terms and Conditions,clause,1/1,36,ok,43,58,0.023,,,0.02,niva_reassure:wording:3.2.2
+niva_reassure:wording:8.28,niva_reassure,8. General Terms and Conditions,list,1/1,36,ok,58,78,0.0,ocr_dropout,,0.02,niva_reassure:wording:3.1.40
+niva_reassure:wording:8.29,niva_reassure,8. General Terms and Conditions,clause,1/1,36,ok,9,12,0.0,too_short,,0.0,
+niva_reassure:wording:8.30,niva_reassure,8. General Terms and Conditions,list,1/1,36,ok,187,252,0.037,starts_mid_sentence,,0.02,niva_reassure:wording:3.2.22
+niva_reassure:wording:Annexure I~1,niva_reassure,Annexure I - Product Benefit Table (all limits in INR unless defined as percentage),table,1/2,37,ok,277,374,0.043,tokens_gt_256,,0.03,niva_reassure:wording:4.12~1
+niva_reassure:wording:Annexure I~2,niva_reassure,Annexure I - Product Benefit Table (all limits in INR unless defined as percentage),table,2/2,37,ok,136,184,0.022,,,0.09,niva_reassure:wording:5.5
+niva_reassure:wording:Annexure II~1,niva_reassure,Annexure II - The expenses that are not covered or subsumed into room charges / procedure charges / costs of treatment,table,1/3,38,ok,282,381,0.014,tokens_gt_256,,0.02,niva_reassure:wording:Annexure II~3
+niva_reassure:wording:Annexure II~2,niva_reassure,Annexure II - The expenses that are not covered or subsumed into room charges / procedure charges / costs of treatment,table,2/3,39,ok,280,378,0.039,tokens_gt_256,,0.04,niva_reassure:wording:Annexure II~3
+niva_reassure:wording:Annexure II~3,niva_reassure,Annexure II - The expenses that are not covered or subsumed into room charges / procedure charges / costs of treatment,table,3/3,40,ok,116,157,0.052,,,0.04,niva_reassure:wording:Annexure II~2
+niva_reassure:wording:Annexure III~1,niva_reassure,Annexure III - List of Insurance Ombudsmen,table,1/3,41,ok,298,402,0.057,tokens_gt_256,,0.01,niva_reassure:wording:Annexure III~2
+niva_reassure:wording:Annexure III~2,niva_reassure,Annexure III - List of Insurance Ombudsmen,table,2/3,43,ok,300,405,0.05,ends_mid_sentence;tokens_gt_256,,0.03,niva_reassure:wording:Annexure III~3
+niva_reassure:wording:Annexure III~3,niva_reassure,Annexure III - List of Insurance Ombudsmen,table,3/3,44,ok,124,167,0.04,,,0.03,niva_reassure:wording:Annexure III~2
+niva_aspire:wording:1,niva_aspire,1. Preamble,clause,1/1,1,ok,39,53,0.0,,,0.02,niva_aspire:wording:4.1.23
+niva_aspire:wording:2,niva_aspire,2. Definitions,clause,1/1,1,ok,44,59,0.023,,,0.01,niva_aspire:wording:6.2.3
+niva_aspire:wording:2.1.1,niva_aspire,2. Definitions,clause,1/1,1,ok,17,23,0.0,,,0.02,niva_aspire:wording:2.1.20
+niva_aspire:wording:2.1.2,niva_aspire,2. Definitions,list,1/1,1,ok,210,284,0.0,ocr_dropout;tokens_gt_256,,0.1,niva_aspire:wording:2.1.10
+niva_aspire:wording:2.1.3,niva_aspire,2. Definitions,clause,1/1,1,ok,22,30,0.0,,,0.01,niva_aspire:wording:2.1.11
+niva_aspire:wording:2.1.4,niva_aspire,2. Definitions,clause,1/1,1,ok,49,66,0.0,,,0.03,niva_aspire:wording:2.2.5
+niva_aspire:wording:2.1.6,niva_aspire,2. Definitions,clause,1/1,1,ok,48,65,0.0,,,0.03,niva_aspire:wording:6.2.1
+niva_aspire:wording:2.1.7,niva_aspire,2. Definitions,clause,1/1,2,ok,56,76,0.0,,,0.02,niva_aspire:wording:5.2.3
+niva_aspire:wording:2.1.8,niva_aspire,2. Definitions,clause,1/1,2,ok,34,46,0.0,,,0.21,niva_aspire:wording:2.1.12
+niva_aspire:wording:2.1.9,niva_aspire,2. Definitions,clause,1/1,2,ok,21,28,0.0,,,0.03,niva_aspire:wording:2.1.12
+niva_aspire:wording:2.1.10,niva_aspire,2. Definitions,list,1/1,2,ok,102,138,0.0,,,0.27,niva_aspire:wording:2.1.17
+niva_aspire:wording:2.1.11,niva_aspire,2. Definitions,clause,1/1,2,ok,64,86,0.0,,,0.04,niva_aspire:wording:2.1.21
+niva_aspire:wording:2.1.12,niva_aspire,2. Definitions,clause,1/1,2,ok,62,84,0.0,,,0.21,niva_aspire:wording:2.1.8
+niva_aspire:wording:2.1.13,niva_aspire,2. Definitions,clause,1/1,2,ok,21,28,0.0,,,0.04,niva_aspire:wording:5.2.3
+niva_aspire:wording:2.1.14,niva_aspire,2. Definitions,clause,1/1,2,ok,74,100,0.0,,,0.06,niva_aspire:wording:4.1.4
+niva_aspire:wording:2.1.15,niva_aspire,2. Definitions,clause,1/1,2,ok,39,53,0.0,,,0.05,niva_aspire:wording:2.1.42
+niva_aspire:wording:2.1.16,niva_aspire,2. Definitions,clause,1/1,2,ok,109,147,0.0,,,0.03,niva_aspire:wording:6.1.17
+niva_aspire:wording:2.1.17,niva_aspire,2. Definitions,list,1/1,3,ok,141,190,0.0,,,0.27,niva_aspire:wording:2.1.10
+niva_aspire:wording:2.1.18,niva_aspire,2. Definitions,clause,1/1,3,ok,34,46,0.0,,,0.06,niva_aspire:wording:2.1.21
+niva_aspire:wording:2.1.19,niva_aspire,2. Definitions,list,1/1,3,ok,147,198,0.0,,,0.01,niva_aspire:wording:2.1.15
+niva_aspire:wording:2.1.20,niva_aspire,2. Definitions,clause,1/1,3,ok,31,42,0.0,,,0.03,niva_aspire:wording:2.1.15
+niva_aspire:wording:2.1.21,niva_aspire,2. Definitions,clause,1/1,3,ok,24,32,0.0,,,0.06,niva_aspire:wording:2.1.18
+niva_aspire:wording:2.1.22,niva_aspire,2. Definitions,clause,1/1,3,ok,69,93,0.0,,,0.02,niva_aspire:wording:2.1.10
+niva_aspire:wording:2.1.23,niva_aspire,2. Definitions,clause,1/1,3,ok,46,62,0.0,,,0.12,niva_aspire:wording:2.1.41
+niva_aspire:wording:2.1.24,niva_aspire,2. Definitions,clause,1/1,3,ok,27,36,0.0,starts_list_marker,,0.01,niva_aspire:wording:4.1.10~1
+niva_aspire:wording:2.1.25,niva_aspire,2. Definitions,clause,1/1,4,ok,20,27,0.0,,,0.02,niva_aspire:wording:2.1.20
+niva_aspire:wording:2.1.26,niva_aspire,2. Definitions,clause,1/1,4,ok,70,94,0.0,,,0.05,niva_aspire:wording:2.1.34
+niva_aspire:wording:2.1.27,niva_aspire,2. Definitions,table,1/1,4,ok,62,84,0.0,,,0.04,niva_aspire:wording:5.2.5
+niva_aspire:wording:2.1.28,niva_aspire,2. Definitions,list,1/1,4,ok,87,117,0.0,,,0.03,niva_aspire:wording:2.1.15
+niva_aspire:wording:2.1.29,niva_aspire,2. Definitions,clause,1/1,4,ok,39,53,0.0,,,0.27,niva_aspire:wording:2.1.38
+niva_aspire:wording:2.1.30,niva_aspire,2. Definitions,clause,1/1,4,ok,27,36,0.0,,,0.03,niva_aspire:wording:2.1.32
+niva_aspire:wording:2.1.31,niva_aspire,2. Definitions,clause,1/1,4,ok,17,23,0.0,,,0.02,niva_aspire:wording:6.1.7
+niva_aspire:wording:2.1.32,niva_aspire,2. Definitions,clause,1/1,4,ok,18,24,0.0,,,0.03,niva_aspire:wording:2.1.11
+niva_aspire:wording:2.1.33,niva_aspire,2. Definitions,clause,1/1,4,ok,23,31,0.0,,,0.01,niva_aspire:wording:2.1.35
+niva_aspire:wording:2.1.34,niva_aspire,2. Definitions,clause,1/1,4,ok,45,61,0.0,,,0.05,niva_aspire:wording:2.1.26
+niva_aspire:wording:2.1.35,niva_aspire,2. Definitions,clause,1/1,4,ok,65,88,0.0,,,0.08,niva_aspire:wording:2.2.5
+niva_aspire:wording:2.1.36,niva_aspire,2. Definitions,clause,1/1,4,ok,54,73,0.0,,,0.62,niva_aspire:wording:2.1.37
+niva_aspire:wording:2.1.37,niva_aspire,2. Definitions,clause,1/1,5,ok,56,76,0.0,,,0.62,niva_aspire:wording:2.1.36
+niva_aspire:wording:2.1.38,niva_aspire,2. Definitions,clause,1/1,5,ok,33,45,0.0,,,0.27,niva_aspire:wording:2.1.29
+niva_aspire:wording:2.1.39,niva_aspire,2. Definitions,clause,1/1,5,ok,46,62,0.0,,,0.03,niva_aspire:wording:5.2.6
+niva_aspire:wording:2.1.40,niva_aspire,2. Definitions,clause,1/1,5,ok,44,59,0.0,,,0.02,niva_aspire:wording:6.1.14
+niva_aspire:wording:2.1.41,niva_aspire,2. Definitions,clause,1/1,5,ok,21,28,0.0,,,0.12,niva_aspire:wording:2.1.23
+niva_aspire:wording:2.1.42,niva_aspire,2. Definitions,clause,1/1,5,ok,49,66,0.02,,,0.05,niva_aspire:wording:2.1.15
+niva_aspire:wording:2.1.43,niva_aspire,2. Definitions,clause,1/1,5,ok,24,32,0.0,,,0.02,niva_aspire:wording:2.1.34
+niva_aspire:wording:2.2.1,niva_aspire,2. Definitions,clause,1/1,5,ok,18,24,0.0,,,0.03,niva_aspire:wording:2.1.21
+niva_aspire:wording:2.2.2,niva_aspire,2. Definitions,clause,1/1,5,ok,13,18,0.0,too_short,,0.0,
+niva_aspire:wording:2.2.3,niva_aspire,2. Definitions,clause,1/1,5,ok,26,35,0.0,,,0.02,niva_aspire:wording:2.1.9
+niva_aspire:wording:2.2.4,niva_aspire,2. Definitions,clause,1/1,5,ok,51,69,0.0,,,0.01,niva_aspire:wording:2.1.15
+niva_aspire:wording:2.2.5,niva_aspire,2. Definitions,clause,1/1,5,ok,16,22,0.0,,,0.08,niva_aspire:wording:2.1.35
+niva_aspire:wording:3,niva_aspire,3. Sum Insured(s),list,1/1,5,ok,43,58,0.0,,,0.03,niva_aspire:wording:4.1.9~2
+niva_aspire:wording:4,niva_aspire,4. Benefits available under the policy,clause,1/1,6,ok,41,55,0.0,,,0.04,niva_aspire:wording:4.1.25.9
+niva_aspire:wording:4.1.1,niva_aspire,4. Benefits available under the policy,clause,1/1,6,ok,53,72,0.0,starts_list_marker,,0.02,niva_aspire:wording:4.1.25.3
+niva_aspire:wording:4.1.2,niva_aspire,4. Benefits available under the policy,list,1/1,6,ok,227,306,0.009,starts_list_marker;ocr_dropout;tokens_gt_256,,0.02,niva_aspire:wording:4.1.4
+niva_aspire:wording:4.1.3,niva_aspire,4. Benefits available under the policy,clause,1/1,6,ok,39,53,0.0,,,0.03,niva_aspire:wording:4.1.5
+niva_aspire:wording:4.1.4,niva_aspire,4. Benefits available under the policy,list,1/1,6,ok,153,207,0.007,,,0.06,niva_aspire:wording:2.1.14
+niva_aspire:wording:4.1.5,niva_aspire,4. Benefits available under the policy,clause,1/1,7,ok,57,77,0.0,,,0.03,niva_aspire:wording:4.1.3
+niva_aspire:wording:4.1.6,niva_aspire,4. Benefits available under the policy,clause,1/1,7,ok,138,186,0.022,ocr_dropout,,0.01,niva_aspire:wording:2.2.5
+niva_aspire:wording:4.1.7.1,niva_aspire,4. Benefits available under the policy,clause,1/1,7,ok,253,342,0.032,tokens_gt_256,,0.51,niva_aspire:wording:4.1.8
+niva_aspire:wording:4.1.7.2,niva_aspire,4. Benefits available under the policy,clause,1/1,8,ok,76,103,0.013,,,0.3,niva_aspire:wording:4.1.7.3~1
+niva_aspire:wording:4.1.7.3~1,niva_aspire,4. Benefits available under the policy,list,1/2,8,ok,281,379,0.014,tokens_gt_256,,0.3,niva_aspire:wording:4.1.7.2
+niva_aspire:wording:4.1.7.3~2,niva_aspire,4. Benefits available under the policy,list,2/2,9,ok,179,242,0.028,starts_list_marker,,0.08,niva_aspire:wording:4.1.7.3~1
+niva_aspire:wording:4.1.8,niva_aspire,4. Benefits available under the policy,clause,1/1,9,ok,263,355,0.03,tokens_gt_256,,0.51,niva_aspire:wording:4.1.7.1
+niva_aspire:wording:4.1.9~1,niva_aspire,4. Benefits available under the policy,clause,1/2,10,ok,246,332,0.008,tokens_gt_256,,0.11,niva_aspire:wording:4.1.10~2
+niva_aspire:wording:4.1.9~2,niva_aspire,4. Benefits available under the policy,clause,2/2,10,ok,81,109,0.012,starts_list_marker,,0.03,niva_aspire:wording:3
+niva_aspire:wording:4.1.10~1,niva_aspire,4. Benefits available under the policy,list,1/2,10,ok,151,204,0.0,ocr_dropout,,0.01,niva_aspire:wording:2.1.24
+niva_aspire:wording:4.1.10~2,niva_aspire,4. Benefits available under the policy,list,2/2,11,ok,292,394,0.003,starts_list_marker;tokens_gt_256,,0.11,niva_aspire:wording:4.1.9~1
+niva_aspire:wording:4.1.11~1,niva_aspire,4. Benefits available under the policy,clause,1/2,11,ok,259,350,0.027,tokens_gt_256,,0.18,niva_aspire:wording:4.1.11~2
+niva_aspire:wording:4.1.11~2,niva_aspire,4. Benefits available under the policy,clause,2/2,12,ok,209,282,0.038,tokens_gt_256,,0.18,niva_aspire:wording:4.1.11~1
+niva_aspire:wording:4.1.12,niva_aspire,4. Benefits available under the policy,clause,1/1,13,ok,64,86,0.0,,,0.02,niva_aspire:wording:4.1.21.2
+niva_aspire:wording:4.1.14,niva_aspire,4. Benefits available under the policy,clause,1/1,13,ok,93,126,0.0,,,0.23,niva_aspire:wording:4.1.16
+niva_aspire:wording:4.1.15,niva_aspire,4. Benefits available under the policy,clause,1/1,13,ok,30,40,0.0,,,0.03,niva_aspire:wording:4.1.5
+niva_aspire:wording:4.1.16,niva_aspire,4. Benefits available under the policy,clause,1/1,14,ok,56,76,0.0,,,0.23,niva_aspire:wording:4.1.14
+niva_aspire:wording:4.1.17,niva_aspire,4. Benefits available under the policy,clause,1/1,14,ok,30,40,0.0,,,0.03,niva_aspire:wording:6.2.3
+niva_aspire:wording:4.1.18,niva_aspire,4. Benefits available under the policy,clause,1/1,14,ok,105,142,0.0,,,0.01,niva_aspire:wording:6.2.4~1
+niva_aspire:wording:4.1.19.1,niva_aspire,4. Benefits available under the policy,clause,1/1,14,ok,41,55,0.0,,,0.17,niva_aspire:wording:4.1.19.2
+niva_aspire:wording:4.1.19.2,niva_aspire,4. Benefits available under the policy,list,1/1,14,ok,146,197,0.0,,,0.17,niva_aspire:wording:4.1.19.1
+niva_aspire:wording:4.1.19.3,niva_aspire,4. Benefits available under the policy,clause,1/1,15,ok,212,286,0.0,tokens_gt_256,,0.11,niva_aspire:wording:4.1.19.2
+niva_aspire:wording:4.1.20,niva_aspire,4. Benefits available under the policy,clause,1/1,15,ok,129,174,0.0,,,0.5,niva_aspire:wording:4.1.21.3
+niva_aspire:wording:4.1.21.1,niva_aspire,4. Benefits available under the policy,clause,1/1,15,ok,24,32,0.0,,,0.16,niva_aspire:wording:4.1.20
+niva_aspire:wording:4.1.21.2,niva_aspire,4. Benefits available under the policy,clause,1/1,15,ok,20,27,0.0,,,0.12,niva_aspire:wording:4.1.20
+niva_aspire:wording:4.1.21.3,niva_aspire,4. Benefits available under the policy,clause,1/1,16,ok,92,124,0.0,,,0.5,niva_aspire:wording:4.1.20
+niva_aspire:wording:4.1.22,niva_aspire,4. Benefits available under the policy,list,1/1,16,ok,108,146,0.0,,,0.03,niva_aspire:wording:6.2.3
+niva_aspire:wording:4.1.23,niva_aspire,4. Benefits available under the policy,list,1/1,16,ok,107,144,0.009,,,0.06,niva_aspire:wording:4.1.14
+niva_aspire:wording:4.1.24,niva_aspire,4. Benefits available under the policy,list,1/1,16,ok,99,134,0.02,,,0.05,niva_aspire:wording:4.1.25.9
+niva_aspire:wording:4.1.25,niva_aspire,4. Benefits available under the policy,clause,1/1,16,ok,7,9,0.0,too_short,,0.0,
+niva_aspire:wording:4.1.25.2,niva_aspire,4. Benefits available under the policy,clause,1/1,16,ok,18,24,0.056,,,0.38,niva_aspire:wording:4.1.25.3
+niva_aspire:wording:4.1.25.3,niva_aspire,4. Benefits available under the policy,clause,1/1,17,ok,13,18,0.0,too_short,,0.73,niva_aspire:wording:4.1.25.4
+niva_aspire:wording:4.1.25.4,niva_aspire,4. Benefits available under the policy,clause,1/1,17,ok,13,18,0.0,too_short,,0.73,niva_aspire:wording:4.1.25.3
+niva_aspire:wording:4.1.25.5,niva_aspire,4. Benefits available under the policy,clause,1/1,17,ok,13,18,0.0,too_short,,0.4,niva_aspire:wording:4.1.25.6
+niva_aspire:wording:4.1.25.6,niva_aspire,4. Benefits available under the policy,clause,1/1,17,ok,12,16,0.0,too_short,,0.47,niva_aspire:wording:4.1.25.7
+niva_aspire:wording:4.1.25.7,niva_aspire,4. Benefits available under the policy,clause,1/1,17,ok,14,19,0.0,too_short,,0.47,niva_aspire:wording:4.1.25.6
+niva_aspire:wording:4.1.25.9,niva_aspire,4. Benefits available under the policy,list,1/1,17,ok,51,69,0.0,,,0.05,niva_aspire:wording:4.1.24
+niva_aspire:wording:5.Excl01,niva_aspire,5. Exclusions,list,1/1,17,ok,143,193,0.0,,,0.24,niva_aspire:wording:5.Excl02~1
+niva_aspire:wording:5.Excl02~1,niva_aspire,5. Exclusions,list,1/2,17,ok,217,293,0.0,tokens_gt_256,,0.24,niva_aspire:wording:5.Excl01
+niva_aspire:wording:5.Excl02~2,niva_aspire,5. Exclusions,list,2/2,18,ok,96,130,0.01,starts_list_marker,,0.0,
+niva_aspire:wording:5.Excl03,niva_aspire,5. Exclusions,list,1/1,18,ok,81,109,0.0,,,0.06,niva_aspire:wording:5.Excl02~1
+niva_aspire:wording:5.Excl04,niva_aspire,5. Exclusions,clause,1/1,18,ok,39,53,0.0,,,0.04,niva_aspire:wording:5.Excl05
+niva_aspire:wording:5.Excl05,niva_aspire,5. Exclusions,clause,1/1,18,ok,80,108,0.0,,,0.04,niva_aspire:wording:5.Excl04
+niva_aspire:wording:5.Excl06,niva_aspire,5. Exclusions,list,1/1,18,ok,109,147,0.0,,,0.01,niva_aspire:wording:5.Excl15
+niva_aspire:wording:5.Excl08,niva_aspire,5. Exclusions,clause,1/1,19,ok,62,84,0.0,,,0.01,niva_aspire:wording:2.1.6
+niva_aspire:wording:5.Excl09,niva_aspire,5. Exclusions,clause,1/1,19,ok,46,62,0.0,,,0.02,niva_aspire:wording:5.Excl16
+niva_aspire:wording:5.Excl10,niva_aspire,5. Exclusions,clause,1/1,19,ok,29,39,0.0,,,0.0,
+niva_aspire:wording:5.Excl11,niva_aspire,5. Exclusions,clause,1/1,19,ok,75,101,0.0,,,0.01,niva_aspire:wording:4.1.25.3
+niva_aspire:wording:5.Excl12,niva_aspire,5. Exclusions,clause,1/1,19,ok,16,22,0.0,,,0.0,
+niva_aspire:wording:5.1.12,niva_aspire,5. Exclusions,clause,1/1,19,ok,19,26,0.0,,,0.01,niva_aspire:wording:2.1.17
+niva_aspire:wording:5.Excl13,niva_aspire,5. Exclusions,clause,1/1,19,ok,17,23,0.0,starts_mid_sentence;tail_of_item,,0.0,
+niva_aspire:wording:5.Excl15,niva_aspire,5. Exclusions,clause,1/1,19,ok,55,74,0.0,ocr_dropout,,0.02,niva_aspire:wording:5.Excl03
+niva_aspire:wording:5.Excl16,niva_aspire,5. Exclusions,clause,1/1,19,ok,36,49,0.0,,,0.03,niva_aspire:wording:5.Excl04
+niva_aspire:wording:5.2.1,niva_aspire,5. Exclusions,clause,1/1,19,ok,31,42,0.0,,,0.02,niva_aspire:wording:5.Excl01
+niva_aspire:wording:5.2.2,niva_aspire,5. Exclusions,clause,1/1,19,ok,39,53,0.0,,,0.0,
+niva_aspire:wording:5.2.3,niva_aspire,5. Exclusions,clause,1/1,20,ok,9,12,0.0,too_short,,0.04,niva_aspire:wording:2.1.13
+niva_aspire:wording:5.2.4,niva_aspire,5. Exclusions,clause,1/1,20,ok,10,14,0.0,too_short,,0.0,
+niva_aspire:wording:5.2.5,niva_aspire,5. Exclusions,list,1/1,20,ok,75,101,0.0,starts_list_marker,,0.05,niva_aspire:wording:2.1.15
+niva_aspire:wording:5.2.6,niva_aspire,5. Exclusions,clause,1/1,20,ok,22,30,0.0,,,0.14,niva_aspire:wording:4.1.21.1
+niva_aspire:wording:5.2.7,niva_aspire,5. Exclusions,clause,1/1,20,ok,17,23,0.0,,,0.03,niva_aspire:wording:2.1.21
+niva_aspire:wording:6.1.1,niva_aspire,6. General Terms and Clauses,clause,1/1,21,ok,184,248,0.0,,,0.03,niva_aspire:wording:6.1.15
+niva_aspire:wording:6.1.2,niva_aspire,6. General Terms and Clauses,clause,1/1,21,ok,188,254,0.0,,,0.01,niva_aspire:wording:6.1.3
+niva_aspire:wording:6.1.3,niva_aspire,6. General Terms and Clauses,clause,1/1,22,ok,233,315,0.0,starts_mid_sentence;tokens_gt_256,,0.02,niva_aspire:wording:6.1.16
+niva_aspire:wording:6.1.4,niva_aspire,6. General Terms and Clauses,clause,1/1,22,ok,25,34,0.0,,,0.03,niva_aspire:wording:2.2.5
+niva_aspire:wording:6.1.5,niva_aspire,6. General Terms and Clauses,clause,1/1,22,ok,136,184,0.007,,,0.03,niva_aspire:wording:6.2.1
+niva_aspire:wording:6.1.6~1,niva_aspire,6. General Terms and Clauses,clause,1/2,23,ok,279,377,0.014,starts_mid_sentence;tokens_gt_256,,0.01,niva_aspire:wording:6.1.14
+niva_aspire:wording:6.1.6~2,niva_aspire,6. General Terms and Clauses,clause,2/2,23,ok,162,219,0.019,starts_list_marker,,0.01,niva_aspire:wording:2.1.26
+niva_aspire:wording:6.1.7,niva_aspire,6. General Terms and Clauses,clause,1/1,23,ok,93,126,0.011,starts_list_marker,,0.02,niva_aspire:wording:6.1.5
+niva_aspire:wording:6.1.8,niva_aspire,6. General Terms and Clauses,clause,1/1,24,ok,239,323,0.029,starts_mid_sentence;ends_mid_sentence;ocr_dropout;tokens_gt_256,,0.01,niva_aspire:wording:6.1.1
+niva_aspire:wording:6.1.9,niva_aspire,6. General Terms and Clauses,clause,1/1,25,ok,136,184,0.007,starts_list_marker,,0.03,niva_aspire:wording:6.1.16
+niva_aspire:wording:6.1.10,niva_aspire,6. General Terms and Clauses,clause,1/1,25,ok,148,200,0.0,,,0.02,niva_aspire:wording:2.2.5
+niva_aspire:wording:6.1.11,niva_aspire,6. General Terms and Clauses,clause,1/1,25,ok,216,292,0.005,tokens_gt_256,,0.01,niva_aspire:wording:6.1.1
+niva_aspire:wording:6.1.12,niva_aspire,6. General Terms and Clauses,clause,1/1,26,ok,102,138,0.0,,,0.14,niva_aspire:wording:6.1.13
+niva_aspire:wording:6.1.13,niva_aspire,6. General Terms and Clauses,clause,1/1,26,ok,88,119,0.0,,,0.14,niva_aspire:wording:6.1.12
+niva_aspire:wording:6.1.14,niva_aspire,6. General Terms and Clauses,clause,1/1,26,ok,72,97,0.0,,,0.03,niva_aspire:wording:6.1.5
+niva_aspire:wording:6.1.15,niva_aspire,6. General Terms and Clauses,clause,1/1,26,ok,27,36,0.0,,,0.04,niva_aspire:wording:6.2.1
+niva_aspire:wording:6.1.16,niva_aspire,6. General Terms and Clauses,clause,1/1,26,ok,55,74,0.0,,,0.03,niva_aspire:wording:6.1.9
+niva_aspire:wording:6.1.17,niva_aspire,6. General Terms and Clauses,list,1/1,26,ok,163,220,0.031,starts_mid_sentence,,0.03,niva_aspire:wording:2.1.16
+niva_aspire:wording:6.2.1,niva_aspire,6. General Terms and Clauses,clause,1/1,27,ok,50,68,0.0,,,0.04,niva_aspire:wording:6.1.15
+niva_aspire:wording:6.2.2,niva_aspire,6. General Terms and Clauses,list,1/1,27,ok,89,120,0.0,starts_list_marker,,0.01,niva_aspire:wording:2.1.21
+niva_aspire:wording:6.2.3,niva_aspire,6. General Terms and Clauses,list,1/1,27,ok,116,157,0.0,starts_list_marker,,0.03,niva_aspire:wording:4.1.22
+niva_aspire:wording:6.2.4~1,niva_aspire,6. General Terms and Clauses,list,1/2,28,ok,297,401,0.003,starts_list_marker;tokens_gt_256,,0.01,niva_aspire:wording:4
+niva_aspire:wording:6.2.4~2,niva_aspire,6. General Terms and Clauses,list,2/2,28,ok,120,162,0.0,starts_list_marker,,0.01,niva_aspire:wording:4.1.3
+niva_aspire:wording:6.2.5,niva_aspire,6. General Terms and Clauses,table,1/1,29,ok,31,42,0.0,,,0.02,niva_aspire:wording:5.2.1
+niva_aspire:wording:6.2.6,niva_aspire,6. General Terms and Clauses,clause,1/1,29,ok,11,15,0.0,too_short,,0.02,niva_aspire:wording:6.2.1
+niva_aspire:wording:6.2.7,niva_aspire,6. General Terms and Clauses,clause,1/1,29,ok,42,57,0.0,,,0.01,niva_aspire:wording:2
+niva_aspire:wording:6.2.8,niva_aspire,6. General Terms and Clauses,clause,1/1,29,ok,123,166,0.008,ocr_dropout,,0.01,niva_aspire:wording:2.1.40
+niva_aspire:wording:6.2.9,niva_aspire,6. General Terms and Clauses,clause,1/1,29,ok,9,12,0.0,too_short,,0.0,
+niva_aspire:wording:Annexure I~1,niva_aspire,Annexure I - The expenses that are not covered or subsumed into room charges / procedure charges / costs of treatment,table,1/3,30,ok,281,379,0.011,tokens_gt_256,,0.02,niva_aspire:wording:Annexure I~3
+niva_aspire:wording:Annexure I~2,niva_aspire,Annexure I - The expenses that are not covered or subsumed into room charges / procedure charges / costs of treatment,table,2/3,30,ok,281,379,0.039,tokens_gt_256,,0.04,niva_aspire:wording:Annexure I~3
+niva_aspire:wording:Annexure I~3,niva_aspire,Annexure I - The expenses that are not covered or subsumed into room charges / procedure charges / costs of treatment,table,3/3,31,ok,114,154,0.053,,,0.04,niva_aspire:wording:Annexure I~2
+niva_aspire:wording:Annexure II~1,niva_aspire,Annexure II - List of Insurance Ombudsmen,table,1/3,32,ok,296,400,0.041,ends_mid_sentence;tokens_gt_256,,0.01,niva_aspire:wording:Annexure II~3
+niva_aspire:wording:Annexure II~2,niva_aspire,Annexure II - List of Insurance Ombudsmen,table,2/3,34,ok,299,404,0.067,tokens_gt_256,,0.02,niva_aspire:wording:Annexure II~3
+niva_aspire:wording:Annexure II~3,niva_aspire,Annexure II - List of Insurance Ombudsmen,table,3/3,35,ok,214,289,0.042,tokens_gt_256,,0.02,niva_aspire:wording:Annexure II~2

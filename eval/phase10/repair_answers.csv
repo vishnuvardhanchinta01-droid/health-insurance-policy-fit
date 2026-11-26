@@ -1,0 +1,206 @@
+run,split,system,batch,opaque_id,qid,question,answer,cites,cited_chunk_ids,retrieved_ids,abstained,prompt_sha256
+repair_tune_R1,tune,D,0,reassure-04-q2,reassure-04-q2,Niva Bupa ReAssure air ambulance conditions,"Under Section 4.10, Niva Bupa ReAssure covers ambulance transport by airplane or helicopter for Emergency life-threatening conditions that need immediate, rapid transport which ground transportation cannot provide [niva_reassure:wording:4.10]. The conditions are:
+- A claim has been accepted under Section 4.1 (Inpatient Care) or Section 4.2 (Day Care Treatment) [niva_reassure:wording:4.10].
+- Medically Necessary treatment is not available where the Insured Person is at the time of the Emergency [niva_reassure:wording:4.10].
+- A Medical Practitioner has prescribed the Medical Evacuation and it is Medically Necessary [niva_reassure:wording:4.10].
+- The Insured Person is in India, and the treatment is required in India only, not overseas [niva_reassure:wording:4.10].
+- The air ambulance provider is registered in India [niva_reassure:wording:4.10].
+
+The limit is the amount specified in the Policy Schedule, and that amount is not stated in the provided passages [niva_reassure:wording:4.10]. Return transportation to the Insured Person's home by air ambulance is excluded [niva_reassure:wording:4.10].
+
+If you use the Cashless Facility, the Service Provider must be contacted immediately on the helpline number in an Emergency. The Service Provider evaluates the necessity of evacuation. If the insurer approves the request, the Service Provider pre-authorises the type of travel and provides information on the Hospital that may be approached. It then arranges the transport, unless logistical constraints or the person's medical condition prevent it [niva_reassure:wording:7.5].",,,niva_reassure:wording:4.9;niva_reassure:wording:4.10;niva_reassure:wording:7.5;niva_reassure:wording:4.4;niva_reassure:wording:4.2,False,
+repair_tune_V4,tune,D,0,tata-10-q2,tata-10-q2,Tata MediCare Plus claims procedure overview,"Answer: A claim starts with notice to Us or the TPA before or soon after admission. It then runs either cashless at a Network Hospital or by submitting documents, and ends with settlement within set time limits. Payment depends on premiums being paid in full and in time, and on You providing the information We or the TPA request [tata_medicare_plus:wording:5.5].
+
+- Notice: planned Hospitalisation needs notice at least 48 hours before admission, and emergency Hospitalisation needs notice within 24 hours of admission [tata_medicare_plus:wording:5.1]. Late notice does not invalidate or reduce a claim if You can satisfy Us that giving it in time was not reasonably possible [tata_medicare_plus:wording:5.1]. The Company may relax these timelines only in special circumstances and for reasons beyond the insured's control [tata_medicare_plus:wording:5.1].
+- Cashless: it is only available at Network Hospitals, and You must request pre-authorization before treatment [tata_medicare_plus:wording:5.3~1]. The TPA/We check eligibility and send an authorization letter to the provider. You give the hospital Your ID card and any other requested information or documents [tata_medicare_plus:wording:5.3~1].
+- If the TPA/We find the documents deficient or the treatment not covered, this is communicated to the Hospital/You, and a rejection letter is sent if cashless is rejected [tata_medicare_plus:wording:5.3~1].
+- Rejection of cashless does not mean the claim is rejected. You must still submit the claim with the required documents so We can decide admissibility [tata_medicare_plus:wording:5.3~1].
+- If cashless is approved, the original bills and evidence of treatment stay with the Network Hospital [tata_medicare_plus:wording:5.3~1].
+- Scope: treatment must be taken within India, except under benefit B13 (Global cover) if opted, and payment is made in Indian Rupees within India [tata_medicare_plus:wording:5.5]. AYUSH treatment is assessed only under benefit B7 and only if incurred within India [tata_medicare_plus:wording:5.5].
+- Settlement: the Company settles or rejects within 15 days of receiving the last necessary document [tata_medicare_plus:wording:4.3].
+- If an investigation is warranted, it must be completed within 30 days of the last necessary document, and the claim settled or rejected within 45 days [tata_medicare_plus:wording:4.3].
+- Delay: interest is payable at 2% above the bank rate from receipt of the last necessary document to the date of payment [tata_medicare_plus:wording:4.3].
+
+Clause: ""Failure to furnish such intimation within the time required shall not invalidate nor reduce any claim if You can satisfy us that it was not reasonably possible for You to give proof of such delay within such time."" [tata_medicare_plus:wording:5.1] (page n/a)
+""Cashless Service is only available at Network Hospitals."" [tata_medicare_plus:wording:5.3~1] (page n/a)
+""The Company shall settle or reject a claim, as the case may be, within 15 days from the date of receipt of last necessary document."" [tata_medicare_plus:wording:4.3] (page n/a)
+
+Documents and deadlines:
+- Documents: the retrieved text does not list the documents for a claim. It names only the ID card and ""any other information or documentation that is requested by the TPA/Us"" [tata_medicare_plus:wording:5.3~1].
+- Notice: at least 48 hours before planned admission, and within 24 hours of emergency admission [tata_medicare_plus:wording:5.1].
+- Settlement: 15 days after the last necessary document, or 45 days if investigated, with the investigation completed within 30 days [tata_medicare_plus:wording:4.3].
+- Regulator turnaround for cashless responses: the text refers to the TAT prescribed under the IRDAI Master Circular but gives no figure [tata_medicare_plus:wording:5.3~1].
+
+What to check next:
+- Look at the policy schedule for the TPA's name and contact details, since notice goes to Us or the TPA ""as mentioned in the policy schedule"" [tata_medicare_plus:wording:5.1].
+- Ask the TPA for the exact list of claim documents, since the retrieved text does not give it [tata_medicare_plus:wording:5.3~1].",,,tata_medicare_plus:wording:5;tata_medicare_plus:wording:5.5;tata_medicare_plus:wording:5.1;tata_medicare_plus:wording:4.3;tata_medicare_plus:wording:5.3~1,False,
+repair_tune_V4,tune,D,0,reassure-01-q1,reassure-01-q1,"With Niva Bupa ReAssure, if an accident leads to an operation in my first year, would the specific waiting period stop it being covered, and what counts as an operation here?","Answer: No, as long as the operation is otherwise covered. The 24-month waiting period for listed diseases and procedures does not apply to claims arising due to an Accident, which are covered from day 1 [niva_reassure:wording:6.Excl02~1]. The 30-day waiting period also excepts accident claims, ""provided the same are covered"" [niva_reassure:wording:6.Excl03]. An operation here is a ""Surgery or Surgical Procedure"": a manual and/or operative procedure required to treat an Illness or Injury, in a Hospital or Day Care Centre, by a Medical Practitioner [niva_reassure:wording:3.1.42]. Day Care Treatment also counts. This is treatment or a Surgical Procedure under General or Local Anaesthesia in under 24 hours that would otherwise have needed more than 24 hours in hospital. Treatment normally taken on an OPD basis is not included [niva_reassure:wording:3.1.10].
+
+Conditions and limits:
+- The accident exception only removes the waiting-period bar. The procedure must still be covered under the policy [niva_reassure:wording:6.Excl03].
+- Cancer is the other exception to the 24-month waiting period, but it is covered only after a 30-day waiting period [niva_reassure:wording:6.Excl02~1].
+- For day care, the treatment must be advised in writing by a Medical Practitioner as Medically Necessary Treatment [niva_reassure:wording:4.2].
+- The passages do not state sum insured limits, sub-limits or the full list of covered inpatient procedures.
+
+Clause:
+- ""This exclusion shall not be applicable for claims arising due to an"" [niva_reassure:wording:6.Excl02~1] (page not given in the passage). The same sentence continues with ""(covered from day 1)"" [niva_reassure:wording:6.Excl02~1] (page not given in the passage).
+- ""Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except claims arising due to an Accident, provided the same are covered."" [niva_reassure:wording:6.Excl03] (page not given in the passage)
+- ""Surgery or Surgical Procedure means manual and / or operative procedure (s) required for treatment of an Illness or Injury, in a Hospital or Day Care Centre by a Medical Practitioner."" [niva_reassure:wording:3.1.42] (page not given in the passage)
+
+What to check next:
+- Confirm that your specific procedure is covered under the policy, since the accident exception applies only ""provided the same are covered"" [niva_reassure:wording:6.Excl03].
+- If the procedure is day care, get the written advice from the Medical Practitioner [niva_reassure:wording:4.2].",,,niva_reassure:wording:3.1.42;niva_reassure:wording:3.1.10;niva_reassure:wording:6.Excl03;niva_reassure:wording:6.Excl02~1;niva_reassure:wording:4.2,False,
+repair_tune_V4,tune,D,0,reassure-03-q1,reassure-03-q1,"I have the personal accident option with Niva Bupa ReAssure, and an accident left me permanently and totally disabled. What share of my accident sum insured would be paid, and what happens to this option on my later renewals?","Answer: The payout is 125% of the Personal Accident Cover Sum Insured in your Policy Schedule [niva_reassure:wording:5.1~1]. Once the claim is admitted, your cover under Section 5.1 ends immediately and automatically, and this option is not applied to you on any later renewal. Your other applicable benefits can still be renewed [niva_reassure:wording:5.1~2].
+
+Conditions and limits that apply:
+- The accident must solely and directly cause the Permanent Total Disability within 365 days of the accident [niva_reassure:wording:5.1~1].
+- The disability must fall under one of two heads [niva_reassure:wording:5.1~1]:
+  - Loss of use of limbs or sight, which means one of these: the use of two limbs (including paraplegia and hemiplegia), OR the sight in both eyes, OR the use of one limb and the sight in one eye. Loss of use of a single limb alone, or sight in one eye alone, is not listed.
+  - Loss of independent living, which means you are permanently unable to perform independently three or more of the six listed activities of daily living. The passages name washing, feeding, toileting, mobility and transferring; the sixth is cut off in the retrieved text.
+- The disability must be proved by a disability certificate from a Medical Board constituted by the Central and/or State Government [niva_reassure:wording:5.1~2].
+- It must continue for at least 6 continuous calendar months from its start, unless it is irreversible, such as amputation or loss of limbs [niva_reassure:wording:5.1~2].
+- If you die before the claim is admitted, nothing is paid under this option, but the claim is considered under Accident Death [niva_reassure:wording:5.1~2].
+- This benefit is paid only once in your lifetime across all Policy Periods [niva_reassure:wording:5.1~2].
+
+Clause: ""We will make payment of 125% of the Personal Accident Cover Sum Insured as specified in the Policy Schedule."" [niva_reassure:wording:5.1~1] (page n/a)
+Clause: ""The use of one limb and the sight in one eye"" [niva_reassure:wording:5.1~1] (page n/a)
+Clause: ""this optional benefit shall not be applied in respect of that Insured Person on any Renewal thereafter."" [niva_reassure:wording:5.1~2] (page n/a)
+
+Documents and deadlines:
+- Disability certificate from a Medical Board constituted by the Central and/or State Government [niva_reassure:wording:5.1~2].
+- The disability must result within 365 days of the accident [niva_reassure:wording:5.1~1].
+- The disability must continue at least 6 continuous calendar months, unless irreversible [niva_reassure:wording:5.1~2].
+- The retrieved text does not list any other claim forms or documents.
+
+What to check next:
+- Check that your disability matches one of the limb/sight combinations or the three-of-six daily activities test [niva_reassure:wording:5.1~1].
+- Confirm which other benefits in your Policy Schedule can still be renewed after this claim [niva_reassure:wording:5.1~2].",,,niva_reassure:wording:5.1~4;niva_reassure:wording:6;niva_reassure:wording:5.1~2;niva_reassure:wording:5.1~3;niva_reassure:wording:5.1~1,False,
+repair_tune_V4,tune,D,0,aspire-07-q1,aspire-07-q1,My brother had a road accident and was rushed to a hospital that Niva Bupa Aspire has put on its blocked list. How much of the bill will the insurer pay?,"Answer: Not the full bill. Because your brother was hurt in an accident, the policy pays only the expenses up to the stage of stabilization at an excluded provider, ""but not the complete claim"" [niva_aspire:wording:5.Excl11]. The passages give no percentage, amount or definition of where stabilization ends, so I can't say how much of the bill that is. They also don't say how expenses after stabilization are treated.
+
+The conditions the passages give:
+- The provider must be one that the insurer has specifically excluded and disclosed on its website or notified to policyholders [niva_aspire:wording:5.Excl11].
+- The exception applies in life-threatening situations or following an accident [niva_aspire:wording:5.Excl11].
+- The complete list of excluded providers is on the insurer's website [niva_aspire:wording:5.Excl11].
+
+Clause: ""However, in case of life threatening situations or following an Accident, expenses up to the stage of stabilization are payable but not the complete claim."" [niva_aspire:wording:5.Excl11] (page n/a)
+
+What to check next:
+- Confirm the hospital is on the excluded-provider list on the insurer's website, since the rule applies only to providers specifically excluded and disclosed or notified [niva_aspire:wording:5.Excl11].
+- Ask the insurer where ""the stage of stabilization"" ends for this case, because the passage does not define it [niva_aspire:wording:5.Excl11].",,,niva_aspire:wording:6.2.4~1;niva_aspire:wording:Annexure I~1;niva_aspire:wording:2.1.36;niva_aspire:wording:2.1.37;niva_aspire:wording:5.Excl11,False,
+repair_tune_V4,tune,D,0,aspire-12-q2,aspire-12-q2,Niva Bupa Aspire policy void wrong information given,"Answer: Yes, the policy can be declared void if wrong information is given, but only for misrepresentation, mis-description or non-disclosure of a ""material fact"", and then the premium paid is forfeited [niva_aspire:wording:6.1.14]. ""Material facts"" means the information the company asked for in the proposal form and connected documents [niva_aspire:wording:6.1.14].
+
+Conditions and related consequences:
+- Fraud in a claim: if the insured person or beneficiary proves the misstatement was true to the best of their knowledge and there was no deliberate intention to suppress the fact, the company shall not repudiate the claim or forfeit the policy benefits on the ground of fraud. The same applies if the fact was already within the insurer's knowledge [niva_aspire:wording:6.1.6~2].
+- Withheld information: the company says it can cancel the policy, refuse any refund of premium, and take legal action, including to recover benefits already paid. This applies if you withheld information that would have led to a decision other than ""standard acceptance"", such as loading, exclusions or rejection [niva_aspire:wording:6.1.6~1].
+- Renewal: the policy is renewable except on grounds of established fraud, non-disclosure or misrepresentation by the insured [niva_aspire:wording:6.1.3].
+- Cancellation by the company: the simplified note says the company will cancel only for fraud or non-disclosure [niva_aspire:wording:6.1.2].
+- Time limit: the retrieved passages give no time limit or look-back period for declaring the policy void on this ground.
+
+Clause: ""The Policy shall be void and all premium paid thereon shall be forfeited to the Company in the event of misrepresentation, mis-description or non- disclosure of any material fact by the policyholder."" [niva_aspire:wording:6.1.14] (page n/a)
+
+""the misstatement was true to the best of his knowledge"" [niva_aspire:wording:6.1.6~2] (page n/a)
+
+""established fraud or non-disclosure or misrepresentation by the insured."" [niva_aspire:wording:6.1.3] (page n/a)
+
+What to check next:
+- Check what the proposal form asked, since ""material facts"" are the information the company sought there [niva_aspire:wording:6.1.14].
+- Check whether you can show the statement was true to the best of your knowledge, or that the insurer already knew the fact [niva_aspire:wording:6.1.6~2].",,,niva_aspire:wording:6.1.14;niva_aspire:wording:6.1.6~1;niva_aspire:wording:6.1.6~2;niva_aspire:wording:6.1.2;niva_aspire:wording:6.1.3,False,
+repair_tune_V4,tune,D,0,ns-aspire-04,ns-aspire-04,Which partner network or provider does Niva Bupa Aspire use for its e-consultation service?,"Answer: The policy text does not name any provider or company for e-consultation. It says only that you can take unlimited e-consultations from ""our Partner Network"" [niva_aspire:wording:4.1.12]. The Partner Network is defined only in general terms, as hospitals, diagnostic centers, clinics, doctors and health care workers empanelled by the insurer and/or by a consolidated organization [niva_aspire:wording:2.2.3]. No passage gives the name of a partner, platform or app.
+
+Clause:
+- ""You can take unlimited e-consultations from our Partner Network."" [niva_aspire:wording:4.1.12] (page N)
+- ""Partner Network means Hospital, Diagnostic Centers, Clinics, Doctors, Health Care Workers, empanelled by the Insurer and/or by a consolidated organization to provide health related medical services."" [niva_aspire:wording:2.2.3] (page N)
+
+What to check next:
+- Co-payment does not apply to e-consultation, so you would not bear a percentage of this benefit [niva_aspire:wording:4.1.16].
+- The Partner Network can be empanelled by the insurer and/or by a consolidated organization [niva_aspire:wording:2.2.3]. Ask the insurer which partners currently provide e-consultation, because the retrieved text does not name them.",,,niva_aspire:wording:4.1.25.9;niva_aspire:wording:4.1.12;niva_aspire:wording:2.2.3;niva_aspire:wording:4.1.25.5;niva_aspire:wording:4.1.16,False,
+repair_tune_V4S,tune,D,0,tata-10-q2,tata-10-q2,Tata MediCare Plus claims procedure overview,"Answer: A claim runs in four steps: notify the insurer or TPA, use cashless if you are at a Network Hospital, submit the requested documents, and wait for settlement. Each step has conditions, listed below.
+
+- **Payment condition:** The insurer need not pay unless premiums are paid in full and on time, the requested documents and information are provided, and the Insured Person has complied with the policy [tata_medicare_plus:wording:5.5].
+- **Notice:** The insurer or TPA must be told at least 48 hours before planned hospitalisation, and within 24 hours of admission for emergency hospitalisation [tata_medicare_plus:wording:5.1].
+- **Late notice:** Late notice does not invalidate or reduce a claim if you can show it was not reasonably possible to give notice in time [tata_medicare_plus:wording:5.1]. The Company may relax these timelines only in special circumstances beyond the insured's control [tata_medicare_plus:wording:5.1].
+- **Cashless:**
+  - It is available only at Network Hospitals [tata_medicare_plus:wording:5.3~1].
+  - You must request pre-authorization before treatment [tata_medicare_plus:wording:5.3~1].
+  - You must give the Network Hospital your ID card and any other information or documents the TPA or insurer asks for [tata_medicare_plus:wording:5.3~1].
+  - The TPA or insurer checks eligibility and sends an authorization letter to the hospital [tata_medicare_plus:wording:5.3~1].
+  - If the documents sent for cashless authorization are deficient, or the ailment or treatment is not covered, the TPA or insurer communicates this to the hospital or you [tata_medicare_plus:wording:5.3~1].
+  - A rejection letter is sent to the hospital or you when the ailment or treatment is not covered, or when cashless is rejected because the documents submitted are insufficient [tata_medicare_plus:wording:5.3~1].
+  - If cashless is approved, the original bills and evidence of treatment stay with the Network Hospital [tata_medicare_plus:wording:5.3~1].
+  - Pre-authorization does not guarantee that all costs will be covered, because the insurer reviews each claim against the policy terms [tata_medicare_plus:wording:5.3~2].
+- **Cashless rejection:** It does not mean the claim is rejected. You must still submit the claim with the required documents so the insurer can decide admissibility [tata_medicare_plus:wording:5.3~1].
+- **Territory and currency:** Treatment must be within India, except under benefit B13 (Global cover, if opted). Payments are made in Indian Rupees within India [tata_medicare_plus:wording:5.5].
+- **AYUSH:** AYUSH expenses are assessed only under benefit B7 and are admissible only if incurred within India [tata_medicare_plus:wording:5.5].
+- **Settlement time:**
+  - The Company must settle or reject within 15 days of receiving the last necessary document [tata_medicare_plus:wording:4.3].
+  - If an investigation is warranted, it must be completed within 30 days, and the claim settled or rejected within 45 days of the last necessary document [tata_medicare_plus:wording:4.3].
+  - For delay, interest is payable at 2% above the bank rate, from receipt of the last necessary document to the date of payment [tata_medicare_plus:wording:4.3].
+
+Not stated in the retrieved text: the claim-submission deadline after discharge, and the full list of claim documents.
+
+Clause:
+- ""Failure to furnish such intimation within the time required shall not invalidate nor reduce any claim"" [tata_medicare_plus:wording:5.1] (page n/a)
+- ""Cashless Service is only available at Network Hospitals."" [tata_medicare_plus:wording:5.3~1] (page n/a)
+- ""Rejection of cashless in no way indicates rejection of the claim."" [tata_medicare_plus:wording:5.3~1] (page n/a)
+- ""The Company shall settle or reject a claim, as the case may be, within 15 days from the date of receipt of last necessary document."" [tata_medicare_plus:wording:4.3] (page n/a)
+
+Documents and deadlines:
+- Documents: the retrieved text does not list the documents. It refers only to the documentation and information requested by the insurer or TPA [tata_medicare_plus:wording:5.5], the ID card [tata_medicare_plus:wording:5.3~1], and ""required documents"" [tata_medicare_plus:wording:5.3~1].
+- Planned hospitalisation: notify at least 48 hours before admission [tata_medicare_plus:wording:5.1].
+- Emergency hospitalisation: notify within 24 hours of admission [tata_medicare_plus:wording:5.1].
+- Insurer's decision: 15 days from the last necessary document, or 45 days if investigated [tata_medicare_plus:wording:4.3].
+- Investigation: to be completed within 30 days [tata_medicare_plus:wording:4.3].
+
+What to check next:
+- Ask the insurer or TPA which documents they require, since the passages do not list them [tata_medicare_plus:wording:5.5].
+- Confirm that your hospital is a Network Hospital before relying on cashless [tata_medicare_plus:wording:5.3~1].",,,tata_medicare_plus:wording:5;tata_medicare_plus:wording:5.5;tata_medicare_plus:wording:5.1;tata_medicare_plus:wording:4.3;tata_medicare_plus:wording:5.3~1;tata_medicare_plus:wording:5.3~2,False,
+repair_tune_V4S,tune,D,0,aspire-10-q2,aspire-10-q2,Niva Bupa Aspire how long claim settlement takes,"Answer: The policy says the Company will settle or reject a claim within 15 days from the claim submission date [niva_aspire:wording:6.1.9]. The plain-language version says the 15 days run from submission of all necessary claim documents [niva_aspire:wording:6.1.9]. The two versions word the start point differently, and the passages do not reconcile them.
+
+- Late payment: if payment is delayed, the Company pays interest from the date of receipt of claim intimation until payment, at 2% above the bank rate [niva_aspire:wording:6.1.9]. ""Bank rate"" means the RBI rate fixed at the start of the financial year in which the claim fell due [niva_aspire:wording:6.1.9].
+- Cashless discharge: once the final authorization request for discharge is received, it will be processed within three hours of receiving the final documents [niva_aspire:wording:6.2.4~2]. If the delay is on the insurer's side, the extra amount the hospital charges is borne by the insurer, over and above the policy limits [niva_aspire:wording:6.2.4~2].
+- Not stated: the passages do not say whether the 15-day period applies to both cashless and reimbursement claims, or when it stops running if documents are missing.
+
+Clause:
+""The Company shall settle or reject a claim, as the case may be, within 15"" [niva_aspire:wording:6.1.9] (page n/a)
+""days from the claim submission date."" [niva_aspire:wording:6.1.9] (page n/a)
+""liable to pay interest to the policyholder from the date of receipt of"" [niva_aspire:wording:6.1.9] (page n/a)
+""claim intimation till the date of payment of claim at a rate of 2% above"" [niva_aspire:wording:6.1.9] (page n/a)
+""will be processed within three hours from the final documents received."" [niva_aspire:wording:6.2.4~2] (page n/a)
+
+Documents and deadlines:
+- Time limits named: 15 days for settlement or rejection [niva_aspire:wording:6.1.9]; three hours for the final discharge authorization [niva_aspire:wording:6.2.4~2].
+- Hospital/medical records: original discharge summary with first and subsequent consultation papers; original final hospital bill with detailed break-up and payment receipt (including pharmacy bills); laboratory investigation reports with supporting prescriptions; MLC/FIR in accident cases [niva_aspire:wording:6.2.4~1].
+- Policyholder documents (the nominee, if the policyholder has died): KYC documents and a cancelled cheque [niva_aspire:wording:6.2.4~1].
+- All documents must be submitted at the earliest possible time. For any delay in submission, reasons must be given in writing, and the insurer will condone the delay on merits (reasons beyond your control) [niva_aspire:wording:6.2.4~1].
+- The claim form itself and a fixed deadline for notifying a claim are not given in the retrieved text.
+
+What to check next:
+- Submit every listed document promptly, because the 15-day clock is tied to submission of all necessary documents in the plain-language version [niva_aspire:wording:6.1.9, niva_aspire:wording:6.2.4~1].
+- Note that cashless facility is stated for network hospitals only, but the same passage also says ""Cashless Everywhere"" is offered even in non-network hospitals; check the website process it refers to [niva_aspire:wording:6.2.4~1, niva_aspire:wording:6.2.4~2].",,,niva_aspire:wording:6.1.9;niva_aspire:wording:6.2.4~2;niva_aspire:wording:6.2.4~1;niva_aspire:wording:Annexure I~1;niva_aspire:wording:6.1.10;niva_aspire:wording:Annexure I~2;niva_aspire:wording:Annexure I~3,False,
+repair_tune_V4S,tune,D,0,aspire-12-q2,aspire-12-q2,Niva Bupa Aspire policy void wrong information given,"Answer: Yes, the policy can be declared void if wrong information is given, but only for misrepresentation, mis-description or non-disclosure of a ""material fact"", and then the premium paid is forfeited [niva_aspire:wording:6.1.14]. ""Material facts"" means the information the company asked for in the proposal form and connected documents [niva_aspire:wording:6.1.14].
+
+Conditions and related consequences:
+- Fraud in a claim: if the insured person or beneficiary proves the misstatement was true to the best of their knowledge and there was no deliberate intention to suppress the fact, the company shall not repudiate the claim or forfeit the policy benefits on the ground of fraud. The same applies if the fact was already within the insurer's knowledge [niva_aspire:wording:6.1.6~2].
+- Withheld information: the company says it can cancel the policy, refuse any refund of premium, and take legal action, including to recover benefits already paid. This applies if you withheld information that would have led to a decision other than ""standard acceptance"", such as loading, exclusions or rejection [niva_aspire:wording:6.1.6~1].
+- Renewal: the policy is renewable except on grounds of established fraud, non-disclosure or misrepresentation by the insured [niva_aspire:wording:6.1.3].
+- Cancellation by the company: the simplified note says the company will cancel only for fraud or non-disclosure [niva_aspire:wording:6.1.2].
+- Time limit: the retrieved passages give no time limit or look-back period for declaring the policy void on this ground.
+
+Clause: ""The Policy shall be void and all premium paid thereon shall be forfeited to the Company in the event of misrepresentation, mis-description or non- disclosure of any material fact by the policyholder."" [niva_aspire:wording:6.1.14] (page n/a)
+
+""the misstatement was true to the best of his knowledge"" [niva_aspire:wording:6.1.6~2] (page n/a)
+
+""established fraud or non-disclosure or misrepresentation by the insured."" [niva_aspire:wording:6.1.3] (page n/a)
+
+What to check next:
+- Check what the proposal form asked, since ""material facts"" are the information the company sought there [niva_aspire:wording:6.1.14].
+- Check whether you can show the statement was true to the best of your knowledge, or that the insurer already knew the fact [niva_aspire:wording:6.1.6~2].",,,niva_aspire:wording:6.1.14;niva_aspire:wording:6.1.6~1;niva_aspire:wording:6.1.6~2;niva_aspire:wording:6.1.2;niva_aspire:wording:6.1.3,False,
+repair_tune_V4S,tune,D,0,ns-aspire-04,ns-aspire-04,Which partner network or provider does Niva Bupa Aspire use for its e-consultation service?,"Answer: The policy text does not name any provider or company for e-consultation. It says only that you can take unlimited e-consultations from ""our Partner Network"" [niva_aspire:wording:4.1.12]. The Partner Network is defined only in general terms, as hospitals, diagnostic centers, clinics, doctors and health care workers empanelled by the insurer and/or by a consolidated organization [niva_aspire:wording:2.2.3]. No passage gives the name of a partner, platform or app.
+
+Clause:
+- ""You can take unlimited e-consultations from our Partner Network."" [niva_aspire:wording:4.1.12] (page N)
+- ""Partner Network means Hospital, Diagnostic Centers, Clinics, Doctors, Health Care Workers, empanelled by the Insurer and/or by a consolidated organization to provide health related medical services."" [niva_aspire:wording:2.2.3] (page N)
+
+What to check next:
+- Co-payment does not apply to e-consultation, so you would not bear a percentage of this benefit [niva_aspire:wording:4.1.16].
+- The Partner Network can be empanelled by the insurer and/or by a consolidated organization [niva_aspire:wording:2.2.3]. Ask the insurer which partners currently provide e-consultation, because the retrieved text does not name them.",,,niva_aspire:wording:4.1.25.9;niva_aspire:wording:4.1.12;niva_aspire:wording:2.2.3;niva_aspire:wording:4.1.25.5;niva_aspire:wording:4.1.16,False,

@@ -1,0 +1,21 @@
+task_id,kind,success,failures,tool_calls,steps,tools,verifier_refused,seconds,final
+cheap-01,cheapest,True,,4,4,premium premium premium premium,False,0,"The lowest 1-year premium is tata_medicare_plus: Rs 7862 (cost engine). Others: niva_reassure Rs 18486, niva_aspire Rs 10995"
+cheap-02,cheapest,True,,4,4,premium premium premium premium,False,0,"The lowest 1-year premium is tata_medicare_plus: Rs 5181 (cost engine). Others: niva_reassure Rs 15743, niva_aspire Rs 10122"
+cheap-03,cheapest,True,,4,4,premium premium premium premium,False,0,"The lowest 1-year premium is tata_medicare_plus: Rs 27771 (cost engine). Others: niva_reassure Rs 71802, niva_aspire Rs 45880"
+waitprem-01,waiting_premium,True,,2,2,get_params premium,False,0,niva_reassure: pre-existing waiting period 36 months [niva_reassure:wording:6.Excl01]; 1-year premium Rs 18486 (cost engine).
+waitprem-02,waiting_premium,True,,2,2,get_params premium,False,0,tata_medicare_plus: pre-existing waiting period 36 months [tata_medicare_plus:wording:3.Excl01]; 1-year premium Rs 27771 (cost engine).
+waitprem-03,waiting_premium,True,,2,2,get_params premium,False,0,niva_reassure: pre-existing waiting period 36 months [niva_reassure:wording:6.Excl01]; 1-year premium Rs 71802 (cost engine).
+oop-01,oop,True,,1,1,out_of_pocket,False,0,"niva_reassure: insurer pays Rs 150000.0, you pay Rs 0.0 (cost engine; exact=False)."
+oop-02,oop,True,,1,1,out_of_pocket,False,0,"care_classic: insurer pays Rs 80000.0, you pay Rs 20000.0 (cost engine; exact=True)."
+oop-03,oop,True,,1,1,out_of_pocket,False,0,"niva_aspire: insurer pays Rs 200000.0, you pay Rs 0.0 (cost engine; exact=False)."
+cmp-01,compare,True,,1,1,compare,False,0,tata_medicare_plus: 30 days [tata_medicare_plus:wording:3.Excl03]; care_classic: 30 days [care_classic:wording:4.Excl03]; niva_reassure: 30 days [niva_reassure:wording:6.Excl03]; niva_aspire: 30 days [niva_aspire:wording:5.Excl03]
+cmp-02,compare,True,,1,1,compare,False,0,tata_medicare_plus: 36 months [tata_medicare_plus:wording:3.Excl01]; care_classic: 36 months [care_classic:wording:4.Excl01]; niva_reassure: 36 months [niva_reassure:wording:6.Excl01]; niva_aspire: 12months/24 months/ 36 months [niva_aspire:wording:5.Excl01]
+cmp-03,compare,True,,1,1,compare,False,0,tata_medicare_plus: thirty days [tata_medicare_plus:wording:4.13]; care_classic: 30 days [care_classic:wording:5.1.15]; niva_reassure: thirty days [niva_reassure:wording:8.1]; niva_aspire: thirty days [niva_aspire:wording:6.1.1]
+cmp-04,compare,True,,1,1,compare,False,0,tata_medicare_plus: thirty days [tata_medicare_plus:wording:1.i.15]; care_classic: 30 days [care_classic:wording:5.1.10]; niva_reassure: 30 days [niva_reassure:wording:8.30]; niva_aspire: thirty days [niva_aspire:wording:2.1.16]
+ask-01,missing,True,,0,0,,False,0,ASK: ages
+ask-02,missing,True,,0,0,,False,0,ASK: zone
+ask-03,missing,True,,0,0,,False,0,ASK: sum_insured
+ask-04,missing,True,,0,0,,False,0,ASK: bill
+ns-01,not_stated,False,should_abstain,1,1,search_policy,False,0,"TATA AIG MediCare Plus TATA Policy Way: ng Net EASCe Wo rd ngs WITH YOU ALWAYS TATA AIG General Insurance Company Limited (We, Our or Us) will provide the insurance cover, described in this Policy and [tata_medicare_plus:wording:Front matter]"
+ns-02,not_stated,False,should_abstain,1,1,search_policy,False,0,8. Excluded Providers: (Code- Excl11) Expenses incurred towards treatment in any hospital or by any Medical Practitioner or any other provider specifically excluded by the Insurer and disclosed in its [care_classic:wording:4.Excl11]
+ns-03,not_stated,False,should_abstain,1,1,search_policy,False,0,"Claims Procedure: On the occurrence or the discovery of any Illness or Injury that may give rise to a claim under this Policy, then as a Condition Precedent to Admission of Liability under the Policy  [niva_reassure:wording:7.2~1]"

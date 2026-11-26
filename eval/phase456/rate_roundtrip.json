@@ -1,0 +1,262 @@
+{
+ "tata_medicare_plus": {
+  "csv_cells": 432,
+  "forward_cells_found_in_text": 432,
+  "forward_cells_not_found": 0,
+  "text_rows": 56,
+  "text_rows_duplicate_of_other_page": 0,
+  "text_rows_not_in_csv": 2,
+  "forward_examples": [],
+  "reverse_examples": [
+   [
+    4,
+    "35",
+    [
+     1797,
+     2179,
+     2179
+    ]
+   ],
+   [
+    4,
+    "30",
+    [
+     1797,
+     1797,
+     1797
+    ]
+   ]
+  ]
+ },
+ "care_classic": {
+  "csv_cells": 700,
+  "forward_cells_found_in_text": 700,
+  "forward_cells_not_found": 0,
+  "text_rows": 90,
+  "text_rows_duplicate_of_other_page": 0,
+  "text_rows_not_in_csv": 20,
+  "forward_examples": [],
+  "reverse_examples": [
+   [
+    1,
+    "18-35",
+    [
+     212,
+     229,
+     245,
+     261
+    ]
+   ],
+   [
+    1,
+    "36-45",
+    [
+     237,
+     256,
+     274,
+     292
+    ]
+   ],
+   [
+    1,
+    "46-50",
+    [
+     301,
+     324,
+     348,
+     371
+    ]
+   ],
+   [
+    1,
+    "51-55",
+    [
+     387,
+     417,
+     447,
+     477
+    ]
+   ],
+   [
+    1,
+    "56-60",
+    [
+     478,
+     515,
+     552,
+     589
+    ]
+   ],
+   [
+    1,
+    "61-65",
+    [
+     675,
+     727,
+     779,
+     830
+    ]
+   ],
+   [
+    1,
+    "66-70",
+    [
+     884,
+     952,
+     1020,
+     1088
+    ]
+   ],
+   [
+    1,
+    "71-75",
+    [
+     1069,
+     1151,
+     1234,
+     1316
+    ]
+   ],
+   [
+    1,
+    "76-80",
+    [
+     1343,
+     1446,
+     1549,
+     1653
+    ]
+   ],
+   [
+    1,
+    "80+",
+    [
+     1455,
+     1567,
+     1679,
+     1791
+    ]
+   ],
+   [
+    1,
+    "18-35",
+    [
+     159,
+     159,
+     159,
+     159
+    ]
+   ],
+   [
+    1,
+    "36-45",
+    [
+     164,
+     164,
+     164,
+     164
+    ]
+   ],
+   [
+    1,
+    "46-50",
+    [
+     211,
+     211,
+     211,
+     211
+    ]
+   ],
+   [
+    1,
+    "51-55",
+    [
+     211,
+     211,
+     211,
+     211
+    ]
+   ],
+   [
+    1,
+    "56-60",
+    [
+     281,
+     281,
+     281,
+     281
+    ]
+   ],
+   [
+    1,
+    "61-65",
+    [
+     281,
+     281,
+     281,
+     281
+    ]
+   ],
+   [
+    1,
+    "66-70",
+    [
+     281,
+     281,
+     281,
+     281
+    ]
+   ],
+   [
+    1,
+    "71-75",
+    [
+     281,
+     281,
+     281,
+     281
+    ]
+   ],
+   [
+    1,
+    "76-80",
+    [
+     281,
+     281,
+     281,
+     281
+    ]
+   ],
+   [
+    1,
+    "80+",
+    [
+     281,
+     281,
+     281,
+     281
+    ]
+   ]
+  ]
+ },
+ "niva_reassure": {
+  "csv_cells": 4356,
+  "forward_cells_found_in_text": 4356,
+  "forward_cells_not_found": 0,
+  "text_rows": 399,
+  "text_rows_duplicate_of_other_page": 36,
+  "text_rows_not_in_csv": 0,
+  "forward_examples": [],
+  "reverse_examples": []
+ },
+ "niva_aspire": {
+  "csv_cells": 19360,
+  "forward_cells_found_in_text": 19360,
+  "forward_cells_not_found": 0,
+  "text_rows": 1936,
+  "text_rows_duplicate_of_other_page": 0,
+  "text_rows_not_in_csv": 0,
+  "forward_examples": [],
+  "reverse_examples": []
+ }
+}

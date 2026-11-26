@@ -1,0 +1,318 @@
+{
+"blocks": [
+[
+117,
+112,
+1633,
+664
+],
+[
+118,
+743,
+850,
+1192
+],
+[
+906,
+743,
+1636,
+1199
+]
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"26",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com |IRDA of India Registration No.:108 |CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 |REG-IMP-V1-300924"
+],
+"lines": [
+{
+"block": 0,
+"conf": 96.3,
+"left": 1203,
+"n_words": 3,
+"text": "Jurisdiction of Office",
+"top": 142
+},
+{
+"block": 0,
+"conf": 95.4,
+"left": 148,
+"n_words": 8,
+"text": "SN Centre Address & Contact Union Territory, District",
+"top": 159
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 484,
+"n_words": 6,
+"text": "Office of the Insurance Ombudsman, 2nd",
+"top": 256
+},
+{
+"block": 0,
+"conf": 88.1,
+"left": 486,
+"n_words": 6,
+"text": "Floor, Lalit Bhawan, Bailey Road :",
+"top": 299
+},
+{
+"block": 0,
+"conf": 70.4,
+"left": 153,
+"n_words": 6,
+"text": "16 Pat g y Bihar, Jharkhand",
+"top": 315
+},
+{
+"block": 0,
+"conf": 60.3,
+"left": 319,
+"n_words": 9,
+"text": "anna | patna 800 001. Tel.: 0612-2547068 rah, Snake",
+"top": 317
+},
+{
+"block": 0,
+"conf": 92.4,
+"left": 486,
+"n_words": 2,
+"text": "Email: bimalokpal.patna@cioins.co.in",
+"top": 384
+},
+{
+"block": 0,
+"conf": 96.2,
+"left": 484,
+"n_words": 9,
+"text": "Office of the Insurance Ombudsman, Jeevan Maharashtra, Areas of",
+"top": 446
+},
+{
+"block": 0,
+"conf": 78.2,
+"left": 485,
+"n_words": 12,
+"text": "Darshan Bldg., 3rd Floor, C.T.S. No.s. 195 to Nawi Murnbal and Thane",
+"top": 487
+},
+{
+"block": 0,
+"conf": 94.5,
+"left": 153,
+"n_words": 9,
+"text": "17 198, N.C. Kelkar Road, Narayan Peth, (excluding Mumbai",
+"top": 529
+},
+{
+"block": 0,
+"conf": 82.1,
+"left": 485,
+"n_words": 9,
+"text": "Pune - 411 030. Tel.: 020-24471175 Metro titan Region)",
+"top": 554
+},
+{
+"block": 0,
+"conf": 79.6,
+"left": 485,
+"n_words": 4,
+"text": "Email: bimalokpal.pune@cioins.co.in P 8",
+"top": 597
+},
+{
+"block": 1,
+"conf": 96.1,
+"left": 121,
+"n_words": 7,
+"text": "For updated list and details of Insurance",
+"top": 743
+},
+{
+"block": 1,
+"conf": 95.1,
+"left": 118,
+"n_words": 6,
+"text": "Ombudsman Offices, please visit website http://",
+"top": 780
+},
+{
+"block": 1,
+"conf": 88.4,
+"left": 118,
+"n_words": 1,
+"text": "www.cioins.co.in/ombudsman.html",
+"top": 819
+},
+{
+"block": 1,
+"conf": 95.4,
+"left": 121,
+"n_words": 8,
+"text": "Prohibition of Rebates - Section 41 of the",
+"top": 876
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 120,
+"n_words": 7,
+"text": "Insurance Act, 1938 as amended by Insurance",
+"top": 913
+},
+{
+"block": 1,
+"conf": 96.0,
+"left": 121,
+"n_words": 4,
+"text": "Laws (Amendment) Act, 2015.",
+"top": 952
+},
+{
+"block": 1,
+"conf": 85.3,
+"left": 121,
+"n_words": 9,
+"text": "1. No person shall allow or offer to allow,",
+"top": 1007
+},
+{
+"block": 1,
+"conf": 95.7,
+"left": 202,
+"n_words": 6,
+"text": "either directly or indirectly, as an",
+"top": 1045
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 203,
+"n_words": 7,
+"text": "inducement to any person to take out",
+"top": 1082
+},
+{
+"block": 1,
+"conf": 95.6,
+"left": 202,
+"n_words": 7,
+"text": "or renew or continue an insurance in",
+"top": 1121
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 201,
+"n_words": 9,
+"text": "respect of any kind of risk relating to lives",
+"top": 1157
+},
+{
+"block": 2,
+"conf": 96.5,
+"left": 989,
+"n_words": 8,
+"text": "or property in India, any rebate of the",
+"top": 743
+},
+{
+"block": 2,
+"conf": 95.9,
+"left": 988,
+"n_words": 7,
+"text": "whole or part of the commission payable",
+"top": 780
+},
+{
+"block": 2,
+"conf": 96.6,
+"left": 989,
+"n_words": 8,
+"text": "or any rebate of the premium shown on",
+"top": 819
+},
+{
+"block": 2,
+"conf": 96.5,
+"left": 988,
+"n_words": 8,
+"text": "the policy, nor shall any person taking out",
+"top": 857
+},
+{
+"block": 2,
+"conf": 96.5,
+"left": 989,
+"n_words": 7,
+"text": "or renewing or continuing a policy accept",
+"top": 896
+},
+{
+"block": 2,
+"conf": 96.4,
+"left": 989,
+"n_words": 8,
+"text": "any rebate, except such rebate as may be",
+"top": 933
+},
+{
+"block": 2,
+"conf": 96.5,
+"left": 989,
+"n_words": 6,
+"text": "allowed in accordance with the published",
+"top": 970
+},
+{
+"block": 2,
+"conf": 96.3,
+"left": 990,
+"n_words": 6,
+"text": "prospectuses or tables of the insurer.",
+"top": 1007
+},
+{
+"block": 2,
+"conf": 87.4,
+"left": 906,
+"n_words": 7,
+"text": "2. Any person making default in complying",
+"top": 1058
+},
+{
+"block": 2,
+"conf": 96.7,
+"left": 988,
+"n_words": 8,
+"text": "with the provisions of this section shall be",
+"top": 1096
+},
+{
+"block": 2,
+"conf": 96.5,
+"left": 990,
+"n_words": 8,
+"text": "liable for a penalty which may extend to",
+"top": 1134
+},
+{
+"block": 2,
+"conf": 95.7,
+"left": 988,
+"n_words": 3,
+"text": "ten lakh rupees.",
+"top": 1172
+}
+],
+"mean_conf": 91.4,
+"n_words": 238,
+"page": 26,
+"rotated": 0,
+"text": "Jurisdiction of Office\nSN Centre Address & Contact Union Territory, District\nOffice of the Insurance Ombudsman, 2nd\nFloor, Lalit Bhawan, Bailey Road :\n16 Pat g y Bihar, Jharkhand\nanna | patna 800 001. Tel.: 0612-2547068 rah, Snake\nEmail: bimalokpal.patna@cioins.co.in\nOffice of the Insurance Ombudsman, Jeevan Maharashtra, Areas of\nDarshan Bldg., 3rd Floor, C.T.S. No.s. 195 to Nawi Murnbal and Thane\n17 198, N.C. Kelkar Road, Narayan Peth, (excluding Mumbai\nPune - 411 030. Tel.: 020-24471175 Metro titan Region)\nEmail: bimalokpal.pune@cioins.co.in P 8\nFor updated list and details of Insurance\nOmbudsman Offices, please visit website http://\nwww.cioins.co.in/ombudsman.html\nProhibition of Rebates - Section 41 of the\nInsurance Act, 1938 as amended by Insurance\nLaws (Amendment) Act, 2015.\n1. No person shall allow or offer to allow,\neither directly or indirectly, as an\ninducement to any person to take out\nor renew or continue an insurance in\nrespect of any kind of risk relating to lives\nor property in India, any rebate of the\nwhole or part of the commission payable\nor any rebate of the premium shown on\nthe policy, nor shall any person taking out\nor renewing or continuing a policy accept\nany rebate, except such rebate as may be\nallowed in accordance with the published\nprospectuses or tables of the insurer.\n2. Any person making default in complying\nwith the provisions of this section shall be\nliable for a penalty which may extend to\nten lakh rupees."
+}

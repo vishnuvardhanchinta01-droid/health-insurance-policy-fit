@@ -1,0 +1,62 @@
+{
+ "J02-01": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system gives the core facts: unlimited e-consultations with network General Physicians during the Policy Year, by voice, video, chat or email chat. The references to a \"Doctor on chat\" listing, the Policy Schedule rule and the No Claims Bonus treatment are not in the neighbourhood or retrieved passages."
+ },
+ "J02-02": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The nominee definition (named in the Policy Schedule or declared with the Policyholder, receiving benefits if the Insured Person has died) matches the neighbourhood. The claims about making the nomination at inception, changing it by endorsement, the legal-heir fallback and reimbursement payments cite clauses 5.1.17 and 6.1.2 that were not provided."
+ },
+ "J02-03": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system correctly says the premise is wrong and that waiting periods and exclusions apply afresh only to the enhanced amount, as clause 4.20 states. The 36-month, 24-month and 30-day specifics cite clauses not in the neighbourhood, and the closing claim that existing waits continue on the original sum is an inference the text does not state."
+ },
+ "J02-04": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system states the Excl14 exclusion for non-prescription vitamins and minerals and its exception for prescription as part of a hospitalization claim or day care procedure, both matching the neighbourhood. The added rule about drugs not supported by a prescription cites 3.ii.2, which was not provided."
+ },
+ "J02-05": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The emergency admission rule of 24 hours from admission is stated, and the derived deadline of 11 pm Sunday is correct. The cashless 24-hour limit and the rule that late notice does not invalidate a claim are both supported by clauses 5.1 and 5.2."
+ },
+ "J02-06": {
+  "verdict": "wrong",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The expected answer is that the notice period is not stated, and the system correctly says the days are not given. It then asserts renewal and grace-period rules (request before period end, 30-day grace, no cover during grace) and other citations that are not in the neighbourhood, so it is not a clean abstention."
+ },
+ "J02-07": {
+  "verdict": "partly_correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The 48-hour advance notice and the Network Hospital cashless route are stated. The answer omits that notice must carry full particulars and does not explicitly say the insurer pays the hospital directly; the pre-authorization, claim-rejection, joint-replacement waiting-period and deductible statements are not in the neighbourhood or retrieved passages."
+ },
+ "J02-08": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system includes both expected conditions: admissions primarily for diagnostics or evaluation, and diagnostic expenses not related or incidental to the current diagnosis and treatment (clause 5.Excl04). Many other specifics, such as the 60/180-day test windows, angiography rules, WellConsult and annexure items, are not in the neighbourhood or retrieved passages."
+ },
+ "J02-09": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system correctly says cataract is a specified procedure excluded until 24 months of continuous coverage from the first policy's inception, with only accident (day 1) and cancer (after 30 days) exempt. It also correctly covers the prior-coverage reduction, the enhanced Sum Insured and the 30-day rule, all of which appear in the neighbourhood."
+ },
+ "J02-10": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system gives the correct 10% additional co-payment for a Shared Room base category treated in a Standard Single Room, matching the table in clause 4.1.18. The pro-rating formula and room-rent limit discussion cite clause 6.2.4, which was not provided."
+ }
+}

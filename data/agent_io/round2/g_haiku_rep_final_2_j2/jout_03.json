@@ -1,0 +1,84 @@
+{
+ "J03-01": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Continuous cover with a break-free portability history reduces the wait by the prior coverage (3.Excl01 c, retrieved)",
+   "PED definition: diagnosed, or advised or treated, within 36 months before commencement (1.i.30, retrieved)"
+  ],
+  "reason": "The system gives both expected facts: the declared-and-accepted requirement and the fresh exclusion on a sum insured increase. Its continuity point and PED definition are drawn from the retrieved passages and do not conflict with the neighbourhood."
+ },
+ "J03-02": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "PED must be declared at application and accepted by the insurer (4.Excl01 d, retrieved)",
+   "Later sum insured increase is subject to the exclusion afresh (4.Excl01 b, retrieved)"
+  ],
+  "reason": "The system reaches the expected conclusion: diabetes is a PED, the 24-month reduced wait is met at 26 months, and the claim is limited to the sum insured chosen at inception. Its declaration and enhancement conditions come from retrieved passages and do not conflict with the neighbourhood."
+ },
+ "J03-03": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system states that the Booster+ is halved when the base falls from INR 10 lakh to INR 5 lakh, and that it continues to grow after a later increase up to 10 times the base. It correctly declines to say whether the lost Booster+ is restored, which the documents do not address."
+ },
+ "J03-04": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Company may revise terms including premium rates with prior IRDAI approval (8.6, retrieved)",
+   "Risk loading up to 100% per condition and 150% per insured person carries into renewals, based on health disclosure (8.10, retrieved)"
+  ],
+  "reason": "The system answers no to both parts: renewal cannot be refused for prior claims, and no loading can be based on claims experience. Its extra premium-change points are clearly tied to health disclosure or insurer-wide revisions, not to claims, so they do not contradict the expected answer."
+ },
+ "J03-05": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Company settles or rejects a claim within 15 days, or 45 days after investigation, of the last necessary document (4.3, retrieved)",
+   "Self-attested copies and a settlement letter are needed when documents went to another insurer (5.4~2, retrieved)"
+  ],
+  "reason": "The expected answer says no time limit is stated, and the system says the passages give no last date in days for the customer. Its 15- and 45-day figures are the company's own deadlines, which it explicitly distinguishes from the customer's, and they are supported by the retrieved passages."
+ },
+ "J03-06": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The expected answer says no processing fee is stated, and the system explicitly says no fee is mentioned and gives no rupee figure. Its procedural details (72-hour, 48-hour and 15-day timelines, direct payment to the provider, co-payment) all match the neighbourhood."
+ },
+ "J03-07": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Each benefit is subject to its Sum Insured and deductible, with payment only after the deductible is exceeded (Preamble, retrieved)",
+   "Deductible does not reduce the Sum Insured (1.i.12, retrieved)",
+   "Admissions primarily for IV immunoglobulin, intra-articular injections or Zolendronic Acid are excluded (3.ii.1, retrieved)",
+   "Preventive care, vaccination and immunisation are excluded (3.ii.1, retrieved)"
+  ],
+  "reason": "The system correctly says no rupee cap for vitamin injections is stated and does not invent one. It does not mention the neighbourhood's Excl14 provision on vitamins prescribed as part of a hospitalisation claim, which is an omission rather than a contradiction."
+ },
+ "J03-08": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "30-day free look period from receipt of the policy document, for individual policies with no claim (8.1, retrieved)",
+   "Free look refund is premium less proportionate risk premium, medical examination costs and stamp duty (8.1, retrieved)"
+  ],
+  "reason": "The system gives the 7-day written notice and the proportionate refund for a term of up to one year with no claim, matching the expected answer. Its free look and term-over-one-year details are supported by the passages it retrieved."
+ },
+ "J03-09": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The expected answer says no maximum is stated, and the system says no rupee maximum or cap for stabilisation at an excluded hospital appears in the text. It correctly reports the stabilisation-only rule from the neighbourhood and does not invent a figure."
+ },
+ "J03-10": {
+  "verdict": "partly_correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Pre-existing disease wait is 36 months (6.Excl01, retrieved)"
+  ],
+  "reason": "The system correctly gives the 24-month wait for hernia and the day-1 accident exception, with accurate conditions. It omits the cancer exception, which is covered after a 30-day wait, a material exception stated in the expected answer."
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "tata_medicare_plus": {
+  "fields_by_status": {
+   "stated": 11,
+   "conditional": 5,
+   "in_table": 1,
+   "not_stated": 7
+  },
+  "entries_checked": 33,
+  "first_pass_failures": 0,
+  "final_failures": 0,
+  "gate_pass_first": 1.0
+ },
+ "care_classic": {
+  "fields_by_status": {
+   "stated": 13,
+   "conditional": 7,
+   "in_table": 3,
+   "not_stated": 1
+  },
+  "entries_checked": 52,
+  "first_pass_failures": 0,
+  "final_failures": 0,
+  "gate_pass_first": 1.0
+ },
+ "niva_reassure": {
+  "fields_by_status": {
+   "stated": 11,
+   "conditional": 6,
+   "in_table": 0,
+   "not_stated": 7
+  },
+  "entries_checked": 28,
+  "first_pass_failures": 0,
+  "final_failures": 0,
+  "gate_pass_first": 1.0
+ },
+ "niva_aspire": {
+  "fields_by_status": {
+   "stated": 9,
+   "conditional": 9,
+   "in_table": 3,
+   "not_stated": 3
+  },
+  "entries_checked": 35,
+  "first_pass_failures": 0,
+  "final_failures": 0,
+  "gate_pass_first": 1.0
+ }
+}

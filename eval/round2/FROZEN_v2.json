@@ -1,0 +1,25 @@
+{
+ "config": "hybrid|prefix|expand|parent",
+ "reranker_adopted": false,
+ "answer_prompt": "scripts/round2/answer_prompt_v2.md",
+ "judge": "scripts/round2/judge_v2.md",
+ "top_k": 5,
+ "chosen_among": {
+  "D-old (v1 prompt)": "tune judge-v2 correct+rightly_abstained 42, unsupported 1",
+  "D2 (prompt v2)": "44, unsupported 1",
+  "D3 (reranker)": "not run: reranker rejected by the rule"
+ },
+ "models": {
+  "dense": "BAAI/bge-small-en-v1.5",
+  "cross_encoder_tested_not_adopted": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "llm_roles": "fresh-context Claude Code sub-agents (session model claude-sonnet-5-5); no API"
+ },
+ "sha256": {
+  "data/parsed/passages.jsonl": "47fc168633b35919178f5ab71e0cd17b0d5fd5a7394afa9cb1e3a1d113719c49",
+  "eval/questions_v2.csv": "9f962703d07c9f4cd50e6c8ac1befb2c6ea1d01b39d02e0e166392bf7c5def7e",
+  "scripts/round2/answer_prompt_v2.md": "647e54440feaa4feab0f77032df18594fc87ae5ddd08df09b8110c5d49e83196",
+  "scripts/round2/judge_v2.md": "61160e23a19bbac6956d4e4337794bf30ea5107bde214cc132d525e0f8feb128",
+  "eval/round2/rerank_tune_results.csv": "2cbfd02172fee8c9486b52e5002a6ea658a154a483bf68b5a4363af14de6c934",
+  "scripts/round2/rerank.py": "2af53c64f42738d8e55416e064f73a85f14090f4b70f013e8e29f40ba524fd69"
+ }
+}

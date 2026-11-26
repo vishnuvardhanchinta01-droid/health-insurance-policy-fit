@@ -1,0 +1,214 @@
+{
+ "task_id": "cost-c17",
+ "question": "A person insured under Niva Bupa ReAssure (sum insured Rs 1,000,000) is admitted to hospital for 3 days for an illness; the policy is 10 days old. Bill: doctors' fees (doctor_fees) Rs 80,000; medicines and consumables (medicines) Rs 40,000; investigations and other (other) Rs 30,000; total Rs 150,000. Also: the eldest insured member's age when the policy was first bought was 35. How much does the insurer pay and how much does the person pay (rupees)? Apply the policy's own rules.",
+ "profile": {
+  "ages": [
+   35
+  ],
+  "sum_insured": 1000000,
+  "bill_items": [
+   {
+    "name": "doctors' fees",
+    "amount": 80000,
+    "category": "doctor_fees"
+   },
+   {
+    "name": "medicines and consumables",
+    "amount": 40000,
+    "category": "medicines"
+   },
+   {
+    "name": "investigations and other",
+    "amount": 30000,
+    "category": "other"
+   }
+  ],
+  "days_in_hospital": 3,
+  "policy_age_days": 10,
+  "entry_age": 35
+ },
+ "final": "The insurer pays Rs 0 and the person pays Rs 150000, which is the whole bill. These figures come from the cost engine for Niva Bupa ReAssure. The claim is on day 10 of the policy. The policy's 30-day waiting period excludes expenses for treatment of any illness within 30 days of the first policy commencement date, except claims arising from an accident [niva_reassure:wording:6.Excl03]. This is an illness claim, so the exception does not apply. The same clause says the exclusion does not apply if the insured person has had continuous coverage for more than twelve months [niva_reassure:wording:6.Excl03]. That does not help here because the policy is only 10 days old. The engine compares months and days as 1 month = 30.4375 days. This is decision support on public documents, not insurance advice.",
+ "tool_calls": [
+  {
+   "name": "out_of_pocket",
+   "input": {
+    "policy": "niva_reassure",
+    "bill_items": [
+     {
+      "name": "doctors' fees",
+      "amount": 80000,
+      "category": "doctor_fees"
+     },
+     {
+      "name": "medicines and consumables",
+      "amount": 40000,
+      "category": "medicines"
+     },
+     {
+      "name": "investigations and other",
+      "amount": 30000,
+      "category": "other"
+     }
+    ],
+    "days_in_hospital": 3,
+    "policy_age_days": 10,
+    "sum_insured": 1000000,
+    "claim_type": "illness",
+    "entry_age": 35
+   }
+  },
+  {
+   "name": "search_policy",
+   "input": {
+    "policy": "niva_reassure",
+    "query": "initial waiting period 30 days illness excluded first policy commencement date"
+   }
+  }
+ ],
+ "results": [
+  {
+   "exact": true,
+   "insurer_pays": 0,
+   "person_pays": 150000,
+   "steps": [
+    {
+     "rule": "initial waiting period",
+     "before": 150000,
+     "after": 0,
+     "status": "excluded",
+     "why": "claim on day 10 of the policy, before the 30-day initial wait ends",
+     "clause": {
+      "chunk_id": "niva_reassure:wording:6.Excl03",
+      "page": 23,
+      "quote": "Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except\nclaims arising due to an Accident, provided the same are covered."
+     }
+    }
+   ],
+   "unresolved": [],
+   "assumptions": [
+    "months are compared with days as 1 month = 30.4375 days"
+   ],
+   "status": "excluded",
+   "citations": [
+    {
+     "chunk_id": "niva_reassure:wording:6.Excl03",
+     "page": 23,
+     "quote": "Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except\nclaims arising due to an Accident, provided the same are covered."
+    }
+   ]
+  },
+  {
+   "policy": "niva_reassure",
+   "query": "initial waiting period 30 days illness excluded first policy commencement date",
+   "search": "hyde",
+   "passages": [
+    {
+     "chunk_id": "niva_reassure:wording:6.Excl03",
+     "page": 23,
+     "text": "6.3. 30-day waiting period (Code- Excl03):\na. Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except\nclaims arising due to an Accident, provided the same are covered.\nb. This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months\nc.\nThe within referred waiting period is made applicable to the enhanced Sum Insured in the event of granting higher Sum\nInsured subsequently."
+    },
+    {
+     "chunk_id": "niva_reassure:wording:6.Excl02~1",
+     "page": 22,
+     "text": "6.2. Specified disease/procedure waiting period- Code- Excl02\na. Expenses related to the treatment of the listed conditions, surgeries/treatments shall be excluded until the expiry of 24 months of\ncontinuous coverage after the date of inception of the first Policy. This exclusion shall not be applicable for claims arising due to an\nA\nccident (covered from day 1) or Cancer (covered after 30-days waiting period).\nb. In case of enhancement of Sum Insured the exclusion shall apply afresh to the extent of Sum Insured increase.\nc. If any of the specified disease/procedure falls under the waiting period specified for pre-Existing diseases, then the longer of the\ntwo waiting periods shall apply.\nd. The waiting period for listed conditions shall apply even if contracted after the Policy or declared and accepted without a specific\nexclusion.\ne. If the Insured Person is continuously covered without any break as defined under the applicable norms on portability stipulated by\nIRDAI then waiting period for the same would be reduced to the extent of prior coverage.\nf. List of specific diseases/procedures:\na. Pancreatitis and stones in biliary and urinary system\nb. Cataract, glaucoma and retinal detachment\nc. Hyperplasia of prostate, hydrocele and spermatocele\nd. Prolapse uterus or  cervix, endometriosis,  Fibroids, Polycystic ovarian disease (PCOD), hysterectomy (unless necessitated by\nMalignanc\ny)"
+    },
+    {
+     "chunk_id": "niva_reassure:wording:6.19",
+     "page": 25,
+     "text": "Conditions specified for an Insured Person under Personal Waiting Period in the Policy Schedule will be subject to a Waiting Period of\n24 months from the inception of the First Policy with Us for that Insured Person and will be c ov ered from the commencement of the\nthird Policy Year for that Insured Person as long as the Insured Person has been insured continuously under the Policy without any\nbreak."
+    },
+    {
+     "chunk_id": "niva_reassure:wording:5",
+     "page": 16,
+     "text": "The following optional benefits shall apply under the Policy only if it is specified in the Policy Schedule. Optional benefits can be selected by\nYou only at the time of issuance of the First Policy or at Renewal, unless specified otherwise, on payment of the corresponding\nadditional premium.\nThe optional benefits ‘Personal Accident C over’ and ‘Hospital Cash’ will be payable (only on Reimbursement basis) if the conditions\nmentioned in the below sections are contracted or sustained by the Insured Person covered under these optional benefits during the\nP\nolicy Period.\nThe applicable optional benefits will be payable subject to the terms, conditions and exclusions of this Policy and subject always to any\nsub-limits for the optional benefit as specified in Your Policy Schedule.\nAll claims for any applicable optional benefits under the Policy must be made in accordance with the process defined under Section 7 (Claim\nProcess & Requirements)."
+    },
+    {
+     "chunk_id": "niva_reassure:wording:3.1.43",
+     "page": 5,
+     "text": "Specific Waiting period means a period up to 36 months from the commencement of a health insurance policy during which\nperiod specified diseases/treatments (except due to an accident) are not covered. On completion of the period, diseases/\ntreatments shall be covered provided the policy has been continuously renewed without any break"
+    }
+   ]
+  }
+ ],
+ "steps": 4,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 32.6,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. Multi-year totals and break-even bills come only from multi_year_cost and break_even. State the tool's `assumptions` in one sentence (ages rise each year, rate chart unchanged, annual renewal).\n8. When done, reply with the final answer as plain text (short, plain language).\n\n\nA person insured under Niva Bupa ReAssure (sum insured Rs 1,000,000) is admitted to hospital for 3 days for an illness; the policy is 10 days old. Bill: doctors' fees (doctor_fees) Rs 80,000; medicines and consumables (medicines) Rs 40,000; investigations and other (other) Rs 30,000; total Rs 150,000. Also: the eldest insured member's age when the policy was first bought was 35. How much does the insurer pay and how much does the person pay (rupees)? Apply the policy's own rules.\n\nProfile known so far (from the form): {\"ages\": [35], \"sum_insured\": 1000000, \"bill_items\": [{\"name\": \"doctors' fees\", \"amount\": 80000, \"category\": \"doctor_fees\"}, {\"name\": \"medicines and consumables\", \"amount\": 40000, \"category\": \"medicines\"}, {\"name\": \"investigations and other\", \"amount\": 30000, \"category\": \"other\"}], \"days_in_hospital\": 3, \"policy_age_days\": 10, \"entry_age\": 35}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "out_of_pocket",
+     "input": {
+      "policy": "niva_reassure",
+      "bill_items": [
+       {
+        "name": "doctors' fees",
+        "amount": 80000,
+        "category": "doctor_fees"
+       },
+       {
+        "name": "medicines and consumables",
+        "amount": 40000,
+        "category": "medicines"
+       },
+       {
+        "name": "investigations and other",
+        "amount": 30000,
+        "category": "other"
+       }
+      ],
+      "days_in_hospital": 3,
+      "policy_age_days": 10,
+      "sum_insured": 1000000,
+      "claim_type": "illness",
+      "entry_age": 35
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "out_of_pocket",
+   "id": null,
+   "content": "{\"exact\": true, \"insurer_pays\": 0, \"person_pays\": 150000, \"steps\": [{\"rule\": \"initial waiting period\", \"before\": 150000, \"after\": 0, \"status\": \"excluded\", \"why\": \"claim on day 10 of the policy, before the 30-day initial wait ends\", \"clause\": {\"chunk_id\": \"niva_reassure:wording:6.Excl03\", \"page\": 23, \"quote\": \"Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except\\nclaims arising due to an Accident, provided the same are covered.\"}}], \"unresolved\": [], \"assumptions\": [\"months are compared with days as 1 month = 30.4375 days\"], \"status\": \"excluded\", \"citations\": [{\"chunk_id\": \"niva_reassure:wording:6.Excl03\", \"page\": 23, \"quote\": \"Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except\\nclaims arising due to an Accident, provided the same are covered.\"}]}"
+  },
+  {
+   "role": "assistant",
+   "content": "The insurer pays Rs 0 and the person pays Rs 150000 (the whole bill). These figures come from the cost engine for Niva Bupa ReAssure. The claim falls on day 10 of the policy, and the policy excludes illness treatment within 30 days of the first policy start date. The only exception is for accidents, and this is an illness claim. [niva_reassure:wording:6.Excl03] The engine compares months and days as 1 month = 30.4375 days. This is decision support on public documents, not insurance advice."
+  },
+  {
+   "role": "user",
+   "content": "The Verifier rejected your answer:\n(a) cited chunk niva_reassure:wording:6.Excl03 is not among the retrieved passages\nRewrite the answer using only figures and citations from the tool results."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "search_policy",
+     "input": {
+      "policy": "niva_reassure",
+      "query": "initial waiting period 30 days illness excluded first policy commencement date"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "search_policy",
+   "id": null,
+   "content": "{\"policy\": \"niva_reassure\", \"query\": \"initial waiting period 30 days illness excluded first policy commencement date\", \"search\": \"hyde\", \"passages\": [{\"chunk_id\": \"niva_reassure:wording:6.Excl03\", \"page\": 23, \"text\": \"6.3. 30-day waiting period (Code- Excl03):\\na. Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except\\nclaims arising due to an Accident, provided the same are covered.\\nb. This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than twelve months\\nc.\\nThe within referred waiting period is made applicable to the enhanced Sum Insured in the event of granting higher Sum\\nInsured subsequently.\"}, {\"chunk_id\": \"niva_reassure:wording:6.Excl02~1\", \"page\": 22, \"text\": \"6.2. Specified disease/procedure waiting period- Code- Excl02\\na. Expenses related to the treatment of the listed conditions, surgeries/treatments shall be excluded until the expiry of 24 months of\\ncontinuous coverage after the date of inception of the first Policy. This exclusion shall not be applicable for claims arising due to an\\nA\\nccident (covered from day 1) or Cancer (covered after 30-days waiting period).\\nb. In case of enhancement of Sum Insured the exclusion shall apply afresh to the extent of Sum Insured increase.\\nc. If any of the specified disease/procedure falls under the waiting period specified for pre-Existing diseases, then the longer of the\\ntwo waiting periods shall apply.\\nd. The waiting period for listed conditions shall apply even if contracted after the Policy or declared and accepted without a specific\\nexclusion.\\ne. If the Insured Person is continuously covered without any break as defined under the applicable norms on portability stipulated by\\nIRDAI then waiting period for the same would be reduced to the extent of prior coverage.\\nf. List of specific diseases/procedures:\\na. Pancreatitis and stones in biliary and urinary system\\nb. Cataract, glaucoma and retinal detachment\\nc. Hyperplasia of prostate, hydrocele and spermatocele\\nd. Prolapse uterus or  cervix, endometriosis,  Fibroids, Polycystic ovarian disease (PCOD), hysterectomy (unless necessitated by\\nMalignanc\\ny)\"}, {\"chunk_id\": \"niva_reassure:wording:6.19\", \"page\": 25, \"text\": \"Conditions specified for an Insured Person under Personal Waiting Period in the Policy Schedule will be subject to a Waiting Period of\\n24 months from the inception of the First Policy with Us for that Insured Person and will be c ov ered from the commencement of the\\nthird Policy Year for that Insured Person as long as the Insured Person has been insured continuously under the Policy without any\\nbreak.\"}, {\"chunk_id\": \"niva_reassure:wording:5\", \"page\": 16, \"text\": \"The following optional benefits shall apply under the Policy only if it is specified in the Policy Schedule. Optional benefits can be selected by\\nYou only at the time of issuance of the First Policy or at Renewal, unless specified otherwise, on payment of the corresponding\\nadditional premium.\\nThe optional benefits ‘Personal Accident C over’ and ‘Hospital Cash’ will be payable (only on Reimbursement basis) if the conditions\\nmentioned in the below sections are contracted or sustained by the Insured Person covered under these optional benefits during the\\nP\\nolicy Period.\\nThe applicable optional benefits will be payable subject to the terms, conditions and exclusions of this Policy and subject always to any\\nsub-limits for the optional benefit as specified in Your Policy Schedule.\\nAll claims for any applicable optional benefits under the Policy must be made in accordance with the process defined under Section 7 (Claim\\nProcess & Requirements).\"}, {\"chunk_id\": \"niva_reassure:wording:3.1.43\", \"page\": 5, \"text\": \"Specific Waiting period means a period up to 36 months from the commencement of a health insurance policy during which\\nperiod specified diseases/treatments (except due to an accident) are not covered. On completion of the period, diseases/\\ntreatments shall be covered provided the policy has been continuously renewed without any break\"}]}"
+  }
+ ]
+}

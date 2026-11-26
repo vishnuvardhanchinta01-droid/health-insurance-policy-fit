@@ -1,0 +1,2 @@
+config,n,recall5,recall10,all5,all10,mrr_anchor
+bm25|plain|noexp|parent,8,0.938,0.938,0.875,0.875,0.781

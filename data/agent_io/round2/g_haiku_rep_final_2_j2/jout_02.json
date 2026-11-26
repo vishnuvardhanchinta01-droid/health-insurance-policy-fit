@@ -1,0 +1,88 @@
+{
+ "J02-01": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system answer gives the unlimited e-consultations with network General Physicians during the Policy Year, through voice, video, chat or email chat, as in the expected answer and 3.1.6. Its remark that the passages state no cost or co-payment is an accurate description of the text, not an added claim."
+ },
+ "J02-02": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Policyholder must make the nomination at policy inception (5.1.17)",
+   "Nominee changes must be in writing and take effect only on endorsement (5.1.17)",
+   "Legal heirs or representatives are paid if no subsisting nominee, with full and final discharge (5.1.17)",
+   "Reimbursement claims pay the nominee on policyholder death (6.1.2~5)"
+  ],
+  "reason": "The system correctly identifies the Nominee named in the Policy Schedule or declared with the Policyholder, who receives benefits on death, matching 2.2.13 and the expected answer. The extra nomination, change and fallback rules are all in the retrieved passages and do not conflict with the neighbourhood."
+ },
+ "J02-03": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "36-month pre-existing disease exclusion applies afresh to the increase (Excl01)",
+   "24-month specified disease exclusion applies afresh to the increase (Excl02~1)",
+   "30-day waiting period applies to the enhanced sum insured (Excl03)",
+   "Five-year moratorium runs from enhancement on enhanced limits only (4.11)"
+  ],
+  "reason": "The system correctly rejects the user's premise and states that waiting periods and exclusions apply afresh only to the increased amount, as in 4.20 and the expected answer. Its per-waiting-period detail and moratorium point are all supported by the retrieved passages."
+ },
+ "J02-04": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Consumables benefit pays only Annexure list items (2.B10)",
+   "Main claim must be admissible under B1 or B4 for consumables (2.B10)"
+  ],
+  "reason": "The system gives the Excl14 exclusion for non-prescription vitamins and minerals and the exception for practitioner-prescribed items within a hospitalization or day care claim, matching the expected answer. Its statement that the passages do not say whether vitamin tablets appear on the consumables list is accurate."
+ },
+ "J02-05": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system correctly applies the 24-hour window for emergency hospitalization from 5.1 and computes 11 pm Sunday as the deadline, matching the expected answer. The note that late notice does not invalidate the claim where it was not reasonably possible to give in time is in 5.1."
+ },
+ "J02-06": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Portability transfers credits for pre-existing disease and specific waiting periods (2.1.38)"
+  ],
+  "reason": "The expected answer says the documents do not state the application deadline, and the system says the passages do not give a number of days. The 90-day figures it mentions are correctly attributed to product withdrawal and renewal (6.1.7), not to porting."
+ },
+ "J02-07": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Cashless approval depends on TPA eligibility check and authorization letter (5.3~1)",
+   "Rejection of cashless does not reject the claim (5.3~1)"
+  ],
+  "reason": "The system gives the 48-hour advance notice for planned hospitalization and the direct payment to a Network Hospital, both as in the expected answer and 5.2. It omits the 'full particulars' wording but gives the required timing and mechanism."
+ },
+ "J02-08": {
+  "verdict": "partly_correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Pre- and post-hospitalization tests covered only 60 days before and 180 days after, if related to the condition (4.1.3)",
+   "Expenses not covered or subsumed into charges listed in Annexure I (6.2.4~1)",
+   "Deductible aggregate mechanics (4.1.14)"
+  ],
+  "reason": "The system misses the Investigation & Evaluation exclusion in the neighbourhood (Excl04): admissions primarily for diagnostics and diagnostics not related or incidental to the current diagnosis and treatment. It gives other related test-cost limits that are supported and contradict nothing, so it is partial."
+ },
+ "J02-09": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Personal Waiting Period conditions covered from the third Policy Year if continuously insured (6.19)"
+  ],
+  "reason": "The system correctly says cataract is a specified procedure excluded for 24 months, with exceptions only for accident (day 1) and cancer (after 30 days), as in the expected answer. The prior-coverage reduction and Sum Insured increase points are also in the neighbourhood."
+ },
+ "J02-10": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [
+   "Pro-rating formula applies when a room above the eligible category is taken, covering room rent, nursing, doctor fees and OT charges (6.2.4~1)"
+  ],
+  "reason": "The system gives the 10% additional co-payment for a Shared Room base category treated in a Standard Single Room, as in 4.1.18 and the expected answer. Its note on pro-rating and the honest statement that the passages do not say how the two interact are supported by the retrieved text."
+ }
+}

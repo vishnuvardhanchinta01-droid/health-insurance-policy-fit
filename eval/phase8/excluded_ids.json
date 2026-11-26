@@ -1,0 +1,53 @@
+{
+ "linted": [
+  "final-tata-02-q2",
+  "final-tata-03-q2",
+  "final-tata-04-q2",
+  "final-tata-05-q2",
+  "final-tata-06-q2",
+  "final-care-02-q1",
+  "final-care-02-q2",
+  "final-care-03-q1",
+  "final-care-03-q2",
+  "final-care-06-q2",
+  "final-care-07-q2",
+  "final-reassure-01-q2",
+  "final-reassure-04-q2",
+  "final-reassure-05-q2",
+  "final-reassure-05-h",
+  "final-reassure-06-q2",
+  "final-aspire-02-q2",
+  "final-aspire-03-q2",
+  "final-aspire-04-q2",
+  "final-aspire-06-q2",
+  "final-aspire-07-q2"
+ ],
+ "owner_flagged": [
+  "final-reassure-05-h",
+  "final-reassure-04-q2",
+  "final-care-06-q2"
+ ],
+ "union": [
+  "final-aspire-02-q2",
+  "final-aspire-03-q2",
+  "final-aspire-04-q2",
+  "final-aspire-06-q2",
+  "final-aspire-07-q2",
+  "final-care-02-q1",
+  "final-care-02-q2",
+  "final-care-03-q1",
+  "final-care-03-q2",
+  "final-care-06-q2",
+  "final-care-07-q2",
+  "final-reassure-01-q2",
+  "final-reassure-04-q2",
+  "final-reassure-05-h",
+  "final-reassure-05-q2",
+  "final-reassure-06-q2",
+  "final-tata-02-q2",
+  "final-tata-03-q2",
+  "final-tata-04-q2",
+  "final-tata-05-q2",
+  "final-tata-06-q2"
+ ]
+}

@@ -1,0 +1,11 @@
+cell_id,policy,variant,zone,family,age_band,sum_insured,page,csv_premium,agent_read,match,note
+cell_01,tata_medicare_plus,deductible_20L,all,1A,36-45yrs,10000000,3,3906,1573,False,"Deductible 20 Lac block, 36-45yrs, 10 Lac column"
+cell_02,tata_medicare_plus,deductible_10L,all,1A,19-35yrs,5000000,2,2755,2755,True,"Deductible 10 Lac block, 19-35yrs, 50 Lac column"
+cell_03,care_classic,base,zone3,2A1C,71-75,1500000,1,78423,78423,True,"2A1C block, 71-75, 1,500,000"
+cell_04,care_classic,base,zone3,2A1C,56-60,700000,1,30223,30223,True,"2A1C block, 56-60, 700,000"
+cell_05,niva_reassure,base,zone1,2A2C,80+,2000000,12,302507,302507,True,"Image shows no family-type heading; used the top block (rows 60..80+, directly above the Zone 2 heading, so Zone 1), 80+, 2000000 column"
+cell_06,niva_reassure,base,zone3,1A,18-35,1500000,1,14506,14506,True,"1A Zone 3, 18-35, 1500000"
+cell_07,niva_reassure,base,zone3,2A4C,56-59,400000,15,50433,50433,True,"Zone 3 block, 56-59, 400000; family-type heading not visible in image"
+cell_08,niva_aspire,titanium_plus,zone4,1A1C,75+,750000,17,67388,67388,True,"Titanium+ block, 75+, 7,50,000; zone and family heading not visible in image"
+cell_09,niva_aspire,titanium_plus,zone2,2A,66-70,5000000,45,130989,130989,True,"Titanium+ block, 66-70, 50,00,000; zone and family heading not visible in image"
+cell_10,niva_aspire,gold_plus,zone2,2A3C,31-35,300000,68,19247,19247,True,"Gold+ block, Family Floater 2A3C Zone 2, 31-35, 3,00,000"

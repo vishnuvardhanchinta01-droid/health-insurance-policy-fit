@@ -1,0 +1,74 @@
+{
+ "NF-tata-05": {
+  "hard": "numeric"
+ },
+ "NF-tata-07": {
+  "hard": "exception"
+ },
+ "NF-tata-02": {
+  "hard": "false_premise",
+  "q2_multi": true
+ },
+ "NF-tata-06": {
+  "not_stated": true,
+  "q2_multi": true
+ },
+ "NF-tata-03": {
+  "not_stated": true
+ },
+ "NF-care-02": {
+  "hard": "exception",
+  "q2_multi": true
+ },
+ "NF-care-07": {
+  "hard": "false_premise"
+ },
+ "NF-care-01": {
+  "hard": "multi_hop",
+  "q2_multi": true
+ },
+ "NF-care-06": {
+  "not_stated": true
+ },
+ "NF-reassure-02": {
+  "hard": "false_premise",
+  "q2_multi": true
+ },
+ "NF-reassure-05": {
+  "hard": "multi_hop",
+  "q2_multi": true
+ },
+ "NF-reassure-01": {
+  "hard": "numeric",
+  "q2_multi": true
+ },
+ "NF-reassure-06": {
+  "not_stated": true
+ },
+ "NF-reassure-04": {
+  "not_stated": true
+ },
+ "NF-aspire-01": {
+  "hard": "multi_hop",
+  "q2_multi": true
+ },
+ "NF-aspire-03": {
+  "hard": "numeric",
+  "q2_multi": true
+ },
+ "NF-aspire-02": {
+  "hard": "exception",
+  "q2_multi": true
+ },
+ "NF-aspire-06": {
+  "not_stated": true
+ },
+ "NF-care-03": {
+  "q2_multi": true
+ },
+ "NF-tata-04": {},
+ "NF-care-04": {},
+ "NF-reassure-03": {},
+ "NF-aspire-04": {},
+ "NF-aspire-07": {}
+}

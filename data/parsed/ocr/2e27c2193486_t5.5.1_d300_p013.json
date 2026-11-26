@@ -1,0 +1,798 @@
+{
+"columns": [
+108,
+919,
+1653
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"13",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com |IRDA of India Registration No.:108 |CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 |REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 93.4,
+"left": 203,
+"n_words": 7,
+"text": "ii. Breach of law (Code- Excl 10):",
+"top": 114
+},
+{
+"col": 0,
+"conf": 94.6,
+"left": 287,
+"n_words": 4,
+"text": "Expenses for treatment directly",
+"top": 165
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 285,
+"n_words": 5,
+"text": "arising from or consequent upon",
+"top": 202
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 285,
+"n_words": 5,
+"text": "any Insured Person committing or",
+"top": 240
+},
+{
+"col": 0,
+"conf": 86.6,
+"left": 283,
+"n_words": 7,
+"text": "attempting to commit a breach of law",
+"top": 274
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 284,
+"n_words": 3,
+"text": "with criminal intent.",
+"top": 315
+},
+{
+"col": 0,
+"conf": 89.8,
+"left": 203,
+"n_words": 5,
+"text": "iii. Excluded Providers (Code-Excl 11):",
+"top": 365
+},
+{
+"col": 0,
+"conf": 96.8,
+"left": 287,
+"n_words": 4,
+"text": "Expenses incurred towards treatment",
+"top": 415
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 286,
+"n_words": 7,
+"text": "in any hospital or by any Medical",
+"top": 452
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 287,
+"n_words": 5,
+"text": "Practitioner or any other provider",
+"top": 490
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 285,
+"n_words": 5,
+"text": "specifically excluded by the Insurer",
+"top": 528
+},
+{
+"col": 0,
+"conf": 94.6,
+"left": 287,
+"n_words": 6,
+"text": "and disclosed in its website /",
+"top": 566
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 286,
+"n_words": 6,
+"text": "notified to the policyholders are not",
+"top": 603
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 285,
+"n_words": 6,
+"text": "admissible. However, in case of life",
+"top": 641
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 284,
+"n_words": 5,
+"text": "threatening situations or following an",
+"top": 678
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 285,
+"n_words": 7,
+"text": "accident, expenses up to the stage of",
+"top": 716
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 285,
+"n_words": 6,
+"text": "stabilization are payable but not the",
+"top": 753
+},
+{
+"col": 0,
+"conf": 95.8,
+"left": 285,
+"n_words": 2,
+"text": "complete claim.",
+"top": 792
+},
+{
+"col": 0,
+"conf": 91.4,
+"left": 120,
+"n_words": 5,
+"text": "ii. Specific Exclusions (Exclusions other",
+"top": 844
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 201,
+"n_words": 7,
+"text": "than as mentioned under Section 3 (i)",
+"top": 877
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 202,
+"n_words": 1,
+"text": "above)",
+"top": 918
+},
+{
+"col": 0,
+"conf": 77.4,
+"left": 202,
+"n_words": 3,
+"text": "1. Medical Exclusions",
+"top": 969
+},
+{
+"col": 0,
+"conf": 79.1,
+"left": 320,
+"n_words": 3,
+"text": "i. Alcoholic pancreatitis;",
+"top": 1017
+},
+{
+"col": 0,
+"conf": 91.9,
+"left": 311,
+"n_words": 4,
+"text": "ii. Congenital External Diseases,",
+"top": 1067
+},
+{
+"col": 0,
+"conf": 95.0,
+"left": 368,
+"n_words": 3,
+"text": "defects or anomalies;",
+"top": 1111
+},
+{
+"col": 0,
+"conf": 86.3,
+"left": 303,
+"n_words": 5,
+"text": "iii, Stem cell therapy; however",
+"top": 1160
+},
+{
+"col": 0,
+"conf": 95.5,
+"left": 369,
+"n_words": 4,
+"text": "hematopoietic stem cells for",
+"top": 1198
+},
+{
+"col": 0,
+"conf": 96.0,
+"left": 369,
+"n_words": 4,
+"text": "bone marrow transplant for",
+"top": 1235
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 369,
+"n_words": 3,
+"text": "haematological conditions will",
+"top": 1273
+},
+{
+"col": 0,
+"conf": 94.6,
+"left": 369,
+"n_words": 5,
+"text": "be covered under benefit B1",
+"top": 1310
+},
+{
+"col": 0,
+"conf": 95.2,
+"left": 368,
+"n_words": 5,
+"text": "or B4 of this policy;",
+"top": 1348
+},
+{
+"col": 0,
+"conf": 96.0,
+"left": 303,
+"n_words": 4,
+"text": "iv. Growth hormone therapy;",
+"top": 1398
+},
+{
+"col": 0,
+"conf": 90.7,
+"left": 309,
+"n_words": 2,
+"text": "v. Sleep-apnoea;",
+"top": 1447
+},
+{
+"col": 0,
+"conf": 91.7,
+"left": 300,
+"n_words": 3,
+"text": "vi. Admissionprimarily for",
+"top": 1496
+},
+{
+"col": 0,
+"conf": 93.7,
+"left": 368,
+"n_words": 3,
+"text": "administration of Intra-articular",
+"top": 1534
+},
+{
+"col": 0,
+"conf": 92.7,
+"left": 368,
+"n_words": 4,
+"text": "or intra-lesional injections or",
+"top": 1572
+},
+{
+"col": 0,
+"conf": 85.3,
+"left": 369,
+"n_words": 2,
+"text": "Intravenous immunoglobulin",
+"top": 1610
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 369,
+"n_words": 3,
+"text": "infusion or supplementary",
+"top": 1647
+},
+{
+"col": 0,
+"conf": 92.3,
+"left": 369,
+"n_words": 3,
+"text": "medications like Zolendronic",
+"top": 1685
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 367,
+"n_words": 1,
+"text": "Acid;",
+"top": 1723
+},
+{
+"col": 0,
+"conf": 94.1,
+"left": 292,
+"n_words": 4,
+"text": "vii. Venereal disease, sexually",
+"top": 1772
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 367,
+"n_words": 4,
+"text": "transmitted disease or illness;",
+"top": 1816
+},
+{
+"col": 0,
+"conf": 90.5,
+"left": 283,
+"n_words": 5,
+"text": "viii. All preventive care, vaccination",
+"top": 1864
+},
+{
+"col": 0,
+"conf": 96.0,
+"left": 369,
+"n_words": 3,
+"text": "including inoculation and",
+"top": 1903
+},
+{
+"col": 0,
+"conf": 49.7,
+"left": 369,
+"n_words": 1,
+"text": "immunisations;",
+"top": 1941
+},
+{
+"col": 0,
+"conf": 93.6,
+"left": 303,
+"n_words": 5,
+"text": "ix. Dental treatment or surgery",
+"top": 1991
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 368,
+"n_words": 7,
+"text": "of any kind unless as a result",
+"top": 2028
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 368,
+"n_words": 5,
+"text": "of Accidental Bodily Injury to",
+"top": 2066
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1156,
+"n_words": 5,
+"text": "natural teeth and also requiring",
+"top": 115
+},
+{
+"col": 1,
+"conf": 94.0,
+"left": 1158,
+"n_words": 4,
+"text": "hospitalization & any dental",
+"top": 154
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1154,
+"n_words": 4,
+"text": "treatment other than specified",
+"top": 192
+},
+{
+"col": 1,
+"conf": 85.9,
+"left": 1156,
+"n_words": 5,
+"text": "in Inpatient Treatment - Dental’;",
+"top": 231
+},
+{
+"col": 1,
+"conf": 72.4,
+"left": 1088,
+"n_words": 5,
+"text": "x. Any existing disease specifically",
+"top": 282
+},
+{
+"col": 1,
+"conf": 95.9,
+"left": 1156,
+"n_words": 3,
+"text": "mentioned as Permanent",
+"top": 320
+},
+{
+"col": 1,
+"conf": 86.6,
+"left": 1155,
+"n_words": 4,
+"text": "exclusionin the Policy Schedule.",
+"top": 359
+},
+{
+"col": 1,
+"conf": 75.1,
+"left": 989,
+"n_words": 3,
+"text": "2. Non-Medical Exclusions",
+"top": 405
+},
+{
+"col": 1,
+"conf": 94.0,
+"left": 1107,
+"n_words": 8,
+"text": "i. War or any act of war, invasion,",
+"top": 459
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1155,
+"n_words": 5,
+"text": "act of foreign enemy, civil",
+"top": 498
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1154,
+"n_words": 4,
+"text": "war, public defence, rebellion,",
+"top": 536
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 1156,
+"n_words": 2,
+"text": "revolution, insurrection,",
+"top": 575
+},
+{
+"col": 1,
+"conf": 96.8,
+"left": 1156,
+"n_words": 5,
+"text": "military or usurped acts, nuclear",
+"top": 614
+},
+{
+"col": 1,
+"conf": 88.2,
+"left": 1154,
+"n_words": 2,
+"text": "weapons/materials, chemical",
+"top": 652
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1153,
+"n_words": 4,
+"text": "and biological weapons, ionising",
+"top": 691
+},
+{
+"col": 1,
+"conf": 96.9,
+"left": 1156,
+"n_words": 1,
+"text": "radiation.",
+"top": 729
+},
+{
+"col": 1,
+"conf": 69.5,
+"left": 1099,
+"n_words": 4,
+"text": "ii Any Insured Person's",
+"top": 780
+},
+{
+"col": 1,
+"conf": 93.8,
+"left": 1156,
+"n_words": 3,
+"text": "participation or involvement",
+"top": 818
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1156,
+"n_words": 6,
+"text": "in naval, military or air force",
+"top": 859
+},
+{
+"col": 1,
+"conf": 84.2,
+"left": 1155,
+"n_words": 1,
+"text": "Operation.",
+"top": 898
+},
+{
+"col": 1,
+"conf": 89.8,
+"left": 1090,
+"n_words": 5,
+"text": "iii, Intentional self- injury or",
+"top": 947
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1155,
+"n_words": 4,
+"text": "attempted suicide while sane",
+"top": 986
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1155,
+"n_words": 2,
+"text": "or insane.",
+"top": 1026
+},
+{
+"col": 1,
+"conf": 94.7,
+"left": 1090,
+"n_words": 6,
+"text": "iv. Items of personal comfort and",
+"top": 1074
+},
+{
+"col": 1,
+"conf": 64.0,
+"left": 1155,
+"n_words": 3,
+"text": "convenience like television",
+"top": 1114
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1154,
+"n_words": 3,
+"text": "(wherever specifically charged",
+"top": 1152
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1153,
+"n_words": 5,
+"text": "for), charges for access to",
+"top": 1191
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1153,
+"n_words": 4,
+"text": "telephone and telephone calls,",
+"top": 1230
+},
+{
+"col": 1,
+"conf": 93.6,
+"left": 1155,
+"n_words": 3,
+"text": "internet, foodstuffs (except",
+"top": 1268
+},
+{
+"col": 1,
+"conf": 93.7,
+"left": 1156,
+"n_words": 3,
+"text": "patient’s diet), cosmetics,",
+"top": 1307
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 1156,
+"n_words": 4,
+"text": "hygiene articles, body care",
+"top": 1346
+},
+{
+"col": 1,
+"conf": 95.7,
+"left": 1156,
+"n_words": 4,
+"text": "products and bath additive,",
+"top": 1384
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1156,
+"n_words": 5,
+"text": "barber or beauty service, guest",
+"top": 1423
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1154,
+"n_words": 1,
+"text": "service.",
+"top": 1462
+},
+{
+"col": 1,
+"conf": 94.9,
+"left": 1096,
+"n_words": 5,
+"text": "v. Treatment rendered by a",
+"top": 1511
+},
+{
+"col": 1,
+"conf": 95.8,
+"left": 1156,
+"n_words": 4,
+"text": "Medical Practitioner which is",
+"top": 1550
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1155,
+"n_words": 3,
+"text": "outside his discipline.",
+"top": 1588
+},
+{
+"col": 1,
+"conf": 88.8,
+"left": 1088,
+"n_words": 6,
+"text": "vi. Doctor's fees charged by the",
+"top": 1640
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1156,
+"n_words": 4,
+"text": "Medical Practitioner sharing the",
+"top": 1678
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1154,
+"n_words": 5,
+"text": "same residence as an Insured",
+"top": 1716
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 1156,
+"n_words": 6,
+"text": "Person or who is an immediate",
+"top": 1755
+},
+{
+"col": 1,
+"conf": 94.5,
+"left": 1156,
+"n_words": 5,
+"text": "relative of an Insured Person’s",
+"top": 1793
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1154,
+"n_words": 1,
+"text": "family.",
+"top": 1832
+},
+{
+"col": 1,
+"conf": 93.2,
+"left": 1079,
+"n_words": 6,
+"text": "vii. Provision or fitting of hearing",
+"top": 1883
+},
+{
+"col": 1,
+"conf": 95.5,
+"left": 1154,
+"n_words": 4,
+"text": "aids, spectacles or contact",
+"top": 1921
+},
+{
+"col": 1,
+"conf": 65.0,
+"left": 1155,
+"n_words": 3,
+"text": "lenses including optometric",
+"top": 1960
+},
+{
+"col": 1,
+"conf": 96.8,
+"left": 1154,
+"n_words": 1,
+"text": "therapy.",
+"top": 1998
+},
+{
+"col": 1,
+"conf": 92.2,
+"left": 1071,
+"n_words": 5,
+"text": "viii. Any treatment and associated",
+"top": 2049
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1155,
+"n_words": 3,
+"text": "expenses for alopecia,",
+"top": 2093
+}
+],
+"mean_conf": 93.0,
+"n_words": 397,
+"page": 13,
+"text": "ii. Breach of law (Code- Excl 10):\nExpenses for treatment directly\narising from or consequent upon\nany Insured Person committing or\nattempting to commit a breach of law\nwith criminal intent.\niii. Excluded Providers (Code-Excl 11):\nExpenses incurred towards treatment\nin any hospital or by any Medical\nPractitioner or any other provider\nspecifically excluded by the Insurer\nand disclosed in its website /\nnotified to the policyholders are not\nadmissible. However, in case of life\nthreatening situations or following an\naccident, expenses up to the stage of\nstabilization are payable but not the\ncomplete claim.\nii. Specific Exclusions (Exclusions other\nthan as mentioned under Section 3 (i)\nabove)\n1. Medical Exclusions\ni. Alcoholic pancreatitis;\nii. Congenital External Diseases,\ndefects or anomalies;\niii, Stem cell therapy; however\nhematopoietic stem cells for\nbone marrow transplant for\nhaematological conditions will\nbe covered under benefit B1\nor B4 of this policy;\niv. Growth hormone therapy;\nv. Sleep-apnoea;\nvi. Admissionprimarily for\nadministration of Intra-articular\nor intra-lesional injections or\nIntravenous immunoglobulin\ninfusion or supplementary\nmedications like Zolendronic\nAcid;\nvii. Venereal disease, sexually\ntransmitted disease or illness;\nviii. All preventive care, vaccination\nincluding inoculation and\nimmunisations;\nix. Dental treatment or surgery\nof any kind unless as a result\nof Accidental Bodily Injury to\nnatural teeth and also requiring\nhospitalization & any dental\ntreatment other than specified\nin Inpatient Treatment - Dental’;\nx. Any existing disease specifically\nmentioned as Permanent\nexclusionin the Policy Schedule.\n2. Non-Medical Exclusions\ni. War or any act of war, invasion,\nact of foreign enemy, civil\nwar, public defence, rebellion,\nrevolution, insurrection,\nmilitary or usurped acts, nuclear\nweapons/materials, chemical\nand biological weapons, ionising\nradiation.\nii Any Insured Person's\nparticipation or involvement\nin naval, military or air force\nOperation.\niii, Intentional self- injury or\nattempted suicide while sane\nor insane.\niv. Items of personal comfort and\nconvenience like television\n(wherever specifically charged\nfor), charges for access to\ntelephone and telephone calls,\ninternet, foodstuffs (except\npatient’s diet), cosmetics,\nhygiene articles, body care\nproducts and bath additive,\nbarber or beauty service, guest\nservice.\nv. Treatment rendered by a\nMedical Practitioner which is\noutside his discipline.\nvi. Doctor's fees charged by the\nMedical Practitioner sharing the\nsame residence as an Insured\nPerson or who is an immediate\nrelative of an Insured Person’s\nfamily.\nvii. Provision or fitting of hearing\naids, spectacles or contact\nlenses including optometric\ntherapy.\nviii. Any treatment and associated\nexpenses for alopecia,"
+}

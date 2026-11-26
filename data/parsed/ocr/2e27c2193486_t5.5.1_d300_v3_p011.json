@@ -1,0 +1,791 @@
+{
+"columns": [
+107,
+920,
+1651
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"11",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com |IRDA of India Registration No.:108 |CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 | REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 96.5,
+"left": 284,
+"n_words": 5,
+"text": "The following treatments are covered",
+"top": 115
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 286,
+"n_words": 7,
+"text": "after a waiting period of two years",
+"top": 153
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 286,
+"n_words": 7,
+"text": "irrespective of the illness for which it",
+"top": 187
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 286,
+"n_words": 2,
+"text": "is done:",
+"top": 229
+},
+{
+"col": 0,
+"conf": 66.8,
+"left": 337,
+"n_words": 2,
+"text": "XXVII. Adenoidectomy",
+"top": 278
+},
+{
+"col": 0,
+"conf": 80.4,
+"left": 327,
+"n_words": 2,
+"text": "XXVIII. Mastoidectomy",
+"top": 327
+},
+{
+"col": 0,
+"conf": 92.9,
+"left": 346,
+"n_words": 2,
+"text": "XXIX. Tonsillectomy",
+"top": 376
+},
+{
+"col": 0,
+"conf": 80.9,
+"left": 355,
+"n_words": 2,
+"text": "XXX. Tympanoplasty",
+"top": 425
+},
+{
+"col": 0,
+"conf": 91.9,
+"left": 347,
+"n_words": 5,
+"text": "XXXI. Surgery for nasal septum",
+"top": 474
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 451,
+"n_words": 1,
+"text": "deviation",
+"top": 519
+},
+{
+"col": 0,
+"conf": 90.3,
+"left": 337,
+"n_words": 4,
+"text": "XXXII. Nasal concha resection",
+"top": 566
+},
+{
+"col": 0,
+"conf": 76.2,
+"left": 328,
+"n_words": 4,
+"text": "XXXIll. Surgery for Turbinate",
+"top": 614
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 452,
+"n_words": 1,
+"text": "hypertrophy",
+"top": 660
+},
+{
+"col": 0,
+"conf": 95.0,
+"left": 326,
+"n_words": 2,
+"text": "XXXIV. Hysterectomy",
+"top": 708
+},
+{
+"col": 0,
+"conf": 95.4,
+"left": 335,
+"n_words": 4,
+"text": "XXXV. Joint replacement surgeries",
+"top": 757
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 452,
+"n_words": 4,
+"text": "Eg: Knee replacement, Hip",
+"top": 795
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 452,
+"n_words": 1,
+"text": "replacement",
+"top": 835
+},
+{
+"col": 0,
+"conf": 92.3,
+"left": 327,
+"n_words": 2,
+"text": "XXXVI. Cholecystectomy",
+"top": 884
+},
+{
+"col": 0,
+"conf": 76.3,
+"left": 317,
+"n_words": 3,
+"text": "XXXVI Hernioplasty or",
+"top": 934
+},
+{
+"col": 0,
+"conf": 90.6,
+"left": 452,
+"n_words": 1,
+"text": "Herniorraphy",
+"top": 971
+},
+{
+"col": 0,
+"conf": 65.9,
+"left": 307,
+"n_words": 3,
+"text": "XXXVI. Surgery/procedu re",
+"top": 1021
+},
+{
+"col": 0,
+"conf": 81.7,
+"left": 449,
+"n_words": 3,
+"text": "for Benign prostate",
+"top": 1058
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 451,
+"n_words": 1,
+"text": "enlargement",
+"top": 1096
+},
+{
+"col": 0,
+"conf": 92.1,
+"left": 328,
+"n_words": 4,
+"text": "XXXIX. Surgery for Hydrocele/",
+"top": 1145
+},
+{
+"col": 0,
+"conf": 91.5,
+"left": 452,
+"n_words": 1,
+"text": "Rectocele",
+"top": 1190
+},
+{
+"col": 0,
+"conf": 94.7,
+"left": 374,
+"n_words": 5,
+"text": "XL. Surgery of varicose veins",
+"top": 1237
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 450,
+"n_words": 3,
+"text": "and varicose ulcers",
+"top": 1281
+},
+{
+"col": 0,
+"conf": 76.6,
+"left": 203,
+"n_words": 6,
+"text": "iii. ©30DaysWaiting Period (Code- Excl 03):",
+"top": 1325
+},
+{
+"col": 0,
+"conf": 94.8,
+"left": 285,
+"n_words": 5,
+"text": "a. Expenses related to the",
+"top": 1379
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 366,
+"n_words": 5,
+"text": "treatment of any illness within",
+"top": 1412
+},
+{
+"col": 0,
+"conf": 95.8,
+"left": 367,
+"n_words": 6,
+"text": "30 days from the first policy",
+"top": 1454
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 369,
+"n_words": 4,
+"text": "commencement date shall be",
+"top": 1491
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 366,
+"n_words": 4,
+"text": "excluded except claims arising",
+"top": 1530
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 368,
+"n_words": 6,
+"text": "due to an accident, provided the",
+"top": 1568
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 367,
+"n_words": 3,
+"text": "same are covered.",
+"top": 1605
+},
+{
+"col": 0,
+"conf": 84.8,
+"left": 286,
+"n_words": 7,
+"text": "b. — This exclusion shall not, however,",
+"top": 1650
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 367,
+"n_words": 6,
+"text": "apply if the Insured Person has",
+"top": 1692
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 368,
+"n_words": 4,
+"text": "Continuous Coverage for more",
+"top": 1730
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 366,
+"n_words": 3,
+"text": "than twelve months.",
+"top": 1767
+},
+{
+"col": 0,
+"conf": 93.7,
+"left": 285,
+"n_words": 5,
+"text": "c. The within referred waiting",
+"top": 1816
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 369,
+"n_words": 6,
+"text": "period is made applicable to the",
+"top": 1853
+},
+{
+"col": 0,
+"conf": 96.0,
+"left": 368,
+"n_words": 5,
+"text": "enhanced sum insured in the",
+"top": 1892
+},
+{
+"col": 0,
+"conf": 95.9,
+"left": 368,
+"n_words": 5,
+"text": "event of granting higher sum",
+"top": 1929
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 368,
+"n_words": 2,
+"text": "insured subsequently.",
+"top": 1967
+},
+{
+"col": 0,
+"conf": 87.1,
+"left": 119,
+"n_words": 3,
+"text": "2. Medical Exclusions",
+"top": 2015
+},
+{
+"col": 0,
+"conf": 87.1,
+"left": 203,
+"n_words": 4,
+"text": "I. Investigation and evaluation",
+"top": 2063
+},
+{
+"col": 0,
+"conf": 95.2,
+"left": 285,
+"n_words": 3,
+"text": "(Code- Excl 04):",
+"top": 2107
+},
+{
+"col": 1,
+"conf": 93.6,
+"left": 1071,
+"n_words": 5,
+"text": "a. Expenses related to any",
+"top": 115
+},
+{
+"col": 1,
+"conf": 92.6,
+"left": 1155,
+"n_words": 2,
+"text": "admissionprimarily for",
+"top": 154
+},
+{
+"col": 1,
+"conf": 58.1,
+"left": 1155,
+"n_words": 4,
+"text": "diagnostics and _ evaluation",
+"top": 188
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1156,
+"n_words": 4,
+"text": "purposes only are excluded.",
+"top": 230
+},
+{
+"col": 1,
+"conf": 86.9,
+"left": 1073,
+"n_words": 5,
+"text": "b. Any diagnostic expenses which",
+"top": 277
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1155,
+"n_words": 6,
+"text": "are not related or not incidental",
+"top": 315
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1154,
+"n_words": 5,
+"text": "to the current diagnosis and",
+"top": 353
+},
+{
+"col": 1,
+"conf": 95.4,
+"left": 1154,
+"n_words": 3,
+"text": "treatment are excluded.",
+"top": 392
+},
+{
+"col": 1,
+"conf": 89.7,
+"left": 998,
+"n_words": 5,
+"text": "ii. Rest cure, rehabilitation and",
+"top": 438
+},
+{
+"col": 1,
+"conf": 94.9,
+"left": 1073,
+"n_words": 5,
+"text": "respite care (Code- Excl 05):",
+"top": 483
+},
+{
+"col": 1,
+"conf": 94.5,
+"left": 1071,
+"n_words": 5,
+"text": "a. Expenses related to any",
+"top": 532
+},
+{
+"col": 1,
+"conf": 92.7,
+"left": 1155,
+"n_words": 2,
+"text": "admissionprimarily for",
+"top": 570
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1155,
+"n_words": 6,
+"text": "enforced bed rest and not for",
+"top": 608
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1156,
+"n_words": 4,
+"text": "receiving treatment. This also",
+"top": 646
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1155,
+"n_words": 1,
+"text": "includes:",
+"top": 684
+},
+{
+"col": 1,
+"conf": 88.2,
+"left": 1137,
+"n_words": 4,
+"text": "i. Custodial care either",
+"top": 733
+},
+{
+"col": 1,
+"conf": 95.9,
+"left": 1236,
+"n_words": 6,
+"text": "at home or in a nursing",
+"top": 770
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1237,
+"n_words": 4,
+"text": "facility for personal care",
+"top": 809
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1237,
+"n_words": 5,
+"text": "such as help with activities",
+"top": 849
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1238,
+"n_words": 5,
+"text": "of daily living such as",
+"top": 887
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1240,
+"n_words": 3,
+"text": "bathing, dressing, moving",
+"top": 924
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1237,
+"n_words": 4,
+"text": "around either by skilled",
+"top": 963
+},
+{
+"col": 1,
+"conf": 94.8,
+"left": 1239,
+"n_words": 5,
+"text": "nurses or assistant or non-",
+"top": 1002
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1237,
+"n_words": 2,
+"text": "skilled persons.",
+"top": 1039
+},
+{
+"col": 1,
+"conf": 95.4,
+"left": 1137,
+"n_words": 5,
+"text": "ii. Any services for people",
+"top": 1087
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1236,
+"n_words": 5,
+"text": "who are terminally ill to",
+"top": 1125
+},
+{
+"col": 1,
+"conf": 91.1,
+"left": 1237,
+"n_words": 3,
+"text": "address physical, social,",
+"top": 1163
+},
+{
+"col": 1,
+"conf": 73.8,
+"left": 1238,
+"n_words": 4,
+"text": "emotional and _ spiritual",
+"top": 1197
+},
+{
+"col": 1,
+"conf": 96.9,
+"left": 1239,
+"n_words": 1,
+"text": "needs.",
+"top": 1239
+},
+{
+"col": 1,
+"conf": 89.3,
+"left": 990,
+"n_words": 5,
+"text": "iii. Obesity/ Weight Control (Code-",
+"top": 1288
+},
+{
+"col": 1,
+"conf": 95.6,
+"left": 1073,
+"n_words": 2,
+"text": "Excl 06)",
+"top": 1326
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 1074,
+"n_words": 4,
+"text": "Expenses related to surgical",
+"top": 1375
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1071,
+"n_words": 6,
+"text": "treatment of obesity that does not",
+"top": 1413
+},
+{
+"col": 1,
+"conf": 96.8,
+"left": 1071,
+"n_words": 4,
+"text": "fulfil the below conditions:",
+"top": 1451
+},
+{
+"col": 1,
+"conf": 92.5,
+"left": 1072,
+"n_words": 7,
+"text": "a. Surgery to be conducted is upon",
+"top": 1499
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1154,
+"n_words": 5,
+"text": "the advice of the Doctor;",
+"top": 1545
+},
+{
+"col": 1,
+"conf": 91.9,
+"left": 1073,
+"n_words": 4,
+"text": "b. The surgery/Procedu re",
+"top": 1593
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1155,
+"n_words": 4,
+"text": "conducted should be supported",
+"top": 1631
+},
+{
+"col": 1,
+"conf": 96.8,
+"left": 1156,
+"n_words": 3,
+"text": "by clinical protocols;",
+"top": 1670
+},
+{
+"col": 1,
+"conf": 76.1,
+"left": 1072,
+"n_words": 8,
+"text": "c. | Themember has to be 18 years",
+"top": 1712
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1155,
+"n_words": 5,
+"text": "of age or older and",
+"top": 1762
+},
+{
+"col": 1,
+"conf": 92.8,
+"left": 1072,
+"n_words": 5,
+"text": "d. Body Mass Index (BMI);",
+"top": 1810
+},
+{
+"col": 1,
+"conf": 90.5,
+"left": 1164,
+"n_words": 7,
+"text": "i. greater than or equal to 40",
+"top": 1860
+},
+{
+"col": 1,
+"conf": 97.0,
+"left": 1237,
+"n_words": 1,
+"text": "or",
+"top": 1905
+},
+{
+"col": 1,
+"conf": 90.3,
+"left": 1156,
+"n_words": 6,
+"text": "ii. greater than or equal to",
+"top": 1948
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1237,
+"n_words": 5,
+"text": "35 in conjunction with any",
+"top": 1986
+},
+{
+"col": 1,
+"conf": 95.9,
+"left": 1238,
+"n_words": 4,
+"text": "of the following severe",
+"top": 2024
+},
+{
+"col": 1,
+"conf": 93.0,
+"left": 1238,
+"n_words": 2,
+"text": "co-morbidities following",
+"top": 2062
+},
+{
+"col": 1,
+"conf": 95.8,
+"left": 1237,
+"n_words": 4,
+"text": "failure of less invasive",
+"top": 2100
+}
+],
+"mean_conf": 92.3,
+"n_words": 382,
+"page": 11,
+"rotated": 0,
+"text": "The following treatments are covered\nafter a waiting period of two years\nirrespective of the illness for which it\nis done:\nXXVII. Adenoidectomy\nXXVIII. Mastoidectomy\nXXIX. Tonsillectomy\nXXX. Tympanoplasty\nXXXI. Surgery for nasal septum\ndeviation\nXXXII. Nasal concha resection\nXXXIll. Surgery for Turbinate\nhypertrophy\nXXXIV. Hysterectomy\nXXXV. Joint replacement surgeries\nEg: Knee replacement, Hip\nreplacement\nXXXVI. Cholecystectomy\nXXXVI Hernioplasty or\nHerniorraphy\nXXXVI. Surgery/procedu re\nfor Benign prostate\nenlargement\nXXXIX. Surgery for Hydrocele/\nRectocele\nXL. Surgery of varicose veins\nand varicose ulcers\niii. ©30DaysWaiting Period (Code- Excl 03):\na. Expenses related to the\ntreatment of any illness within\n30 days from the first policy\ncommencement date shall be\nexcluded except claims arising\ndue to an accident, provided the\nsame are covered.\nb. — This exclusion shall not, however,\napply if the Insured Person has\nContinuous Coverage for more\nthan twelve months.\nc. The within referred waiting\nperiod is made applicable to the\nenhanced sum insured in the\nevent of granting higher sum\ninsured subsequently.\n2. Medical Exclusions\nI. Investigation and evaluation\n(Code- Excl 04):\na. Expenses related to any\nadmissionprimarily for\ndiagnostics and _ evaluation\npurposes only are excluded.\nb. Any diagnostic expenses which\nare not related or not incidental\nto the current diagnosis and\ntreatment are excluded.\nii. Rest cure, rehabilitation and\nrespite care (Code- Excl 05):\na. Expenses related to any\nadmissionprimarily for\nenforced bed rest and not for\nreceiving treatment. This also\nincludes:\ni. Custodial care either\nat home or in a nursing\nfacility for personal care\nsuch as help with activities\nof daily living such as\nbathing, dressing, moving\naround either by skilled\nnurses or assistant or non-\nskilled persons.\nii. Any services for people\nwho are terminally ill to\naddress physical, social,\nemotional and _ spiritual\nneeds.\niii. Obesity/ Weight Control (Code-\nExcl 06)\nExpenses related to surgical\ntreatment of obesity that does not\nfulfil the below conditions:\na. Surgery to be conducted is upon\nthe advice of the Doctor;\nb. The surgery/Procedu re\nconducted should be supported\nby clinical protocols;\nc. | Themember has to be 18 years\nof age or older and\nd. Body Mass Index (BMI);\ni. greater than or equal to 40\nor\nii. greater than or equal to\n35 in conjunction with any\nof the following severe\nco-morbidities following\nfailure of less invasive"
+}

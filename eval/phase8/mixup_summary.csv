@@ -1,0 +1,10 @@
+slice,questions,passages,wrong_passages,share_wrong_top5,top1_wrong,share_top1_wrong
+all,121,605,353,0.583,58,0.479
+tune,56,280,178,0.636,35,0.625
+final,65,325,175,0.538,23,0.354
+tata_medicare_plus,32,160,85,0.531,7,0.219
+care_classic,28,140,90,0.643,16,0.571
+niva_reassure,30,150,74,0.493,15,0.500
+niva_aspire,31,155,104,0.671,20,0.645
+pair niva_reassure->niva_aspire,30,150,32,0.213,4,0.133
+pair niva_aspire->niva_reassure,31,155,68,0.439,18,0.581

@@ -1,0 +1,62 @@
+{
+ "J01-01": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The answer gives the 30-day exclusion, the accident exception and the twelve-month continuous-cover exception, all matching the neighbourhood. It correctly says the passages do not establish whether the wife is an insured person."
+ },
+ "J01-02": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "It gives the unlimited in-year restoration up to the base Sum Insured, the exhaustion and admissibility conditions, and the no-carry-forward rule, all in the neighbourhood. It also adds a Policy Schedule requirement and a 45-day relapse rule attributed to passages not shown, so those are unsupported."
+ },
+ "J01-03": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "It gives the 30-day exclusion, the accident exception and the twelve-month continuous-cover exception, matching the expected answer. The claim that the pre-existing disease exclusion normally runs to 36 months is not in the neighbourhood or retrieved passages."
+ },
+ "J01-04": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "It arrives at Rs 1,00,000 by the same proportional calculation as the expected answer. It adds a 100%-of-base cap that does not appear in the neighbourhood, so that claim is unsupported."
+ },
+ "J01-05": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "It states the definition's necessity, actual-incurred, medical-advice and locality-cap elements, matching the expected answer. The reference to Reasonable and Customary and Medically Necessary exclusions cites wording not in the neighbourhood, so it is unsupported."
+ },
+ "J01-06": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "It correctly rejects the premise, lists the Major Illness / Injury conditions and notes a common fever does not qualify. The claims that the benefit is once per year per condition and limited to Medical Practitioners within India are not in the neighbourhood."
+ },
+ "J01-07": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The expected answer is that the document does not state the excluded chains, and the system says so. It points to the insurer's website or notices, which the neighbourhood's Excl11 wording supports."
+ },
+ "J01-08": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "It gives both the accident exception and the twelve-month continuous-coverage exception, matching the expected answer. The mention of a pre-existing disease waiting period as a separate rule is not in the neighbourhood or retrieved passages."
+ },
+ "J01-09": {
+  "verdict": "partly_correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "It correctly computes the 0.75-dioptre difference. It does not reach the expected conclusion that the exclusion does not apply, instead presenting the Note's example as implying it would, though this reading is consistent with the neighbourhood's own text."
+ },
+ "J01-10": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "It states that both a change of policyholder and a change of Sum Insured or Deductible are allowed only at renewal, with the Sum Insured change subject to underwriting. All claims it makes, including the afresh waiting periods and continuity benefits, appear in the neighbourhood."
+ }
+}

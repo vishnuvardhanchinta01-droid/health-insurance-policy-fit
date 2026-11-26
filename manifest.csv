@@ -1,0 +1,13 @@
+policy_id,doc_type,auto,filename,url,note,extractor
+care_classic,rate_chart,no,rate_chart.pdf,https://careinsurance.com/v1/rate-chart/care-classic,Web page that blocks scripts (HTTP 403). Open in your browser then File > Print > Save as PDF. Must show UIN CHIHLIP26048V022526,
+care_classic,cis,yes,cis.pdf,https://cms.careinsurance.com/cms/public/uploads/download_center/care_classic_cis.pdf,Gave an error for the research tool; use a browser if the script fails,pypdf
+care_classic,wording,yes,terms_effective_2025-04-09.pdf,https://cms.careinsurance.com/cms/public/uploads/download_center/care-classic---policy-terms--conditions-(effective-from-09-april-2025-).pdf,Listed on https://www.careinsurance.com/other-downloads.html; gave an error for the research tool,pypdf
+tata_medicare_plus,rate_chart,yes,rate_chart.pdf,https://www.tataaig.com/s3/Tata_AIG_Medi_Care_Plus_242ed0851a.pdf,First check showed UIN TATHLIP21253V022021 (a 2021 product),
+tata_medicare_plus,wording,yes,policy_wording.pdf,https://www.tataaig.com/s3/Tata_AIG_Medi_Care_Plus_e8a0cf5358.pdf,"First check: wording for UIN TATHLIP21253V022021, about 26 pages, footer REG-IMP-V1-300924, cites the May 2024 IRDAI master circular",pypdf
+tata_medicare_plus,cis,yes,cis.pdf,https://www.tataaig.com/s3/Medi_Care_Plus_eef8916f2b.pdf,"First check: CIS for UIN TATHLIP21253V022021, about 7 pages, blank template; listed on tataaig.com/customer-information-sheet-downloads",pypdf
+niva_reassure,cis,yes,cis.pdf,https://transactions.nivabupa.com/pages/doc/Customer-Information/CIS_ReAssure.pdf,Research tool saw NBHHLIP26050V042526,pypdf
+niva_reassure,wording,yes,policy_wording.pdf,https://transactions.nivabupa.com/pages/doc/policy_wording/ReAssure-Policy-Wording.pdf,Research tool saw NBHHLIP26050V042526,pypdf
+niva_reassure,rate_chart,yes,rate_chart.pdf,https://transaction.nivabupa.com/pages/doc/premium_chart/Rate%20Card%20of%20ReAssure_v4%20UIN%20copy.pdf,"Research tool saw NBHHLIP26050V042526; tax-exclusive, 1 year, zones 1-3, SI 3 lakh to 1 crore",
+niva_aspire,wording,yes,policy_wording.pdf,https://transactions.nivabupa.com/pages/doc/policy_wording/Aspire_Policy_Wordings.pdf,Research tool saw NBHHLIP26049V022526,pdfplumber
+niva_aspire,rate_chart,yes,rate_chart.pdf,https://transactions.nivabupa.com/pages/doc/premium_chart/Aspire-Rate-Card_revised-merged_with-UIN.pdf,"Research tool saw NBHHLIP26049V022526; zones 1-4, Gold+/Diamond+/Platinum+/Titanium+",
+niva_aspire,cis,yes,cis.pdf,https://transactions.nivabupa.com/pages/doc/Customer-Information/Aspire-Customer-Information-Sheet.pdf,Research tool saw a DIFFERENT UIN NBHHLIP26042V022526; need the CIS that matches 26049V022526,pypdf

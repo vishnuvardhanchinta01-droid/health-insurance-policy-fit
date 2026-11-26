@@ -1,0 +1,136 @@
+{
+ "task_id": "cmp-03",
+ "question": "Compare the free-look period in days across all four policies.",
+ "profile": {
+  "ages": [
+   31,
+   29
+  ],
+  "city": "Hyderabad",
+  "sum_insured": 1000000
+ },
+ "final": "All four policies give a free-look period of 30 days from the date you receive the policy document. These figures come from the policy wording, not the CIS summary.\n\n- Tata Medicare Plus: thirty days, and it applies to all policies [tata_medicare_plus:wording:4.13].\n- Care Classic: 30 days, for new individual policies only, not renewals or porting [care_classic:wording:5.1.15].\n- Niva Reassure: thirty days, for individual policies only, not renewals [niva_reassure:wording:8.1].\n- Niva Aspire: thirty days, for individual policies only, not renewals [niva_aspire:wording:6.1.1].\n\nThe period is the same everywhere. The only difference is that Tata's wording doesn't limit it to new individual policies, while the other three do. This is decision support on public documents, not insurance advice.",
+ "tool_calls": [
+  {
+   "name": "compare",
+   "input": {
+    "policies": [
+     "tata_medicare_plus",
+     "care_classic",
+     "niva_reassure",
+     "niva_aspire"
+    ],
+    "field": "free_look_days"
+   }
+  }
+ ],
+ "results": [
+  {
+   "field": "free_look_days",
+   "policies": {
+    "tata_medicare_plus": {
+     "policy": "tata_medicare_plus",
+     "field": "free_look_days",
+     "entries": [
+      {
+       "value": "thirty days",
+       "applies_to": "all, from date of receipt of the policy document",
+       "status": "stated",
+       "chunk_id": "tata_medicare_plus:wording:4.13",
+       "page": 17,
+       "quote": "free look period of thirty days beginning",
+       "source": "wording"
+      }
+     ],
+     "note": ""
+    },
+    "care_classic": {
+     "policy": "care_classic",
+     "field": "free_look_days",
+     "entries": [
+      {
+       "value": "30 days",
+       "applies_to": "new individual policies, not renewals or porting",
+       "status": "conditional",
+       "chunk_id": "care_classic:wording:5.1.15",
+       "page": 22,
+       "quote": "30 days from date of receipt of the policy document to",
+       "source": "wording"
+      }
+     ],
+     "note": ""
+    },
+    "niva_reassure": {
+     "policy": "niva_reassure",
+     "field": "free_look_days",
+     "entries": [
+      {
+       "value": "thirty days",
+       "applies_to": "individual health insurance policies, not renewals",
+       "status": "conditional",
+       "chunk_id": "niva_reassure:wording:8.1",
+       "page": 31,
+       "quote": "free look period of thirty days from date of receipt of the policy document",
+       "source": "wording"
+      }
+     ],
+     "note": ""
+    },
+    "niva_aspire": {
+     "policy": "niva_aspire",
+     "field": "free_look_days",
+     "entries": [
+      {
+       "value": "thirty days",
+       "applies_to": "individual health policies, not renewals",
+       "status": "conditional",
+       "chunk_id": "niva_aspire:wording:6.1.1",
+       "page": 21,
+       "quote": "The insured person shall be allowed free look period of thirty days from date",
+       "source": "wording"
+      }
+     ],
+     "note": ""
+    }
+   }
+  }
+ ],
+ "steps": 2,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 0.0,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. When done, reply with the final answer as plain text (short, plain language).\n\n\nCompare the free-look period in days across all four policies.\n\nProfile known so far (from the form): {\"ages\": [31, 29], \"city\": \"Hyderabad\", \"sum_insured\": 1000000}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "compare",
+     "input": {
+      "policies": [
+       "tata_medicare_plus",
+       "care_classic",
+       "niva_reassure",
+       "niva_aspire"
+      ],
+      "field": "free_look_days"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "compare",
+   "id": null,
+   "content": "{\"field\": \"free_look_days\", \"policies\": {\"tata_medicare_plus\": {\"policy\": \"tata_medicare_plus\", \"field\": \"free_look_days\", \"entries\": [{\"value\": \"thirty days\", \"applies_to\": \"all, from date of receipt of the policy document\", \"status\": \"stated\", \"chunk_id\": \"tata_medicare_plus:wording:4.13\", \"page\": 17, \"quote\": \"free look period of thirty days beginning\", \"source\": \"wording\"}], \"note\": \"\"}, \"care_classic\": {\"policy\": \"care_classic\", \"field\": \"free_look_days\", \"entries\": [{\"value\": \"30 days\", \"applies_to\": \"new individual policies, not renewals or porting\", \"status\": \"conditional\", \"chunk_id\": \"care_classic:wording:5.1.15\", \"page\": 22, \"quote\": \"30 days from date of receipt of the policy document to\", \"source\": \"wording\"}], \"note\": \"\"}, \"niva_reassure\": {\"policy\": \"niva_reassure\", \"field\": \"free_look_days\", \"entries\": [{\"value\": \"thirty days\", \"applies_to\": \"individual health insurance policies, not renewals\", \"status\": \"conditional\", \"chunk_id\": \"niva_reassure:wording:8.1\", \"page\": 31, \"quote\": \"free look period of thirty days from date of receipt of the policy document\", \"source\": \"wording\"}], \"note\": \"\"}, \"niva_aspire\": {\"policy\": \"niva_aspire\", \"field\": \"free_look_days\", \"entries\": [{\"value\": \"thirty days\", \"applies_to\": \"individual health policies, not renewals\", \"status\": \"conditional\", \"chunk_id\": \"niva_aspire:wording:6.1.1\", \"page\": 21, \"quote\": \"The insured person shall be allowed free look period of thirty days from date\", \"source\": \"wording\"}], \"note\": \"\"}}}"
+  }
+ ]
+}

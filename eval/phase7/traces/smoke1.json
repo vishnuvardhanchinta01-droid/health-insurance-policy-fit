@@ -1,0 +1,236 @@
+{
+ "task_id": "smoke1",
+ "question": "Which is cheaper for us for a 1-year premium, niva_reassure or niva_aspire? Ages 31 and 29, Hyderabad, sum insured 10 lakh.",
+ "profile": {},
+ "final": "On the cost engine's figures, niva_aspire (gold_plus variant) is cheaper than niva_reassure for a 1-year term. The profile was ages 31 and 29, Hyderabad, sum insured Rs 10,00,000.\n\n- niva_reassure (cost engine): premium Rs 18,486, base plan, zone2, 2 adults, age band 18-35 (rate chart p9). GST is Rs 0, so the total is Rs 18,486. The engine assumed Hyderabad is in zone2.\n- niva_aspire, gold_plus (cost engine): premium Rs 10,995, zone3, 2 adults, age band 31-35 (rate chart p46). GST is Rs 0, so the total is Rs 10,995. The engine assumed Hyderabad is in zone3 (rate chart p82).\n\nBoth figures use the eldest member's age (31) as the floater basis, as the cost engine reported.\n\nCaveats:\n- Aspire is priced by variant and you did not name one. I priced only gold_plus. The other variants (diamond_plus, platinum_plus, titanium_plus) were not priced.\n- The engine notes that Aspire variants differ in cover, such as waiting periods and maternity. A lower price does not mean equal cover, so compare the benefits before deciding. I did not retrieve any policy wording, so I make no clause claims here.\n- Aspire's chart premium includes an unquantified 'First Step Towards Health Insurance' discount, which applies to new business only.\n- Both figures are base-plan rate-chart premiums. Riders and optional benefits are not priced.\n\nThis is decision support on public documents, not insurance advice.",
+ "tool_calls": [
+  {
+   "name": "premium",
+   "input": {
+    "policy": "niva_reassure",
+    "ages": [
+     31,
+     29
+    ],
+    "sum_insured": 1000000,
+    "city": "Hyderabad",
+    "term_years": 1
+   }
+  },
+  {
+   "name": "premium",
+   "input": {
+    "policy": "niva_aspire",
+    "ages": [
+     31,
+     29
+    ],
+    "sum_insured": 1000000,
+    "city": "Hyderabad",
+    "term_years": 1
+   }
+  },
+  {
+   "name": "premium",
+   "input": {
+    "policy": "niva_aspire",
+    "ages": [
+     31,
+     29
+    ],
+    "sum_insured": 1000000,
+    "city": "Hyderabad",
+    "term_years": 1,
+    "variant": "gold_plus"
+   }
+  }
+ ],
+ "results": [
+  {
+   "status": "ok",
+   "policy_id": "niva_reassure",
+   "premium": 18486,
+   "steps": [
+    "floater age basis: eldest member = 31 (niva_reassure:wording:8.16 p35: \"The reference of age for calculating the premium for Family Floater Policies shall be the ...\")",
+    "rate chart p9: variant=base zone=zone2 family=2A age_band=18-35 sum_insured=1000000 -> Rs 18,486",
+    "GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0"
+   ],
+   "citations": [
+    {
+     "doc": "rate_chart",
+     "file": "data/raw/niva_reassure/rate_chart.pdf",
+     "page": 9,
+     "cell": "variant=base zone=zone2 family=2A age_band=18-35 sum_insured=1000000",
+     "value": 18486
+    }
+   ],
+   "assumptions": [
+    "Hyderabad is named in zone2 (wording p36)"
+   ],
+   "notes": [
+    "Base plan only, rate-chart premium. Riders and optional benefits are not priced."
+   ],
+   "inputs": {
+    "ages": [
+     31,
+     29
+    ],
+    "sum_insured": 1000000,
+    "city": "Hyderabad",
+    "zone": "zone2",
+    "term_years": 1,
+    "variant": null
+   },
+   "gst": 0,
+   "total_with_gst": 18486
+  },
+  {
+   "status": "not_stated",
+   "policy_id": "niva_aspire",
+   "premium": null,
+   "reason": "Aspire prices four variants (gold_plus, diamond_plus, platinum_plus, titanium_plus); pass variant=",
+   "steps": [],
+   "citations": [],
+   "assumptions": [],
+   "notes": []
+  },
+  {
+   "status": "ok",
+   "policy_id": "niva_aspire",
+   "premium": 10995,
+   "steps": [
+    "floater age basis: eldest member = 31 (niva_aspire:wording:6.2.3 p27: \"For Floater plan, the age of eldest insured person will be considered for calculating the ...\")",
+    "rate chart p46: variant=gold_plus zone=zone3 family=2A age_band=31-35 sum_insured=1000000 -> Rs 10,995",
+    "GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0"
+   ],
+   "citations": [
+    {
+     "doc": "rate_chart",
+     "file": "data/raw/niva_aspire/rate_chart.pdf",
+     "page": 46,
+     "cell": "variant=gold_plus zone=zone3 family=2A age_band=31-35 sum_insured=1000000",
+     "value": 10995
+    }
+   ],
+   "assumptions": [
+    "Hyderabad is named in zone3 (rate_chart p82)"
+   ],
+   "notes": [
+    "Base plan only, rate-chart premium. Riders and optional benefits are not priced.",
+    "Chart premiums are inclusive of an unquantified 'First Step Towards Health Insurance' discount (new business only).",
+    "Variants differ in cover (waiting periods, maternity). Compare variants, not just rupees."
+   ],
+   "inputs": {
+    "ages": [
+     31,
+     29
+    ],
+    "sum_insured": 1000000,
+    "city": "Hyderabad",
+    "zone": "zone3",
+    "term_years": 1,
+    "variant": "gold_plus"
+   },
+   "gst": 0,
+   "total_with_gst": 10995
+  }
+ ],
+ "steps": 5,
+ "verifier": {
+  "ok": true,
+  "reasons": []
+ },
+ "refused": false,
+ "asked": false,
+ "seconds": 38.7,
+ "messages": [
+  {
+   "role": "user",
+   "content": "You help a person compare Indian health-insurance policies using ONLY the tools below. This is decision support on public documents, not insurance advice.\nRules:\n1. Never do arithmetic and never state a rupee figure, percentage or number of days that did not come out of a tool result. Copy figures exactly as the tool gives them.\n2. Cost questions need ages, a zone or a city, and a sum insured (a bill question also needs the bill items and days in hospital). If one of these is missing from the profile and the question, do NOT call a cost tool and do NOT guess: reply with exactly \"ASK: <the missing field>\".\n3. Cite every clause claim with its chunk id in square brackets, for example [care_classic:wording:4.Excl03]. For engine figures say they come from the cost engine and name the policy. get_params results carry a chunk id: cite it.\n4. Where a value comes from the CIS summary, say so (\"CIS summary; wording prevails\").\n5. If the tools find nothing that answers the question, reply \"Not stated in the provided policy text\" and say what you searched. Do not guess.\n6. You may make at most 6 tool calls. Tata prices by deductible variant: if the question does not name one use variant deductible_2L and say so.\n7. When done, reply with the final answer as plain text (short, plain language).\n\n\nWhich is cheaper for us for a 1-year premium, niva_reassure or niva_aspire? Ages 31 and 29, Hyderabad, sum insured 10 lakh.\n\nProfile known so far: none"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "premium",
+     "input": {
+      "policy": "niva_reassure",
+      "ages": [
+       31,
+       29
+      ],
+      "sum_insured": 1000000,
+      "city": "Hyderabad",
+      "term_years": 1
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "premium",
+   "id": null,
+   "content": "{\"status\": \"ok\", \"policy_id\": \"niva_reassure\", \"premium\": 18486, \"steps\": [\"floater age basis: eldest member = 31 (niva_reassure:wording:8.16 p35: \\\"The reference of age for calculating the premium for Family Floater Policies shall be the ...\\\")\", \"rate chart p9: variant=base zone=zone2 family=2A age_band=18-35 sum_insured=1000000 -> Rs 18,486\", \"GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0\"], \"citations\": [{\"doc\": \"rate_chart\", \"file\": \"data/raw/niva_reassure/rate_chart.pdf\", \"page\": 9, \"cell\": \"variant=base zone=zone2 family=2A age_band=18-35 sum_insured=1000000\", \"value\": 18486}], \"assumptions\": [\"Hyderabad is named in zone2 (wording p36)\"], \"notes\": [\"Base plan only, rate-chart premium. Riders and optional benefits are not priced.\"], \"inputs\": {\"ages\": [31, 29], \"sum_insured\": 1000000, \"city\": \"Hyderabad\", \"zone\": \"zone2\", \"term_years\": 1, \"variant\": null}, \"gst\": 0, \"total_with_gst\": 18486}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "premium",
+     "input": {
+      "policy": "niva_aspire",
+      "ages": [
+       31,
+       29
+      ],
+      "sum_insured": 1000000,
+      "city": "Hyderabad",
+      "term_years": 1
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "premium",
+   "id": null,
+   "content": "{\"status\": \"not_stated\", \"policy_id\": \"niva_aspire\", \"premium\": null, \"reason\": \"Aspire prices four variants (gold_plus, diamond_plus, platinum_plus, titanium_plus); pass variant=\", \"steps\": [], \"citations\": [], \"assumptions\": [], \"notes\": []}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "premium",
+     "input": {
+      "policy": "niva_aspire",
+      "ages": [
+       31,
+       29
+      ],
+      "sum_insured": 1000000,
+      "city": "Hyderabad",
+      "term_years": 1,
+      "variant": "gold_plus"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "premium",
+   "id": null,
+   "content": "{\"status\": \"ok\", \"policy_id\": \"niva_aspire\", \"premium\": 10995, \"steps\": [\"floater age basis: eldest member = 31 (niva_aspire:wording:6.2.3 p27: \\\"For Floater plan, the age of eldest insured person will be considered for calculating the ...\\\")\", \"rate chart p46: variant=gold_plus zone=zone3 family=2A age_band=31-35 sum_insured=1000000 -> Rs 10,995\", \"GST: individual/floater policy on or after 2025-09-22: exempt (project config); GST Rs 0\"], \"citations\": [{\"doc\": \"rate_chart\", \"file\": \"data/raw/niva_aspire/rate_chart.pdf\", \"page\": 46, \"cell\": \"variant=gold_plus zone=zone3 family=2A age_band=31-35 sum_insured=1000000\", \"value\": 10995}], \"assumptions\": [\"Hyderabad is named in zone3 (rate_chart p82)\"], \"notes\": [\"Base plan only, rate-chart premium. Riders and optional benefits are not priced.\", \"Chart premiums are inclusive of an unquantified 'First Step Towards Health Insurance' discount (new business only).\", \"Variants differ in cover (waiting periods, maternity). Compare variants, not just rupees.\"], \"inputs\": {\"ages\": [31, 29], \"sum_insured\": 1000000, \"city\": \"Hyderabad\", \"zone\": \"zone3\", \"term_years\": 1, \"variant\": \"gold_plus\"}, \"gst\": 0, \"total_with_gst\": 10995}"
+  },
+  {
+   "role": "assistant",
+   "content": "On the cost engine's figures, niva_aspire (gold_plus variant) is cheaper than niva_reassure for a 1-year term. The profile was ages 31 and 29, Hyderabad, sum insured Rs 10,00,000.\n\n- **niva_reassure:** the cost engine gives a premium of Rs 18,486 (base plan, zone2, 2 adults, age band 18-35). GST is Rs 0, so the total is Rs 18,486. The engine used the eldest member's age (31) as the floater basis [niva_reassure:wording:8.16]. It placed Hyderabad in zone2 (wording p36).\n- **niva_aspire (gold_plus):** the cost engine gives a premium of Rs 10,995 (zone3, 2 adults, age band 31-35). GST is Rs 0, so the total is Rs 10,995. The engine used the eldest member's age (31) as the floater basis [niva_aspire:wording:6.2.3]. It placed Hyderabad in zone3 (rate chart p82).\n\n**Caveats**\n- Aspire needs a variant, and you didn't name one. I priced only gold_plus. The other variants (diamond_plus, platinum_plus, titanium_plus) were not priced and may cost more.\n- The engine notes that Aspire variants differ in cover, such as waiting periods and maternity. A lower price doesn't mean equal cover, so compare the benefits before you decide.\n- Aspire's chart premium includes an unquantified 'First Step Towards Health Insurance' discount, which applies to new business only.\n- Both figures are base-plan rate-chart premiums. Riders and optional benefits are not priced.\n\nThis is decision support on public documents, not insurance advice."
+  },
+  {
+   "role": "user",
+   "content": "The Verifier rejected your answer:\n(a) cited chunk niva_reassure:wording:8.16 is not among the retrieved passages\n(a) cited chunk niva_aspire:wording:6.2.3 is not among the retrieved passages\nRewrite the answer using only figures and citations from the tool results."
+  }
+ ]
+}

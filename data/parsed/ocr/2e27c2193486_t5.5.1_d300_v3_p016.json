@@ -1,0 +1,847 @@
+{
+"columns": [
+107,
+919,
+1668
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"16",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com |IRDA of India Registration No.:108 |CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 |REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 96.6,
+"left": 201,
+"n_words": 7,
+"text": "The insured person will have the option",
+"top": 134
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 201,
+"n_words": 7,
+"text": "to migrate the policy to other health",
+"top": 172
+},
+{
+"col": 0,
+"conf": 94.9,
+"left": 203,
+"n_words": 5,
+"text": "insurance products/plans offered by the",
+"top": 208
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 202,
+"n_words": 7,
+"text": "company by applying for migration of the",
+"top": 246
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 203,
+"n_words": 8,
+"text": "policy at least 30 days before the policy",
+"top": 284
+},
+{
+"col": 0,
+"conf": 94.9,
+"left": 203,
+"n_words": 7,
+"text": "renewal date as per IRDAI guidelines. If",
+"top": 322
+},
+{
+"col": 0,
+"conf": 95.3,
+"left": 202,
+"n_words": 6,
+"text": "such person is presently covered and",
+"top": 360
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 203,
+"n_words": 5,
+"text": "has been continuously covered without",
+"top": 397
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 202,
+"n_words": 6,
+"text": "any lapses under any health insurance",
+"top": 436
+},
+{
+"col": 0,
+"conf": 95.1,
+"left": 202,
+"n_words": 5,
+"text": "product/plan offered by the company,",
+"top": 472
+},
+{
+"col": 0,
+"conf": 95.9,
+"left": 201,
+"n_words": 7,
+"text": "the insured person will get the accrued",
+"top": 511
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 7,
+"text": "continuity benefits to the extent of the",
+"top": 548
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 202,
+"n_words": 6,
+"text": "Sum Insured, No Claim Bonus, Specific",
+"top": 586
+},
+{
+"col": 0,
+"conf": 95.1,
+"left": 201,
+"n_words": 6,
+"text": "Waiting periods, waiting period for pre-",
+"top": 624
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 5,
+"text": "existing diseases, Moratorium period etc.",
+"top": 661
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 203,
+"n_words": 7,
+"text": "in the previous policy to the migrated",
+"top": 700
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 203,
+"n_words": 3,
+"text": "policy, as applicable.",
+"top": 736
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 204,
+"n_words": 5,
+"text": "For Detailed Guidelines on Migration,",
+"top": 861
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 203,
+"n_words": 5,
+"text": "kindly refer Insurance Regulatory and",
+"top": 898
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 204,
+"n_words": 5,
+"text": "Development Authority of India (Insurance",
+"top": 935
+},
+{
+"col": 0,
+"conf": 94.0,
+"left": 204,
+"n_words": 6,
+"text": "Products) Regulations, 2024 F. No. IRDAI/",
+"top": 973
+},
+{
+"col": 0,
+"conf": 95.5,
+"left": 204,
+"n_words": 5,
+"text": "Reg/8/202/2024 dated 20th March, 2024",
+"top": 1011
+},
+{
+"col": 0,
+"conf": 94.9,
+"left": 202,
+"n_words": 6,
+"text": "and Master Circular on IRDAI (Insurance",
+"top": 1049
+},
+{
+"col": 0,
+"conf": 94.9,
+"left": 204,
+"n_words": 4,
+"text": "Products) Regulations 2024- Health",
+"top": 1086
+},
+{
+"col": 0,
+"conf": 92.9,
+"left": 203,
+"n_words": 3,
+"text": "Insurance Ref: IRDAI/HLT/CIR/PRO/84/5/",
+"top": 1124
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 200,
+"n_words": 7,
+"text": "2024 dated 29th May 2024 and subsequent",
+"top": 1161
+},
+{
+"col": 0,
+"conf": 95.7,
+"left": 202,
+"n_words": 2,
+"text": "amendments thereof.",
+"top": 1200
+},
+{
+"col": 0,
+"conf": 76.4,
+"left": 119,
+"n_words": 2,
+"text": "9. Portability",
+"top": 1250
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 201,
+"n_words": 7,
+"text": "The insured person will have the option",
+"top": 1300
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 201,
+"n_words": 8,
+"text": "to port the policy to other insurers by",
+"top": 1336
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 202,
+"n_words": 8,
+"text": "applying to such insurer to port the entire",
+"top": 1375
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 203,
+"n_words": 8,
+"text": "policy along with all the members of the",
+"top": 1411
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 201,
+"n_words": 9,
+"text": "family, if any, at least 30 days before, but",
+"top": 1449
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 203,
+"n_words": 8,
+"text": "not earlier than 60 days from the policy",
+"top": 1488
+},
+{
+"col": 0,
+"conf": 95.1,
+"left": 203,
+"n_words": 7,
+"text": "renewal date as per IRDAI guidelines. If",
+"top": 1526
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 202,
+"n_words": 6,
+"text": "such person is presently covered and",
+"top": 1563
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 203,
+"n_words": 5,
+"text": "has been continuously covered without",
+"top": 1600
+},
+{
+"col": 0,
+"conf": 96.2,
+"left": 202,
+"n_words": 6,
+"text": "any lapses under any health insurance",
+"top": 1639
+},
+{
+"col": 0,
+"conf": 92.3,
+"left": 203,
+"n_words": 5,
+"text": "policy with an Indian General/Health",
+"top": 1676
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 203,
+"n_words": 5,
+"text": "insurer, the proposed insured person",
+"top": 1714
+},
+{
+"col": 0,
+"conf": 74.6,
+"left": 201,
+"n_words": 5,
+"text": "will get the accrued continuity",
+"top": 1752
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 203,
+"n_words": 7,
+"text": "benefits to the extent of the Sum",
+"top": 1788
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 203,
+"n_words": 6,
+"text": "Insured, No Claim Bonus, specific waiting",
+"top": 1827
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 203,
+"n_words": 5,
+"text": "periods, waiting period for pre-existing",
+"top": 1864
+},
+{
+"col": 0,
+"conf": 95.4,
+"left": 202,
+"n_words": 7,
+"text": "disease , Moratorium period etc from the",
+"top": 1903
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 204,
+"n_words": 6,
+"text": "Existing Insurer to the Acquiring Insurer",
+"top": 1940
+},
+{
+"col": 0,
+"conf": 96.8,
+"left": 203,
+"n_words": 6,
+"text": "in the previous policy, as applicable.",
+"top": 1977
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 204,
+"n_words": 5,
+"text": "For Detailed Guidelines on Portability,",
+"top": 2080
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 202,
+"n_words": 5,
+"text": "kindly refer Insurance Regulatory and",
+"top": 2118
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 204,
+"n_words": 5,
+"text": "Development Authority of India (Insurance",
+"top": 2155
+},
+{
+"col": 0,
+"conf": 93.9,
+"left": 204,
+"n_words": 6,
+"text": "Products) Regulations, 2024 F. No. IRDAI/",
+"top": 2193
+},
+{
+"col": 1,
+"conf": 95.4,
+"left": 991,
+"n_words": 5,
+"text": "Reg/8/202/2024 dated 20th March, 2024",
+"top": 104
+},
+{
+"col": 1,
+"conf": 94.6,
+"left": 989,
+"n_words": 6,
+"text": "and Master Circular on IRDAI (Insurance",
+"top": 142
+},
+{
+"col": 1,
+"conf": 94.5,
+"left": 991,
+"n_words": 4,
+"text": "Products) Regulations 2024- Health",
+"top": 180
+},
+{
+"col": 1,
+"conf": 75.1,
+"left": 990,
+"n_words": 3,
+"text": "Insurance Ref: IRDAI/HLT/CIR/PRO/84/5/",
+"top": 217
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 989,
+"n_words": 7,
+"text": "2024 dated 29th May 2024 and their",
+"top": 255
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 3,
+"text": "subsequent amendments thereof.",
+"top": 291
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 990,
+"n_words": 3,
+"text": "Renewal of Policy",
+"top": 382
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 988,
+"n_words": 6,
+"text": "The policy shall ordinarily be renewable",
+"top": 429
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 6,
+"text": "except on grounds of established fraud,",
+"top": 467
+},
+{
+"col": 1,
+"conf": 93.5,
+"left": 990,
+"n_words": 3,
+"text": "non-disclosure or misrepresentation.",
+"top": 506
+},
+{
+"col": 1,
+"conf": 91.7,
+"left": 1007,
+"n_words": 8,
+"text": "i. Renewal shall not be denied on the",
+"top": 555
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1071,
+"n_words": 5,
+"text": "ground that the insured person",
+"top": 594
+},
+{
+"col": 1,
+"conf": 96.0,
+"left": 1073,
+"n_words": 8,
+"text": "had made a claim or claims in the",
+"top": 632
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1074,
+"n_words": 3,
+"text": "preceding policy years.",
+"top": 670
+},
+{
+"col": 1,
+"conf": 87.6,
+"left": 990,
+"n_words": 6,
+"text": "ii, Request for renewal along with",
+"top": 719
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1074,
+"n_words": 5,
+"text": "requisite premium shall be received",
+"top": 756
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1073,
+"n_words": 7,
+"text": "by the Company before the end of",
+"top": 794
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1071,
+"n_words": 3,
+"text": "the policy period.",
+"top": 835
+},
+{
+"col": 1,
+"conf": 90.1,
+"left": 990,
+"n_words": 5,
+"text": "iii. Single premium payment mode",
+"top": 885
+},
+{
+"col": 1,
+"conf": 96.0,
+"left": 1074,
+"n_words": 6,
+"text": "Policy can be renewed within the",
+"top": 921
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1073,
+"n_words": 7,
+"text": "Grace Period of 30 days to maintain",
+"top": 960
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1072,
+"n_words": 5,
+"text": "continuity of benefits without break",
+"top": 998
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1073,
+"n_words": 6,
+"text": "in policy. Coverage is not available",
+"top": 1036
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1072,
+"n_words": 7,
+"text": "during the grace period after the end",
+"top": 1071
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1072,
+"n_words": 7,
+"text": "of the policy period. If not renewed",
+"top": 1113
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1073,
+"n_words": 6,
+"text": "under the Grace Period, the Policy",
+"top": 1151
+},
+{
+"col": 1,
+"conf": 96.0,
+"left": 1072,
+"n_words": 7,
+"text": "shall terminate at the end of the",
+"top": 1189
+},
+{
+"col": 1,
+"conf": 96.8,
+"left": 1073,
+"n_words": 2,
+"text": "Grace period.",
+"top": 1227
+},
+{
+"col": 1,
+"conf": 95.5,
+"left": 990,
+"n_words": 8,
+"text": "iv. The grace period for payment of the",
+"top": 1271
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1072,
+"n_words": 6,
+"text": "premium during the Policy Period, for",
+"top": 1309
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1075,
+"n_words": 5,
+"text": "instalment premium shall be fifteen",
+"top": 1350
+},
+{
+"col": 1,
+"conf": 95.9,
+"left": 1072,
+"n_words": 5,
+"text": "days where premium payment mode",
+"top": 1389
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 1073,
+"n_words": 8,
+"text": "is monthly and thirty days in all other",
+"top": 1427
+},
+{
+"col": 1,
+"conf": 92.7,
+"left": 1072,
+"n_words": 3,
+"text": "cases (Anually/ Half-Yearly/Quarterly/",
+"top": 1464
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 1074,
+"n_words": 4,
+"text": "Limited Premium Payment Term).",
+"top": 1503
+},
+{
+"col": 1,
+"conf": 92.8,
+"left": 988,
+"n_words": 6,
+"text": "v. Coverage during such grace period",
+"top": 1552
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1073,
+"n_words": 5,
+"text": "(in case of instalment premium):",
+"top": 1596
+},
+{
+"col": 1,
+"conf": 92.3,
+"left": 1071,
+"n_words": 6,
+"text": "a. Within the policy period -",
+"top": 1645
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1155,
+"n_words": 5,
+"text": "coverage will be available from",
+"top": 1682
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1154,
+"n_words": 5,
+"text": "the due date of instalment",
+"top": 1721
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1156,
+"n_words": 6,
+"text": "premium till the date of receipt",
+"top": 1759
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1155,
+"n_words": 5,
+"text": "of premium by Company within",
+"top": 1796
+},
+{
+"col": 1,
+"conf": 95.9,
+"left": 1154,
+"n_words": 3,
+"text": "the grace period.",
+"top": 1835
+},
+{
+"col": 1,
+"conf": 92.1,
+"left": 1073,
+"n_words": 8,
+"text": "b. At the end of the policy period",
+"top": 1882
+},
+{
+"col": 1,
+"conf": 95.2,
+"left": 1154,
+"n_words": 5,
+"text": "- the policy shall terminate",
+"top": 1924
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 1155,
+"n_words": 5,
+"text": "and can be renewed within",
+"top": 1961
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 1154,
+"n_words": 6,
+"text": "the Grace Period of 30 days",
+"top": 2001
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 1154,
+"n_words": 4,
+"text": "to maintain continuity of",
+"top": 2038
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1156,
+"n_words": 5,
+"text": "benefits without break in policy.",
+"top": 2075
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1155,
+"n_words": 5,
+"text": "Coverage is not available during",
+"top": 2114
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1154,
+"n_words": 6,
+"text": "the grace period after the end",
+"top": 2153
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1155,
+"n_words": 4,
+"text": "of the policy period.",
+"top": 2191
+}
+],
+"mean_conf": 95.3,
+"n_words": 576,
+"page": 16,
+"rotated": 0,
+"text": "The insured person will have the option\nto migrate the policy to other health\ninsurance products/plans offered by the\ncompany by applying for migration of the\npolicy at least 30 days before the policy\nrenewal date as per IRDAI guidelines. If\nsuch person is presently covered and\nhas been continuously covered without\nany lapses under any health insurance\nproduct/plan offered by the company,\nthe insured person will get the accrued\ncontinuity benefits to the extent of the\nSum Insured, No Claim Bonus, Specific\nWaiting periods, waiting period for pre-\nexisting diseases, Moratorium period etc.\nin the previous policy to the migrated\npolicy, as applicable.\nFor Detailed Guidelines on Migration,\nkindly refer Insurance Regulatory and\nDevelopment Authority of India (Insurance\nProducts) Regulations, 2024 F. No. IRDAI/\nReg/8/202/2024 dated 20th March, 2024\nand Master Circular on IRDAI (Insurance\nProducts) Regulations 2024- Health\nInsurance Ref: IRDAI/HLT/CIR/PRO/84/5/\n2024 dated 29th May 2024 and subsequent\namendments thereof.\n9. Portability\nThe insured person will have the option\nto port the policy to other insurers by\napplying to such insurer to port the entire\npolicy along with all the members of the\nfamily, if any, at least 30 days before, but\nnot earlier than 60 days from the policy\nrenewal date as per IRDAI guidelines. If\nsuch person is presently covered and\nhas been continuously covered without\nany lapses under any health insurance\npolicy with an Indian General/Health\ninsurer, the proposed insured person\nwill get the accrued continuity\nbenefits to the extent of the Sum\nInsured, No Claim Bonus, specific waiting\nperiods, waiting period for pre-existing\ndisease , Moratorium period etc from the\nExisting Insurer to the Acquiring Insurer\nin the previous policy, as applicable.\nFor Detailed Guidelines on Portability,\nkindly refer Insurance Regulatory and\nDevelopment Authority of India (Insurance\nProducts) Regulations, 2024 F. No. IRDAI/\nReg/8/202/2024 dated 20th March, 2024\nand Master Circular on IRDAI (Insurance\nProducts) Regulations 2024- Health\nInsurance Ref: IRDAI/HLT/CIR/PRO/84/5/\n2024 dated 29th May 2024 and their\nsubsequent amendments thereof.\nRenewal of Policy\nThe policy shall ordinarily be renewable\nexcept on grounds of established fraud,\nnon-disclosure or misrepresentation.\ni. Renewal shall not be denied on the\nground that the insured person\nhad made a claim or claims in the\npreceding policy years.\nii, Request for renewal along with\nrequisite premium shall be received\nby the Company before the end of\nthe policy period.\niii. Single premium payment mode\nPolicy can be renewed within the\nGrace Period of 30 days to maintain\ncontinuity of benefits without break\nin policy. Coverage is not available\nduring the grace period after the end\nof the policy period. If not renewed\nunder the Grace Period, the Policy\nshall terminate at the end of the\nGrace period.\niv. The grace period for payment of the\npremium during the Policy Period, for\ninstalment premium shall be fifteen\ndays where premium payment mode\nis monthly and thirty days in all other\ncases (Anually/ Half-Yearly/Quarterly/\nLimited Premium Payment Term).\nv. Coverage during such grace period\n(in case of instalment premium):\na. Within the policy period -\ncoverage will be available from\nthe due date of instalment\npremium till the date of receipt\nof premium by Company within\nthe grace period.\nb. At the end of the policy period\n- the policy shall terminate\nand can be renewed within\nthe Grace Period of 30 days\nto maintain continuity of\nbenefits without break in policy.\nCoverage is not available during\nthe grace period after the end\nof the policy period."
+}

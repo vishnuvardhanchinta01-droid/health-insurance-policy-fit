@@ -1,0 +1,62 @@
+{
+ "J03-01": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The answer gives both expected conditions: the pre-existing disease must have been declared and accepted, and the exclusion applies afresh to any sum insured increase. It also adds a permanent-exclusion rule, a grace-period lapse rule, a non-disclosure forfeiture rule and an illness-between-proposal-and-start rule, none of which appear in the neighbourhood or retrieved passages."
+ },
+ "J03-02": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "It reaches the expected conclusion: diabetes is a pre-existing disease, the reduced wait is 24 months, 26 months is past it, and cover is limited to the sum insured chosen at the start. The Policy Schedule listing requirement, the hospitalization minimum, co-payment and sub-limit points, and the 4.Excl01 citations are not in the neighbourhood or retrieved passages."
+ },
+ "J03-03": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "It correctly states that the Booster+ is halved when the base is reduced to INR 5 lakh, and that it continues to grow on enhancement up to 10 times the base. The underwriting requirement and the claim that waiting periods apply afresh (6.2.3) are not in the neighbourhood or retrieved passages."
+ },
+ "J03-04": {
+  "verdict": "partly_correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "It correctly says renewal cannot be refused for earlier claims, no claims-based loading applies, and fraud, non-disclosure or misrepresentation are the grounds for refusal. It omits the expected exception for benefit-based policies that end after the benefit is paid, and it cites renewal-premium, terms-revision and risk-loading rules (8.16, 8.6, 8.10) that are not in the neighbourhood or retrieved passages."
+ },
+ "J03-05": {
+  "verdict": "wrong",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The expected answer is that the deadline is not stated, and the system does say no specific date is given, but it then asserts a 15-day document deadline and a 48-hour hospitalization notice rule as the relevant time limits. Neither figure is in the neighbourhood or retrieved passages."
+ },
+ "J03-06": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "It correctly says no processing fee or rupee amount is stated for a cashless pre-authorization request. The procedural details it lists (72 hours, 15 days, 48 hours, form contents, direct payment to the provider) all appear in the neighbourhood."
+ },
+ "J03-07": {
+  "verdict": "wrong",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The expected answer is that no rupee maximum is stated, and the system gives no invented figure, but it asserts that the vitamin injections are payable under benefit B1 and that the Sum Insured and aggregate deductible cap apply. None of these coverage facts appear in the neighbourhood or retrieved passages."
+ },
+ "J03-08": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "It matches the expected answer: cancellation at any time on 7 days' written notice, and a proportionate refund for a term up to one year with no claim. The free-look period, the refund deductions and the notice address are not in the neighbourhood or retrieved passages."
+ },
+ "J03-09": {
+  "verdict": "wrong",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The expected answer is that no maximum is stated; the system gives no figure and correctly quotes the stabilization exception from 4.Excl11. It then asserts a reimbursement basis for excluded-hospital admissions in emergencies and a Sum Insured liability cap, neither of which is in the neighbourhood or retrieved passages."
+ },
+ "J03-10": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "It gives the 24-month wait for hernia of any site or type, the accident day-1 exception, the prior-coverage reduction, the Sum Insured enhancement rule and the longer-of rule for pre-existing hernia, all from the neighbourhood. The cancer exception in the expected answer does not bear on hernia, so its omission is immaterial."
+ }
+}

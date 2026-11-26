@@ -1,0 +1,62 @@
+{
+ "J01-01": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system gives the 30-day exclusion, the accident carve-out and the twelve-month continuous-cover exception, and correctly applies them to 21 days. It also says hospitalization for illness is a covered benefit citing 4.1.2, a rule that appears in neither the neighbourhood nor the retrieved passages (none)."
+ },
+ "J01-02": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system states the unlimited reinstatement up to the base Sum Insured, the exhaustion and Hospitalization Expenses conditions, the illness-type rule and the no-carry-forward rule, all matching the neighbourhood. It adds unsupported claims: a 45-day relapse rule citing 6.1.7~1, a requirement that the benefit appear in the Policy Schedule, and a 20% co-payment for ages 61+ citing 3~2."
+ },
+ "J01-03": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system says probably not, applies the 30-day exclusion, the accident exception and the twelve-month continuous-coverage exception, and notes the policy is one week old. It also asserts that inpatient cover applies only to Medically Necessary Treatment advised in writing by a Medical Practitioner (4.1), which appears in neither the neighbourhood nor the retrieved passages."
+ },
+ "J01-04": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system gives the proportional reduction and the Rs 1,00,000 result, matching the expected answer and the 4.12~2 neighbourhood rule. It adds a 100% cap of the base sum insured citing 4.12~1, which is not in the neighbourhood or retrieved passages."
+ },
+ "J01-05": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system reproduces the Medical Expenses definition from 2.1.26 accurately, including both limits. It then adds definitions of Reasonable and Customary Charges (2.1.39) and Medically Necessary Treatment (2.1.28), which are not in the neighbourhood or retrieved passages."
+ },
+ "J01-06": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system correctly says the second opinion applies only to a Major Illness / Injury, lists the conditions accurately, and concludes a common fever does not qualify. It adds unsupported claims that the benefit is usable once per Insured Person per Policy Year (3.1.4~1) and that it applies only if specified in the Policy Schedule (3~1)."
+ },
+ "J01-07": {
+  "verdict": "rightly_abstained",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The expected answer is 'not stated in the documents', and the system says the provided text does not name any excluded hospital chains. The stabilization exception it cites is in the neighbourhood (6.Excl11)."
+ },
+ "J01-08": {
+  "verdict": "correct",
+  "unsupported_addition": true,
+  "extra_but_supported": [],
+  "reason": "The system gives both exceptions, the accident carve-out and the twelve-month continuous-coverage exception, and correctly notes that the waiting period applies per Insured Person and to enhanced sum insured, as in the neighbourhood. Its definition of an accident (2.1.1) is not in the neighbourhood or retrieved passages."
+ },
+ "J01-09": {
+  "verdict": "wrong",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The expected answer says 8.25 is 0.75 dioptres above 7.5 and that the exclusion does not apply, but the system concludes the exclusion appears to apply. The neighbourhood note's myopia example is ambiguous about sign and magnitude, but the system still reaches the opposite conclusion to the expected answer."
+ },
+ "J01-10": {
+  "verdict": "correct",
+  "unsupported_addition": false,
+  "extra_but_supported": [],
+  "reason": "The system states that both a change of policyholder (4.21) and a change of Sum Insured or Deductible (4.20) are permitted only at renewal, and that the Sum Insured change is subject to underwriting guidelines, all matching the neighbourhood. Its note on fresh waiting periods for increases is also in 4.20(ii)."
+ }
+}

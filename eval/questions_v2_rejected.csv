@@ -1,0 +1,31 @@
+neighbourhood_id,q,attempt,question,reasons,checker_note
+NB-care-01,2,1,Care Classic migration transfer of credits,natural=3,"Keyword-style query, acceptable as a search-box query but terse."
+NB-care-02,2,1,Care Classic domiciliary hospitalization home treatment conditions,natural=3,"Keyword-style query; the definition does not cover any benefit limits, only conditions."
+NB-care-02,2,2,Care Classic home treatment no hospital bed,answerable=partly; natural=3; self_contained=3,"Terse keyword query; does not say what is wanted (definition vs coverage), and the text gives only the definition, not whether it is covered."
+NB-care-03,2,1,Care Classic no claim discount instead of bonus,natural=3,Keyword-style query; expected answer omits the max-NCB-not-yet-accrued condition but does not contradict.
+NB-care-03,2,2,Care Classic discount instead of extra sum insured,natural=3,"Keyword-style and does not say it is about renewal/no-claim bonus, but fine as a search-box query."
+NB-care-04,2,1,Care Classic Instant Cover optional benefit,answerable=partly; natural=3; answers_match=no,"The name 'Instant Cover' appears in no chunk (section heading missing), so the link to 3.2.10 cannot be verified from the neighbourhood; keyword-style query."
+NB-care-09,2,1,Care Classic claim intimation 48 hours,natural=3,Keyword-style search-box query; names the policy but is terse.
+NB-care-09,2,2,Care Classic emergency hospitalization notify within how many hours,mechanical: Q2: keyword question has 9 words (3 to 8),
+NB-care-10,2,1,Care Classic disease sub-limit related expenses coverage,natural=3,"Keyword-style query, no clear question; policy named."
+NB-care-10,2,2,Care Classic sub-limit pre and post hospitalisation costs,natural=3,"Keyword-style, no verb or question; intent (do sub-limits include pre/post costs) must be guessed; expected answer starts with 'Yes' to an unasked yes/no."
+NB-care-11,2,1,Care Classic policy disputes governing law courts,natural=3,Keyword-style query; policy named.
+NB-care-12,2,1,Care Classic fraudulent claim consequences,natural=3,Keyword-style query; expected answer omits the good-faith exception but no conflict.
+NB-care-12,2,2,Care Classic claim fraud repay money paid,natural=3,Keyword-style fragment; intent is guessable but not a full question.
+NB-reassure-09,2,1,Niva Bupa ReAssure claim settlement penal interest,natural=3,"Keyword-style search-box query, somewhat natural."
+NB-reassure-09,2,2,Niva Bupa ReAssure days to settle claim,natural=3,"Keyword-style query, acceptable as search-box query."
+NB-reassure-10,2,1,Niva Bupa ReAssure condition precedent admission of liability,natural=3,"Keyword-style search-box query, somewhat natural."
+NB-reassure-10,2,2,Niva Bupa ReAssure premium paid before claim,natural=3,"Keyword-style query, acceptable as search-box query."
+NB-reassure-11,2,1,Niva Bupa ReAssure change of policyholder,natural=3,"Keyword-style search-box query, somewhat natural."
+NB-reassure-11,2,2,Niva Bupa ReAssure who can become new policyholder,natural=3,"Keyword-style query, acceptable as search-box query."
+NB-reassure-12,2,1,Niva Bupa ReAssure maximum risk loading premium limit,natural=3,"Keyword-style search-box query, somewhat natural."
+NB-reassure-12,2,2,Niva Bupa ReAssure claim contest after 60 months,natural=3,"Keyword-style query, acceptable as search-box query."
+NB-aspire-09,2,1,Niva Bupa Aspire claim foreign currency exchange rate,natural=3,"Keyword-style search-box query, fairly vague about what is asked."
+NB-aspire-10,1,1,I have kept my Niva Bupa Aspire policy running without a break for six years. Can the insurer still dispute a claim I make now?,answers_match=no,Expected answer omits the permanent-exclusions exception (and the enhanced-sum-insured caveat) stated in the chunk.
+NB-aspire-10,2,1,Niva Bupa Aspire claim payment delay interest rate,natural=3,Keyword-style search-box query.
+NB-aspire-11,2,1,Niva Bupa Aspire cancellation refund unexpired period,natural=3,Keyword-style query; expected answer omits the over-one-year term refund rule but agrees on all stated facts.
+NB-aspire-11,2,2,Niva Bupa Aspire refund if I cancel multi-year policy,mechanical: Q2: keyword question has 9 words (3 to 8),
+NB-aspire-12,2,1,Niva Bupa Aspire claim payment valid discharge,natural=2,Keyword query with legal jargon; a customer would not phrase it this way.
+NB-tata-09,ns,1,What is the exact website address where I can download the claim form for Tata AIG MediCare Plus?,"absence check: answer present ([cis:row9] ""please refer our website www.tataaig.com to download claim form""; [C)","The CIS gives www.tataaig.com as the place to download the claim form, though no deeper page URL is given."
+NB-care-09,ns,1,Which hospitals in Hyderabad can I get cashless treatment at under Care Classic?,"absence check: answer present (wording Annexure II~2: ""...hospital plot no. 9, near sub registrar office, gandh)","Hits show Hyderabad hospital entries in a hospital-list annexure (names truncated, list is updated on the website); the hits do not label it explicitly as the cashless network list, and C5 refers to Annexure III."
+NB-care-11,ns,1,"Under Care Classic, within how many days must I send the insurer the records it asks for after I submit a claim?",first version: a 30-day claim-document deadline exists (answer arguably present); replaced,"A 30-day deadline from discharge exists for submitting claim documents, but no number of days is stated for responding to the insurer's later requests for records after submission (only that it settles within 15 days of receiving all required documents)."

@@ -1,0 +1,800 @@
+{
+"blocks": [
+[
+118,
+115,
+850,
+2104
+],
+[
+905,
+125,
+1639,
+2109
+]
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"3",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Reperea Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg Lower Parel,",
+"Mumbai- 400013, Maharashtra, India * 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955(Senior Citizen)",
+"Visit us at www.tataaig.com | IRDA of India Regeuaqon No.:108 | CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 | REG-IMP-V1-300924"
+],
+"lines": [
+{
+"block": 0,
+"conf": 94.1,
+"left": 367,
+"n_words": 3,
+"text": "equipped operation theatre",
+"top": 115
+},
+{
+"block": 0,
+"conf": 96.2,
+"left": 367,
+"n_words": 4,
+"text": "where surgical procedures are",
+"top": 154
+},
+{
+"block": 0,
+"conf": 96.0,
+"left": 367,
+"n_words": 4,
+"text": "to be carried out;",
+"top": 190
+},
+{
+"block": 0,
+"conf": 93.0,
+"left": 286,
+"n_words": 5,
+"text": "iv. Maintaining daily records of",
+"top": 240
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 367,
+"n_words": 5,
+"text": "the patients and making them",
+"top": 278
+},
+{
+"block": 0,
+"conf": 95.9,
+"left": 368,
+"n_words": 4,
+"text": "accessible to the insurance",
+"top": 315
+},
+{
+"block": 0,
+"conf": 95.5,
+"left": 368,
+"n_words": 2,
+"text": "company’s authorized",
+"top": 353
+},
+{
+"block": 0,
+"conf": 96.7,
+"left": 369,
+"n_words": 1,
+"text": "representative.",
+"top": 392
+},
+{
+"block": 0,
+"conf": 81.4,
+"left": 118,
+"n_words": 3,
+"text": "4. AYUSH Treatment",
+"top": 442
+},
+{
+"block": 0,
+"conf": 93.1,
+"left": 201,
+"n_words": 4,
+"text": "AYUSHtreatmentrefers to the medicaland",
+"top": 486
+},
+{
+"block": 0,
+"conf": 95.7,
+"left": 201,
+"n_words": 6,
+"text": "/ or hospitalization treatments given under",
+"top": 531
+},
+{
+"block": 0,
+"conf": 94.5,
+"left": 201,
+"n_words": 5,
+"text": "Ayurveda, Yoga and Naturopathy, Unani,",
+"top": 568
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 202,
+"n_words": 4,
+"text": "Siddha and Homeopathy systems.",
+"top": 606
+},
+{
+"block": 0,
+"conf": 92.0,
+"left": 119,
+"n_words": 3,
+"text": "5. Breakin policy",
+"top": 656
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 204,
+"n_words": 8,
+"text": "Break in policy means the period of gap",
+"top": 705
+},
+{
+"block": 0,
+"conf": 84.2,
+"left": 200,
+"n_words": 9,
+"text": "that occurs at the end of the existing policy",
+"top": 742
+},
+{
+"block": 0,
+"conf": 95.7,
+"left": 201,
+"n_words": 5,
+"text": "term/installment premium due date, when",
+"top": 781
+},
+{
+"block": 0,
+"conf": 95.8,
+"left": 201,
+"n_words": 8,
+"text": "the premium due for renewal on a given",
+"top": 817
+},
+{
+"block": 0,
+"conf": 96.2,
+"left": 203,
+"n_words": 7,
+"text": "policy or installment premium due is not",
+"top": 857
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 203,
+"n_words": 7,
+"text": "paid on or before the premium renewal",
+"top": 893
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 4,
+"text": "date or grace period.",
+"top": 932
+},
+{
+"block": 0,
+"conf": 60.6,
+"left": 119,
+"n_words": 3,
+"text": "6. _Cashless facility",
+"top": 981
+},
+{
+"block": 0,
+"conf": 95.9,
+"left": 202,
+"n_words": 6,
+"text": "Cashless facility means a facility extended",
+"top": 1028
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 203,
+"n_words": 8,
+"text": "by the insurer to the insured where the",
+"top": 1069
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 203,
+"n_words": 6,
+"text": "payments, of the costs of treatment",
+"top": 1107
+},
+{
+"block": 0,
+"conf": 96.0,
+"left": 203,
+"n_words": 6,
+"text": "undergone by the insured in accordance",
+"top": 1144
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 201,
+"n_words": 7,
+"text": "with the policy terms and conditions, are",
+"top": 1183
+},
+{
+"block": 0,
+"conf": 96.7,
+"left": 201,
+"n_words": 7,
+"text": "directly made to the network provider by",
+"top": 1220
+},
+{
+"block": 0,
+"conf": 95.2,
+"left": 201,
+"n_words": 6,
+"text": "the insurer to the extent pre-authorization",
+"top": 1258
+},
+{
+"block": 0,
+"conf": 96.3,
+"left": 203,
+"n_words": 2,
+"text": "is approved.",
+"top": 1296
+},
+{
+"block": 0,
+"conf": 85.5,
+"left": 119,
+"n_words": 3,
+"text": "7. Congenital Anomaly:",
+"top": 1342
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 202,
+"n_words": 5,
+"text": "Congenital Anomaly means a condition",
+"top": 1395
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 201,
+"n_words": 8,
+"text": "which is present since birth, and which is",
+"top": 1432
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 202,
+"n_words": 6,
+"text": "abnormal with reference to form, structure",
+"top": 1470
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 202,
+"n_words": 2,
+"text": "or position.",
+"top": 1509
+},
+{
+"block": 0,
+"conf": 82.3,
+"left": 202,
+"n_words": 4,
+"text": "a) Internal Congenital Anomaly",
+"top": 1558
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 285,
+"n_words": 6,
+"text": "Congenital anomaly which is not in",
+"top": 1608
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 284,
+"n_words": 7,
+"text": "the visible and accessible parts of the",
+"top": 1645
+},
+{
+"block": 0,
+"conf": 96.8,
+"left": 286,
+"n_words": 1,
+"text": "body.",
+"top": 1682
+},
+{
+"block": 0,
+"conf": 91.0,
+"left": 203,
+"n_words": 4,
+"text": "b) External Congenital Anomaly",
+"top": 1732
+},
+{
+"block": 0,
+"conf": 95.9,
+"left": 286,
+"n_words": 6,
+"text": "Congenital anomaly which is in the",
+"top": 1782
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 283,
+"n_words": 6,
+"text": "visible and accessible parts of the",
+"top": 1819
+},
+{
+"block": 0,
+"conf": 95.3,
+"left": 285,
+"n_words": 1,
+"text": "body.",
+"top": 1856
+},
+{
+"block": 0,
+"conf": 82.3,
+"left": 118,
+"n_words": 3,
+"text": "8. Condition Precedent",
+"top": 1907
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 202,
+"n_words": 6,
+"text": "Condition Precedent means a policy term",
+"top": 1953
+},
+{
+"block": 0,
+"conf": 87.3,
+"left": 202,
+"n_words": 6,
+"text": "or condition upon which the Insurer's",
+"top": 1994
+},
+{
+"block": 0,
+"conf": 96.1,
+"left": 202,
+"n_words": 6,
+"text": "liability under the policy is conditional",
+"top": 2031
+},
+{
+"block": 0,
+"conf": 96.8,
+"left": 202,
+"n_words": 1,
+"text": "upon.",
+"top": 2077
+},
+{
+"block": 1,
+"conf": 92.3,
+"left": 905,
+"n_words": 3,
+"text": "9. Cumulative Bonus",
+"top": 125
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 989,
+"n_words": 6,
+"text": "Cumulative Bonus means any increase or",
+"top": 175
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 8,
+"text": "addition in the Sum Insured granted by the",
+"top": 211
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 990,
+"n_words": 6,
+"text": "insurer without an associated increase in",
+"top": 250
+},
+{
+"block": 1,
+"conf": 95.2,
+"left": 990,
+"n_words": 1,
+"text": "premium.",
+"top": 289
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 906,
+"n_words": 4,
+"text": "10. Day Care Centre",
+"top": 338
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 988,
+"n_words": 7,
+"text": "A day care centre means any institution",
+"top": 387
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 7,
+"text": "established for day care treatment of illness",
+"top": 424
+},
+{
+"block": 1,
+"conf": 96.1,
+"left": 989,
+"n_words": 8,
+"text": "and/or injuries or a medical setup with a",
+"top": 462
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 990,
+"n_words": 6,
+"text": "hospital and which has been registered",
+"top": 499
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 988,
+"n_words": 5,
+"text": "with the local authorities, wherever",
+"top": 538
+},
+{
+"block": 1,
+"conf": 94.8,
+"left": 989,
+"n_words": 5,
+"text": "applicable, and is under supervision",
+"top": 574
+},
+{
+"block": 1,
+"conf": 95.8,
+"left": 989,
+"n_words": 6,
+"text": "of a registered and qualified medical",
+"top": 613
+},
+{
+"block": 1,
+"conf": 96.0,
+"left": 990,
+"n_words": 6,
+"text": "practitioner AND must comply with all",
+"top": 651
+},
+{
+"block": 1,
+"conf": 94.1,
+"left": 990,
+"n_words": 5,
+"text": "minimum criterion as under -",
+"top": 689
+},
+{
+"block": 1,
+"conf": 92.7,
+"left": 1007,
+"n_words": 7,
+"text": "i. has qualified nursing staff under its",
+"top": 738
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 1071,
+"n_words": 1,
+"text": "employment;",
+"top": 782
+},
+{
+"block": 1,
+"conf": 89.8,
+"left": 998,
+"n_words": 5,
+"text": "ii. has qualified medical practitioner/s",
+"top": 831
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 1072,
+"n_words": 2,
+"text": "in charge;",
+"top": 875
+},
+{
+"block": 1,
+"conf": 89.0,
+"left": 990,
+"n_words": 6,
+"text": "iii. has fully equipped operation theatre",
+"top": 924
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 1072,
+"n_words": 6,
+"text": "of its own where surgical procedures",
+"top": 958
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 1071,
+"n_words": 3,
+"text": "are carried out;",
+"top": 999
+},
+{
+"block": 1,
+"conf": 94.5,
+"left": 989,
+"n_words": 6,
+"text": "iv. maintains daily records of patients",
+"top": 1049
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 1071,
+"n_words": 6,
+"text": "and will make these accessible to",
+"top": 1086
+},
+{
+"block": 1,
+"conf": 93.8,
+"left": 1071,
+"n_words": 4,
+"text": "the insurance company's authorized",
+"top": 1124
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 1073,
+"n_words": 1,
+"text": "personnel.",
+"top": 1162
+},
+{
+"block": 1,
+"conf": 91.4,
+"left": 906,
+"n_words": 4,
+"text": "11. Day Care Treatment",
+"top": 1212
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 990,
+"n_words": 5,
+"text": "Day care treatment means medical",
+"top": 1262
+},
+{
+"block": 1,
+"conf": 95.3,
+"left": 988,
+"n_words": 4,
+"text": "treatment, and/or surgical procedure",
+"top": 1299
+},
+{
+"block": 1,
+"conf": 96.9,
+"left": 987,
+"n_words": 2,
+"text": "which is:",
+"top": 1337
+},
+{
+"block": 1,
+"conf": 90.8,
+"left": 1007,
+"n_words": 6,
+"text": "i. undertaken under General or Local",
+"top": 1386
+},
+{
+"block": 1,
+"conf": 93.2,
+"left": 1071,
+"n_words": 5,
+"text": "Anesthesia in a hospital/day care",
+"top": 1424
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 1072,
+"n_words": 8,
+"text": "centre in less than 24 hrs because of",
+"top": 1461
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 1071,
+"n_words": 3,
+"text": "technological advancement, and",
+"top": 1499
+},
+{
+"block": 1,
+"conf": 88.3,
+"left": 997,
+"n_words": 6,
+"text": "ii. which would have otherwise required",
+"top": 1550
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 1073,
+"n_words": 5,
+"text": "hospitalization of more than 24",
+"top": 1587
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 1072,
+"n_words": 1,
+"text": "hours.",
+"top": 1625
+},
+{
+"block": 1,
+"conf": 94.9,
+"left": 1069,
+"n_words": 6,
+"text": "Treatment normally taken on an out-",
+"top": 1675
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 1073,
+"n_words": 7,
+"text": "patient basis is not included in the",
+"top": 1711
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 1071,
+"n_words": 4,
+"text": "scope of this definition.",
+"top": 1750
+},
+{
+"block": 1,
+"conf": 92.8,
+"left": 906,
+"n_words": 2,
+"text": "12. Deductible",
+"top": 1798
+},
+{
+"block": 1,
+"conf": 95.7,
+"left": 990,
+"n_words": 5,
+"text": "Deductible means a cost sharing",
+"top": 1848
+},
+{
+"block": 1,
+"conf": 96.1,
+"left": 990,
+"n_words": 5,
+"text": "requirement under a health insurance",
+"top": 1887
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 990,
+"n_words": 7,
+"text": "policy that provides that the insurer will",
+"top": 1925
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 990,
+"n_words": 8,
+"text": "not be liable for a specified rupee amount",
+"top": 1961
+},
+{
+"block": 1,
+"conf": 95.7,
+"left": 989,
+"n_words": 8,
+"text": "in case of indemnity policies and for a",
+"top": 2000
+},
+{
+"block": 1,
+"conf": 95.3,
+"left": 988,
+"n_words": 6,
+"text": "specified number of days/hours in case",
+"top": 2037
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 989,
+"n_words": 7,
+"text": "of hospital cash policies which will apply",
+"top": 2075
+}
+],
+"mean_conf": 94.6,
+"n_words": 477,
+"page": 3,
+"rotated": 0,
+"text": "equipped operation theatre\nwhere surgical procedures are\nto be carried out;\niv. Maintaining daily records of\nthe patients and making them\naccessible to the insurance\ncompany’s authorized\nrepresentative.\n4. AYUSH Treatment\nAYUSHtreatmentrefers to the medicaland\n/ or hospitalization treatments given under\nAyurveda, Yoga and Naturopathy, Unani,\nSiddha and Homeopathy systems.\n5. Breakin policy\nBreak in policy means the period of gap\nthat occurs at the end of the existing policy\nterm/installment premium due date, when\nthe premium due for renewal on a given\npolicy or installment premium due is not\npaid on or before the premium renewal\ndate or grace period.\n6. _Cashless facility\nCashless facility means a facility extended\nby the insurer to the insured where the\npayments, of the costs of treatment\nundergone by the insured in accordance\nwith the policy terms and conditions, are\ndirectly made to the network provider by\nthe insurer to the extent pre-authorization\nis approved.\n7. Congenital Anomaly:\nCongenital Anomaly means a condition\nwhich is present since birth, and which is\nabnormal with reference to form, structure\nor position.\na) Internal Congenital Anomaly\nCongenital anomaly which is not in\nthe visible and accessible parts of the\nbody.\nb) External Congenital Anomaly\nCongenital anomaly which is in the\nvisible and accessible parts of the\nbody.\n8. Condition Precedent\nCondition Precedent means a policy term\nor condition upon which the Insurer's\nliability under the policy is conditional\nupon.\n9. Cumulative Bonus\nCumulative Bonus means any increase or\naddition in the Sum Insured granted by the\ninsurer without an associated increase in\npremium.\n10. Day Care Centre\nA day care centre means any institution\nestablished for day care treatment of illness\nand/or injuries or a medical setup with a\nhospital and which has been registered\nwith the local authorities, wherever\napplicable, and is under supervision\nof a registered and qualified medical\npractitioner AND must comply with all\nminimum criterion as under -\ni. has qualified nursing staff under its\nemployment;\nii. has qualified medical practitioner/s\nin charge;\niii. has fully equipped operation theatre\nof its own where surgical procedures\nare carried out;\niv. maintains daily records of patients\nand will make these accessible to\nthe insurance company's authorized\npersonnel.\n11. Day Care Treatment\nDay care treatment means medical\ntreatment, and/or surgical procedure\nwhich is:\ni. undertaken under General or Local\nAnesthesia in a hospital/day care\ncentre in less than 24 hrs because of\ntechnological advancement, and\nii. which would have otherwise required\nhospitalization of more than 24\nhours.\nTreatment normally taken on an out-\npatient basis is not included in the\nscope of this definition.\n12. Deductible\nDeductible means a cost sharing\nrequirement under a health insurance\npolicy that provides that the insurer will\nnot be liable for a specified rupee amount\nin case of indemnity policies and for a\nspecified number of days/hours in case\nof hospital cash policies which will apply"
+}

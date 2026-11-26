@@ -1,0 +1,519 @@
+{
+ "policy_id": "tata_medicare_plus",
+ "uin": "TATHLIP21253V022021",
+ "fields": {
+  "initial_waiting_days": {
+   "entries": [
+    {
+     "value": "30 days",
+     "unit": "days",
+     "applies_to": "all illnesses except accident claims; not applicable if Insured Person has Continuous Coverage for more than twelve months",
+     "chunk_id": "tata_medicare_plus:wording:3.Excl03",
+     "quote": "Expenses related to the\ntreatment of any illness within\n30 days from the first policy\ncommencement date shall be\nexcluded except claims arising\ndue to an accident, provided the\nsame are covered.",
+     "status": "conditional",
+     "page": 11,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "pre_existing_waiting_months": {
+   "entries": [
+    {
+     "value": "36 months",
+     "unit": "months",
+     "applies_to": "all; reduced to the extent of prior continuous coverage under portability",
+     "chunk_id": "tata_medicare_plus:wording:3.Excl01",
+     "quote": "until the expiry of 36 months of\ncontinuous coverage after the\ndate of inception of the first\npolicy with us.",
+     "status": "stated",
+     "page": 9,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "specific_disease_waiting_months": {
+   "entries": [
+    {
+     "value": "24 months",
+     "unit": "months",
+     "applies_to": "listed conditions, surgeries/treatments (Excl02), not applicable to accident claims",
+     "chunk_id": "tata_medicare_plus:wording:3.Excl02~1",
+     "quote": "until the expiry of 24 months\nof continuous coverage after\nthe date of inception of the first\npolicy with us.",
+     "status": "stated",
+     "page": 10,
+     "source_doc": "wording"
+    },
+    {
+     "value": "two years",
+     "unit": "years",
+     "applies_to": "listed treatments (adenoidectomy, tonsillectomy, hysterectomy, joint replacement, cholecystectomy etc.) irrespective of the illness for which done",
+     "chunk_id": "tata_medicare_plus:wording:3.Excl02~2",
+     "quote": "The following treatments are covered\nafter a waiting period of two years\nirrespective of the illness for which it\nis done:",
+     "status": "stated",
+     "page": 10,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Where a specified disease also falls under the PED waiting period, the longer of the two applies."
+  },
+  "maternity_waiting_months": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": "Maternity is excluded (Excl18); no maternity waiting period stated in the chunks."
+  },
+  "maternity_limit": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": "Policy has no maternity benefit: childbirth expenses are excluded under Excl18."
+  },
+  "moratorium_months": {
+   "entries": [
+    {
+     "value": "five continuous years",
+     "unit": "years",
+     "applies_to": "all; applies to sums insured of the first policy, and from date of enhancement for enhanced limits",
+     "chunk_id": "tata_medicare_plus:wording:4.11",
+     "quote": "After completion of five continuous years\nof coverage (including portability and\nmigration) in health insurance policy, no\npolicy and claim shall be contestable by\nthe insurer on grounds of non-disclosure,\nmisrepresentation, except on grounds of\nestablished fraud.",
+     "status": "stated",
+     "page": 17,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Stated in years (5 years); not converted."
+  },
+  "sum_insured_options": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": "No sum insured amounts or options listed in the chunks."
+  },
+  "room_rent_limit": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": "Only the Room Rent definition appears; no limit or proportionate deduction stated."
+  },
+  "icu_limit": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": ""
+  },
+  "co_payment": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": ""
+  },
+  "deductible": {
+   "entries": [
+    {
+     "value": "Aggregate Deductible as mentioned in the Policy Schedule",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "tata_medicare_plus:wording:Front matter",
+     "quote": "of Aggregate Deductible as mentioned in the Policy\nSchedule",
+     "status": "in_table",
+     "page": 1,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Amount is in the Policy Schedule, not in the chunks."
+  },
+  "sub_limits": {
+   "entries": [
+    {
+     "value": "Preventive Health Check-up: 1% of previous sum insured, maximum Rs. 10,000/- per policy",
+     "unit": "text",
+     "applies_to": "payable once after every block of two continuous claim free policy years",
+     "chunk_id": "tata_medicare_plus:wording:2.B9",
+     "quote": "upto 1% of previous\nsum insured subject to a maximum of\nRs. 10,000/- per policy",
+     "status": "conditional",
+     "page": 8,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "restoration": {
+   "entries": [
+    {
+     "value": "",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "",
+     "quote": "",
+     "status": "not_stated",
+     "page": null
+    }
+   ],
+   "note": ""
+  },
+  "no_claim_bonus": {
+   "entries": [
+    {
+     "value": "50%",
+     "unit": "percent",
+     "applies_to": "after every claim free Policy Year, if renewed without a break",
+     "chunk_id": "tata_medicare_plus:wording:2.B14",
+     "quote": "50% cumulative bonus will be applied\non the Sum Insured for next policy\nyear under the Policy after every\nclaim free Policy Year",
+     "status": "conditional",
+     "page": 9,
+     "source_doc": "wording"
+    },
+    {
+     "value": "100%",
+     "unit": "percent",
+     "applies_to": "maximum cumulative bonus in any Policy Year",
+     "chunk_id": "tata_medicare_plus:wording:2.B14",
+     "quote": "The maximum\ncumulative bonus shall not exceed\n100% of the Sum Insured in any Policy\nYear.",
+     "status": "stated",
+     "page": 9,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "pre_and_post_hospitalisation_days": {
+   "entries": [
+    {
+     "value": "90 days",
+     "unit": "days",
+     "applies_to": "post-hospitalisation, benefit B3 (payable if a claim is admitted under B1, B4 or B6)",
+     "chunk_id": "tata_medicare_plus:wording:2.B3",
+     "quote": "90 days after discharge from the hospital.",
+     "status": "conditional",
+     "page": 7,
+     "source_doc": "wording"
+    },
+    {
+     "value": "60 days",
+     "unit": "days",
+     "applies_to": "AYUSH benefit B7 pre-hospitalisation",
+     "chunk_id": "tata_medicare_plus:wording:2.B7",
+     "quote": "period of upto 60 days before the date of",
+     "status": "conditional",
+     "page": 8,
+     "source_doc": "wording"
+    },
+    {
+     "value": "90 days",
+     "unit": "days",
+     "applies_to": "AYUSH benefit B7 post-hospitalisation",
+     "chunk_id": "tata_medicare_plus:wording:2.B7",
+     "quote": "Medical Expenses for a period upto 90 days,",
+     "status": "conditional",
+     "page": 8,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "The main pre-hospitalisation benefit (B1/B2) is not in the chunks, so the general pre-hospitalisation days are not stated here. 60 days is the AYUSH figure only."
+  },
+  "day_care": {
+   "entries": [
+    {
+     "value": "Covered for listed day care treatments at a hospital or day care centre; list is on the insurer website",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "tata_medicare_plus:wording:2.B4",
+     "quote": "We will cover expenses for listed Day Care\nTreatment due to disease/illness/Injury",
+     "status": "stated",
+     "page": 7,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Treatment normally taken on out-patient basis is not included",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "tata_medicare_plus:wording:2.B4",
+     "quote": "Treatment normally taken on out-patient",
+     "status": "stated",
+     "page": 7,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "The list of day care procedures is on the insurer's website, not in the chunks."
+  },
+  "domiciliary": {
+   "entries": [
+    {
+     "value": "Covered if the treatment exceeds beyond three days",
+     "unit": "text",
+     "applies_to": "domiciliary hospitalisation, benefit B6",
+     "chunk_id": "tata_medicare_plus:wording:2.B6",
+     "quote": "person if the treatment exceeds beyond\nthree days.",
+     "status": "conditional",
+     "page": 7,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Treatment must be for management of an illness, not for enteral feedings or end of life care",
+     "unit": "text",
+     "applies_to": "domiciliary hospitalisation",
+     "chunk_id": "tata_medicare_plus:wording:2.B6",
+     "quote": "The treatment must be for\nmanagement of an illness and not for\nenteral feedings or end of life care.",
+     "status": "conditional",
+     "page": 7,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Certification from the treating doctor required at time of claim",
+     "unit": "text",
+     "applies_to": "domiciliary hospitalisation",
+     "chunk_id": "tata_medicare_plus:wording:2.B6",
+     "quote": "we shall require certification from the\ntreating doctor",
+     "status": "conditional",
+     "page": 7,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "ayush": {
+   "entries": [
+    {
+     "value": "Covers medical expenses for in-patient or day care treatment in an AYUSH Hospital or AYUSH day care centre",
+     "unit": "text",
+     "applies_to": "benefit B7",
+     "chunk_id": "tata_medicare_plus:wording:2.B7",
+     "quote": "We will cover Medical Expenses incurred\nfor treatment as In-Patient or Day Care\nTreatment in an AYUSH Hospital/ AYUSH\nday care centre.",
+     "status": "stated",
+     "page": 8,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Claims assessed per Ministry of AYUSH guidelines and benchmark rates",
+     "unit": "text",
+     "applies_to": "benefit B7",
+     "chunk_id": "tata_medicare_plus:wording:2.B7",
+     "quote": "Claims under this section shail be assessed\nas per the applicable insurance guidelines",
+     "status": "stated",
+     "page": 8,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Admissible only if incurred within India",
+     "unit": "text",
+     "applies_to": "AYUSH treatment",
+     "chunk_id": "tata_medicare_plus:wording:5.5",
+     "quote": "shall be admissible only if incurred\nwithin India.",
+     "status": "conditional",
+     "page": 22,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "No sum-insured sub-limit for AYUSH appears in the chunks."
+  },
+  "cashless": {
+   "entries": [
+    {
+     "value": "48 hours",
+     "unit": "text",
+     "applies_to": "planned hospitalisation: at least 48 hours prior to start",
+     "chunk_id": "tata_medicare_plus:wording:5.3~1",
+     "quote": "be informed atleast 48 hours",
+     "status": "stated",
+     "page": 20,
+     "source_doc": "wording"
+    },
+    {
+     "value": "24 hours",
+     "unit": "text",
+     "applies_to": "emergency hospitalisation: no later than 24 hours of the start",
+     "chunk_id": "tata_medicare_plus:wording:5.3~1",
+     "quote": "no later than 24 hours of the",
+     "status": "stated",
+     "page": 20,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Cashless is only available at Network Hospitals."
+  },
+  "free_look_days": {
+   "entries": [
+    {
+     "value": "thirty days",
+     "unit": "days",
+     "applies_to": "all, from date of receipt of the policy document",
+     "chunk_id": "tata_medicare_plus:wording:4.13",
+     "quote": "free look period of thirty days beginning",
+     "status": "stated",
+     "page": 17,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "grace_period_days": {
+   "entries": [
+    {
+     "value": "thirty days",
+     "unit": "days",
+     "applies_to": "all payment modes other than monthly",
+     "chunk_id": "tata_medicare_plus:wording:1.i.15",
+     "quote": "premium payment mode is monthly and\nthirty days in all other cases.",
+     "status": "conditional",
+     "page": 4,
+     "source_doc": "wording"
+    },
+    {
+     "value": "fifteen days",
+     "unit": "days",
+     "applies_to": "monthly premium payment mode",
+     "chunk_id": "tata_medicare_plus:wording:1.i.15",
+     "quote": "the premium shall be: fifteen days where",
+     "status": "conditional",
+     "page": 4,
+     "source_doc": "wording"
+    }
+   ],
+   "note": ""
+  },
+  "renewal_max_age": {
+   "entries": [
+    {
+     "value": "Policy shall ordinarily be renewable except on grounds of established fraud, non-disclosure or misrepresentation",
+     "unit": "text",
+     "applies_to": "all",
+     "chunk_id": "tata_medicare_plus:wording:4.9~1",
+     "quote": "The policy shall ordinarily be renewable\nexcept on grounds of established fraud,\nnon-disclosure or misrepresentation.",
+     "status": "stated",
+     "page": 16,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "No maximum renewal age is stated in the chunks; the wording is not explicit about the word lifelong."
+  },
+  "claim_intimation_deadlines": {
+   "entries": [
+    {
+     "value": "At least 48 hours prior to the Insured Person's admission",
+     "unit": "text",
+     "applies_to": "planned hospitalisation",
+     "chunk_id": "tata_medicare_plus:wording:5.1",
+     "quote": "At least 48 hours prior to the Insured Person's",
+     "status": "stated",
+     "page": 19,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Within 24 hours of the Insured Person's admission to Hospital",
+     "unit": "text",
+     "applies_to": "emergency hospitalisation",
+     "chunk_id": "tata_medicare_plus:wording:5.1",
+     "quote": "Within 24 hours of the Insured Person's",
+     "status": "stated",
+     "page": 19,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Documents required within 15 days or earlier of Our request or the Insured Person's discharge from Hospitalization or completion of treatment",
+     "unit": "days",
+     "applies_to": "document submission",
+     "chunk_id": "tata_medicare_plus:wording:5.4~1",
+     "quote": "claim within 15 days or earlier of\nOur request or the Insured Person's\ndischarge from Hospitalization or\ncompietion of treatment.",
+     "status": "stated",
+     "page": 21,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Late intimation does not invalidate a claim if it was not reasonably possible to give notice in time."
+  },
+  "key_exclusions_by_code": {
+   "entries": [
+    {
+     "value": "Excl01 - Pre-existing Diseases Waiting Period",
+     "unit": "list_item",
+     "applies_to": "all",
+     "chunk_id": "tata_medicare_plus:wording:3.Excl01",
+     "quote": "i. Pre-existing Diseases Waiting Period (Code- Excl01):",
+     "status": "stated",
+     "page": 9,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Excl02 - Specified Disease/Procedure Waiting Period",
+     "unit": "list_item",
+     "applies_to": "all",
+     "chunk_id": "tata_medicare_plus:wording:3.Excl02~1",
+     "quote": "ii. Specified Disease/Procedure Waiting Period (Code- Excl02):",
+     "status": "stated",
+     "page": 10,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Excl03 - 30 Days Waiting Period",
+     "unit": "list_item",
+     "applies_to": "all",
+     "chunk_id": "tata_medicare_plus:wording:3.Excl03",
+     "quote": "iii. ©30DaysWaiting Period (Code- Excl03):",
+     "status": "stated",
+     "page": 11,
+     "source_doc": "wording"
+    },
+    {
+     "value": "Excl11 - Excluded Providers",
+     "unit": "list_item",
+     "applies_to": "all",
+     "chunk_id": "tata_medicare_plus:wording:3.Excl11",
+     "quote": "iii. Excluded Providers (Code- Excl11):",
+     "status": "stated",
+     "page": 13,
+     "source_doc": "wording"
+    }
+   ],
+   "note": "Only these four exclusion codes appear in the chunks; other numbered exclusion items (3.ii.1, 3.ii.2) are listed without codes."
+  }
+ }
+}

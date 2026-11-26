@@ -1,0 +1,21 @@
+table,population,n,correct,partly,wrong,rightly_abstained,n_not_stated,wrongly_abstained,unsupported_addition,correct_plus_rightly,verifier_refusals,llm_calls_per_q,seconds_per_q
+ladder_R0c,full_65,65,31,6,6,5,6,17,3,36,3,1.0,8.8
+ladder_R1,full_65,65,48,7,4,6,6,0,1,54,8,2.0,9.9
+ladder_R2,full_65,65,49,8,2,6,6,0,0,55,15,3.0,18.9
+ladder_R3,full_65,65,48,6,5,6,6,0,2,54,15,3.75,7.0
+ladder_R1a,full_65,65,40,6,4,6,6,9,3,46,9,2.0,15.6
+D-new rejudged by haiku,full_65,65,31,8,0,6,6,20,3,37,,,
+round2_A (LLM only),full_65,65,0,0,0,6,6,59,0,6,,,
+round2_C (naive RAG),full_65,65,30,4,1,6,6,24,4,36,,,
+round2_D-old,full_65,65,32,6,0,6,6,21,1,38,,,
+round2_D-new,full_65,65,32,8,0,6,6,19,2,38,,,
+ladder_R0c,excluding_21,44,21,1,4,5,6,13,3,26,2,1.0,9.1
+ladder_R1,excluding_21,44,32,3,3,6,6,0,1,38,7,2.0,10.5
+ladder_R2,excluding_21,44,34,2,2,6,6,0,0,40,11,3.0,19.0
+ladder_R3,excluding_21,44,34,2,2,6,6,0,1,40,11,3.73,7.3
+ladder_R1a,excluding_21,44,27,2,4,6,6,5,3,33,7,2.0,16.3
+D-new rejudged by haiku,excluding_21,44,21,3,0,6,6,14,2,27,,,
+round2_A (LLM only),excluding_21,44,0,0,0,6,6,38,0,6,,,
+round2_C (naive RAG),excluding_21,44,20,2,1,6,6,15,4,26,,,
+round2_D-old,excluding_21,44,22,2,0,6,6,14,1,28,,,
+round2_D-new,excluding_21,44,22,2,0,6,6,14,2,28,,,

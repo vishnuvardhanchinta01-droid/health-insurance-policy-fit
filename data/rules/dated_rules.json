@@ -1,0 +1,14 @@
+{
+  "_about": "Rules the cost engine uses that are NOT in any policy document. Each has a value, the date it takes effect, where it came from, and a flag saying it is not from the policy documents. The engine, the reports and the app footer read this file. Changing a rule = add a dated entry; never silently edit an old one.",
+  "version": "2026-11-19",
+  "rules": [
+    {"name": "gst_individual_health_premium_rate_before", "value": 0.18, "effective_from": "1900-01-01", "effective_until": "2025-09-21",
+     "source": "project config (owner's CLAUDE.md hard rules)", "from_policy_documents": false},
+    {"name": "gst_individual_health_premium_rate", "value": 0.0, "effective_from": "2025-09-22", "effective_until": null,
+     "applies_to": "individual and family-floater health policies", "source": "project config (owner's CLAUDE.md hard rules): GST on individual health premiums is exempt from 22 Sept 2025", "from_policy_documents": false},
+    {"name": "gst_group_health_premium_rate", "value": 0.18, "effective_from": "2025-09-22", "effective_until": null,
+     "applies_to": "group policies", "source": "project config (owner's CLAUDE.md hard rules): group policies are still taxed at 18%", "from_policy_documents": false},
+    {"name": "rate_chart_basis", "value": "tax-exclusive, 1-year, base plan", "effective_from": "1900-01-01", "effective_until": null,
+     "source": "project config (owner's CLAUDE.md hard rules); the rate charts themselves show tax-exclusive premiums", "from_policy_documents": false}
+  ]
+}

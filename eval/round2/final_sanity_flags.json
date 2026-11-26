@@ -1,0 +1,31 @@
+{
+ "source": "owner check page, 15 sampled final-test items, 2026-11-19",
+ "note": "Final test files are frozen and were run once. These flags are sidecar annotations only; never edit the question or gold files.",
+ "flagged": [
+  {
+   "qid": "final-reassure-05-h",
+   "verdict": "wrong expected answer",
+   "comment": "The answer should also state clearly which documents are needed. The gold names the 48-hour notice and non-admission of liability but not the document list."
+  },
+  {
+   "qid": "final-reassure-04-q2",
+   "verdict": "bad question",
+   "comment": "Keyword-style, unclear wording: 'floater max claim all members'."
+  },
+  {
+   "qid": "final-care-06-q2",
+   "verdict": "bad question",
+   "comment": "Needs better framing; has a typo ('recieve') and is very short."
+  }
+ ],
+ "answer_style_note": [
+  {
+   "qid": "final-reassure-03-q1",
+   "verdict": "ok",
+   "comment": "Gold is right, but the answer needs better plain-language rephrasing."
+  }
+ ],
+ "sample_size": 15,
+ "flagged_count": 3,
+ "ok_count": 12
+}

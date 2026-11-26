@@ -1,0 +1,816 @@
+{
+"blocks": [
+[
+119,
+115,
+851,
+2121
+],
+[
+905,
+115,
+1639,
+2083
+]
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"14",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955 (Senior Citizen)",
+"Visit us at www.tataaig.com |IRDA of India Registration No.:108 |CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 | REG-IMP-V1-300924"
+],
+"lines": [
+{
+"block": 0,
+"conf": 94.4,
+"left": 369,
+"n_words": 4,
+"text": "baldness, wigs, or toupees,",
+"top": 115
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 369,
+"n_words": 3,
+"text": "medical supplies including",
+"top": 154
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 368,
+"n_words": 4,
+"text": "elastic stockings, diabetic test",
+"top": 192
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 368,
+"n_words": 4,
+"text": "strips, and similar products.",
+"top": 231
+},
+{
+"block": 0,
+"conf": 94.9,
+"left": 303,
+"n_words": 7,
+"text": "ix. Any treatment or part of a",
+"top": 281
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 366,
+"n_words": 5,
+"text": "treatment that is not of",
+"top": 320
+},
+{
+"block": 0,
+"conf": 95.8,
+"left": 367,
+"n_words": 4,
+"text": "a reasonable charge, not",
+"top": 357
+},
+{
+"block": 0,
+"conf": 93.0,
+"left": 369,
+"n_words": 3,
+"text": "medically necessary; drugs",
+"top": 397
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 368,
+"n_words": 5,
+"text": "or treatments which are not",
+"top": 436
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 367,
+"n_words": 4,
+"text": "supported by a prescription.",
+"top": 474
+},
+{
+"block": 0,
+"conf": 95.3,
+"left": 301,
+"n_words": 6,
+"text": "x. Crutches or any other external",
+"top": 525
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 367,
+"n_words": 4,
+"text": "appliance and/or device used",
+"top": 564
+},
+{
+"block": 0,
+"conf": 96.3,
+"left": 366,
+"n_words": 4,
+"text": "for diagnosis or treatment",
+"top": 602
+},
+{
+"block": 0,
+"conf": 91.1,
+"left": 367,
+"n_words": 4,
+"text": "(except when used intra-",
+"top": 640
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 366,
+"n_words": 4,
+"text": "operatively and explicitly stated",
+"top": 679
+},
+{
+"block": 0,
+"conf": 96.2,
+"left": 367,
+"n_words": 5,
+"text": "and covered in the policy).",
+"top": 718
+},
+{
+"block": 0,
+"conf": 90.1,
+"left": 293,
+"n_words": 6,
+"text": "xi. Any illness diagnosed or injury",
+"top": 768
+},
+{
+"block": 0,
+"conf": 95.9,
+"left": 367,
+"n_words": 5,
+"text": "sustained or where there is",
+"top": 806
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 368,
+"n_words": 6,
+"text": "change in health status of the",
+"top": 847
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 369,
+"n_words": 5,
+"text": "member after date of proposal",
+"top": 884
+},
+{
+"block": 0,
+"conf": 95.2,
+"left": 367,
+"n_words": 3,
+"text": "and before commencement",
+"top": 923
+},
+{
+"block": 0,
+"conf": 96.3,
+"left": 368,
+"n_words": 7,
+"text": "of policy and the same is not",
+"top": 963
+},
+{
+"block": 0,
+"conf": 95.7,
+"left": 368,
+"n_words": 3,
+"text": "communicated and accepted",
+"top": 1001
+},
+{
+"block": 0,
+"conf": 96.2,
+"left": 369,
+"n_words": 2,
+"text": "by us.",
+"top": 1039
+},
+{
+"block": 0,
+"conf": 88.6,
+"left": 284,
+"n_words": 6,
+"text": "xii. Any claim within the deductible",
+"top": 1088
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 368,
+"n_words": 6,
+"text": "limit as specified in the policy",
+"top": 1128
+},
+{
+"block": 0,
+"conf": 96.8,
+"left": 367,
+"n_words": 1,
+"text": "schedule.",
+"top": 1167
+},
+{
+"block": 0,
+"conf": 92.1,
+"left": 120,
+"n_words": 7,
+"text": "Section 4 - General Terms and Clauses",
+"top": 1228
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 119,
+"n_words": 5,
+"text": "Standard General Terms and Clauses:",
+"top": 1274
+},
+{
+"block": 0,
+"conf": 79.0,
+"left": 119,
+"n_words": 4,
+"text": "1. Disclosure of Information",
+"top": 1321
+},
+{
+"block": 0,
+"conf": 96.3,
+"left": 201,
+"n_words": 8,
+"text": "The policy shall be void and all premium",
+"top": 1367
+},
+{
+"block": 0,
+"conf": 96.3,
+"left": 203,
+"n_words": 7,
+"text": "paid thereon shall be forfeited to the",
+"top": 1406
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 202,
+"n_words": 6,
+"text": "Company in the event of established",
+"top": 1444
+},
+{
+"block": 0,
+"conf": 92.2,
+"left": 201,
+"n_words": 3,
+"text": "fraud, misrepresentation, misdescription",
+"top": 1483
+},
+{
+"block": 0,
+"conf": 96.8,
+"left": 202,
+"n_words": 7,
+"text": "or non-disclosure of any material fact by",
+"top": 1522
+},
+{
+"block": 0,
+"conf": 96.0,
+"left": 201,
+"n_words": 2,
+"text": "the policyholder.",
+"top": 1562
+},
+{
+"block": 0,
+"conf": 94.6,
+"left": 202,
+"n_words": 5,
+"text": "(Explanation: “Material facts” for the",
+"top": 1608
+},
+{
+"block": 0,
+"conf": 92.7,
+"left": 203,
+"n_words": 7,
+"text": "purpose of this policy shall mean all",
+"top": 1646
+},
+{
+"block": 0,
+"conf": 96.2,
+"left": 203,
+"n_words": 5,
+"text": "relevant information sought by the",
+"top": 1684
+},
+{
+"block": 0,
+"conf": 96.0,
+"left": 202,
+"n_words": 7,
+"text": "company in the proposal form and other",
+"top": 1724
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 202,
+"n_words": 6,
+"text": "connected documents to enable it to",
+"top": 1761
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 201,
+"n_words": 7,
+"text": "take informed decision in the context of",
+"top": 1801
+},
+{
+"block": 0,
+"conf": 96.6,
+"left": 203,
+"n_words": 3,
+"text": "underwriting the risk.)",
+"top": 1839
+},
+{
+"block": 0,
+"conf": 93.3,
+"left": 119,
+"n_words": 6,
+"text": "2. Condition Precedent to Admission of",
+"top": 1885
+},
+{
+"block": 0,
+"conf": 96.9,
+"left": 203,
+"n_words": 1,
+"text": "Liability",
+"top": 1924
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 201,
+"n_words": 7,
+"text": "The terms and conditions of the policy",
+"top": 1971
+},
+{
+"block": 0,
+"conf": 96.5,
+"left": 203,
+"n_words": 7,
+"text": "must be fulfilled by the insured person",
+"top": 2009
+},
+{
+"block": 0,
+"conf": 96.4,
+"left": 201,
+"n_words": 8,
+"text": "for the Company to make any payment for",
+"top": 2049
+},
+{
+"block": 0,
+"conf": 94.6,
+"left": 202,
+"n_words": 5,
+"text": "claim(s) arising under the policy.",
+"top": 2087
+},
+{
+"block": 1,
+"conf": 94.6,
+"left": 906,
+"n_words": 6,
+"text": "3. Claim Settlement (provision for Penal",
+"top": 115
+},
+{
+"block": 1,
+"conf": 96.8,
+"left": 990,
+"n_words": 1,
+"text": "Interest)",
+"top": 155
+},
+{
+"block": 1,
+"conf": 87.7,
+"left": 997,
+"n_words": 8,
+"text": "i. |The Company shall settle or reject a",
+"top": 204
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 1072,
+"n_words": 8,
+"text": "claim, as the case may be, within 15",
+"top": 240
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 1072,
+"n_words": 8,
+"text": "days from the date of receipt of last",
+"top": 278
+},
+{
+"block": 1,
+"conf": 95.8,
+"left": 1073,
+"n_words": 2,
+"text": "necessary document.",
+"top": 316
+},
+{
+"block": 1,
+"conf": 90.2,
+"left": 989,
+"n_words": 9,
+"text": "ii. Inthe case of delay in the payment of",
+"top": 366
+},
+{
+"block": 1,
+"conf": 96.0,
+"left": 1071,
+"n_words": 7,
+"text": "a claim, the Company shall be liable",
+"top": 403
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 1070,
+"n_words": 6,
+"text": "to pay interest to the policyholder",
+"top": 441
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 1070,
+"n_words": 7,
+"text": "from the date of receipt of last",
+"top": 480
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 1073,
+"n_words": 6,
+"text": "necessary document to the date of",
+"top": 517
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 1073,
+"n_words": 8,
+"text": "payment of claim at a rate 2% above",
+"top": 554
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 1070,
+"n_words": 3,
+"text": "the bank rate.",
+"top": 592
+},
+{
+"block": 1,
+"conf": 85.0,
+"left": 989,
+"n_words": 6,
+"text": "iii. | However, where the circumstances",
+"top": 639
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 1072,
+"n_words": 6,
+"text": "of a claim warrant an investigation",
+"top": 681
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 1072,
+"n_words": 7,
+"text": "in the opinion of the Company, it",
+"top": 718
+},
+{
+"block": 1,
+"conf": 93.4,
+"left": 1072,
+"n_words": 5,
+"text": "shall initiate and complete such",
+"top": 756
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 1074,
+"n_words": 6,
+"text": "investigation at the earliest, in any",
+"top": 794
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 1072,
+"n_words": 7,
+"text": "case not later than 30 days from",
+"top": 833
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 1070,
+"n_words": 7,
+"text": "the date of receipt of last necessary",
+"top": 871
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 1072,
+"n_words": 5,
+"text": "document. In such cases, the",
+"top": 908
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 1072,
+"n_words": 6,
+"text": "Company shall settle or reject the",
+"top": 946
+},
+{
+"block": 1,
+"conf": 95.7,
+"left": 1072,
+"n_words": 8,
+"text": "claim within 45 days from the date of",
+"top": 984
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 1075,
+"n_words": 5,
+"text": "receipt of last necessary document.",
+"top": 1017
+},
+{
+"block": 1,
+"conf": 94.4,
+"left": 989,
+"n_words": 7,
+"text": "iv. In case of delay beyond stipulated",
+"top": 1071
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 1070,
+"n_words": 7,
+"text": "45 days, the Company shall be liable",
+"top": 1109
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 1070,
+"n_words": 7,
+"text": "to pay interest to the policyholder at",
+"top": 1147
+},
+{
+"block": 1,
+"conf": 96.4,
+"left": 1071,
+"n_words": 8,
+"text": "a rate 2% above the bank rate from",
+"top": 1184
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 1070,
+"n_words": 7,
+"text": "the date of receipt of last necessary",
+"top": 1223
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 1072,
+"n_words": 7,
+"text": "document to the date of payment of",
+"top": 1260
+},
+{
+"block": 1,
+"conf": 95.0,
+"left": 1072,
+"n_words": 1,
+"text": "claim.",
+"top": 1298
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 1071,
+"n_words": 5,
+"text": "(Explanation: “Bank rate” shall mean",
+"top": 1349
+},
+{
+"block": 1,
+"conf": 96.7,
+"left": 1070,
+"n_words": 7,
+"text": "the rate fixed by the Reserve Bank",
+"top": 1385
+},
+{
+"block": 1,
+"conf": 95.9,
+"left": 1072,
+"n_words": 7,
+"text": "of India (RBI) at the beginning of",
+"top": 1423
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 1070,
+"n_words": 7,
+"text": "the financial year in which claim has",
+"top": 1461
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 1070,
+"n_words": 2,
+"text": "fallen due).",
+"top": 1499
+},
+{
+"block": 1,
+"conf": 95.2,
+"left": 905,
+"n_words": 3,
+"text": "4. Complete Discharge",
+"top": 1560
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 987,
+"n_words": 6,
+"text": "Any payment to the policyholder, insured",
+"top": 1611
+},
+{
+"block": 1,
+"conf": 94.1,
+"left": 990,
+"n_words": 8,
+"text": "person or his/ her nominees or his/ her",
+"top": 1648
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 989,
+"n_words": 6,
+"text": "legal representative or assignee or to",
+"top": 1686
+},
+{
+"block": 1,
+"conf": 96.6,
+"left": 987,
+"n_words": 9,
+"text": "the Hospital, as the case may be, for any",
+"top": 1722
+},
+{
+"block": 1,
+"conf": 96.2,
+"left": 990,
+"n_words": 8,
+"text": "benefit under the policy shall be a valid",
+"top": 1761
+},
+{
+"block": 1,
+"conf": 96.1,
+"left": 987,
+"n_words": 7,
+"text": "discharge towards payment of claim by the",
+"top": 1798
+},
+{
+"block": 1,
+"conf": 96.5,
+"left": 990,
+"n_words": 8,
+"text": "Company to the extent of that amount for",
+"top": 1836
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 987,
+"n_words": 3,
+"text": "the particular claim.",
+"top": 1874
+},
+{
+"block": 1,
+"conf": 92.8,
+"left": 906,
+"n_words": 3,
+"text": "5. Multiple Policies",
+"top": 1923
+},
+{
+"block": 1,
+"conf": 92.0,
+"left": 997,
+"n_words": 8,
+"text": "i. Incase of multiple policies taken by an",
+"top": 1973
+},
+{
+"block": 1,
+"conf": 96.3,
+"left": 1072,
+"n_words": 6,
+"text": "insured person during a period from",
+"top": 2012
+},
+{
+"block": 1,
+"conf": 95.1,
+"left": 1071,
+"n_words": 6,
+"text": "one or more insurers to indemnify",
+"top": 2049
+}
+],
+"mean_conf": 95.2,
+"n_words": 543,
+"page": 14,
+"rotated": 0,
+"text": "baldness, wigs, or toupees,\nmedical supplies including\nelastic stockings, diabetic test\nstrips, and similar products.\nix. Any treatment or part of a\ntreatment that is not of\na reasonable charge, not\nmedically necessary; drugs\nor treatments which are not\nsupported by a prescription.\nx. Crutches or any other external\nappliance and/or device used\nfor diagnosis or treatment\n(except when used intra-\noperatively and explicitly stated\nand covered in the policy).\nxi. Any illness diagnosed or injury\nsustained or where there is\nchange in health status of the\nmember after date of proposal\nand before commencement\nof policy and the same is not\ncommunicated and accepted\nby us.\nxii. Any claim within the deductible\nlimit as specified in the policy\nschedule.\nSection 4 - General Terms and Clauses\nStandard General Terms and Clauses:\n1. Disclosure of Information\nThe policy shall be void and all premium\npaid thereon shall be forfeited to the\nCompany in the event of established\nfraud, misrepresentation, misdescription\nor non-disclosure of any material fact by\nthe policyholder.\n(Explanation: “Material facts” for the\npurpose of this policy shall mean all\nrelevant information sought by the\ncompany in the proposal form and other\nconnected documents to enable it to\ntake informed decision in the context of\nunderwriting the risk.)\n2. Condition Precedent to Admission of\nLiability\nThe terms and conditions of the policy\nmust be fulfilled by the insured person\nfor the Company to make any payment for\nclaim(s) arising under the policy.\n3. Claim Settlement (provision for Penal\nInterest)\ni. |The Company shall settle or reject a\nclaim, as the case may be, within 15\ndays from the date of receipt of last\nnecessary document.\nii. Inthe case of delay in the payment of\na claim, the Company shall be liable\nto pay interest to the policyholder\nfrom the date of receipt of last\nnecessary document to the date of\npayment of claim at a rate 2% above\nthe bank rate.\niii. | However, where the circumstances\nof a claim warrant an investigation\nin the opinion of the Company, it\nshall initiate and complete such\ninvestigation at the earliest, in any\ncase not later than 30 days from\nthe date of receipt of last necessary\ndocument. In such cases, the\nCompany shall settle or reject the\nclaim within 45 days from the date of\nreceipt of last necessary document.\niv. In case of delay beyond stipulated\n45 days, the Company shall be liable\nto pay interest to the policyholder at\na rate 2% above the bank rate from\nthe date of receipt of last necessary\ndocument to the date of payment of\nclaim.\n(Explanation: “Bank rate” shall mean\nthe rate fixed by the Reserve Bank\nof India (RBI) at the beginning of\nthe financial year in which claim has\nfallen due).\n4. Complete Discharge\nAny payment to the policyholder, insured\nperson or his/ her nominees or his/ her\nlegal representative or assignee or to\nthe Hospital, as the case may be, for any\nbenefit under the policy shall be a valid\ndischarge towards payment of claim by the\nCompany to the extent of that amount for\nthe particular claim.\n5. Multiple Policies\ni. Incase of multiple policies taken by an\ninsured person during a period from\none or more insurers to indemnify"
+}

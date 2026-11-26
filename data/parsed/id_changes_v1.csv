@@ -1,0 +1,15 @@
+kind,old_id,new_id,words_before,words_after,note
+removed,niva_aspire:wording:5.1.12,niva_aspire:wording:5.Excl13,19,,its text is now the start of the new chunk
+removed,niva_reassure:wording:6.13,niva_reassure:wording:6.Excl13,20,,its text is now the start of the new chunk
+removed,niva_reassure:wording:6.14,niva_reassure:wording:6.Excl14,35,,its text is now the start of the new chunk
+added,care_classic:wording:4.Excl08,care_classic:wording:4.Excl09,,47,new chunk; its text used to sit inside the old chunk(s) in old_id
+added,care_classic:wording:4.Excl12,care_classic:wording:4.Excl13,,38,new chunk; its text used to sit inside the old chunk(s) in old_id
+text_changed,care_classic:wording:4.Excl04,care_classic:wording:4.Excl04,47,40,"1 line(s) out, 0 in; first line out: '2. Rest Cure, rehabilitation and respite care:'"
+text_changed,care_classic:wording:4.Excl05,care_classic:wording:4.Excl05,75,82,"1 line(s) out, 1 in; first line out: '(Code- Excl05)'; first line in: '2. Rest Cure, rehabilitation and respite care: (Code- Excl05):'"
+text_changed,care_classic:wording:4.Excl08,care_classic:wording:4.Excl08,109,62,"8 line(s) out, 0 in; first line out: '6. Hazardous or Adventure sports: (Code-'"
+text_changed,care_classic:wording:4.Excl11,care_classic:wording:4.Excl11,93,80,"2 line(s) out, 0 in; first line out: '9. Treatment for Alcoholism, drug or substance'"
+text_changed,care_classic:wording:4.Excl12,care_classic:wording:4.Excl12,76,17,"12 line(s) out, 1 in; first line out: 'consequences thereof. (Code- Excl12)'; first line in: '9. Treatment for Alcoholism, drug or substance abuse or any addictive '"
+text_changed,care_classic:wording:4.Excl14,care_classic:wording:4.Excl14,4,38,"1 line(s) out, 1 in; first line out: 'care procedure (Code- Excl14)'; first line in: '11. Dietary supplements and substances that can be purchased without p'"
+text_changed,niva_aspire:wording:5.Excl13,niva_aspire:wording:5.Excl13,17,38,"1 line(s) out, 1 in; first line out: 'home attached to such establishments or where admission is arranged wh'; first line in: '5.1.12. Treatments received in heath hydros, nature cure clinics, spas'"
+text_changed,niva_reassure:wording:6.Excl13,niva_reassure:wording:6.Excl13,16,38,"1 line(s) out, 1 in; first line out: 'attached to such establishments or where admission is arranged wholly '; first line in: '6.13. Treatments received in heath hydros, nature cure clinics, spas o'"
+text_changed,niva_reassure:wording:6.Excl14,niva_reassure:wording:6.Excl14,1,38,"1 line(s) out, 1 in; first line out: '(Code-Excl14)'; first line in: '6.14. Dietary supplements and substances that can be purchased without'"

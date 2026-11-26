@@ -1,0 +1,798 @@
+{
+"columns": [
+107,
+878,
+1650
+],
+"engine": "tesseract 5.5.1",
+"footer": [
+"5",
+"TATA AIG GENERAL INSURANCE COMPANY LIMITED",
+"Registered Office: Peninsula Business Park, Tower A, 15th Floor, G. K. Marg, Lower Parel,",
+"Mumbai- 400013, Maharashtra, Indiae 24x7 Customer Support No. 022 6489 8282 or 1800 267 1955(Senior Citizen)",
+"Visit us at www.tataaig.com | IRDA of India Registration No.:108 | CIN: U85110MH2000PLC128425",
+"UIN: TATHLIP21253V022021 | REG-IMP-V1-300924"
+],
+"lines": [
+{
+"col": 0,
+"conf": 96.2,
+"left": 368,
+"n_words": 5,
+"text": "control or relief of symptoms;",
+"top": 115
+},
+{
+"col": 0,
+"conf": 86.2,
+"left": 286,
+"n_words": 5,
+"text": "I, Itrequires rehabilitation for the",
+"top": 165
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 371,
+"n_words": 7,
+"text": "patient or for the patient to be",
+"top": 204
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 367,
+"n_words": 6,
+"text": "specially trained to cope with it;",
+"top": 242
+},
+{
+"col": 0,
+"conf": 75.1,
+"left": 286,
+"n_words": 4,
+"text": "Iv. It continues indefinitely;",
+"top": 291
+},
+{
+"col": 0,
+"conf": 76.5,
+"left": 292,
+"n_words": 7,
+"text": "v. Itrecurs or Is likely to recur;",
+"top": 340
+},
+{
+"col": 0,
+"conf": 68.7,
+"left": 119,
+"n_words": 2,
+"text": "19. Injury",
+"top": 393
+},
+{
+"col": 0,
+"conf": 95.9,
+"left": 203,
+"n_words": 5,
+"text": "Injury means accidental physical bodily",
+"top": 440
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 203,
+"n_words": 6,
+"text": "harm excluding illness or disease solely",
+"top": 479
+},
+{
+"col": 0,
+"conf": 96.1,
+"left": 202,
+"n_words": 6,
+"text": "and directly caused by external, violent,",
+"top": 517
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 200,
+"n_words": 7,
+"text": "visible and evident means which is verified",
+"top": 555
+},
+{
+"col": 0,
+"conf": 96.4,
+"left": 202,
+"n_words": 6,
+"text": "and certified by a Medical Practitioner.",
+"top": 593
+},
+{
+"col": 0,
+"conf": 95.0,
+"left": 119,
+"n_words": 3,
+"text": "20. Inpatient Care",
+"top": 644
+},
+{
+"col": 0,
+"conf": 96.3,
+"left": 203,
+"n_words": 6,
+"text": "Inpatient care means treatment for which",
+"top": 692
+},
+{
+"col": 0,
+"conf": 89.7,
+"left": 201,
+"n_words": 9,
+"text": "the insured person has to stay In a hospital",
+"top": 731
+},
+{
+"col": 0,
+"conf": 90.7,
+"left": 201,
+"n_words": 9,
+"text": "tor more than 24 hours for a covered event.",
+"top": 765
+},
+{
+"col": 0,
+"conf": 83.2,
+"left": 119,
+"n_words": 4,
+"text": "21. Intensive Care Unit",
+"top": 819
+},
+{
+"col": 0,
+"conf": 95.5,
+"left": 203,
+"n_words": 6,
+"text": "Intensive care unit means an identified",
+"top": 870
+},
+{
+"col": 0,
+"conf": 96.0,
+"left": 202,
+"n_words": 8,
+"text": "section, ward or wing of a hospital which",
+"top": 907
+},
+{
+"col": 0,
+"conf": 93.5,
+"left": 203,
+"n_words": 6,
+"text": "Is under the constant supervision of",
+"top": 946
+},
+{
+"col": 0,
+"conf": 93.9,
+"left": 202,
+"n_words": 4,
+"text": "a dedicated medical practitioner(s),",
+"top": 984
+},
+{
+"col": 0,
+"conf": 93.3,
+"left": 202,
+"n_words": 7,
+"text": "and which ts specially equipped for the",
+"top": 1022
+},
+{
+"col": 0,
+"conf": 93.7,
+"left": 202,
+"n_words": 5,
+"text": "continuous monituring and treatment of",
+"top": 1060
+},
+{
+"col": 0,
+"conf": 95.3,
+"left": 203,
+"n_words": 7,
+"text": "patients who are In a critical condition,",
+"top": 1094
+},
+{
+"col": 0,
+"conf": 91.4,
+"left": 202,
+"n_words": 6,
+"text": "or require lite support facilities and",
+"top": 1137
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 202,
+"n_words": 7,
+"text": "where the level of care and supervision",
+"top": 1175
+},
+{
+"col": 0,
+"conf": 94.7,
+"left": 203,
+"n_words": 5,
+"text": "Is considerably more sophisticated and",
+"top": 1213
+},
+{
+"col": 0,
+"conf": 91.9,
+"left": 203,
+"n_words": 7,
+"text": "Intensive than in the ordinary and other",
+"top": 1251
+},
+{
+"col": 0,
+"conf": 96.7,
+"left": 203,
+"n_words": 1,
+"text": "wards.",
+"top": 1292
+},
+{
+"col": 0,
+"conf": 92.4,
+"left": 120,
+"n_words": 3,
+"text": "22. Medical Advice",
+"top": 1339
+},
+{
+"col": 0,
+"conf": 96.6,
+"left": 204,
+"n_words": 5,
+"text": "Medical Advice means any consultation",
+"top": 1389
+},
+{
+"col": 0,
+"conf": 95.0,
+"left": 202,
+"n_words": 6,
+"text": "or advice from a Medical Practitioner",
+"top": 1427
+},
+{
+"col": 0,
+"conf": 78.6,
+"left": 203,
+"n_words": 6,
+"text": "including the issuance of any prescription",
+"top": 1465
+},
+{
+"col": 0,
+"conf": 93.2,
+"left": 202,
+"n_words": 3,
+"text": "or follow-up prescription.",
+"top": 1503
+},
+{
+"col": 0,
+"conf": 94.2,
+"left": 120,
+"n_words": 3,
+"text": "23. Medical Expenses",
+"top": 1554
+},
+{
+"col": 0,
+"conf": 96.5,
+"left": 204,
+"n_words": 5,
+"text": "Medical Expenses means those expenses",
+"top": 1604
+},
+{
+"col": 0,
+"conf": 95.9,
+"left": 201,
+"n_words": 7,
+"text": "that an Insured Person has necessarily and",
+"top": 1641
+},
+{
+"col": 0,
+"conf": 90.8,
+"left": 202,
+"n_words": 6,
+"text": "actual y incurred for medical treatment",
+"top": 1680
+},
+{
+"col": 0,
+"conf": 83.0,
+"left": 203,
+"n_words": 8,
+"text": "on account of Illness or Accident on the",
+"top": 1717
+},
+{
+"col": 0,
+"conf": 91.4,
+"left": 202,
+"n_words": 9,
+"text": "advice of a Medical Pract tioner, as long as",
+"top": 1756
+},
+{
+"col": 0,
+"conf": 94.2,
+"left": 202,
+"n_words": 8,
+"text": "these are no more than would have been",
+"top": 1793
+},
+{
+"col": 0,
+"conf": 82.2,
+"left": 205,
+"n_words": 8,
+"text": "payable t tne Insu’ed Persun had not been",
+"top": 1832
+},
+{
+"col": 0,
+"conf": 81.9,
+"left": 204,
+"n_words": 8,
+"text": "insured and no more than othe” hosp tals",
+"top": 1870
+},
+{
+"col": 0,
+"conf": 75.3,
+"left": 203,
+"n_words": 10,
+"text": "0\" doctors in the sa ne oCa ity would nave",
+"top": 1909
+},
+{
+"col": 0,
+"conf": 80.5,
+"left": 203,
+"n_words": 8,
+"text": "cna zed for the same med cal treatment.",
+"top": 1947
+},
+{
+"col": 0,
+"conf": 95.4,
+"left": 122,
+"n_words": 3,
+"text": "24. Medical Practitioner",
+"top": 1997
+},
+{
+"col": 0,
+"conf": 60.8,
+"left": 205,
+"n_words": 7,
+"text": "Medical Pactit oney Means a Person wno",
+"top": 2047
+},
+{
+"col": 0,
+"conf": 87.5,
+"left": 204,
+"n_words": 9,
+"text": "noids a va id ‘egistration trom the Med cal",
+"top": 2084
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 990,
+"n_words": 8,
+"text": "Council of any State or Medical Council of",
+"top": 115
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 991,
+"n_words": 8,
+"text": "India or Council for Indian Medicine or for",
+"top": 153
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 991,
+"n_words": 7,
+"text": "Homeopathy set up by the Government of",
+"top": 191
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 991,
+"n_words": 8,
+"text": "India or a State Government and is thereby",
+"top": 229
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 990,
+"n_words": 6,
+"text": "entitled to practice medicine within its",
+"top": 268
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 986,
+"n_words": 7,
+"text": "jurisdiction; and is acting within its scope",
+"top": 306
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 989,
+"n_words": 4,
+"text": "and jurisdiction of license.",
+"top": 343
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 906,
+"n_words": 4,
+"text": "25. Medically Necessary Treatment",
+"top": 393
+},
+{
+"col": 1,
+"conf": 96.2,
+"left": 991,
+"n_words": 5,
+"text": "Medically necessary treatment means any",
+"top": 443
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 988,
+"n_words": 6,
+"text": "treatment, tests, medication, or stay in",
+"top": 482
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 989,
+"n_words": 9,
+"text": "hospital or part of a stay in hospital which:",
+"top": 515
+},
+{
+"col": 1,
+"conf": 89.1,
+"left": 1007,
+"n_words": 6,
+"text": "i. is required for the medical",
+"top": 569
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1073,
+"n_words": 6,
+"text": "management of the illness or injury",
+"top": 606
+},
+{
+"col": 1,
+"conf": 95.0,
+"left": 1072,
+"n_words": 4,
+"text": "suttered by the insured;",
+"top": 645
+},
+{
+"col": 1,
+"conf": 91.5,
+"left": 998,
+"n_words": 8,
+"text": "ii, must not exceed the level of care",
+"top": 694
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1073,
+"n_words": 5,
+"text": "necessary to provide sate, adequate",
+"top": 733
+},
+{
+"col": 1,
+"conf": 95.0,
+"left": 1072,
+"n_words": 5,
+"text": "and appropriate medical care in",
+"top": 771
+},
+{
+"col": 1,
+"conf": 96.8,
+"left": 1074,
+"n_words": 4,
+"text": "scope, duration, or intensity;",
+"top": 809
+},
+{
+"col": 1,
+"conf": 92.1,
+"left": 990,
+"n_words": 7,
+"text": "iii. must have been prescribed by a",
+"top": 857
+},
+{
+"col": 1,
+"conf": 96.6,
+"left": 1073,
+"n_words": 2,
+"text": "medical practitioner;",
+"top": 896
+},
+{
+"col": 1,
+"conf": 95.2,
+"left": 990,
+"n_words": 6,
+"text": "iv. must conform to the professional",
+"top": 943
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 1072,
+"n_words": 4,
+"text": "standards widely accepted in",
+"top": 981
+},
+{
+"col": 1,
+"conf": 96.5,
+"left": 1073,
+"n_words": 5,
+"text": "international medical practice or by",
+"top": 1020
+},
+{
+"col": 1,
+"conf": 96.7,
+"left": 1071,
+"n_words": 5,
+"text": "the medical community in India.",
+"top": 1057
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 907,
+"n_words": 2,
+"text": "26. Migration",
+"top": 1104
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 988,
+"n_words": 6,
+"text": "“Migration” means a facility provided to",
+"top": 1147
+},
+{
+"col": 1,
+"conf": 88.5,
+"left": 990,
+"n_words": 4,
+"text": "policyholders (including all members",
+"top": 1189
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 990,
+"n_words": 7,
+"text": "under family cover and group policies), to",
+"top": 1228
+},
+{
+"col": 1,
+"conf": 96.0,
+"left": 989,
+"n_words": 6,
+"text": "transter the credits gained for pre-existing",
+"top": 1265
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 989,
+"n_words": 6,
+"text": "diseases and specific waiting periods from",
+"top": 1303
+},
+{
+"col": 1,
+"conf": 96.1,
+"left": 988,
+"n_words": 7,
+"text": "one health insurance policy to another with",
+"top": 1342
+},
+{
+"col": 1,
+"conf": 95.6,
+"left": 988,
+"n_words": 3,
+"text": "the same insurer.",
+"top": 1380
+},
+{
+"col": 1,
+"conf": 89.2,
+"left": 907,
+"n_words": 3,
+"text": "27. Network Provider",
+"top": 1427
+},
+{
+"col": 1,
+"conf": 94.4,
+"left": 991,
+"n_words": 5,
+"text": "Network Provider means hospitals or",
+"top": 1474
+},
+{
+"col": 1,
+"conf": 88.9,
+"left": 989,
+"n_words": 6,
+"text": "health care providers enl’sted by an",
+"top": 1512
+},
+{
+"col": 1,
+"conf": 91.4,
+"left": 990,
+"n_words": 8,
+"text": "insurer, TPA or jo’ntly by an Insurer and",
+"top": 1551
+},
+{
+"col": 1,
+"conf": 96.3,
+"left": 988,
+"n_words": 7,
+"text": "TPA to provide medical services to an",
+"top": 1589
+},
+{
+"col": 1,
+"conf": 84.1,
+"left": 990,
+"n_words": 7,
+"text": "Insured by a cashless facility. The updated",
+"top": 1626
+},
+{
+"col": 1,
+"conf": 96.4,
+"left": 990,
+"n_words": 8,
+"text": "list of Network Provider is available on Our",
+"top": 1664
+},
+{
+"col": 1,
+"conf": 81.1,
+"left": 989,
+"n_words": 2,
+"text": "webs'te (www.tataaig.com).",
+"top": 1704
+},
+{
+"col": 1,
+"conf": 95.8,
+"left": 908,
+"n_words": 4,
+"text": "28. Notification of Claim",
+"top": 1750
+},
+{
+"col": 1,
+"conf": 76.8,
+"left": 991,
+"n_words": 6,
+"text": "Notificat’on ot clam means the process",
+"top": 1798
+},
+{
+"col": 1,
+"conf": 86.5,
+"left": 990,
+"n_words": 9,
+"text": "of intimat’ng a cla’m to tne insurer or TPA",
+"top": 1834
+},
+{
+"col": 1,
+"conf": 92.9,
+"left": 989,
+"n_words": 8,
+"text": "througn any of the recogn zed modes of",
+"top": 1874
+},
+{
+"col": 1,
+"conf": 92.3,
+"left": 990,
+"n_words": 2,
+"text": "commun cation.",
+"top": 1915
+},
+{
+"col": 1,
+"conf": 90.9,
+"left": 908,
+"n_words": 3,
+"text": "29. OPD treatment",
+"top": 1959
+},
+{
+"col": 1,
+"conf": 85.0,
+"left": 990,
+"n_words": 7,
+"text": "OPD treatment means the one in wn'cn",
+"top": 2007
+},
+{
+"col": 1,
+"conf": 83.1,
+"left": 989,
+"n_words": 9,
+"text": "the Insured visits a cl’nic / nosp tal ov",
+"top": 2040
+},
+{
+"col": 1,
+"conf": 94.5,
+"left": 990,
+"n_words": 7,
+"text": "associated faci ‘ty ike aconsu tation room",
+"top": 2082
+}
+],
+"mean_conf": 91.5,
+"n_words": 569,
+"page": 5,
+"text": "control or relief of symptoms;\nI, Itrequires rehabilitation for the\npatient or for the patient to be\nspecially trained to cope with it;\nIv. It continues indefinitely;\nv. Itrecurs or Is likely to recur;\n19. Injury\nInjury means accidental physical bodily\nharm excluding illness or disease solely\nand directly caused by external, violent,\nvisible and evident means which is verified\nand certified by a Medical Practitioner.\n20. Inpatient Care\nInpatient care means treatment for which\nthe insured person has to stay In a hospital\ntor more than 24 hours for a covered event.\n21. Intensive Care Unit\nIntensive care unit means an identified\nsection, ward or wing of a hospital which\nIs under the constant supervision of\na dedicated medical practitioner(s),\nand which ts specially equipped for the\ncontinuous monituring and treatment of\npatients who are In a critical condition,\nor require lite support facilities and\nwhere the level of care and supervision\nIs considerably more sophisticated and\nIntensive than in the ordinary and other\nwards.\n22. Medical Advice\nMedical Advice means any consultation\nor advice from a Medical Practitioner\nincluding the issuance of any prescription\nor follow-up prescription.\n23. Medical Expenses\nMedical Expenses means those expenses\nthat an Insured Person has necessarily and\nactual y incurred for medical treatment\non account of Illness or Accident on the\nadvice of a Medical Pract tioner, as long as\nthese are no more than would have been\npayable t tne Insu’ed Persun had not been\ninsured and no more than othe” hosp tals\n0\" doctors in the sa ne oCa ity would nave\ncna zed for the same med cal treatment.\n24. Medical Practitioner\nMedical Pactit oney Means a Person wno\nnoids a va id ‘egistration trom the Med cal\nCouncil of any State or Medical Council of\nIndia or Council for Indian Medicine or for\nHomeopathy set up by the Government of\nIndia or a State Government and is thereby\nentitled to practice medicine within its\njurisdiction; and is acting within its scope\nand jurisdiction of license.\n25. Medically Necessary Treatment\nMedically necessary treatment means any\ntreatment, tests, medication, or stay in\nhospital or part of a stay in hospital which:\ni. is required for the medical\nmanagement of the illness or injury\nsuttered by the insured;\nii, must not exceed the level of care\nnecessary to provide sate, adequate\nand appropriate medical care in\nscope, duration, or intensity;\niii. must have been prescribed by a\nmedical practitioner;\niv. must conform to the professional\nstandards widely accepted in\ninternational medical practice or by\nthe medical community in India.\n26. Migration\n“Migration” means a facility provided to\npolicyholders (including all members\nunder family cover and group policies), to\ntranster the credits gained for pre-existing\ndiseases and specific waiting periods from\none health insurance policy to another with\nthe same insurer.\n27. Network Provider\nNetwork Provider means hospitals or\nhealth care providers enl’sted by an\ninsurer, TPA or jo’ntly by an Insurer and\nTPA to provide medical services to an\nInsured by a cashless facility. The updated\nlist of Network Provider is available on Our\nwebs'te (www.tataaig.com).\n28. Notification of Claim\nNotificat’on ot clam means the process\nof intimat’ng a cla’m to tne insurer or TPA\nthrougn any of the recogn zed modes of\ncommun cation.\n29. OPD treatment\nOPD treatment means the one in wn'cn\nthe Insured visits a cl’nic / nosp tal ov\nassociated faci ‘ty ike aconsu tation room"
+}

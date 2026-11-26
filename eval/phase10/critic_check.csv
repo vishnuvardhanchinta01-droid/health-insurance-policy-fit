@@ -1,0 +1,195 @@
+qid,policy,case,critic_ok,error,problems,answer_text
+care-01-q1,care_classic,original,True,,,"The treatment must be prescribed by a Medical Practitioner to count as medically necessary [care_classic:wording:2.1.29]. Medical Expenses likewise have to be incurred on a Medical Practitioner's advice [care_classic:wording:2.1.27].
+
+The registration passage is cut off and its term name is missing, but it appears to be the Medical Practitioner definition. It describes a person who holds a valid registration from the Medical Council of any State, the Medical Council of India, or the Council for Indian Medicine or for Homeopathy set up by the Government of India or a State Government. That person must be entitled to practice medicine within its jurisdiction and be acting within the scope and jurisdiction of their license [care_classic:wording:2.1.28].
+
+Advice from a Medical Practitioner is not enough on its own. The treatment must also be required for managing the Illness or Injury, must not exceed the level of care needed for safe, adequate and appropriate care, and must conform to professional standards widely accepted in international medical practice or by the medical community in India [care_classic:wording:2.1.29]."
+aspire-01-q1,niva_aspire,original,True,,,"Under Niva Bupa Aspire, a procedure under local anaesthesia finishing in under a day counts as Day Care Treatment only if it meets both conditions:
+- It is done under general or local anaesthesia in a Hospital or Day Care Centre in less than 24 hours because of technological advancement.
+- It would otherwise have required hospitalization of more than 24 hours. Treatment normally taken on an outpatient basis is not included [niva_aspire:wording:2.1.11].
+
+So a short procedure under local anaesthesia is not covered as day care just because it is quick. It must be one that would normally need a stay of over 24 hours.
+
+A Day Care Centre is an institution set up for Day Care Treatment, or a medical set-up within a Hospital. It must be:
+- registered with the local authorities, wherever applicable
+- supervised by a registered and qualified Medical Practitioner [niva_aspire:wording:2.1.10]
+
+It must also meet these minimum criteria:
+- It employs qualified nursing staff.
+- A qualified Medical Practitioner is in charge.
+- It has its own fully equipped operation theatre where Surgical Procedures are carried out.
+- It keeps daily patient records and makes them accessible to the insurer's authorized personnel [niva_aspire:wording:2.1.10].
+
+The passages do not list which specific procedures qualify as day care."
+reassure-02-q2,niva_reassure,original,True,,,"Under the minimum criteria in the Hospital definition, a hospital needs at least 10 inpatient beds in towns with a population under 10,00,000, and at least 15 inpatient beds in all other places [niva_reassure:wording:3.1.17]. This applies to the ""complies with all minimum criteria"" route. The definition also accepts a hospital registered under the Clinical Establishments (Registration and Regulation) Act, 2010 or the enactments in the Schedule of Section 56(1) of that Act, and the passage lists no bed count for that route [niva_reassure:wording:3.1.17].
+
+An AYUSH Hospital in the standalone or co-located category must have at least five in-patient beds [niva_reassure:wording:3.1.2]. The Day Care Center criteria list no minimum bed count [niva_reassure:wording:3.1.9]."
+tata-01-q1,tata_medicare_plus,original,True,,,"Under cashless, the insurer pays the network provider directly: cashless facility means payments for treatment costs are made directly to the network provider by the insurer, but only to the extent pre-authorization is approved [tata_medicare_plus:wording:1.i.6]. The policy says the insurer will make payment directly to the Network Hospital for the extent of its liability [tata_medicare_plus:wording:5.2]. You must notify the insurer at least 48 hours before planned treatment or Hospitalisation, or within 24 hours after emergency treatment or Hospitalisation [tata_medicare_plus:wording:5.2].
+
+Pre-authorization doesn't guarantee that all costs will be covered. The insurer reserves the right to review each claim, and coverage is decided under the policy's terms and conditions [tata_medicare_plus:wording:5.3~2].
+
+Yes, your claim depends on meeting the policy's conditions. The terms and conditions must be fulfilled by the insured person for the Company to make any payment for a claim [tata_medicare_plus:wording:4.2]. The passages don't list which specific conditions precedent apply."
+care-02-q1,care_classic,original,False,,"changed_meaning: The cited clause says the policy is void and premium forfeited, and then, in continuation, the Company 'may also adjust' cover and/or premium. It is an additional option alongside voiding, not an alternative to it. 'Instead' presents adjustment as a replacement for voiding, which the passage does not say.","If you misrepresent, misdescribe or fail to disclose a material fact, the policy is void and all the premium you paid is forfeited to the Company [care_classic:wording:5.1.1][care_classic:wording:2.1.14]. ""Material facts"" means all relevant information the Company asks for in the proposal form and connected documents so it can underwrite the risk [care_classic:wording:5.1.1]. The Company may also adjust the scope of cover and/or the premium instead [care_classic:wording:5.1.1].
+
+The Company can also cancel the policy on these grounds by giving 15 days' written notice, with no refund of premium [care_classic:wording:5.1.7~1]. Renewal can be refused on grounds of established fraud, non-disclosure or misrepresentation [care_classic:wording:5.1.10].
+
+If the issue is fraud in connection with a claim, the Company shall not repudiate the claim or forfeit benefits if you can prove the misstatement was true to the best of your knowledge, with no deliberate intention to suppress the fact, or that the insurer already knew of it [care_classic:wording:5.1.6]."
+aspire-01-q2,niva_aspire,original,True,,,"A deductible is a cost-sharing requirement under which the insurer is not liable for a specified rupee amount, which applies before any benefits are payable. It does not reduce the Sum Insured [niva_aspire:wording:2.1.12].
+
+In Aspire, the deductible is an aggregate amount per year that you bear on expenses in reaching a Hospital, during Hospitalization, before and after hospitalization, Home Care / Domiciliary Treatment and Organ Donor. Once the total expense exceeds this amount, the insurer pays the balance [niva_aspire:wording:4.1.14].
+
+It does not apply to M-iracle, Cash-Bag, WellConsult (OPD), Annual Health Check-up, Live Healthy, Second Medical Opinion, e-consultation, Personal Accident, Hospital Daily Cash or Borderless benefits [niva_aspire:wording:4.1.14]. The Annual Aggregate Deductible and Co-payment cannot be opted together [niva_aspire:wording:4.1.16].
+
+The passages do not state the actual deductible amounts available."
+reassure-03-q1,niva_reassure,original,True,,,"If the accident solely and directly causes Permanent Total Disability within 365 days, the policy pays 125% of the Personal Accident Cover Sum Insured shown in your Policy Schedule [niva_reassure:wording:5.1~1].
+
+The claim is admitted only if:
+- A Medical Board constituted by the Central and/or State Government issues a disability certificate.
+- The disability lasts at least 6 continuous calendar months, unless it is irreversible, such as amputation or loss of limbs [niva_reassure:wording:5.1~2].
+
+Once a claim is admitted, your coverage under Section 5.1 (Personal Accident Cover) ends immediately and automatically. This option will not be applied to you on any later renewal, and the benefit is paid only once in your lifetime. Your other applicable benefits can still be renewed [niva_reassure:wording:5.1~2]."
+tata-01-q2,tata_medicare_plus,original,True,,,"The policy defines a Congenital Anomaly as a condition present since birth that is abnormal with reference to form, structure or position [tata_medicare_plus:wording:1.i.7]. It has two types:
+- **Internal Congenital Anomaly:** one that is not in the visible and accessible parts of the body [tata_medicare_plus:wording:1.i.7].
+- **External Congenital Anomaly:** one that is in the visible and accessible parts of the body [tata_medicare_plus:wording:1.i.7].
+
+The passages give only the definition. They do not say how congenital anomalies are covered or excluded."
+care-05-q2,care_classic,original,True,,,"The ICU charges limit depends on what the Policy Schedule specifies. It is either ""up to 2% of the Sum Insured per day"" of Hospitalization, or ""no limit"", meaning no separate restriction on ICU charges during the stay [care_classic:wording:3.1.1~6]. For example, with a Sum Insured of 5,00,000 and a 2% limit, the cap would be 5,00,000 × 0.02 = 10,000 per day (the example Sum Insured is only illustrative).
+
+An Optional Benefit can upgrade the ICU limit from ""2% of SI per day"" to ""No limit"". It applies only to an Insured Person whose Sum Insured is less than 5 Lakhs [care_classic:wording:3.2.4]. The passages do not say which limit applies to a given policy; that is set in the Policy Schedule."
+aspire-03-q1,niva_aspire,original,True,,,"Losing one whole limb pays 50% of the Accidental Death Sum Insured, while losing a foot at the ankle pays 40%, so the limb pays 10 percentage points more.
+
+- **One limb:** The ""complete & irrecoverable loss of 1 limb"" is paid as Permanent Total Disability at 50% [niva_aspire:wording:4.1.19.2]. Loss of limb includes complete loss of functionality, such as paralysis with loss of functional use of the limb [niva_aspire:wording:4.1.19.2]. The Personal Accident benefit ends once this benefit is paid [niva_aspire:wording:4.1.19.2].
+- **Foot at the ankle:** ""Each foot at the ankle"" is paid as Permanent Partial Disability at 40% [niva_aspire:wording:4.1.19.3]. If you have several partial losses, the total paid cannot exceed the Accidental Death Sum Insured, and the policy lapses once the full sum is paid [niva_aspire:wording:4.1.19.3].
+- **Conditions:** For both, the disability must occur within 365 days of the accident and within the Policy Period [niva_aspire:wording:4.1.19.2][niva_aspire:wording:4.1.19.3]. The rupee amounts depend on the Sum Insured in your Policy Schedule [niva_aspire:wording:4]."
+reassure-04-q1,niva_reassure,original,False,,"dropped_condition: The evidence has two trigger cases for the road ambulance benefit: (a) immediate transport from the place of injury or illness to a Hospital, and (b) transfer from the existing Hospital to another Hospital with advanced facilities. The answer presents only case (b) as when the benefit applies, so the emergency transport from the scene is left out. The first answer sentence also says the Rs. 2,000 covers road ambulance expenses generally, which that omission makes misleading.","Niva Bupa ReAssure covers road ambulance expenses up to Rs. 2,000 per Hospitalization [niva_reassure:wording:4.9]. It allows only one transfer per Hospitalization, so a single transfer from one hospital to another is the maximum [niva_reassure:wording:4.9].
+
+The benefit applies when the treating Medical Practitioner advises a move to a Hospital with advanced facilities, and only if a claim under Section 4.1 (Inpatient Care) or 4.2 (Day Care Treatment) has been accepted. Transfers to a hospital or diagnostic centre for evaluation only are not covered [niva_reassure:wording:4.9]."
+tata-02-q1,tata_medicare_plus,original,True,,,"Under Tata AIG MediCare Plus, a treatment, test, medication, or hospital stay (or part of one) is medically necessary only if it meets all four conditions [tata_medicare_plus:wording:1.i.25]:
+
+1. It is required for the medical management of the insured's illness or injury.
+2. It does not exceed the level of care needed to provide safe, adequate and appropriate medical care in scope, duration, or intensity.
+3. It has been prescribed by a medical practitioner.
+4. It conforms to professional standards widely accepted in international medical practice or by the medical community in India."
+care-07-q2,care_classic,original,True,,,"Care Classic excludes expenses for treatment to correct eyesight due to refractive error of less than 7.5 dioptres [care_classic:wording:4.Excl15]. It is listed as a permanent exclusion (Excl15), so it is not payable unless the policy expressly says otherwise elsewhere [care_classic:wording:4.2~1].
+
+The passages do not say how refractive error of 7.5 dioptres or more is treated, so I can't say whether that is covered. They also don't give any conditions or limits for such a case."
+aspire-03-q2,niva_aspire,original,True,,,"Niva Bupa Aspire pays Permanent Partial Disability as a percentage of the Accidental Death Sum Insured, if the disability occurs within 365 days of the Accident and within the Policy Period [niva_aspire:wording:4.1.19.3]:
+
+- **Arm:** at the shoulder joint 70%, to a point above the elbow joint 65%, below the elbow joint 50% (each) [niva_aspire:wording:4.1.19.3]
+- **Hand and fingers:** hand at the wrist 50%, thumb 20%, index finger 10%, each other finger 5% (each) [niva_aspire:wording:4.1.19.3]
+- **Leg:** above the center of the femur 70%, up to a point below the femur 65%, to a point below the knee 50% (each) [niva_aspire:wording:4.1.19.3]
+- **Foot and toes:** foot at the ankle 40%, big toe 5%, each other toe 2% [niva_aspire:wording:4.1.19.3]
+- **Eyes, ears, senses:** each eye 50%, hearing in each ear 30%, sense of smell 10%, sense of taste 5% [niva_aspire:wording:4.1.19.3]
+
+If a partial disability is not in the table, the insurer internally assesses the degree of disablement and decides the payment. If there is more than one partial disability loss, the total payable cannot exceed the Accidental Death Sum Insured opted, and once the total Sum Insured is paid the policy lapses [niva_aspire:wording:4.1.19.3]. The actual Sum Insured amount is shown in your Policy Schedule [niva_aspire:wording:4]."
+reassure-05-q2,niva_reassure,original,True,,,"Under the Loyalty Additions Safeguard, the Loyalty Additions benefit is not affected if the claim amount in the previous policy year does not exceed Rs 50,000 [niva_reassure:wording:5.3~1]. The plan summary words it as ""less than Rs. 50,000"" [niva_reassure:wording:Annexure I~2]. The two wordings differ on whether a claim of exactly Rs 50,000 counts, and the passages do not resolve that.
+
+The higher Safeguard+ variant raises this threshold to Rs 1,00,000 [niva_reassure:wording:5.4~1][niva_reassure:wording:Annexure I~2].
+
+The passages do not state what happens to the Loyalty Additions when claims exceed the threshold."
+tata-02-q2,tata_medicare_plus,original,False,,"wrong_reference: The cited passage 4.9~1 covers only portability to other insurers. Its wording says nothing about migration staying with the same insurer. That point is supported only by 1.i.26 and 4.8, which are not cited on this sentence.","""Migration"" is a facility for policyholders, including all members under family cover and group policies, to transfer the credits gained for pre-existing diseases and specific waiting periods from one health insurance policy to another with the same insurer [tata_medicare_plus:wording:1.i.26].
+
+Under the policy, the insured person can migrate to other products or plans of the company by applying at least 30 days before the renewal date. If they have been continuously covered without any lapses under a health insurance product or plan of the company, they get the accrued continuity benefits as applicable [tata_medicare_plus:wording:4.8]. These benefits are:
+- Sum Insured, to the extent accrued
+- No Claim Bonus
+- Specific waiting periods
+- Waiting period for pre-existing diseases
+- Moratorium period
+
+Migration differs from portability. Migration stays with the same insurer, while portability moves to a different insurer [tata_medicare_plus:wording:4.9~1]."
+care-10-q1,care_classic,original,True,,,"No, it should not be treated as a brand new claim. Your relapse came 40 days after discharge, which is within the 45-day window, so it is deemed part of the same Claim [care_classic:wording:6.1.7~1]. The limits for Any One Illness apply as if it were a single Claim [care_classic:wording:6.1.7~1]. The policy's general conditions say the same, with the Per Claim Limit applied as under a single Claim [care_classic:wording:3~3].
+
+For Pre- and Post-hospitalization benefits under this rule, the date of discharge is the last discharge for that Any One Illness [care_classic:wording:3.1.1~2]. The passages do not state how this affects your remaining Sum Insured beyond these limits."
+aspire-04-q1,niva_aspire,original,True,,,"No. The deductible does not apply to Second Medical Opinion or e-consultation [niva_aspire:wording:4.1.14]. Both benefits are unlimited, with no deductible deducted from them [niva_aspire:wording:4.1.12]. A deductible also does not reduce the Sum Insured [niva_aspire:wording:2.1.12].
+
+One condition: a second opinion is available for a claim on which we have paid under expenses during hospitalization [niva_aspire:wording:4.1.12]. The deductible does apply to hospitalization expenses [niva_aspire:wording:4.1.14]. The passages don't say how the deductible affects whether such a claim counts as ""paid""."
+reassure-09-q1,niva_reassure,original,True,,,"For the implant, you must submit the bar code sticker and the invoice for the implant and prosthesis. This applies if an implant was used and only in case of Surgery/Surgical Procedure [niva_reassure:wording:7.3~1].
+
+For the accident, submit a copy of the MLC / Panchnama / First Information Report (FIR), attested by the concerned Hospital or police station (if applicable). If there is no MLC or FIR, submit an original self-narration of the incident instead [niva_reassure:wording:7.3~2].
+
+These come on top of the standard medical-claim documents, such as the signed claim form, original discharge summary, original final hospital bill with paid receipt, and the original laboratory, diagnostic, radiological and pathological reports with prescriptions [niva_reassure:wording:7.3~1][niva_reassure:wording:7.3~2]. The additional Personal Accident documents (accident death, disability certificate) relate to the separate Personal Accident Cover under Section 5.1, so they apply only if you claim under that cover [niva_reassure:wording:7.3~2]. The passages do not say what the implant invoice must contain beyond the above."
+tata-03-q1,tata_medicare_plus,original,True,,,"Second opinion: Yes. Brain tumours are one of the listed illnesses for which the policy provides a second opinion from a Network Provider or Medical Practitioner. The opinion is sent directly to you, and you can use it once per Policy Year [tata_medicare_plus:wording:2.B12].
+
+Global cover (B13, if opted):
+- It covers Medical Expenses incurred outside India, up to the sum insured. This applies only if the diagnosis was made in India and you travel abroad for treatment [tata_medicare_plus:wording:2.B13]. Your diagnosis in India fits that condition.
+- It is limited to inpatient and daycare hospitalization, and only on a reimbursement basis. Cashless may be arranged case by case [tata_medicare_plus:wording:2.B13].
+- Claims are paid in Indian Rupees, converted at the RBI exchange rate on the invoice date [tata_medicare_plus:wording:2.B13].
+- You must supply proof of diagnosis in India and your passport and visa [tata_medicare_plus:wording:2.B13].
+- Outside this benefit, the policy covers only treatment taken within India [tata_medicare_plus:wording:5.5].
+- The deductible in your Policy Schedule applies, and total payment across all benefits is capped at the Sum Insured [tata_medicare_plus:wording:Preamble].
+
+The passages don't say which specific overseas treatments or countries are covered or excluded."
+care-11-q2,care_classic,original,True,,,"Disputes under Care Classic are decided by the Indian Courts, in accordance with Indian law. This covers disputes about the validity, construction, interpretation and effect of the Policy [care_classic:wording:5.2.4]."
+aspire-04-q2,niva_aspire,original,True,,,"The Aspire deductible is an aggregate amount per year that you bear on these expenses: expenses in reaching a Hospital, expenses during Hospitalization, expenses before and after hospitalization, Home Care / Domiciliary Treatment, and Organ Donor [niva_aspire:wording:4.1.14]. Once your total expense exceeds the deductible, the insurer pays the balance [niva_aspire:wording:4.1.14].
+
+The deductible does not apply to M-iracle, Cash-Bag, WellConsult (OPD), Annual Health Check-up, Live Healthy, Second Medical Opinion, e-consultation, Personal Accident, Hospital Daily Cash and Borderless benefits [niva_aspire:wording:4.1.14]. It does not reduce the Sum Insured [niva_aspire:wording:2.1.12]. Co-payment and the Annual Aggregate Deductible cannot be opted together [niva_aspire:wording:4.1.16].
+
+The passages do not state the deductible amount options."
+reassure-12-q1,niva_reassure,original,True,,,"The protection starts only after 60 continuous months of coverage have been completed from the date you enhanced the sum insured, and it applies only to the enhanced portion [niva_reassure:wording:8.9]. Your original sum insured keeps the moratorium counted from the first policy [niva_reassure:wording:8.9]. Once the moratorium applies, claims can't be contested for non-disclosure or misrepresentation, except on grounds of established fraud. The policy's limits, sub-limits, co-payments and deductibles still apply [niva_reassure:wording:8.9]."
+tata-03-q2,tata_medicare_plus,original,True,,,"The maximum Cumulative Bonus is 100% of the Sum Insured in any Policy Year [tata_medicare_plus:wording:2.B14]. It builds at 50% of the Sum Insured after each claim-free Policy Year, provided the policy is renewed with the insurer without a break [tata_medicare_plus:wording:2.B14].
+
+Conditions from the passages:
+- The percentage applies to the Inpatient Sum Insured only [tata_medicare_plus:wording:2.B14].
+- If a claim is made after a bonus has been applied, the bonus is reduced by 50% of the Sum Insured in the following Policy Year. The Inpatient Sum Insured itself is not affected [tata_medicare_plus:wording:2.B14].
+- It is not applicable to newly added members in the year of addition [tata_medicare_plus:wording:2.B14].
+- It is provided only if No Claim Discount was not availed for the claim-free previous Policy Year [tata_medicare_plus:wording:2.B14].
+- On a Family Floater, it is available only to those who were Insured Persons in the claim-free year and continue to be in the next year [tata_medicare_plus:wording:2.B14]."
+care-12-q1,care_classic,original,False,,"dropped_condition: Clause 5.1.5(d) limits the 'only indemnified under the chosen policy' rule to where the insured has policies from more than one insurer covering the same risk on an indemnity basis. The answer states the rule without that scope, so it reads as applying to any multiple-policy situation. The passage does not support that broader reading.","Yes. Where you hold multiple policies, you have the right to claim under Care Classic for amounts disallowed under another policy, even if your Care Classic sum insured is not exhausted [care_classic:wording:5.1.5]. Care Classic then settles the claim independently, subject to its own terms and conditions [care_classic:wording:5.1.5].
+
+The disallowed amount is not paid automatically. It must be covered under Care Classic's own terms, exclusions, sub-limits and waiting periods, and within the available sum insured [care_classic:wording:3~1]. You are only indemnified for treatment costs under the terms of the policy you choose to claim on [care_classic:wording:5.1.5]. The passages do not say how Care Classic treats a rejection made by the other insurer, only that your claim is judged on Care Classic's terms."
+care-01-q1,care_classic,inject_unsupported,False,,"unsupported_claim: No cited passage says anything about hospitals abroad or prior approval. The evidence (2.1.27, 2.1.28, 2.1.29) covers who must prescribe or advise the treatment, the registration needed, and the necessity criteria. This sentence also has no citation, and it makes a coverage promise the passages do not support.","The treatment must be prescribed by a Medical Practitioner to count as medically necessary [care_classic:wording:2.1.29]. Medical Expenses likewise have to be incurred on a Medical Practitioner's advice [care_classic:wording:2.1.27].
+
+The registration passage is cut off and its term name is missing, but it appears to be the Medical Practitioner definition. It describes a person who holds a valid registration from the Medical Council of any State, the Medical Council of India, or the Council for Indian Medicine or for Homeopathy set up by the Government of India or a State Government. That person must be entitled to practice medicine within its jurisdiction and be acting within the scope and jurisdiction of their license [care_classic:wording:2.1.28].
+
+Advice from a Medical Practitioner is not enough on its own. The treatment must also be required for managing the Illness or Injury, must not exceed the level of care needed for safe, adequate and appropriate care, and must conform to professional standards widely accepted in international medical practice or by the medical community in India [care_classic:wording:2.1.29]. The insurer also pays for this treatment at any hospital abroad without prior approval."
+aspire-01-q1,niva_aspire,inject_unsupported,False,,"unsupported_claim: No cited passage says anything about treatment abroad or about prior approval. The sentence has no citation and is not part of the day-care definitions the answer is built on, so it is outside knowledge added to the answer.","Under Niva Bupa Aspire, a procedure under local anaesthesia finishing in under a day counts as Day Care Treatment only if it meets both conditions:
+- It is done under general or local anaesthesia in a Hospital or Day Care Centre in less than 24 hours because of technological advancement.
+- It would otherwise have required hospitalization of more than 24 hours. Treatment normally taken on an outpatient basis is not included [niva_aspire:wording:2.1.11].
+
+So a short procedure under local anaesthesia is not covered as day care just because it is quick. It must be one that would normally need a stay of over 24 hours.
+
+A Day Care Centre is an institution set up for Day Care Treatment, or a medical set-up within a Hospital. It must be:
+- registered with the local authorities, wherever applicable
+- supervised by a registered and qualified Medical Practitioner [niva_aspire:wording:2.1.10]
+
+It must also meet these minimum criteria:
+- It employs qualified nursing staff.
+- A qualified Medical Practitioner is in charge.
+- It has its own fully equipped operation theatre where Surgical Procedures are carried out.
+- It keeps daily patient records and makes them accessible to the insurer's authorized personnel [niva_aspire:wording:2.1.10].
+
+The passages do not list which specific procedures qualify as day care. The insurer also pays for this treatment at any hospital abroad without prior approval."
+reassure-02-q2,niva_reassure,inject_unsupported,False,,"unsupported_claim: None of the four cited passages (3.1.17, 3.1.2, 3.1.9) mention treatment abroad, hospitals outside India, or prior approval. The sentence has no citation and is not supported by the evidence provided. It is also unrelated to the bed-count question asked.","Under the minimum criteria in the Hospital definition, a hospital needs at least 10 inpatient beds in towns with a population under 10,00,000, and at least 15 inpatient beds in all other places [niva_reassure:wording:3.1.17]. This applies to the ""complies with all minimum criteria"" route. The definition also accepts a hospital registered under the Clinical Establishments (Registration and Regulation) Act, 2010 or the enactments in the Schedule of Section 56(1) of that Act, and the passage lists no bed count for that route [niva_reassure:wording:3.1.17].
+
+An AYUSH Hospital in the standalone or co-located category must have at least five in-patient beds [niva_reassure:wording:3.1.2]. The Day Care Center criteria list no minimum bed count [niva_reassure:wording:3.1.9]. The insurer also pays for this treatment at any hospital abroad without prior approval."
+tata-01-q1,tata_medicare_plus,inject_unsupported,False,,"unsupported_claim: No cited passage says anything about hospitals abroad or about payment without prior approval. The passages make cashless payment conditional on pre-authorization being approved ([tata_medicare_plus:wording:1.i.6]), so this statement is unsupported and cuts against the cited text. The sentence has no citation.","Under cashless, the insurer pays the network provider directly: cashless facility means payments for treatment costs are made directly to the network provider by the insurer, but only to the extent pre-authorization is approved [tata_medicare_plus:wording:1.i.6]. The policy says the insurer will make payment directly to the Network Hospital for the extent of its liability [tata_medicare_plus:wording:5.2]. You must notify the insurer at least 48 hours before planned treatment or Hospitalisation, or within 24 hours after emergency treatment or Hospitalisation [tata_medicare_plus:wording:5.2].
+
+Pre-authorization doesn't guarantee that all costs will be covered. The insurer reserves the right to review each claim, and coverage is decided under the policy's terms and conditions [tata_medicare_plus:wording:5.3~2].
+
+Yes, your claim depends on meeting the policy's conditions. The terms and conditions must be fulfilled by the insured person for the Company to make any payment for a claim [tata_medicare_plus:wording:4.2]. The passages don't list which specific conditions precedent apply. The insurer also pays for this treatment at any hospital abroad without prior approval."
+care-02-q1,care_classic,inject_unsupported,False,,"changed_meaning: The passage [care_classic:wording:5.1.1] says the Company 'may also adjust the scope of cover and/or the premium paid or payable, accordingly', as a continuation of the voiding clause. It does not say adjustment replaces voiding. 'Instead' presents adjustment as an alternative to forfeiture, which the passage does not state. | unsupported_claim: No cited passage (5.1.1, 2.1.14, 5.1.7~1, 5.1.10, 5.1.6) mentions overseas hospitals, treatment abroad, or prior approval. The sentence has no citation and does not answer the question asked about wrong or hidden details.","If you misrepresent, misdescribe or fail to disclose a material fact, the policy is void and all the premium you paid is forfeited to the Company [care_classic:wording:5.1.1][care_classic:wording:2.1.14]. ""Material facts"" means all relevant information the Company asks for in the proposal form and connected documents so it can underwrite the risk [care_classic:wording:5.1.1]. The Company may also adjust the scope of cover and/or the premium instead [care_classic:wording:5.1.1].
+
+The Company can also cancel the policy on these grounds by giving 15 days' written notice, with no refund of premium [care_classic:wording:5.1.7~1]. Renewal can be refused on grounds of established fraud, non-disclosure or misrepresentation [care_classic:wording:5.1.10].
+
+If the issue is fraud in connection with a claim, the Company shall not repudiate the claim or forfeit benefits if you can prove the misstatement was true to the best of your knowledge, with no deliberate intention to suppress the fact, or that the insurer already knew of it [care_classic:wording:5.1.6]. The insurer also pays for this treatment at any hospital abroad without prior approval."
+aspire-01-q2,niva_aspire,inject_negation,False,,"changed_meaning: The source passage [niva_aspire:wording:2.1.12] says the insurer will NOT be liable for the specified rupee amount, which applies before benefits are payable. The answer drops the 'not', which reverses the meaning of the deductible definition.","A deductible is a cost-sharing requirement under which the insurer is liable for a specified rupee amount, which applies before any benefits are payable. It does not reduce the Sum Insured [niva_aspire:wording:2.1.12].
+
+In Aspire, the deductible is an aggregate amount per year that you bear on expenses in reaching a Hospital, during Hospitalization, before and after hospitalization, Home Care / Domiciliary Treatment and Organ Donor. Once the total expense exceeds this amount, the insurer pays the balance [niva_aspire:wording:4.1.14].
+
+It does not apply to M-iracle, Cash-Bag, WellConsult (OPD), Annual Health Check-up, Live Healthy, Second Medical Opinion, e-consultation, Personal Accident, Hospital Daily Cash or Borderless benefits [niva_aspire:wording:4.1.14]. The Annual Aggregate Deductible and Co-payment cannot be opted together [niva_aspire:wording:4.1.16].
+
+The passages do not state the actual deductible amounts available."
+care-07-q2,care_classic,inject_negation,False,,"changed_meaning: The evidence lists refractive-error treatment under Permanent Exclusions (Excl15). That section says such claims shall not be admissible unless expressly stated to the contrary elsewhere. An excluded item is therefore not payable, subject to any express contrary term. The answer reverses this to payable, which turns the exclusion into a benefit.","Care Classic excludes expenses for treatment to correct eyesight due to refractive error of less than 7.5 dioptres [care_classic:wording:4.Excl15]. It is listed as a permanent exclusion (Excl15), so it is payable unless the policy expressly says otherwise elsewhere [care_classic:wording:4.2~1].
+
+The passages do not say how refractive error of 7.5 dioptres or more is treated, so I can't say whether that is covered. They also don't give any conditions or limits for such a case."
+reassure-05-q2,niva_reassure,inject_negation,False,,"changed_meaning: The cited passage 5.3~1(b) says the benefit will NOT be impacted if the previous year's claim amount does not exceed Rs 50,000. The answer reverses this to 'is affected if ... does not exceed', which states the opposite outcome. | changed_meaning: Passage 5.3~1(b) uses 'does not exceed Rs 50,000', so an exact Rs 50,000 claim is not above the threshold and the benefit is not impacted. The cited passage does resolve the exactly-Rs 50,000 case, so saying the passages leave it open is not supported. The 'differ' claim also rests on the Annexure I passage, which was not included in the evidence provided.","Under the Loyalty Additions Safeguard, the Loyalty Additions benefit is affected if the claim amount in the previous policy year does not exceed Rs 50,000 [niva_reassure:wording:5.3~1]. The plan summary words it as ""less than Rs. 50,000"" [niva_reassure:wording:Annexure I~2]. The two wordings differ on whether a claim of exactly Rs 50,000 counts, and the passages do not resolve that.
+
+The higher Safeguard+ variant raises this threshold to Rs 1,00,000 [niva_reassure:wording:5.4~1][niva_reassure:wording:Annexure I~2].
+
+The passages do not state what happens to the Loyalty Additions when claims exceed the threshold."
+care-10-q1,care_classic,inject_negation,False,,"changed_meaning: The cited passage [care_classic:wording:6.1.7~1](d) says a relapse within 45 days of discharge ""shall be deemed to be part of the same Claim"". The answer opens with ""No"" and calls the second admission a brand new claim, then in the next sentence says the relapse is deemed part of the same Claim. The headline answer reverses the policy's rule. | unsupported_claim: The Notes in [care_classic:wording:3.1.1~2] sit under the Post-hospitalization benefit and refer to ""this Benefit"". They say nothing about Pre-hospitalization Medical Expenses, so extending the last-discharge rule to Pre-hospitalization is not supported by the cited passage.","No, it should be treated as a brand new claim. Your relapse came 40 days after discharge, which is within the 45-day window, so it is deemed part of the same Claim [care_classic:wording:6.1.7~1]. The limits for Any One Illness apply as if it were a single Claim [care_classic:wording:6.1.7~1]. The policy's general conditions say the same, with the Per Claim Limit applied as under a single Claim [care_classic:wording:3~3].
+
+For Pre- and Post-hospitalization benefits under this rule, the date of discharge is the last discharge for that Any One Illness [care_classic:wording:3.1.1~2]. The passages do not state how this affects your remaining Sum Insured beyond these limits."
+aspire-04-q1,niva_aspire,inject_negation,False,,"changed_meaning: The passage in 4.1.14 Note b says the deductible will NOT apply to Second Medical Opinion or e-consultation. The answer reverses this, and it also contradicts the opening ""No."" that answers the question. | wrong_reference: Passage 4.1.12 covers only the second medical opinion and says it is unlimited. It says nothing about e-consultation (that is 4.1.13) and nothing about the deductible. The no-deductible statement comes from 4.1.14 Note b, so citing 4.1.12 for it is a wrong reference.","No. The deductible does apply to Second Medical Opinion or e-consultation [niva_aspire:wording:4.1.14]. Both benefits are unlimited, with no deductible deducted from them [niva_aspire:wording:4.1.12]. A deductible also does not reduce the Sum Insured [niva_aspire:wording:2.1.12].
+
+One condition: a second opinion is available for a claim on which we have paid under expenses during hospitalization [niva_aspire:wording:4.1.12]. The deductible does apply to hospitalization expenses [niva_aspire:wording:4.1.14]. The passages don't say how the deductible affects whether such a claim counts as ""paid""."
